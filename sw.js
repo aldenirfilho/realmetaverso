@@ -5,7 +5,7 @@
    em aplicativo/sw.js, e os testes em tests/test_aplicativo.py.
 
    O que faz:
-   - guarda neste aparelho as quatro páginas do site, o código e as artes, para tudo abrir sem internet;
+   - guarda neste aparelho as páginas principais do site, o código e as artes, para ler sem internet;
    - com internet, páginas e código vêm sempre do servidor; a cópia só entra se a rede falhar ou demorar;
    - imagens e fontes saem da cópia e se renovam por trás.
 
@@ -21,20 +21,20 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v2';               // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v3-20261128';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
 const ESPERA = 3500;               // ms à espera do servidor antes de abrir a cópia, quando ela existe
 const FONTES_GOOGLE = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
-/* Sem estes o aplicativo não se instala: as quatro páginas (Diário nº 019, Concórdia, Cidade-Origem e Códice) e o código do Códice. */
-const ESSENCIAIS = ['./', 'concordia/', 'origem/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
+/* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
+const ESSENCIAIS = ['./', 'concordia/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
+  'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
   'codice/assets/aplicativo.js', 'manifest.webmanifest', 'codice/assets/app/icone-192.png'];
 
-/* Buscados depois, um a um, sem travar nada: as fontes das páginas do Diário, as artes do Códice no
-   tamanho de leitura e o Manifesto. As pranchas ampliadas (1672 px) e os PDFs ficam guardados quando
-   o leitor os abre. */
+/* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As três artes novas também
+   ficam disponíveis ampliadas. As demais pranchas ampliadas e os PDFs são guardados ao abrir. */
 const EXTRAS = ['assets/brasao-oraculo.svg',
   'assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2', 'assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2',
   'assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2', 'assets/fonts/atkinson-hyperlegible-latin-700-italic.woff2',
@@ -45,7 +45,10 @@ const EXTRAS = ['assets/brasao-oraculo.svg',
   'codice/assets/genese-800.webp', 'codice/assets/genese-friso.webp', 'codice/assets/genese-selo.webp',
   'codice/assets/biblioteca-800.webp', 'codice/assets/biblioteca-friso.webp', 'codice/assets/biblioteca-selo.webp',
   'codice/assets/ponte-800.webp', 'codice/assets/ponte-friso.webp', 'codice/assets/ponte-selo.webp',
-  'codice/assets/luz-800.webp', 'codice/assets/luz-friso.webp', 'codice/assets/luz-selo.webp'];
+  'codice/assets/luz-800.webp', 'codice/assets/luz-friso.webp', 'codice/assets/luz-selo.webp',
+  'codice/assets/aurora-sobral-800.webp', 'codice/assets/aurora-sobral-1672.webp',
+  'codice/assets/universidade-800.webp', 'codice/assets/universidade-1672.webp',
+  'codice/assets/conselho-800.webp', 'codice/assets/conselho-1672.webp'];
 
 const noSite = url => url.origin === self.location.origin && url.href.startsWith(RAIZ);
 const eFonte = url => FONTES_GOOGLE.includes(url.hostname);
@@ -67,7 +70,10 @@ function chave(endereco, pagina) {
 }
 const aCopia = () => caches.open(COPIA);
 const daCopia = k => aCopia().then(c => c.match(k, { ignoreVary: true }));
-const guardar = (k, r) => aCopia().then(c => c.put(k, r)).catch(() => {});
+const guardar = async (k, r) => {
+  try { const c = await aCopia(); await c.put(k, await limpa(r)); }
+  catch (e) { /* quota ou armazenamento indisponível não impede a leitura pela rede */ }
+};
 /* Uma resposta que chegou por redirecionamento não pode ser devolvida a uma navegação: guarda-se uma cópia limpa. */
 const limpa = async r => (r.redirected ? new Response(await r.blob(), { status: r.status, statusText: r.statusText, headers: r.headers }) : r);
 
@@ -131,9 +137,9 @@ function semConexao() {
     'a{color:#4fd8e8;text-underline-offset:3px}p{margin:.8em 0}.ir{display:inline-block;margin-right:14px;padding:9px 18px;border-radius:8px;background:#d9b25f;color:#0a0d16;font-weight:700;text-decoration:none}' +
     'button{font:inherit;color:inherit;background:#111727;border:1px solid rgba(217,178,95,.4);border-radius:8px;padding:8px 16px;cursor:pointer}' +
     'small{display:block;margin-top:3em;color:#aba795}</style></head><body><main><h1>Sem conexão</h1>' +
-    '<p>Esta página ainda não foi guardada neste aparelho. O Códice Vivo, o Diário nº 019, a Concórdia das Tradições e a Cidade-Origem estão guardados e abrem sem internet.</p>' +
+    '<p>Esta página ainda não foi guardada neste aparelho. Abra uma das páginas principais que o aplicativo preparou para leitura sem internet.</p>' +
     '<p><a class="ir" href="' + RAIZ + 'codice/">Abrir o Códice Vivo</a><button type="button" onclick="location.reload()">Tentar de novo</button></p>' +
-    '<p><a href="' + RAIZ + '">Diário nº 019 · Do Oráculo Digital</a><br><a href="' + RAIZ + 'concordia/">Diário nº 020 · Da Concórdia das Tradições</a><br><a href="' + RAIZ + 'origem/">Diário nº 021 · Da Cidade-Origem</a></p>' +
+    '<p><a href="' + RAIZ + '">Diário nº 019 · Do Oráculo Digital</a><br><a href="' + RAIZ + 'concordia/">Concórdia das Tradições</a><br><a href="' + RAIZ + 'origem/">Cidade-Origem</a><br><a href="' + RAIZ + 'guildas/">Junta das Guildas</a><br><a href="' + RAIZ + 'ordens/">Ordens da Arena e do Traje</a></p>' +
     '<small>Realmetaverso · Aldenir Rocha de Oliveira Filho · Projeto 360X</small></main></body></html>';
   return new Response(html, { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
 }
@@ -142,6 +148,8 @@ function semConexao() {
 self.addEventListener('fetch', e => {
   const p = e.request;
   if (p.method !== 'GET') return;
+  // PDFs e mídia podem pedir só um intervalo: preserve a resposta parcial do servidor.
+  if (p.headers.has('range')) return;
   const url = new URL(p.url);
   if (eFonte(url)) {
     /* refeito em modo CORS: assim a resposta pode ser guardada pelo tamanho real, sem reserva de espaço */

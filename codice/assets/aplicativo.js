@@ -109,29 +109,37 @@ doc.body.insertAdjacentHTML('beforeend', '<dialog class="app-janela" id="app-jan
   '<p class="app-menor">Para desfazer, apague o aplicativo como qualquer outro. A cópia fica só neste aparelho: nada é enviado a ninguém.</p>' +
   '</div></dialog><div class="app-avisos"></div>');
 const janela = doc.getElementById('app-janela'), avisos = doc.querySelector('.app-avisos');
-let oferta = null, quemAbriu = null;
+let oferta = null, quemAbriu = null, copiaFalhou = false;
 
 function estado() {
   const n = raiz.dataset.appCopia;
   janela.querySelector('.app-estado').textContent = n
     ? 'Cópia para ler sem internet: pronta neste aparelho (' + n + ' arquivos).'
-    : 'A cópia para ler sem internet está sendo preparada.';
+    : copiaFalhou
+      ? 'Não foi possível preparar a cópia sem internet. A leitura continua disponível com conexão; tente recarregar a página.'
+      : navigator.onLine === false
+        ? 'A preparação da cópia precisa de conexão. Páginas já guardadas neste aparelho podem continuar disponíveis.'
+        : 'A cópia para ler sem internet está sendo preparada.';
 }
 function abrirJanela() {
   janela.querySelector('.app-passos').innerHTML = PASSOS[aparelho()].map(p => '<li>' + p + '</li>').join('');
   janela.querySelector('[data-app-agora]').hidden = !oferta;
   estado();
-  if (janela.showModal) janela.showModal(); else janela.setAttribute('open', '');
+  if (!janela.open) { if (janela.showModal) janela.showModal(); else janela.setAttribute('open', ''); }
 }
 function fecharJanela() { if (janela.open) { if (janela.close) janela.close(); else janela.removeAttribute('open'); } }
 janela.addEventListener('close', () => { if (quemAbriu && doc.contains(quemAbriu)) quemAbriu.focus(); });
 
-function chamarOferta() {
+async function chamarOferta() {
   const o = oferta;
+  if (!o) { abrirJanela(); return; }
   oferta = null;                       // cada oferta do navegador só pode ser usada uma vez
-  try { Promise.resolve(o.prompt()).catch(() => {}); } catch (e) { abrirJanela(); }
+  try { await o.prompt(); } catch (e) { abrirJanela(); }
 }
-window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); oferta = e; });
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault(); oferta = e;
+  if (janela.open) janela.querySelector('[data-app-agora]').hidden = false;
+});
 window.addEventListener('appinstalled', () => { oferta = null; raiz.classList.add('app-instalado'); fecharJanela(); });
 
 doc.addEventListener('click', e => {
@@ -160,7 +168,15 @@ function aviso(id, html) {
   a.innerHTML = html;
   avisos.appendChild(a);
 }
-const rede = () => aviso('app-sem-rede', navigator.onLine === false ? '<span>Sem conexão · lendo a cópia guardada neste aparelho</span>' : null);
+const rede = () => {
+  // O navegador pode estar offline antes de conseguir preparar qualquer cópia.
+  const texto = raiz.dataset.appCopia
+    ? 'Sem conexão · lendo a cópia guardada neste aparelho'
+    : 'Sem conexão · somente o conteúdo já guardado pode abrir';
+  aviso('app-sem-rede', null);
+  aviso('app-sem-rede', navigator.onLine === false ? '<span>' + texto + '</span>' : null);
+  estado();
+};
 window.addEventListener('offline', rede);
 window.addEventListener('online', rede);
 rede();
@@ -203,12 +219,32 @@ function aquecer(reg) {
   reg.active.postMessage({ tipo: 'aquecer', urls, extras: !economia });
 }
 function registrar() {
+  let tinhaControlador = !!sw.controller;
   sw.addEventListener('message', e => {
     const d = e.data || {};
-    if (d.tipo === 'copia') { raiz.dataset.appCopia = String(d.arquivos); estado(); }
+    if (d.tipo === 'copia' && Number.isInteger(d.arquivos) && d.arquivos > 0) {
+      copiaFalhou = false; raiz.dataset.appCopia = String(d.arquivos); rede();
+    }
   });
   try { sw.startMessages(); } catch (e) {}
-  sw.register(casa.href + 'sw.js', { scope: casa.href }).catch(() => {});
+  const falhou = () => { copiaFalhou = true; estado(); };
+  // Quando uma edição nova assume o controle, aqueça a cópia nova também.
+  sw.addEventListener('controllerchange', () => {
+    if (tinhaControlador) aviso('app-nova', '<span>Há uma edição mais nova deste site.</span><button type="button" data-app-recarregar>Atualizar</button>');
+    tinhaControlador = !!sw.controller;
+    sw.ready.then(aquecer).catch(falhou);
+  });
+  sw.register(casa.href + 'sw.js', { scope: casa.href, updateViaCache: 'none' }).then(reg => {
+    const acompanhar = () => {
+      const instalando = reg.installing;
+      if (!instalando) return;
+      instalando.addEventListener('statechange', () => {
+        if (instalando.state === 'redundant' && !sw.controller) falhou();
+      });
+    };
+    acompanhar();
+    reg.addEventListener('updatefound', acompanhar);
+  }).catch(falhou);
   sw.ready.then(aquecer).catch(() => {});
 }
 if (doc.readyState === 'complete') registrar(); else window.addEventListener('load', registrar, { once: true });

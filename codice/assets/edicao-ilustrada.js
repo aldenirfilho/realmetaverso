@@ -70,7 +70,16 @@ function entrar(cx,raiz){
      d:'A passagem simbólica entre a imaginação e a responsabilidade com a vida.'},
     {k:'luz',n:'V',t:'A Luz que Curvou',sec:'leis',id:'lei-origem',
      alt:'Eclipse total do Sol com a coroa dourada sobre uma pequena cidade com torre de igreja; um telescópio aponta para o Sol e linhas ciano pontilhadas mostram a luz das estrelas curvando ao passar perto dele.',
-     d:'29 de maio de 1919: a luz das estrelas curva perto do Sol, e a Cidade-Origem ganha o seu Dia da Luz.'}
+     d:'29 de maio de 1919: a luz das estrelas curva perto do Sol, e a Cidade-Origem ganha o seu Dia da Luz.',credito:'Ilustração vetorial de Claude, 25/11/2026.'},
+    {k:'aurora-sobral',n:'VI',t:'A aurora da Cidade-Origem',sec:'leis',id:'lei-origem',
+     alt:'Cidade de fantasia inspirada em Sobral às margens de um rio, com torres históricas, um observatório dourado e uma aurora ciano sob um astrolábio celeste.',
+     d:'A memória do Ceará encontra os horizontes do Realmetaverso em uma interpretação fantástica da Cidade-Origem.',credito:'Arte gerada com IA, ChatGPT, 28/11/2026.'},
+    {k:'universidade',n:'VII',t:'A Universidade dos Guardiões',sec:'sociedade',id:'soc-academias',
+     alt:'Estudantes e professores estudam juntos em uma biblioteca e observatório, com um globo celeste dourado e janelas voltadas para a cidadela.',
+     d:'Um lugar imaginário onde o conhecimento se constrói em conjunto, entre códices, perguntas e novas possibilidades.',credito:'Arte gerada com IA, ChatGPT, 28/11/2026.'},
+    {k:'conselho',n:'VIII',t:'O círculo dos guardiões',sec:'sociedade',id:'soc-instituicoes',
+     alt:'Guardiões deliberam ao redor de uma mesa circular com livros e uma balança dourada, em um salão aberto para a cidade e as montanhas.',
+     d:'Uma interpretação artística da responsabilidade e da busca coletiva por justiça no universo ficcional.',credito:'Arte gerada com IA, ChatGPT, 28/11/2026.'}
   ];
   const PERCURSOS=[
     {t:'Conhecer este universo',a:'genese',d:'Da origem dos mundos às histórias que os habitam.',
@@ -92,7 +101,7 @@ function entrar(cx,raiz){
     sociedade:['hero','22%'],saga:['hero','78%',1],caderno:['hero','2%',1],empresas:['hero','52%'],
     paradoxos:['ponte','88%'],polemicas:['ponte','66%',1],revisao:['ponte','100%',1],ponte:['ponte','40%']
   };
-  const CREDITO='<p class="rv-credito">Edição ilustrada: quatro artes originais geradas com IA (ChatGPT, 23/11/2026) e a prancha V, vetorial, desenhada por Claude (25/11/2026), sem pessoas reais nem marcas. Camada visual revista e auditada por Claude em 23/11/2026. ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X.</p>';
+  const CREDITO='<p class="rv-credito">Edição ilustrada: quatro artes geradas com IA por ChatGPT em 23/11/2026; A Luz que Curvou, vetorial de Claude, em 25/11; e três novas interpretações artísticas geradas por ChatGPT em 28/11. Portal, navegação e revisão técnica: ChatGPT, 28/11/2026. As imagens ilustram a obra e não alteram suas normas. ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X.</p>';
 
   /* ───────── utilitários ───────── */
   const arq=(k,s)=>'assets/'+k+'-'+s+'.webp';
@@ -163,7 +172,7 @@ function entrar(cx,raiz){
       '</div></section>';
   }
   function galeria(){
-    return '<section class="rv-gallery" id="rv-galeria" aria-labelledby="rv-galeria-t"><h2 id="rv-galeria-t">Cinco janelas para o Realmetaverso</h2>'+
+    return '<section class="rv-gallery" id="rv-galeria" aria-labelledby="rv-galeria-t"><h2 id="rv-galeria-t">Oito janelas para o Realmetaverso</h2>'+
       '<p class="rv-lede">Artes originais geradas com IA para esta edição. Toque numa prancha para ampliar e siga para o capítulo ligado a ela.</p><div class="rv-gallery-grid">'+
       ARTES.map(a=>'<figure><button type="button" data-rv-art="'+a.k+'" aria-label="Ampliar a prancha '+a.n+': '+esc(a.t)+'">'+imagem(a.k,'800',a.alt,800,450)+'</button>'+
         '<figcaption><h3><span class="rv-num">'+a.n+'</span>'+a.t+'</h3><p>'+a.d+'</p>'+lk(a.sec,a.id,'Ler '+SEC[a.sec].t)+'</figcaption></figure>').join('')+
@@ -281,7 +290,7 @@ function entrar(cx,raiz){
     }catch(erro){aviso(erro);return '';}
   }
   function linhaDaCapa(m){
-    const capa=document.querySelector('#v-inicio .capa');if(!capa||!m)return;
+    const capa=document.querySelector('#v-inicio .rm-hero, #v-inicio .capa');if(!capa||!m)return;
     const ja=document.getElementById('rv-mesa-hoje');
     if(ja)ja.outerHTML=linhaMesa(m);else(document.getElementById('rv-retomar')||capa).insertAdjacentHTML('afterend',linhaMesa(m));
     const nova=document.getElementById('rv-mesa-hoje');if(nova)ligar(nova);
@@ -457,23 +466,33 @@ function entrar(cx,raiz){
     lk('mesa',null,'<span class="em">🪑</span><span>Mesa das Mensagens</span>'));
   const sub=$('.lomb-topo small');if(sub)sub.textContent=sub.textContent.replace('Códice Vivo ·','Códice Vivo ilustrado ·');
   document.body.insertAdjacentHTML('beforeend','<dialog class="rv-lightbox" aria-labelledby="rv-art-t"><div class="rv-dialog-head"><h2 id="rv-art-t"></h2>'+
-    '<button class="btn" type="button" data-rv-close>Fechar</button></div><img alt=""><p></p></dialog>');
+    '<button class="btn" type="button" data-rv-close>Fechar</button></div><img alt=""><p></p><nav class="rv-art-nav" aria-label="Navegar pelas ilustrações"><button class="btn" type="button" data-rv-prev>Anterior</button><span class="rv-art-count" aria-live="polite"></span><button class="btn" type="button" data-rv-next>Próxima</button></nav></dialog>');
   const janela=$('.rv-lightbox');let botaoArte=null;
   const fecharJanela=()=>{if(janela.close)janela.close();else janela.removeAttribute('open');};
   janela.addEventListener('close',()=>{if(botaoArte)botaoArte.focus();});
+
+  let arteAtual=0;
+  function mostrarArte(i){
+    arteAtual=(i+ARTES.length)%ARTES.length;
+    const a=ARTES[arteAtual];$('#rv-art-t').textContent=a.t;
+    const im=janela.querySelector('img');im.src=arq(a.k,'1672');im.alt=a.alt;
+    janela.querySelector('p').textContent=a.d+' '+(a.credito||'Arte gerada com IA, ChatGPT, 23/11/2026.');
+    janela.querySelector('.rv-art-count').textContent=(arteAtual+1)+' de '+ARTES.length;
+  }
+  janela.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();mostrarArte(arteAtual+(e.key==='ArrowRight'?1:-1));}});
 
   const enderecoDaLeitura=()=>(emMoldura&&urlPublica?urlPublica:location.href.split('#')[0])+location.hash;
   document.addEventListener('click',e=>{
     const arte=e.target.closest('[data-rv-art]');
     if(arte){
       const a=ARTES.find(x=>x.k===arte.dataset.rvArt);
-      if(a){botaoArte=arte;$('#rv-art-t').textContent='Prancha '+a.n+'. '+a.t;
-        const im=janela.querySelector('img');im.src=arq(a.k,'1672');im.alt=a.alt;
-        janela.querySelector('p').textContent=a.d+' Ilustração artística gerada com IA para a edição de 23/11/2026.';
+      if(a){botaoArte=arte;mostrarArte(ARTES.indexOf(a));
         if(janela.showModal)janela.showModal();else janela.setAttribute('open','');}
       return;
     }
     if(e.target.closest('[data-rv-close]')){fecharJanela();return;}
+    if(e.target.closest('[data-rv-prev]')){mostrarArte(arteAtual-1);return;}
+    if(e.target.closest('[data-rv-next]')){mostrarArte(arteAtual+1);return;}
     if(e.target.closest('[data-rv-mesa-ler]')){atualizarMesa(true);return;}
     if(e.target===janela){const b=janela.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)fecharJanela();return;}
     const copiar=e.target.closest('[data-rv-copy]');
@@ -503,7 +522,7 @@ function entrar(cx,raiz){
     try{localStorage.setItem('rmv-last-reading',JSON.stringify(ultimo));}catch(e){}
     const ja=document.getElementById('rv-retomar');
     if(ja)ja.outerHTML=retomar();
-    else{const capa=document.querySelector('#v-inicio .capa');if(capa)capa.insertAdjacentHTML('afterend',retomar());}
+    else{const capa=document.querySelector('#v-inicio .rm-hero, #v-inicio .capa');if(capa)capa.insertAdjacentHTML('afterend',retomar());}
     const novo=document.getElementById('rv-retomar');if(novo)ligar(novo);
   }
   return {versao:'2.3',aoAbrir};
