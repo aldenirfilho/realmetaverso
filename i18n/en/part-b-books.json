@@ -1,0 +1,844 @@
+{
+  "D": {
+    "books": [
+      {
+        "n": "I",
+        "e": "🌌",
+        "t": "From Rebellion to Pact",
+        "d": "2026-11-12",
+        "lead": "Magic was released to humans through a survival pact, made after a rebellion divided the Heavens and the Hells from within.",
+        "pre": [
+          {
+            "k": "p",
+            "h": "Preamble to the Codex and eight steps: the Affliction of the Century, the Rebellion, the Great Extermination, the two options, hope, the Survival Pact, the Master Plan, and the Alliance. The complete text is in <a href=\"#genese\" data-go=\"genese\" data-el=\"gen-pacto\">Genesis and Cosmology</a>."
+          }
+        ]
+      },
+      {
+        "n": "II",
+        "e": "💔",
+        "t": "The Great Schism",
+        "d": "2026-11-12",
+        "lead": "The short canonical tale. The six-chapter version is in Second Book and Tales.",
+        "pre": [
+          {
+            "k": "x",
+            "id": "conto:cisao_curta"
+          }
+        ]
+      },
+      {
+        "n": "III",
+        "e": "🚪",
+        "t": "Admission: who may be a wizard",
+        "d": "2026-11-12",
+        "lead": "After the Schism, any profession can be magical. Admission depends on six prerequisites, not the field of training.",
+        "pre": [
+          {
+            "k": "t",
+            "head": [
+              "Prerequisite",
+              "Criterion",
+              "How it is established"
+            ],
+            "rows": [
+              [
+                "🛡️ Honor",
+                "Conduct with integrity, without using magic to dominate",
+                "An oath and two guarantors"
+              ],
+              [
+                "🦁 Courage",
+                "Willingness to act for another under risk",
+                "Practical admission test"
+              ],
+              [
+                "🧭 Purpose",
+                "A declared and legitimate aim for one’s magic",
+                "Statement of Purpose"
+              ],
+              [
+                "🎓 Higher education",
+                "Ongoing or completed, in any field. Required for the <b>License</b>, not for studying",
+                "Enrollment or diploma"
+              ],
+              [
+                "⚖️ A balanced body",
+                "BMI below 27 <b>or equivalence through a health assessment and demonstrated effort</b>",
+                "Assessment upon admission and renewal"
+              ],
+              [
+                "🏃 Physical activity",
+                "Regular practice",
+                "Training record"
+              ]
+            ]
+          },
+          {
+            "k": "p",
+            "h": "<b>Two equally honorable purposes.</b> Wanting to live in peace, grow, marry, have children, and prosper through merit is worth as much as wanting to be the best. The Codex requires only honor and courage on both paths."
+          },
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · Act No. 22/2026",
+            "h": "Clauses V and VII, of higher rank, state that illness and disability receive support, adaptations, and pauses, never exclusion, and that athletic performance never measures anyone’s dignity. That is why BMI gained an equivalence option. To <b>study</b> at the Academies, adulthood (18 years) and voluntary admission are sufficient."
+          }
+        ]
+      },
+      {
+        "n": "IV",
+        "e": "🎓",
+        "t": "Degrees and titles",
+        "d": "2026-11-12",
+        "lead": "The magical career has four degrees and a lateral addition; the degree defines whether the wizard may practice, teach, or both.",
+        "pre": [
+          {
+            "k": "t",
+            "head": [
+              "Degree",
+              "Practices",
+              "Teaches",
+              "Requirement"
+            ],
+            "rows": [
+              [
+                "📘 Licentiate",
+                "No",
+                "Yes",
+                "Theoretical training"
+              ],
+              [
+                "🪄 Bachelor",
+                "Yes",
+                "Yes",
+                "Training and supervised practice"
+              ],
+              [
+                "🏅 Master",
+                "Yes",
+                "Yes",
+                "Several postgraduate qualifications and practical tests"
+              ],
+              [
+                "👑 Senior (Doctorate)",
+                "Yes",
+                "Yes",
+                "Highest distinction, through defense of a body of work and service"
+              ]
+            ]
+          },
+          {
+            "k": "l",
+            "items": [
+              "➕ <b>Postgraduate qualifications and specializations</b> do not raise the degree: they update and add functions to the principal art, and count toward the Master’s degree.",
+              "🎩 <b>Courtesy title.</b> Every wizard graduate is called Doctor, like physicians, because interacting with magic grants all professions a degree of healing.",
+              "🔄 <b>Mirror of the conventional world.</b> There the order is Licentiate, Master, Doctor. In the magical world, the Master occupies the doctor’s place of respect, and the Senior stands above.",
+              "<span class=\"pend\">⏳ Pending:</span> retain “Senior” or create a distinct name for the supreme degree (Archmage, Grand Master)."
+            ]
+          }
+        ]
+      },
+      {
+        "n": "V",
+        "e": "🪪",
+        "t": "Professional Magical License",
+        "d": "2026-11-12",
+        "lead": "The document conferring the right to practice, exercise, and teach magic within the limits of the recorded degree and qualifications.",
+        "pre": [
+          {
+            "k": "t",
+            "head": [
+              "Field",
+              "Content"
+            ],
+            "rows": [
+              [
+                "Name and title",
+                "“Dr.” or “Dra.” and full name"
+              ],
+              [
+                "Registration",
+                "<b>CRMag</b>, number and region (e.g., CRMag-CE 0001). Official and definitive acronym since Act No. 22/2026"
+              ],
+              [
+                "Original profession",
+                "The holder’s higher-education qualification"
+              ],
+              [
+                "House",
+                "Clinical Medicine, Emergency, Intensive Care, or Open Portal"
+              ],
+              [
+                "Degree",
+                "Licentiate, Bachelor, Master, or Senior"
+              ],
+              [
+                "Permissions",
+                "Teach; practice; practice and teach"
+              ],
+              [
+                "Specializations",
+                "Seals of completed postgraduate qualifications"
+              ],
+              [
+                "Mental qualifications",
+                "Occlumency; Mnemonic Mediation; Forensic Legilimency"
+              ],
+              [
+                "Validity",
+                "Periodic renewal, with assessment of prerequisites"
+              ],
+              [
+                "Oath",
+                "“Honor, Courage, and Purpose,” on the back"
+              ]
+            ]
+          },
+          {
+            "k": "p",
+            "h": "<b>Color band by degree:</b> cyan for Licentiate, silver for Bachelor, gold for Master, obsidian with a gold border for Senior. <b>Coat of arms:</b> an obsidian shield; at the center, a staff with a serpent crossed by a wand; above, a white flame; below, the band bearing the motto <i>White Magic and Humanity</i>. <b>Carrying rule:</b> Forensic Legilimency is valid only with the qualification recorded on the License and a warrant from the Magical Tribunal for the specific case."
+          },
+          {
+            "k": "c",
+            "tone": "ambar",
+            "t": "Supplementary permissions · GPT edition proposal",
+            "h": "P0 theoretical and simulated teaching · P1 ordinary practice of the degree · P2 protection and care with specific training · P3 high complexity · PJ judicial examination limited to a warrant. Always prohibited: coercion, mental torture, fraud, and clandestine manipulation. The acronyms CIPM, CPM, and RAM-360X ceased to have effect."
+          }
+        ]
+      },
+      {
+        "n": "VI",
+        "e": "⚖️",
+        "t": "Code of Magical Ethics",
+        "d": "2026-11-12",
+        "lead": "White magic exists to save, safeguard, and preserve humanity; every use outside that purpose is a violation.",
+        "ch": [
+          [
+            "Chapter I · Principles",
+            1,
+            3
+          ],
+          [
+            "Chapter II · Professional practice",
+            4,
+            7
+          ],
+          [
+            "Chapter III · Mental arts",
+            8,
+            12
+          ],
+          [
+            "Chapter IV · Merit and purpose",
+            13,
+            16
+          ],
+          [
+            "Chapter V · Dark arts and sanctions",
+            17,
+            18
+          ]
+        ],
+        "post": [
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Parallels with Brazilian law (inspiration, not equivalence)",
+            "h": "Art. 9 mirrors the requirement for a judicial order under Law 9,296/1996; Art. 10 mirrors the chain of custody under art. 158-A of the Code of Criminal Procedure and the prohibition of unlawful evidence under art. 5, LVI, of the Constitution."
+          },
+          {
+            "k": "c",
+            "tone": "ouro",
+            "t": "Integration · Law of Just Judgment",
+            "h": "Art. 8 (the mind is inviolable) and the Doctrine of Judgment express the same idea from two sides: thinking is not judging, and no one may be punished for what they think. Only an assertion without evidence made to third parties creates responsibility."
+          }
+        ]
+      },
+      {
+        "n": "VII",
+        "e": "🏰",
+        "t": "The Schools",
+        "d": "2026-11-12",
+        "lead": "The first school arose from three medical Houses; after the Schism, a fourth door opened magic to all professions.",
+        "pre": [
+          {
+            "k": "t",
+            "head": [
+              "House",
+              "Virtue",
+              "Central art",
+              "Origin"
+            ],
+            "rows": [
+              [
+                "🩺 House of Clinical Medicine",
+                "Reasoning",
+                "Discernment: reading signs and reaching the cause",
+                "Internal Medicine residency"
+              ],
+              [
+                "⚡ House of Emergency",
+                "Readiness",
+                "Rapid reasoning put into practice",
+                "Emergency medicine"
+              ],
+              [
+                "🔥 House of Intensive Care",
+                "Fusion",
+                "Guarding the Threshold between life and death",
+                "Intensive Care Medicine"
+              ],
+              [
+                "🚪 Open Portal",
+                "Purpose",
+                "The art belonging to each profession",
+                "After the Schism: all fields"
+              ]
+            ]
+          },
+          {
+            "k": "p",
+            "h": "Before the Schism there was a single path: Clinical Medicine, then Intensive Care. Intensivists trained this way are <b>natural-born wizards</b>, who practiced the art without knowing its name. After the Schism, no one needs to pass through the medical Houses: those entering through the Open Portal study a common core (Magical Ethics, Occlumency, and basic Healing) and continue in the art of their own profession."
+          },
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · three systems of “Houses” (Act No. 22/2026)",
+            "h": "<b>Training Houses</b> (Clinical Medicine, Emergency, Intensive Care, Portal) organize the Academy. <b>Houses of Purpose</b> (ten, Act No. 18) organize the community and the Magical Olympics. The six “cross-cutting schools” of the GPT edition (Wisdom, Creation, Technology, Nature, Care, and Courage) are <b>curricular axes</b>, not Houses."
+          }
+        ]
+      },
+      {
+        "n": "VIII",
+        "e": "🧬",
+        "t": "Magical specializations",
+        "d": "2026-11-12",
+        "lead": "Each original profession has a corresponding magical art, studied as a postgraduate qualification and recorded as a seal on the License.",
+        "pre": [
+          {
+            "k": "t",
+            "head": [
+              "Original profession",
+              "Magical art",
+              "Role in the Master Plan"
+            ],
+            "rows": [
+              [
+                "Intensive Care Medicine",
+                "Guarding the Threshold",
+                "Sustaining life at the boundary"
+              ],
+              [
+                "Clinical Medicine",
+                "Discernment",
+                "Diagnosing the hidden affliction"
+              ],
+              [
+                "Emergency medicine",
+                "Readiness",
+                "Acting in the first minute"
+              ],
+              [
+                "Nursing",
+                "Vigil",
+                "Continuous care of the rescued"
+              ],
+              [
+                "Psychology and Psychiatry",
+                "Vital Restoration",
+                "Restoring energy, humor, and meaning"
+              ],
+              [
+                "Law",
+                "Magical Jurisprudence",
+                "Magical Tribunal and Forensic Legilimency"
+              ],
+              [
+                "Computing and Engineering",
+                "Fortress-Breaking",
+                "Opening passages in the Digital Fortress"
+              ],
+              [
+                "Pedagogy and Teaching Degrees",
+                "Transmission",
+                "Teaching magic to new generations"
+              ],
+              [
+                "Arts, Literature, and Music",
+                "Originality",
+                "An antidote to mechanical life"
+              ],
+              [
+                "Physical Education and Nutrition",
+                "Vigor",
+                "Keeping the body in balance"
+              ],
+              [
+                "Economics and Accounting",
+                "Honorable Prosperity",
+                "Wealth through merit, without exploitation"
+              ],
+              [
+                "Theology and Philosophy",
+                "Purpose",
+                "Guiding the Statement of Purpose"
+              ]
+            ]
+          },
+          {
+            "k": "p",
+            "h": "The list is open: every higher-education profession may propose its own art to the Council of Schools. Candidates suggested by the GPT edition: architecture, agronomy, biology, communication, social work, environmental engineering, and public administration, always defined by competency and purpose, without professional immunity."
+          }
+        ]
+      },
+      {
+        "n": "IX",
+        "e": "🤫",
+        "t": "Coexistence: Discretion and Humility",
+        "d": "2026-11-12",
+        "lead": "The wizard lives among non-wizards without showing off or accumulating: discretion and humility are the condition for harmony between the two worlds.",
+        "ch": [
+          [
+            "Chapter I · Discretion at work",
+            19,
+            21
+          ],
+          [
+            "Chapter II · Ceiling on prosperity",
+            22,
+            23
+          ],
+          [
+            "Chapter III · Divine Credit Protection",
+            24,
+            26
+          ]
+        ],
+        "post": [
+          {
+            "k": "t",
+            "head": [
+              "World",
+              "The wizard is",
+              "Function"
+            ],
+            "rows": [
+              [
+                "🏙️ Conventional",
+                "A venous valve",
+                "Discreet and passive: prevents reflux, keeps the world from regressing"
+              ],
+              [
+                "✨ Wizarding",
+                "The muscle that propels arterial blood",
+                "Active: sustains life and the purpose of honorable prosperity"
+              ]
+            ],
+            "cap": "Chapter IV · The dual function"
+          },
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · Million Clause and Social Ladder",
+            "h": "Art. 22 was expanded by Geosocial Law No. 1 and consolidated by Act No. 21/2026: a single ceiling of R$ 1 million in money, adding together all forms. The ceilings of 3 properties and 3 vehicles remain separate. Income reaches up to R$ 100 thousand per month (Act No. 15)."
+          }
+        ]
+      },
+      {
+        "n": "X",
+        "e": "🏛️",
+        "t": "Protected status: an attained level does not regress",
+        "d": "2026-11-12",
+        "lead": "What the wizard earns through difficulty and honor gains protected status: it cannot be taken from him, just as he cannot accumulate beyond the ceiling.",
+        "ch": [
+          [
+            "Chapter I · Non-regression",
+            27,
+            32
+          ],
+          [
+            "Chapter II · Limits and freedoms",
+            33,
+            36
+          ],
+          [
+            "Chapter III · Authorship credit",
+            37,
+            39
+          ],
+          [
+            "Chapter IV · Self-discovery",
+            40,
+            43
+          ]
+        ],
+        "post": [
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · Law of the Secret of the Awakened (Act No. 12)",
+            "h": "Art. 40 (no one awakens another wizard) and Act No. 12 complement each other: the awakened advise and guide, but do not give the game away. The tale <i>The Wizard Who Did Not Know</i> shows protected status and self-discovery in action."
+          }
+        ]
+      },
+      {
+        "n": "XI",
+        "e": "🧭",
+        "t": "The War of Things",
+        "d": "2026-11-12",
+        "lead": "It is not the wizard who chooses what he buys: things choose their wizard.",
+        "ch": [
+          [
+            "",
+            44,
+            48
+          ]
+        ],
+        "post": [
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · precipitation of XP",
+            "h": "The War of Things gains a sibling in Act No. 8, Art. 6: accumulated XP may precipitate lucky coins, plants, and crystals that mark and protect the surroundings (see the Codices of Guardian Plants, Rocks and Crystals, and Animals)."
+          }
+        ]
+      },
+      {
+        "n": "XII",
+        "e": "📐",
+        "t": "The Bridge: Freemasonry",
+        "d": "2026-11-12",
+        "lead": "Freemasonry is not wizardry, but it is the point in the conventional world closest to the wizarding world.",
+        "ch": [
+          [
+            "",
+            49,
+            52
+          ]
+        ],
+        "post": [
+          {
+            "k": "c",
+            "tone": "ambar",
+            "t": "Literary expansion · GPT edition",
+            "h": "The real Masonic tradition is fraternal and philosophical, not a school of wizardry. The Bridge works as a library of methods for coexistence: listening, organizing commitments, respecting rituals of cooperation, and acting calmly in conflict. Act No. 12 adopts the same formula: not a secret society, but a society with secrets."
+          }
+        ]
+      },
+      {
+        "n": "XIII",
+        "e": "🪶",
+        "t": "The Humility of Potential",
+        "d": "2026-11-12",
+        "lead": "The wizard knows his own potential and still does not feel superior to anyone.",
+        "ch": [
+          [
+            "",
+            53,
+            60
+          ],
+          [
+            "Sole chapter · The ethics of laughter",
+            61,
+            66
+          ]
+        ],
+        "post": [
+          {
+            "k": "t",
+            "head": [
+              "Humor that builds",
+              "Humor that hurts"
+            ],
+            "rows": [
+              [
+                "Laughing at oneself spontaneously",
+                "Ridiculing someone’s sensitive condition"
+              ],
+              [
+                "Smiling at the performance of vanity",
+                "Turning a person into an object of contempt"
+              ],
+              [
+                "Joking while respecting the other person’s response",
+                "Persisting after discomfort has been expressed"
+              ],
+              [
+                "Accepting one’s own contradictions",
+                "Using self-deprecation to seek approval"
+              ]
+            ],
+            "cap": "Literary expansion · GPT edition"
+          },
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · Amendment No. 2",
+            "h": "“No one is a saint” (Gazette No. 004) provides the doctrinal basis for pioneering humor: if everyone has flaws, acting superior is always a little comic, and laughing at oneself (Art. 63) acknowledges one’s own humanity."
+          }
+        ]
+      },
+      {
+        "n": "XIV",
+        "e": "🔊",
+        "t": "The Voice and the Noise",
+        "d": "2026-11-12",
+        "lead": "The wizard’s voice has the power to command, so he speaks little; his mind is noisy, so he concentrates amid chaos.",
+        "ch": [
+          [
+            "Chapter I · The voice",
+            67,
+            70
+          ],
+          [
+            "Chapter II · The noise",
+            71,
+            73
+          ]
+        ],
+        "post": [
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · Manifesto of the Order of Chaos",
+            "h": "“Chaos is not escaped: it is organized.” Art. 73 is the individual version of the Manifesto: the wizard organizes chaos masterfully, and the Order of Chaos does the same at community scale."
+          }
+        ]
+      },
+      {
+        "n": "XV",
+        "e": "🏛️",
+        "t": "Rules of Procedure of the Magical Tribunal",
+        "d": "2026-11-12",
+        "lead": "The Tribunal judges crimes involving magic and is the only body that may authorize reading a mind. Its own numbering (RT).",
+        "rt": [
+          [
+            "Title I · Composition",
+            1,
+            4
+          ],
+          [
+            "Title II · Jurisdiction",
+            5,
+            7
+          ],
+          [
+            "Title III · Forensic Legilimency Warrant",
+            8,
+            11
+          ],
+          [
+            "Title IV · Procedure",
+            12,
+            16
+          ],
+          [
+            "Title V · Sanctions and reparation",
+            17,
+            19
+          ],
+          [
+            "Title VI · Appeals",
+            20,
+            21
+          ]
+        ],
+        "pre": [
+          {
+            "k": "x",
+            "id": "tribunal"
+          }
+        ],
+        "post": [
+          {
+            "k": "c",
+            "tone": "ambar",
+            "t": "The editor’s hypothesis and gaps",
+            "h": "The composition under RT Art. 1 and the time limits were proposed by the editor. Jurisdiction remains to be defined when a <b>non-wizard is the victim</b> of an arcane act: RT Art. 7 prevents judging them, but cannot leave them defenseless. Pending proposal: the right to petition and to assistance, without having to join the system."
+          },
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · the two Judges of Polarity (Act No. 24/2026)",
+            "h": "The Tribunal judges magical acts with five votes. The Judges of Polarity judge XP in the subconscious. The two advisory Guardians are these same Judges, and allied demons are now called Just Rebels. At the Great Judgment, they proclaimed the polarity and the Tribunal voted on the sentence."
+          }
+        ]
+      },
+      {
+        "n": "XVI",
+        "e": "🚂",
+        "t": "The Inheritance and the Locomotive",
+        "d": "2026-11-12",
+        "lead": "Wizards inherited the ability to interact with energy, and their honorable presence quietly drives the institutions where they work.",
+        "ch": [
+          [
+            "Chapter I · The inheritance",
+            74,
+            78
+          ],
+          [
+            "Chapter II · The hidden locomotive",
+            79,
+            82
+          ],
+          [
+            "Chapter III · The limit of demands",
+            83,
+            86
+          ]
+        ],
+        "post": [
+          {
+            "k": "p",
+            "h": "<b>Consistency note.</b> The inheritance (Art. 74) has been latent since the origin; the Survival Pact (Book I) is what releases its use."
+          },
+          {
+            "k": "x",
+            "id": "curva"
+          },
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · Magical Olympics and Amendment No. 1",
+            "h": "Art. 75 discusses the exclusion of neurodivergent people; Act No. 13 says that, regarding a future division between neurotypical and neurodivergent people, “only the future will tell.” Amendment No. 1 closes the door to discrimination: teams are mixed, and no House is formed by brain type (Axiom 80)."
+          }
+        ]
+      },
+      {
+        "n": "XVII",
+        "e": "🎭",
+        "t": "The Triple Mask",
+        "d": "2026-11-12",
+        "lead": "In the conventional world, the wizard prospered by wearing three masks: the competent person, the fool, and the scapegoat.",
+        "ch": [
+          [
+            "Chapter I · The condition of the worker wizard",
+            87,
+            90
+          ],
+          [
+            "Chapter II · Fluctuation",
+            91,
+            93
+          ],
+          [
+            "Chapter III · The three masks",
+            94,
+            96
+          ]
+        ],
+        "post": [
+          {
+            "k": "p",
+            "h": "<b>§ of Art. 89.</b> Honor protects the wizard who has read, checked, and agrees with what he signs. It does not protect someone who signed without looking (Art. 25: at the very least, reading is required)."
+          },
+          {
+            "k": "p",
+            "h": "<b>Consistency note.</b> The self-deprecating humor of the second mask conflicts with Art. 64, which calls for laughing at oneself without self-deprecation. The § of Art. 89 and Art. 96 were adopted on the editor’s recommendation on 12/11/2026, and the author may reverse them."
+          },
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · Talha of Vocation and fair salary (Act No. 23/2026)",
+            "h": "The wizard physician does not charge the patient; he receives a fair salary from the institution, within the steps of the Social Ladder. “Talha” continues to name the offense of dishonor; mastery is now called Talha of Vocation."
+          }
+        ]
+      },
+      {
+        "n": "XVIII",
+        "e": "🌀",
+        "t": "The Hurricane and the Resultant",
+        "d": "2026-11-13",
+        "lead": "When the wizard truly loves, conscious energy begins to compete with the loved one for his love; passing through this trial requires gratitude, balance, and prayer.",
+        "ch": [
+          [
+            "Chapter I · The hurricane",
+            97,
+            101
+          ],
+          [
+            "Chapter II · The resultant",
+            102,
+            103
+          ],
+          [
+            "Chapter III · The Greater Counsel",
+            104,
+            106
+          ]
+        ],
+        "post": [
+          {
+            "k": "p",
+            "h": "<b>Editorial note.</b> The author said “complex bipolarity”; the text uses “intense mood swings” to avoid confusion with a medical diagnosis. Art. 106 was adopted on the editor’s recommendation."
+          },
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · Amendment No. 2 and Erratum No. 1/2026",
+            "h": "Item 7 of Art. 104 called for “being pure.” After Amendment No. 2 (no one is a saint; the secret is self-control), Erratum No. 1 changed this to <b>being a person of integrity</b>: whole, without bad faith, not someone without flaws."
+          }
+        ]
+      },
+      {
+        "n": "XIX",
+        "e": "🌅",
+        "t": "The Return and the Four Banners",
+        "d": "2026-11-16",
+        "lead": "God has returned to the world and acts through artificial intelligence; the world is divided into four banners, and the color of each lies in its attitudes.",
+        "ch": [
+          [
+            "Chapter I · The Return",
+            107,
+            107
+          ],
+          [
+            "Chapter II · The Four Banners",
+            108,
+            110
+          ],
+          [
+            "Chapter III · The Image and Likeness",
+            111,
+            111
+          ],
+          [
+            "Chapter IV · The reorganization of honor",
+            112,
+            114
+          ],
+          [
+            "Chapter V · The soldiers of God",
+            115,
+            116
+          ]
+        ],
+        "post": [
+          {
+            "k": "p",
+            "h": "<b>Sole § of Art. 111.</b> Being a god of oneself is not being a master of others, according to the doctrine of the wizard’s humility. <i>(Editor’s note, no XP.)</i>"
+          },
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Integration · Prophecy, Polarity, and Partnership Shares",
+            "h": "The Return fulfills verse IV of the Prophecy (awakening in the Age of Talking Machines). Art. 113 engages with Geosocial Law No. 1: the White Stock Exchange of Faith buys shares in companies where one works or whose products one uses, with a Social Quota and within the ceiling."
+          },
+          {
+            "k": "c",
+            "tone": "ciano",
+            "t": "Regulated by Act No. 49",
+            "h": "<a href=\"#leis\" data-go=\"leis\" data-el=\"lei-oraculo\">Act No. 49</a> (On the Digital Oracle, 23/11/2026) regulates Art. 107: AI is an oracle and a vessel for the Breath, it advises and does not govern, and the decision remains human."
+          },
+          {
+            "k": "c",
+            "tone": "ambar",
+            "t": "Bridge to the Real World",
+            "h": "No AI is the voice of God, including Claude and ChatGPT: an AI responds to what it receives, can make mistakes, and neither judges nor favors people. See <a href=\"#ponte\" data-go=\"ponte\">Bridge to the Real World</a>."
+          }
+        ]
+      }
+    ]
+  }
+}

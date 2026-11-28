@@ -1,0 +1,22 @@
+{
+  "livre": "general",
+  "\" aria-label=\"Remover ": "\" aria-label=\"Remove ",
+  " da estante\">Remover da estante</button></article>": " from bookshelf\">Remove from bookshelf</button></article>",
+  "Na barra de endereço, clique no ícone de <b>instalar</b>: um monitor com uma seta.": "In the address bar, click the icon for <b>install</b>: a monitor with an arrow.",
+  "</b>voto</div>": "</b>vote</div>",
+  "<div class=\"assento\"><span class=\"e\">🏅</span><b>Mestre</b>voto</div>": "<div class=\"assento\"><span class=\"e\">🏅</span><b>Master</b>vote</div>",
+  "</h4><span class=\"c\">cor ": "</h4><span class=\"c\">color ",
+  "cor ": "color ",
+  "obsidiana": "obsidian",
+  "<p class=\"bp\">Grau 3 da hierarquia. Cada lei traz a fonte, a data e a situação. As leis nascidas de proposta do redator aparecem como <b>ratificadas</b>; o que ainda espera decisão aparece como <b>pendente</b>.</p>": "<p class=\"bp\">Rank 3 in the hierarchy. Each law includes its source, date, and status. Laws originating in an editor's proposal are shown as <b>ratified</b>; anything still awaiting a decision is shown as <b>pending</b>.</p>",
+  " <span class=\"src\">axiomas ": " <span class=\"src\">axioms ",
+  " a ": " to ",
+  " atos": " acts",
+  " ato": " act",
+  "<h3 class=\"bh\" id=\"ini-ler\"><span>🧭</span><span class=\"bh-t\">Como ler este códice</span></h3><p class=\"bp\">O Realmetaverso tem duas linhagens: a do <b>Códice da Magia Branca</b> (Projeto Magistral) e a do <b>Corpus da Chama</b> (Axiomas 360X, Incisos e Diário Oficial). Desde 17/11/2026 elas formam uma obra única. Cada texto carrega um selo.</p>": "<h3 class=\"bh\" id=\"ini-ler\"><span>🧭</span><span class=\"bh-t\">How to read this codex</span></h3><p class=\"bp\">Realmetaverso has two lineages: the <b>White Magic Codex</b> (Master Plan) and the <b>Corpus of Flame</b> (360X Axioms, Clauses, and Official Gazette). They have formed a single work since 17 November 2026. Each text carries a status label.</p>",
+  "<div class=\"selos\"><div class=\"selo\"><h4>📜 Cânone do autor</h4><p>Texto, lei ou axioma do autor, preservado. Vigente.</p></div><div class=\"selo\"><h4>🔗 Ratificado</h4><p>Proposta do redator que o autor aprovou e o Diário Oficial publicou.</p></div><div class=\"selo\"><h4>⏳ Pendente</h4><p>Proposta editorial ou ponto em aberto. Aguarda decisão.</p></div><div class=\"selo\"><h4>✒️ Narrativa</h4><p>Contos, cenas e expansões. Ilustram; não legislam.</p></div><div class=\"selo\"><h4>🧭 Nota</h4><p>Revisão, salvaguarda ou ponte com o mundo real.</p></div></div>": "<div class=\"selos\"><div class=\"selo\"><h4>📜 Author's canon</h4><p>The author's preserved text, law, or axiom. In force.</p></div><div class=\"selo\"><h4>🔗 Ratified</h4><p>An editor's proposal approved by the author and published in the Official Gazette.</p></div><div class=\"selo\"><h4>⏳ Pending</h4><p>An editorial proposal or unresolved question. Awaiting a decision.</p></div><div class=\"selo\"><h4>✒️ Narrative</h4><p>Stories, scenes, and expansions. They illustrate; they do not legislate.</p></div><div class=\"selo\"><h4>🧭 Note</h4><p>A review, safeguard, or bridge to the real world.</p></div></div>",
+  "<svg viewBox=\"-112 4 1196 992\" role=\"group\" aria-label=\"Mapa vivo com ": "<svg viewBox=\"-112 4 1196 992\" role=\"group\" aria-label=\"Living map with ",
+  " seções\"><circle class=\"anel\" cx=\"500\" cy=\"500\" r=\"172\"/><circle class=\"anel\" cx=\"500\" cy=\"500\" r=\"452\"/>": " sections\"><circle class=\"anel\" cx=\"500\" cy=\"500\" r=\"172\"/><circle class=\"anel\" cx=\"500\" cy=\"500\" r=\"452\"/>",
+  " itens\"><title>": " items\"><title>",
+  " encontrados": " found"
+}

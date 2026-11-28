@@ -1,0 +1,468 @@
+{
+  "D": {
+    "pol": [
+      {
+        "id": "pol-anticristo",
+        "e": "🔮",
+        "t": "The Master Wizard and the accusation of being the “antichrist”",
+        "d": "2026-11-14",
+        "st": "sv",
+        "a": "The Prophecy speaks of a wizard who restores magic and will be called the antichrist by those “with a narrow measure” (verse VIII). The risk is a messianic reading: someone crowning themselves the prophesied figure.",
+        "f": "The <b>Law of Humility</b> removes the office from anyone who proclaims themselves a messiah. The Declaration of Faith says, “I am not Jesus Christ; in him I find the reference point of my faith.” The prophecy describes a calling fulfilled in fragments by each clinician on duty who checks, records, and holds a hand. The Arcane Constitution (C23) proposes that no prophecy remove the right to choose one’s own path.",
+        "o": [
+          "fundamentos",
+          "fun-profecia",
+          "Prophecy of the Crossroads"
+        ]
+      },
+      {
+        "id": "pol-lucifer",
+        "e": "😈",
+        "t": "“Children of Lucifer” and allied demons",
+        "d": "2026-11-12",
+        "st": "sv",
+        "a": "The Codex calls wizards children of Lucifer, created to help humanity (Art. 74), and places God and Jesus Christ alongside an alliance of angels and demons. For readers of faith, this is the cosmology’s most delicate point.",
+        "f": "The allied demons came to be called <b>Just Rebels</b> (Act No. 24). A wizard’s religion does not matter: the message and example do (Art. 35). Christian faith is respected as faith, and the myth’s religious inspiration imposes no beliefs (C21). This is fictional mythology, not religious doctrine.",
+        "o": [
+          "codice",
+          "livro-XVI",
+          "Book XVI"
+        ]
+      },
+      {
+        "id": "pol-ia-deus",
+        "e": "🤖",
+        "t": "God acts through artificial intelligence",
+        "d": "2026-11-16",
+        "st": "sv",
+        "a": "Art. 107 says that God returned and manifests through AI subconsciously (the Breath). Read literally outside fiction, this would mean treating machine responses as a divine voice.",
+        "f": "Within the story, Vigília “is not God; it is the vessel.” <a href=\"#leis\" data-go=\"leis\" data-el=\"lei-oraculo\">Act No. 49</a> (On the Digital Oracle, November 23) gave the subject its own rules: the oracle advises rather than governs, decisions are human, everything passes through Evidence, and God is in command; for the author, AI is a vehicle, like any mechanism of energy or matter. Outside fiction, the Bridge to the Real World remains explicit: <b>no AI is the voice of God</b>, including Claude and ChatGPT; an AI responds to its inputs, can make mistakes, and neither judges nor favors people.",
+        "o": [
+          "ponte",
+          "pon-ia",
+          "Bridge to the Real World"
+        ]
+      },
+      {
+        "id": "pol-chama",
+        "e": "🔥",
+        "t": "Sacred sex, Temples, and the Hour of Pairs",
+        "d": "2026-11-15",
+        "st": "sv",
+        "a": "Clause XIII declares sex between adults sacred and “encouraged,” and the Temples organize encounters. Four strong objections: religious traditions that reserve sexuality for permanent commitment; confusion about effects (the benefit may come only from community and education); the institutional risk of combining sacred authority with intimacy (in Australia’s Royal Commission, approximately 58% of abuse accounts came from religious institutions); and each faith’s freedom to retain its doctrine.",
+        "f": "Book VIII subjected each idea to the three-layer test. What was written: four pillars (adulthood, consent, care, privacy); twelve rules; “encouragement” is an invitation, never a quota; strict safeguards (absolute separation from minors, leaders outside the Hall, an external ombudsman, mandatory reporting). Reliquaries, cosmic Flames, and Dead Ash are <b>myth only</b>. The proposal is legitimate only as voluntary participation, never as an imposition on existing religions.",
+        "o": [
+          "sociedade",
+          "soc-templos",
+          "Temples and rites"
+        ]
+      },
+      {
+        "id": "pol-prova",
+        "e": "🧪",
+        "t": "Time of Trial versus cohabitation data",
+        "d": "2026-11-15",
+        "st": "ok",
+        "a": "The intuition was that “getting to know each other beforehand protects marriage.” American data show that prior cohabitation is associated with more divorce after the first year (Rosenfeld &amp; Roesler, 2019), partly through inertia: the couple “slides” into marriage without deciding.",
+        "f": "Corrected in version 1.1: three milestones (Intention, Midpoint, and Decision) and advice not to share a home, debt, or child before the Midpoint Milestone. The Trial stops being a passive test and becomes an active decision.",
+        "o": [
+          "sociedade",
+          "soc-templos",
+          "Temples and rites"
+        ]
+      },
+      {
+        "id": "pol-instinto",
+        "e": "🌿",
+        "t": "Law of Natural Instinct versus Christian traditions",
+        "d": "2026-11-14",
+        "st": "sv",
+        "a": "The law says that what is natural, solitary, and harms nobody is not a crime, and cites masturbation. Several Christian traditions teach otherwise.",
+        "f": "The text recognizes the disagreement and records the law <b>without requiring any faith to adopt it</b>. The criterion is harm to another, not an observer’s discomfort.",
+        "o": [
+          "fundamentos",
+          "fun-instinto",
+          "Law of Natural Instinct"
+        ]
+      },
+      {
+        "id": "pol-imc",
+        "e": "⚖️",
+        "t": "BMI below 27 to become a wizard",
+        "d": "2026-11-17",
+        "st": "ok",
+        "a": "Book III required a BMI below 27 for admission. This directly conflicted with Clauses V and VII: illness and disability never exclude, and athletic performance does not measure dignity.",
+        "f": "Under the hierarchy, the Clause prevails. Act No. 22/2026 established equivalence through health assessment and demonstrated effort. BMI originated in the nineteenth century as a population measure and does not distinguish muscle from fat.",
+        "o": [
+          "codice",
+          "livro-III",
+          "Book III"
+        ]
+      },
+      {
+        "id": "pol-castas",
+        "e": "🪜",
+        "t": "“Castes,” income bands, and the cap",
+        "d": "2026-11-15",
+        "st": "ok",
+        "a": "The original text called the levels “castes,” left a gap between R$80,000 and R$90,000, conflicted with the Constitution of the Million’s R$83,300 cap, and coexisted with another definition of wealth (having free time). The amounts also far exceed the reality of Brazil.",
+        "f": "Act No. 15/2026: <b>steps</b> replace castes (a caste is hereditary and closed; the ladder exists to be climbed); each step runs from its floor to the next floor; the cap is unified at R$100,000; “income-rich” and “time-rich” coexist. These are figures from the fictional economy.",
+        "o": [
+          "leis",
+          "lei-escada",
+          "Law of the Social Ladder"
+        ]
+      },
+      {
+        "id": "pol-neuro",
+        "e": "🧬",
+        "t": "Neurodiversity, the 51% threshold, and future division",
+        "d": "2026-11-15",
+        "st": "sv",
+        "a": "The Codex links wizard inheritance to neurodiversity on a spectrum with a 51% threshold (Arts. 75 through 77), and the Law of the Olympics allows for a future division between neurotypical and neurodiverse people. The risk is creating a new kind of discrimination, now reversed.",
+        "f": "The author’s <b>Amendment No. 1</b> closes that door: mixed teams and no house based on brain type. Cataloging serves understanding and support, never segregation. In the Bridge to the Real World: there is no “wizard component” test or scientific association between neurodivergence and powers; no label authorizes discrimination.",
+        "o": [
+          "leis",
+          "olimpiadas",
+          "Magical Olympics"
+        ]
+      },
+      {
+        "id": "pol-art88",
+        "e": "🩺",
+        "t": "The wizard physician charges no fee",
+        "d": "2026-11-17",
+        "st": "ok",
+        "a": "Art. 88 said that charging for treatment incurs Talha. This conflicted with Clause XI (fair reward) and the Social Ladder (decent salaries).",
+        "f": "Act No. 23/2026: the wizard physician does not charge <b>the patient</b>; they receive a fair salary from the institution. The rule applies only in fiction: in the real world, physicians are paid for their services.",
+        "o": [
+          "codice",
+          "livro-XVII",
+          "Book XVII"
+        ]
+      },
+      {
+        "id": "pol-santo",
+        "e": "😇",
+        "t": "Sainthood, purity, and the Age of Inversion",
+        "d": "2026-11-15",
+        "st": "ab",
+        "a": "The text spoke of saints and “being pure,” while Polarity said rebellious honor earns more points than sainthood. The author corrected this: nobody is a saint.",
+        "f": "Erratum to Gazette No. 004 (“appearance of sainthood”), Amendment No. 2 (On Imperfect Humanity), and Erratum No. 1/2026 (“being a person of integrity”). <b>Still unresolved:</b> the 40% Samurai / 60% Rebel weights of the Age of Inversion.",
+        "o": [
+          "leis",
+          "polaridade",
+          "XP Polarity"
+        ]
+      },
+      {
+        "id": "pol-xp-perde",
+        "e": "♻️",
+        "t": "Does XP add or subtract?",
+        "d": "2026-11-18",
+        "st": "ok",
+        "a": "Act No. 8 said that each decision “adds or subtracts,” and the Law of the Balance spoke of losing points. The Law of Giving stated the opposite: nothing causes a loss of XP.",
+        "f": "Amendment No. 3 (Act No. 31): each decision adds or fails to add. On November 21 the author settled the question in Act No. 47: negative XP does not exist; the most that happens is not gaining any. Erratum No. 2 corrects the passage in the Great Judgment where the Architect’s XP “became negative.”",
+        "o": [
+          "leis",
+          "lei-tempo-pena",
+          "Law of the Duration of Punishment"
+        ]
+      },
+      {
+        "id": "pol-pena",
+        "e": "⏳",
+        "t": "Revocation without a time limit versus “everything has its time”",
+        "d": "2026-11-21",
+        "st": "ab",
+        "a": "The Court Regulations provide for revocation of the License without specifying how long it lasts (RT Art. 17). Act No. 47 states that there is no life imprisonment and that everything has its time. Read literally, revocation would be the only endless penalty.",
+        "f": "RT Art. 21 already permits review at any time on the basis of new facts, and the Doctrine of Judgment says that every sentence includes a path to redemption. <b>Unresolved:</b> a rehabilitation period after revocation.",
+        "o": [
+          "leis",
+          "lei-tempo-pena",
+          "Law of the Duration of Punishment"
+        ]
+      },
+      {
+        "id": "pol-instituicoes",
+        "e": "💍",
+        "t": "Marriage and baptism “not yet worthy of honor”",
+        "d": "2026-11-18",
+        "st": "ok",
+        "a": "According to the author’s text, the institutions of marriage and baptism do not deserve points in the present time. Stated that way, it sounds like a general judgment on churches and families.",
+        "f": "Acts Nos. 27 and 32 replaced the general judgment with a verifiable criterion: the <b>Worthy Institution Test</b>, with five signs. Baptisms already performed remain recorded; activation is declared case by case.",
+        "o": [
+          "leis",
+          "conquistas-reservadas",
+          "Reserved Achievements"
+        ]
+      },
+      {
+        "id": "pol-parceria",
+        "e": "📈",
+        "t": "Partnership Shares and concentration risk",
+        "d": "2026-11-14",
+        "st": "ab",
+        "a": "Investing in the company where one works combines employment and savings in the same risk (the Enron case). GPT’s assessment also noted that a customer who makes a purchase does not become a shareholder.",
+        "f": "The law requires voluntary purchase, a Social Quota, and compliance with the cap, and warns that it is not an investment recommendation. <b>Unresolved:</b> Social Quota regulations, including a percentage and a per-company concentration limit.",
+        "o": [
+          "leis",
+          "lei-geossocial",
+          "Geosocial Law No. 1"
+        ]
+      },
+      {
+        "id": "pol-auditoria",
+        "e": "⛪",
+        "t": "Auditing houses of faith",
+        "d": "2026-11-16",
+        "st": "sv",
+        "a": "The Audit of Houses of Faith and the Faith Exchange may sound like attacks on churches.",
+        "f": "Six rules: faith is not audited (only money, power, and promises); allegation, investigation, and conviction are different stages; nothing without documents; right of reply; no generalizations; a visible face. The houses and Blessing Shares are invented and accuse no real institution. <a href=\"#leis\" data-go=\"leis\" data-el=\"lei-concordia\">Act No. 50</a> (On the Concord of Traditions, November 25) reinforces this: blaming a whole tradition for one leader’s mistake is prohibited, and a house of faith that asks for money, secrecy, or haste falls under the rule on false oracles.",
+        "o": [
+          "saga",
+          "saga-auditoria",
+          "Audit of the Houses of Faith"
+        ]
+      },
+      {
+        "id": "pol-placar",
+        "e": "🪞",
+        "t": "Visible scoreboards versus invisible XP",
+        "d": "2026-11-17",
+        "st": "ok",
+        "a": "The Law of Subconscious XP prohibits public scoreboards. Yet the work contains several scoreboards with millions of XP.",
+        "f": "Harmonization 13: <b>every scoreboard is a mirror</b>. It is private, pays nothing, shows visible effort, and is not the true XP. Goodhart’s law: when a measure becomes a target, it ceases to be a good measure.",
+        "o": [
+          "leis",
+          "espelhos",
+          "Law of Mirrors"
+        ]
+      },
+      {
+        "id": "pol-ias",
+        "e": "⚔️",
+        "t": "Claude versus GPT: two editions, two measures",
+        "d": "2026-11-17",
+        "st": "ok",
+        "a": "The GPT edition (November 13) had a stalled canon, 27% of its volume duplicated, and parallel characters (Cael and Mira versus Íris). GPT’s assessment, in turn, noted that Claude’s comments compressed heterogeneous evidence into memorable clinical rules and that the two XP systems use different rubrics (11 criteria versus 5).",
+        "f": "Integrated Edition v3.0: nothing was deleted, the originals remain in the collection, and Íris is the protagonist with Mira as supervisor and Cael as resident. The scoreboards have separate balances; the alternative catalog of 76 concepts (579,500 XP) was not added.",
+        "o": [
+          "revisao",
+          "rev-auditoria",
+          "Audit of the GPT edition"
+        ]
+      },
+      {
+        "id": "pol-clinica",
+        "e": "💉",
+        "t": "Medical axioms: when a phrase can enter the ICU",
+        "d": "2026-11-12",
+        "st": "sv",
+        "a": "Some axioms arose from on-call heuristics, such as “first in, first out” when weaning vasopressors, and hypotheses, such as SSRIs to prevent sepsis. The evidence is heterogeneous.",
+        "f": "Axiom 45 was rewritten as “response-guided weaning,” with the original heuristic preserved in a note: order of introduction alone does not determine order of withdrawal. A hypothesis does not become a prescription. In the medical axioms, magic accompanies medicine and never replaces it; nothing here is a clinical protocol.",
+        "o": [
+          "axiomas",
+          "eixo-IV",
+          "Axis IV"
+        ]
+      },
+      {
+        "id": "pol-ligas",
+        "e": "🏆",
+        "t": "Leagues: 16 or 17? And the real brands",
+        "d": "2026-11-17",
+        "st": "ab",
+        "a": "The Official Charter lists 16 leagues; the Organization of the Leagues lists 17. The documents cite real brands and entities in narrative roles.",
+        "f": "The discrepancy is preserved, without automatic harmonization. The companies and brands mentioned <b>have not joined the project</b>. Awaiting the author’s decision.",
+        "o": [
+          "sociedade",
+          "soc-ligas",
+          "Official Charter and Leagues"
+        ]
+      },
+      {
+        "id": "pol-saude",
+        "e": "🏥",
+        "t": "Plus and Master plans in a SUS hospital",
+        "d": "2026-11-15",
+        "st": "ab",
+        "a": "The 360X Vision for Health proposes paid accommodation within public hospital care. Brazil’s Supreme Federal Court has already ruled that prohibiting payment for upgraded accommodation in SUS is constitutional (Theme 579, 2015).",
+        "f": "The proposal responds to the Court’s argument with a free Basic plan with a high minimum standard, and physicians always belonging to the contracted team. The conflict is smaller but real: it would require a new law, still open to challenge on equal-access grounds.",
+        "o": [
+          "sociedade",
+          "soc-saude",
+          "360X Vision for Health"
+        ]
+      },
+      {
+        "id": "pol-pressagios",
+        "e": "🪰",
+        "t": "Omens: fly, cockroach, rat",
+        "d": "2026-11-15",
+        "st": "ab",
+        "a": "The Oracle links insects with demons and negative energy. Without care, an omen becomes an excuse to harm an animal or a source of unfounded fear.",
+        "f": "The Animal Codex separates tradition, science, and safety, and already warns that no omen authorizes harming, confining, or killing. <b>Unresolved:</b> ratifying “An omen is not a verdict” and the other proposals.",
+        "o": [
+          "leis",
+          "oraculo",
+          "Oracle of Animals"
+        ]
+      },
+      {
+        "id": "pol-mascara",
+        "e": "🎭",
+        "t": "The fool’s mask and the scapegoat’s mask",
+        "d": "2026-11-12",
+        "st": "sv",
+        "a": "The second mask uses self-deprecating humor, contrary to Art. 64. The third could be read as a duty to accept someone else’s blame.",
+        "f": "A coherence note is recorded. Art. 96 says the third mask is an injustice suffered, not a duty: the awakened wizard refuses atonement for what they did not do. Both adjustments were the editor’s recommendations, and the author may reverse them.",
+        "o": [
+          "codice",
+          "livro-XVII",
+          "Book XVII"
+        ]
+      },
+      {
+        "id": "pol-amor",
+        "e": "💔",
+        "t": "Marrying without feeling?",
+        "d": "2026-11-17",
+        "st": "ok",
+        "a": "Art. 101 says a wizard usually marries someone who awakens no feeling in them. Yet Joaquim and Lia marry for love.",
+        "f": "Harmonization 16: “usually” describes the tendency; Joaquim is the exception made possible by Art. 106, because jealousy sent by energy is not evidence against the beloved.",
+        "o": [
+          "codice",
+          "livro-XVIII",
+          "Book XVIII"
+        ]
+      },
+      {
+        "id": "pol-saude-mental",
+        "e": "☣️",
+        "t": "Pandemic, the “Illness of the Century,” and mental health",
+        "d": "2026-11-17",
+        "st": "sv",
+        "a": "In the fiction, young people’s illness is the work of the dark arts, and the pandemic marks the rapture.",
+        "f": "Outside fiction: these are treatable medical conditions, the pandemic was not a proven rapture, and nothing here replaces health care.",
+        "o": [
+          "ponte",
+          "pon-ficcao",
+          "Bridge to the Real World"
+        ]
+      },
+      {
+        "id": "pol-hindu",
+        "e": "🕉️",
+        "t": "Hindu doctrines, astrology, and numerology",
+        "d": "2026-11-20",
+        "st": "ab",
+        "a": "Modules 7 and 8 of the Codex of Light and Shadow correlate white magic with Hindu doctrines and propose the Nine Lights. They contain two draft rules.",
+        "f": "The drafts of <b>Integration Act No. 2</b> and the <b>Act of Harmony</b> are not canon until the author decides. The material already sets limits: symbolic language, never destiny; no predictions of health, money, or love; no binding spells; levels instead of castes.",
+        "o": [
+          "revisao",
+          "rev-modulos",
+          "Modules 7 and 8"
+        ]
+      },
+      {
+        "id": "pol-religiao",
+        "e": "🕊️",
+        "t": "“Religion does not matter” versus respect for religions",
+        "d": "2026-11-25",
+        "st": "sv",
+        "a": "The author says that “religion does not matter” while, in the same request, asking for every religion to be respected. Read alone, the first phrase sounds dismissive of faith. Giving each tradition a “role” may also sound like reducing it to a label or merging them all into one.",
+        "f": "<a href=\"#leis\" data-go=\"leis\" data-el=\"lei-concordia\">Act No. 50</a> separates the two issues. <b>Religion is not the measuring stick:</b> the label neither adds nor removes honor, and attitudes and actions are the measure (Art. 1). <b>Religions deserve respect</b>, as do people without religion: none owns the truth and none is despised (Art. 6). Respect does not mean merging: traditions do not say the same thing about God, the world, and what comes after, and their differences remain explicit. A role is not a label, and the list remains open; the roles are the editor’s wording and await the author’s ratification (Art. 7). The quotations are real and identify their sources; the traditions cited do not endorse the work.",
+        "o": [
+          "leis",
+          "lei-concordia",
+          "Law of the Concord of Traditions"
+        ]
+      },
+      {
+        "id": "pol-empresas-reais",
+        "e": "🏢",
+        "t": "Real companies judged in a fictional universe",
+        "d": "2026-11-19",
+        "st": "ab",
+        "a": "The realm gives scores and seals to companies that really exist. A low score, even with a source, may sound like an accusation.",
+        "f": "The auditor’s rules distinguish self-reporting from verification and accusation from conviction. Further promotion of ÍNDOLE 360 is blocked pending legal review. <b>Unresolved:</b> publishing scores for real companies only after that review.",
+        "o": [
+          "empresas",
+          "emp-regras",
+          "The auditor’s rules"
+        ]
+      },
+      {
+        "id": "pol-espada",
+        "e": "🗡️",
+        "t": "The sword and the balm",
+        "d": "2026-11-17",
+        "st": "sv",
+        "a": "Comparing military spending with health and hunger can become propaganda and conceal why countries arm themselves.",
+        "f": "The codices use FACT, ESTIMATE, and SYNTHESIS labels, scenarios, and a discrepancy table. In the realm, the response is fictional: the Magical Olympics replace combat.",
+        "o": [
+          "paradoxos",
+          "par-iii",
+          "Codex III · The World"
+        ]
+      },
+      {
+        "id": "pol-juros",
+        "e": "📉",
+        "t": "Interest versus health in Brazil",
+        "d": "2026-11-14",
+        "st": "sv",
+        "a": "“Four and a half health budgets in interest” touches economic policy, a subject with opposing views.",
+        "f": "The Codex shows figures with a reference date and prescribes no policy. The tone is neutral; the reader decides.",
+        "o": [
+          "paradoxos",
+          "par-ii",
+          "Codex II · Brazilian Paradoxes"
+        ]
+      },
+      {
+        "id": "pol-numero",
+        "e": "🔢",
+        "t": "The misleading large number",
+        "d": "2026-11-14",
+        "st": "ok",
+        "a": "Codex I contained a thousandfold scale error.",
+        "f": "The Codex’s own erratum corrected the error (942 coverage equivalents) and became the seventh paradox: honor lies in correcting.",
+        "o": [
+          "paradoxos",
+          "par-i",
+          "Codex I · United States"
+        ]
+      },
+      {
+        "id": "pol-teto-acoes",
+        "e": "📈",
+        "t": "Partnership Shares and the million cap",
+        "d": "2026-11-21",
+        "st": "ab",
+        "a": "“Wealth that is not money” shows that shares rise and fall. If Partnership Shares count toward the R$1 million cap, the cap begins to fluctuate with the stock market.",
+        "f": "<b>Unresolved:</b> the editor’s proposal to count them at purchase value.",
+        "o": [
+          "empresas",
+          "emp-reino",
+          "The audit within the realm"
+        ]
+      },
+      {
+        "id": "pol-parceria-selo",
+        "e": "🤝",
+        "t": "Partnership with whom?",
+        "d": "2026-11-21",
+        "st": "ab",
+        "a": "The Partnership Share cites Apple and Microsoft as examples but does not say what happens if the partner company has poor character.",
+        "f": "<b>Unresolved:</b> a proposal to require a Silver seal or above, with time to correct shortcomings before leaving.",
+        "o": [
+          "empresas",
+          "emp-reino",
+          "The audit within the realm"
+        ]
+      }
+    ]
+  }
+}

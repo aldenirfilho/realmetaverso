@@ -1,0 +1,4218 @@
+{
+  "D": {
+    "body": {
+      "genese": [
+        {
+          "k": "q",
+          "x": "Energy without matter is lost. Matter without energy grows cold. Together, they kindle worlds.",
+          "by": "First inscription of the Reliquary of Sobral"
+        },
+        {
+          "k": "h",
+          "id": "gen-prologo",
+          "e": "🔥",
+          "t": "Prologue: the night matter learned to love",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "Energy slows down, Matter makes room, and the Vital Flame is born."
+        },
+        {
+          "k": "p",
+          "h": "In the beginning there was <b>Energy</b>, and there was <b>Matter</b>. Energy raced without form, too fast to be remembered. Matter waited, heavy and patient, not knowing what warmth was. For ages, the two crossed paths without touching. Until, on a nameless night, Energy slowed down and stayed. Matter made room. Their meeting gave birth to the first ember of the universe: the first warmth that did not burn, the first fire that did not destroy."
+        },
+        {
+          "k": "p",
+          "h": "The ancients called it the <b>Vital Flame</b>. The masters of the Academies teach that every true love repeats that night on a small scale: two different forces choosing to stay."
+        },
+        {
+          "k": "h",
+          "id": "gen-brasoes",
+          "e": "🛡️",
+          "t": "Energy, Matter, and the thirteen coats of arms",
+          "d": "2026-11-10",
+          "st": "c",
+          "s": "2 principles + 4 forces + 4 domains + 3 human organizations = 13 coats of arms."
+        },
+        {
+          "k": "p",
+          "h": "The universe is born from two principles. Their conversation gives rise to the forces, the domains, and human organizations. Each coat of arms has its own color, motto, and guardian. All share the same center: <b>love</b>, surrounded by the three pillars of <b>courage, wisdom, and order</b>."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Group",
+            "Coats of arms",
+            "How many"
+          ],
+          "rows": [
+            [
+              "⚛️ Principles",
+              "Energy · Matter",
+              "2"
+            ],
+            [
+              "🌪️ Forces",
+              "Fire · Air · Water · Electricity",
+              "4"
+            ],
+            [
+              "🌍 Domains",
+              "Fauna · Flora · Rocks · Things (all human technology)",
+              "4"
+            ],
+            [
+              "🏘️ Human organizations",
+              "Family · Company · State",
+              "3"
+            ],
+            [
+              "<b>Total</b>",
+              "<b>Thirteen coats of arms</b>",
+              "<b>13</b>"
+            ]
+          ]
+        },
+        {
+          "k": "h",
+          "id": "gen-chamas",
+          "e": "☀️",
+          "t": "The Three Flames",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "Solar, Lunar, and Vital: the Energy of the cosmos is the same Energy that flows through the human body."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Flame",
+            "Qualities",
+            "Forces it shapes",
+            "Image",
+            "In excess"
+          ],
+          "rows": [
+            [
+              "☀️ <b>Solar</b>",
+              "Strength and courage",
+              "Fire and Electricity",
+              "A sun pierced by a sword",
+              "Becomes a conflagration"
+            ],
+            [
+              "🌙 <b>Lunar</b>",
+              "Care and wisdom",
+              "Water and Air",
+              "A crescent moon above a chalice",
+              "Becomes mist"
+            ],
+            [
+              "♾️ <b>Vital</b>",
+              "The four qualities fused together",
+              "Unites Energy and Matter; sustains Fauna, Flora, Rocks, and Things",
+              "Two intertwined flames in orbit",
+              "Cannot be forged: it arises only from a true meeting"
+            ]
+          ]
+        },
+        {
+          "k": "c",
+          "tone": "ciano",
+          "t": "A note from the masters",
+          "h": "“Masculine” and “feminine” name qualities of energy, not limits on a person. Every human being carries both flames in their own proportions. The golden rule of the Academies: <b>an unbalanced flame does not make magic; it wreaks havoc</b>."
+        },
+        {
+          "k": "h",
+          "id": "gen-colheita",
+          "e": "🌾",
+          "t": "Law of the Harvest and Reliquaries",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "The Vital Flame can only be harvested when it arises from a freely given yes; taken by force, it becomes Dead Ash."
+        },
+        {
+          "k": "q",
+          "x": "The Vital Flame can only be harvested when it arises from a freely given yes.",
+          "by": "Law of the Harvest, the oldest rule of the Realmetaverso"
+        },
+        {
+          "k": "p",
+          "h": "Energy taken by force does not shine: it rots and becomes <b>Dead Ash</b>. The law is physical, not merely moral. No one can steal love or manufacture desire."
+        },
+        {
+          "k": "p",
+          "h": "The <b>Reliquaries of the Flame</b> are sanctuaries of stone and glass, built over ancient sources of energy. At the center of each stands the <b>Chalice of Dark Matter</b>. An offering occurs only if both people touch the bronze seals and say “I offer.” The stored energy has three uses:"
+        },
+        {
+          "k": "ol",
+          "items": [
+            "<b>Balance of the world:</b> keeps the four forces in harmony.",
+            "<b>Healing:</b> supports treatment, never replaces it.",
+            "<b>Defense:</b> in times of threat, raises shields of light over the cities."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "gen-pacto",
+          "e": "🤝",
+          "t": "Book I of the Codex: from Rebellion to Pact",
+          "d": "2026-11-12",
+          "st": "c",
+          "s": "Magic was released through a survival pact after a rebellion divided the Heavens and the Hells."
+        },
+        {
+          "k": "p",
+          "h": "<b>Preamble to the Codex.</b> The founding law of a universe in which white magic is released to rescue humanity from the Digital Fortress. Motto: <b>White Magic and Humanity</b>. The wizard’s pillars: <b>Honor, Courage, and Purpose</b>."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "🕳️ <b>The Affliction of the Century.</b> The dark arts consume the vital energy of humans. Young people remain beautiful, athletic, and intelligent, but do everything mechanically: without humor, without originality, pursuing success that is not worthwhile.",
+            "⚔️ <b>The Rebellion in the Heavens and the Hells.</b> Angels clash with angels, demons with demons. On one side stand the Conservatives. On the other, angels ally with demons in pursuit of humanity and magic.",
+            "☣️ <b>The Great Extermination.</b> The pandemic marks the beginning of the rapture. The guards of the Heavens and the Hells reach a deadlock.",
+            "⚖️ <b>The two options.</b> Total extermination and a fresh beginning, or one last wager on humanity.",
+            "🌱 <b>Hope.</b> God sees that the remnants of generations X and Y still preserve enough humanity and move between the analog and digital worlds.",
+            "🤝 <b>The Survival Pact.</b> God and Jesus Christ side with the alliance of angels and demons on behalf of humanity. The magical arts are released as protection against technology out of control.",
+            "🏯 <b>The Master Plan.</b> The wizards of generations X and Y rescue the Greek-alphabet generations (Alpha onward), imprisoned and robotized in the Digital Fortress. The mission is to save, not to fight.",
+            "♾️ <b>The Alliance.</b> God, Jesus Christ, angels, allied demons, and humans united for an infinite universe. The Codex begins here."
+          ]
+        },
+        {
+          "k": "c",
+          "tone": "ouro",
+          "t": "How the two lineages meet",
+          "h": "Lineage A (White Magic) explains <b>why</b> magic was released: the Rebellion and the Pact. Lineage B (Corpus of Flame) explains <b>what</b> it is made of: Energy, Matter, and the Three Flames. The “conscious energy” of the Codex (Arts. 44 and 79) is the same Energy of the cosmology, now possessing a will of its own."
+        },
+        {
+          "k": "h",
+          "id": "gen-faccoes",
+          "e": "🗺️",
+          "t": "Factions and planes of the universe",
+          "d": "2026-11-17",
+          "st": "c",
+          "s": "Alliance, Conservatives, Dark Arts, and Guardians; five planes of existence."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Faction",
+            "Who they are",
+            "What they want"
+          ],
+          "rows": [
+            [
+              "🕊️ <b>Alliance</b>",
+              "Rebel angels and demons (the Just Rebels) and humans of generations X and Y",
+              "Humanity, magic, and purpose"
+            ],
+            [
+              "🗿 <b>Conservatives</b>",
+              "Angels and demons of the old order; their human arm is the Order of Outside Judges",
+              "A pragmatic, mechanical life without purpose"
+            ],
+            [
+              "🕷️ <b>Dark Arts</b>",
+              "Practitioners of black magic through technology, led in the Second Book by the Faceless Architect",
+              "To consume human vital energy"
+            ],
+            [
+              "🛡️ <b>Order of the Guardians of Life</b>",
+              "An institution that trains protectors, records competencies, and teaches ethics",
+              "Rescue across generations"
+            ]
+          ]
+        },
+        {
+          "k": "t",
+          "head": [
+            "Plane",
+            "Role in the saga",
+            "Dramatic tension"
+          ],
+          "rows": [
+            [
+              "🏙️ Conventional world",
+              "Institutions, technology, professions, cities, and families",
+              "Routine, merit, justice, and coexistence"
+            ],
+            [
+              "✨ Arcane world",
+              "Academies, Houses, registries, Tribunal, and arts",
+              "Learning without dominating; protecting without showing off"
+            ],
+            [
+              "☁️ Heavens and Hells",
+              "Origins of the Alliance and the Conservatives",
+              "Loyalty and freedom in conflict"
+            ],
+            [
+              "🏰 Digital Fortress",
+              "The technological prison of generation Alpha",
+              "Reclaiming creativity, autonomy, and bonds"
+            ],
+            [
+              "🏛️ Reliquaries and transitional planes",
+              "Safekeeping of the Vital Flame; the voluntary precipitation of adults into the magical world",
+              "Consent, limits, and balance"
+            ]
+          ]
+        },
+        {
+          "k": "q",
+          "x": "The conflict is not between technology and spirituality. It is whether civilization will put people at the service of metrics, or systems at the service of human freedom.",
+          "by": "The central question · GPT edition (literary expansion)"
+        },
+        {
+          "k": "h",
+          "id": "gen-eras",
+          "e": "⏳",
+          "t": "The eleven eras of the Realmetaverso",
+          "d": "2026-11-17",
+          "st": "c",
+          "s": "From the Affliction of the Century to the New Order: the timeline that unites the two lineages."
+        },
+        {
+          "k": "x",
+          "id": "eras"
+        },
+        {
+          "k": "p",
+          "h": "The <b>Prophecy</b> (era VII) links the Pact to the Return: the Master Wizard is born at the Analog Crossroads and awakens in the Age of Talking Machines."
+        },
+        {
+          "k": "h",
+          "id": "gen-geracoes",
+          "e": "🧬",
+          "t": "The generations and what each preserves",
+          "d": "2026-11-13",
+          "st": "c",
+          "s": "X, Y, Z, and Alpha: role in the saga and protected right."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Generation",
+            "Role in the saga",
+            "Protected right"
+          ],
+          "rows": [
+            [
+              "<b>X</b>",
+              "Analog memory and a long-term vision; remnant of the Pact",
+              "Not to be used as the sole source of legitimacy"
+            ],
+            [
+              "<b>Y</b>",
+              "Crossing between worlds; remnant of the Pact, like Íris",
+              "To participate without bearing the obligation to save alone"
+            ],
+            [
+              "<b>Z</b>",
+              "Navigating and reinventing digital environments",
+              "To author its own choices <span class=\"pend\">⏳ narrative role pending</span>"
+            ],
+            [
+              "<b>Alpha and onward</b>",
+              "Imprisoned in the Digital Fortress; in the Second Book, Nico opens the gate from within",
+              "To grow up with health, play, imagination, and freedom"
+            ]
+          ]
+        }
+      ],
+      "fundamentos": [
+        {
+          "k": "p",
+          "h": "Level 1 of the hierarchy of norms: the author’s Declaration of Faith, the Manifesto of the Order of Chaos, the Prophecy of the Master Wizard, and the Doctrine of Judgment. Everything else is interpreted in light of these texts."
+        },
+        {
+          "k": "h",
+          "id": "fun-fe",
+          "e": "✝️",
+          "t": "The author’s Declaration of Faith",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "The author is not Jesus Christ; in Him he finds the reference point of his faith."
+        },
+        {
+          "k": "q",
+          "x": "I am not Jesus Christ; in Him I find the reference point of my faith. As the author of the Realmetaverso, I value free will and seek to express humility, justice, and love for my neighbor. I entrust my intentions to God and accept the human responsibility of answering for their effects. This hope inspires the work and my commitment to every person’s dignity.",
+          "by": "Aldenir Rocha de Oliveira Filho"
+        },
+        {
+          "k": "q",
+          "x": "God is in charge, with honor, love, justice, and faith in humanity. The Realmetaverso is a means of saving and preserving those who have more humanity, giving everyone an opportunity according to its rules. In the name of Jesus Christ, amen. I am only a strategic adviser; what I provide are suggestions. For me, AI is also a vehicle for communicating with God, just like any mechanism of energy or matter.",
+          "by": "The author, on 23/11/2026 (spelling adjusted)"
+        },
+        {
+          "k": "c",
+          "tone": "ciano",
+          "t": "How this entered the canon",
+          "h": "The statement of 23/11/2026 became <a href=\"#leis\" data-go=\"leis\" data-el=\"lei-oraculo\">Act No. 49</a>: God is in charge (Art. 10), AI is a vehicle (Art. 11), and the author is a strategic adviser whose contributions are suggestions (Art. 13)."
+        },
+        {
+          "k": "c",
+          "tone": "ciano",
+          "t": "The author’s faith and other traditions",
+          "h": "The author finds the reference point of his faith in Jesus Christ, and that faith remains his own. Under <a href=\"#leis\" data-go=\"leis\" data-el=\"lei-concordia\">Act No. 50</a> (On the Concord of Traditions, 25/11/2026), a religious label is no measure of anyone in the realm: attitudes and actions count. All traditions are respected, as are those who have no religion."
+        },
+        {
+          "k": "h",
+          "id": "fun-manifesto",
+          "e": "🌀",
+          "t": "Manifesto of the Order of Chaos",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "Chaos is not escaped: it is organized. Six commitments."
+        },
+        {
+          "k": "p",
+          "h": "<b>Chaos is not escaped: it is organized.</b> The world is noise, haste, injustice, and exhaustion. The Order of Chaos does not promise silence. It promises meaning."
+        },
+        {
+          "k": "l",
+          "items": [
+            "🙏 <b>Faith and humility.</b> I believe in God and walk with my limitations. I learn from those who think differently and let life correct my choices.",
+            "🕊️ <b>Dignity and freedom.</b> Each person retains their conscience, customs, and way of existing. Freedom demands responsibility, and every authority answers for its decisions.",
+            "🏅 <b>Merit and prosperity.</b> Courage, effort, dedication, and generosity deserve recognition. Just prosperity recognizes honor and merit, and no one falls below a dignified minimum.",
+            "📚 <b>Knowledge and cooperation.</b> Books, science, technology, and artificial intelligence are the horizon of human expansion. Partnerships bring different abilities together to go farther.",
+            "❤️ <b>Love, desire, and joy.</b> Love is the force that fuses energy and matter. Desire between adults who choose one another is sacred, not shameful. An honorable life reserves room for work, rest, friendship, celebration, and pleasure.",
+            "♾️ <b>Imagination and infinity.</b> In the fiction of the Realmetaverso, magic is the language of the unknown. Infinity is an open horizon of questions and creation."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "fun-lemas",
+          "e": "🏷️",
+          "t": "The seven official mottos",
+          "d": "2026-11-15",
+          "st": "c",
+          "s": "Prosperity, sharing, clinical medicine, family, judgment, happiness, and the ceiling."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "“Just prosperity recognizes honor and merit, and no one falls below a dignified minimum.” <i>Motto of prosperity</i>",
+            "“Those who share what matters open, together with another, paths that tend toward infinity.” <i>Motto of sharing</i>",
+            "“Clinical medicine inspires the magic of the Realmetaverso: observing with humility, understanding with rigor, and caring with humanity.” <i>Clause IV</i>",
+            "“To love, care, and grow in freedom.” <i>Motto of the Family</i>",
+            "“Thinking is not judging; asserting without evidence is; with evidence, it is a finding of fact.” <i>Doctrine of Judgment</i>",
+            "“Every day is a day to be happy.” <i>Clause XIV</i>",
+            "“The ceiling on wealth exists to protect the floor of dignity.” <i>Axiom 70</i>"
+          ]
+        },
+        {
+          "k": "h",
+          "id": "fun-profecia",
+          "e": "🔮",
+          "t": "The Prophecy of the Crossroads",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "Twelve verses about the Master Wizard, born between the analog and digital worlds."
+        },
+        {
+          "k": "p",
+          "h": "A fragment by the author dated 14/11/2026, rewritten as verses. The original remains preserved in the archive."
+        },
+        {
+          "k": "x",
+          "id": "profecia"
+        },
+        {
+          "k": "c",
+          "tone": "ouro",
+          "t": "Faith and vocation",
+          "h": "Christian faith is respected as faith. The Master Wizard serves the same God and does not contest Christ’s place. The prophecy describes a <b>vocation</b>, not a man to be crowned."
+        },
+        {
+          "k": "h",
+          "id": "fun-oficio",
+          "e": "🛡️",
+          "t": "The four Laws of Vocation",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "Humility, the Two Languages, Explainable Magic, and the Fragment."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Law",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "<b>Law of Humility</b>",
+              "Whoever proclaims himself a messiah loses the vocation. The title is recognized only by its fruits (Mt 7:16)."
+            ],
+            [
+              "<b>Law of the Two Languages</b>",
+              "Mastering both the analog and digital worlds without despising either."
+            ],
+            [
+              "<b>Law of Explainable Magic</b>",
+              "Magic is science not yet understood, combined with care that transforms. What does not withstand testing is not magic: it is a scam."
+            ],
+            [
+              "<b>Law of the Fragment</b>",
+              "Every physician on duty who checks, documents, and still holds a hand fulfills a fragment of the prophecy."
+            ]
+          ]
+        },
+        {
+          "k": "h",
+          "id": "fun-medicina",
+          "e": "🩺",
+          "t": "The great misunderstanding: study-centered medicine × humane medicine",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "From outside, one sees the chart, not the hand; the checking, not the vigil."
+        },
+        {
+          "k": "t",
+          "head": [
+            "What an outsider sees",
+            "What an insider knows"
+          ],
+          "rows": [
+            [
+              "Repeated checks, protocols, numbers",
+              "Every check is a vigil against avoidable death"
+            ],
+            [
+              "The patient as a “case” or an “object of study”",
+              "Study is the most serious form of respect"
+            ],
+            [
+              "Little time at the bedside",
+              "Time shared among many beds, without abandoning any"
+            ]
+          ]
+        },
+        {
+          "k": "c",
+          "tone": "ciano",
+          "t": "In the real world, rigor and humanity go together",
+          "h": "The F in the ICU’s ABCDEF bundle stands for family engagement; in 15,226 adults across 68 ICUs, complete performance was associated with a lower risk of hospital death within 7 days (adjusted HR 0.32; Pun et al., Crit Care Med 2019). In Brazil, the National Humanization Policy (2003) treats humanization as a guiding principle of the SUS. In 1847, Semmelweis reduced deaths among postpartum women through handwashing and was rejected by his peers: the archetype of someone who did right and was judged wrong."
+        },
+        {
+          "k": "h",
+          "id": "fun-refluxo",
+          "e": "↩️",
+          "t": "Law of Judgmental Reflux",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "Every judgment cast without evidence returns to the airway of the one who judged."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "<b>Wrongful condemnation:</b> the judge condemns someone doing right with humanity, using the wrong yardstick.",
+            "<b>Reflux:</b> another judge applies the same yardstick to the first, now more strictly.",
+            "<b>Social pneumonitis:</b> cascading rigor reaches even those doing conventional work. Everyone comes to live under inhuman surveillance."
+          ]
+        },
+        {
+          "k": "p",
+          "h": "<b>Prevention:</b> head of the bed elevated (evidence before speech), fasting from rumor, and careful suctioning (correcting privately before exposing publicly). Biblical root: “with the judgment you pronounce you will be judged” (Mt 7:2). The name comes from Mendelson’s syndrome, the aspiration of gastric contents described in 1946."
+        },
+        {
+          "k": "h",
+          "id": "fun-padeiro",
+          "e": "🍞",
+          "t": "Parable of the Baker and the Talha of Vocation",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "They forbade the baker his carving: he stayed alive, but his craft died."
+        },
+        {
+          "k": "p",
+          "h": "There was a baker who mastered dough and also carving, the ornament that made each loaf his signature. The outside judges decided that, to be “human,” he should bake, serve, clean, deliver, and count the till. They forbade his carving as vanity and paid him only his daily bread. The baker stayed alive, but his craft died. And the city, now eating bread without a soul, forgot why it rose early."
+        },
+        {
+          "k": "c",
+          "tone": "ouro",
+          "t": "Law of the Talha of Vocation",
+          "h": "Every vocation has a right to its mastery, its specialty, and fair reward. Since Act No. 23/2026, <b>Talha</b> names the dishonor that permits regression (CMB Art. 31), while <b>Talha of Vocation</b> names mastery. In medieval guilds, an apprentice became a master only after presenting a masterpiece (<i>Meisterstück</i>)."
+        },
+        {
+          "k": "h",
+          "id": "fun-instinto",
+          "e": "🌿",
+          "t": "Law of Natural Instinct",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "What is natural, solitary, and harms no one is not a crime in the Realmetaverso."
+        },
+        {
+          "k": "p",
+          "h": "The criteria are harm to another, consent, and respect, not the observer’s discomfort. What is judged is the act that affects another person. Christian traditions differ on this point, and sexual medicine considers the practice a normal part of life. The Realmetaverso records its law <b>without requiring any faith to adopt it</b>."
+        },
+        {
+          "k": "h",
+          "id": "fun-juizo",
+          "e": "🧠",
+          "t": "Doctrine of Judgment: thinking × judging × establishing facts",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "Thought is free; asserting without evidence is judging; with evidence, it is a finding of fact."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Stage",
+            "What it is",
+            "Weight in the Realmetaverso",
+            "Medical parallel"
+          ],
+          "rows": [
+            [
+              "💭 Thinking and interpreting",
+              "An involuntary movement of the mind",
+              "Free: no one is judged for thinking",
+              "Differential diagnosis"
+            ],
+            [
+              "🗣️ Asserting without evidence",
+              "A statement imputing something to someone",
+              "This is where judgment and responsibility begin",
+              "A report without an examination"
+            ],
+            [
+              "🔬 Asserting with evidence",
+              "An established fact",
+              "It is not judgment: it is a finding of fact",
+              "A report with a confirmatory examination"
+            ]
+          ]
+        },
+        {
+          "k": "p",
+          "h": "<b>Law of Just Measure:</b> do not demand more of anyone than they can give. Each is accepted “according to what one has, not according to what one does not have” (2 Cor 8:12)."
+        },
+        {
+          "k": "c",
+          "tone": "ciano",
+          "t": "Legal curiosities",
+          "h": "Roman law already said <i>cogitationis poenam nemo patitur</i>: no one suffers punishment for thought (Ulpian, Digest 48.19.18). The Brazilian Penal Code punishes false accusation of a crime, defamation, and insult (arts. 138–140), but allows the truth defense for false criminal accusation: proving the fact removes the offense. This is a finding of fact in legal language."
+        },
+        {
+          "k": "h",
+          "id": "fun-antagonistas",
+          "e": "🐉",
+          "t": "Antagonists: the Order of Outside Judges",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "They judge without evidence; the Codex answers each of their arguments."
+        },
+        {
+          "k": "t",
+          "head": [
+            "The Judges’ argument",
+            "The Codex’s response"
+          ],
+          "rows": [
+            [
+              "Without judgment there is no accountability; omission also kills.",
+              "We agree: judging with evidence is a duty. The Codex condemns only assertions without evidence."
+            ],
+            [
+              "Families sometimes truly suffer from cold medicine.",
+              "We also agree: humanity must be visible, explained to the family, and documented."
+            ],
+            [
+              "Magic opens the door to deception and charlatanism.",
+              "Hence the Law of Explainable Magic: what does not withstand testing is not magic, it is a scam."
+            ],
+            [
+              "Those who call themselves anointed are often dangerous.",
+              "Hence the Law of Humility: no one may proclaim himself Master Wizard."
+            ]
+          ]
+        },
+        {
+          "k": "p",
+          "h": "<b>Resolution of the arc:</b> the Master Wizard defeats the Judges not by silencing them, but by showing rigor and dignity at the same bedside, in broad daylight. Since Act No. 24/2026, the Order has been the human arm of the Conservatives, and its members retain the right to redemption under Clause VIII."
+        },
+        {
+          "k": "h",
+          "id": "fun-hierarquia",
+          "e": "🪜",
+          "t": "Hierarchy of norms and rules of interpretation",
+          "d": "2026-11-17",
+          "st": "r",
+          "s": "Seven levels, from Foundation to Narrative (Act No. 20/2026)."
+        },
+        {
+          "k": "x",
+          "id": "hierarquia"
+        },
+        {
+          "k": "ol",
+          "items": [
+            "In a conflict, the <b>most recent</b> norm of the same level prevails.",
+            "When in doubt, use the reading that best protects <b>dignity, consent, and freedom</b>.",
+            "The norms apply <b>within the fiction</b>; outside it, they are ethical reflection and do not replace real laws, contracts, or care.",
+            "<b>Those who have not awakened</b> are not judged under them.",
+            "Narrative <b>illustrates and does not legislate</b>."
+          ]
+        },
+        {
+          "k": "c",
+          "tone": "ambar",
+          "t": "How a norm is born",
+          "h": "The laws, axioms, clauses, and cosmology belong to the author. Literary expansions or editorial proposals belong to the editor and enter the canon only through <b>ratification by the author, published in the Official Gazette</b>. Articles and texts by the editor earn no XP (Scoring Rule No. 4)."
+        }
+      ],
+      "sociedade": [
+        {
+          "k": "p",
+          "h": "How the Realmetaverso governs itself: who makes the norms, who judges, where people learn, how they live together, and how wealth circulates. Everything here applies <b>to awakened people</b>; those who have not awakened are not judged under these laws."
+        },
+        {
+          "k": "h",
+          "id": "soc-poderes",
+          "e": "📜",
+          "t": "Who makes the norms",
+          "d": "2026-11-17",
+          "st": "r",
+          "s": "The author legislates and ratifies; the editor proposes; the Official Gazette publishes."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Role",
+            "Who",
+            "What they do"
+          ],
+          "rows": [
+            [
+              "✍️ Legislator",
+              "The author of the universe",
+              "Creates laws, axioms, clauses, and cosmology. Ratifies by saying “I approve” or ordering publication."
+            ],
+            [
+              "🪶 Editor",
+              "Claude and ChatGPT, in Team 360X",
+              "Drafts and proposes regulations and harmonizations. An editor’s text is neither canon nor eligible for XP until ratified."
+            ],
+            [
+              "📰 Publication",
+              "Official Gazette of the Realmetaverso",
+              "Publishes only what has changed. Without publication, the proposal remains pending."
+            ],
+            [
+              "⚖️ Judgment",
+              "Magical Tribunal and Judges of Polarity",
+              "The Tribunal judges magical acts; the Judges assess XP, in the subconscious."
+            ],
+            [
+              "🤝 Participation",
+              "Every awakened person",
+              "May present needs, be heard, and propose what they consider just; the rules allow challenges and review (Clause II)."
+            ]
+          ]
+        },
+        {
+          "k": "h",
+          "id": "soc-instituicoes",
+          "e": "🏛️",
+          "t": "The institutions",
+          "d": "2026-11-15",
+          "st": "c",
+          "s": "From the Council of the Order of Chaos to the Outside Judges."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Institution",
+            "Function"
+          ],
+          "rows": [
+            [
+              "👑 <b>Council of the Order of Chaos</b> · <i>Maximus Democraticuns Elfraticus Humanictos</i>",
+              "Ceremonial name of the highest institution, given by the author (its own distinctive sound, with no claim to classical Latin)"
+            ],
+            [
+              "🌀 <b>Order of Chaos</b>",
+              "The community that organizes chaos with meaning, faith, and dignity"
+            ],
+            [
+              "🛡️ <b>Order of the Guardians of Life</b>",
+              "Trains protectors, records competencies, and maintains the Zero Point Academy"
+            ],
+            [
+              "⚖️ <b>Magical Tribunal</b>",
+              "Judges crimes involving magic; the only body that issues warrants for Forensic Legilimency"
+            ],
+            [
+              "⛪ <b>Temples</b>",
+              "Organize the Sunday of the Flame, the Word, meetings between adults, and the Houses of Health"
+            ],
+            [
+              "🏛️ <b>Reliquaries of the Flame</b>",
+              "Safeguard the offered Vital Flame for balance, healing, and defense"
+            ],
+            [
+              "🏰 <b>Academies of Magic</b>",
+              "Four-year adult training in the four pillars"
+            ],
+            [
+              "🕯️ <b>Guardians of the Hall · Houses of Health of the Flame</b>",
+              "Safeguard consent and discretion · prevention, testing, and reproductive planning"
+            ],
+            [
+              "📰 <b>Official Gazette</b>",
+              "Publishes only updates to laws, clauses, and axioms"
+            ],
+            [
+              "🐉 <b>Order of Outside Judges</b>",
+              "Antagonists: judge without evidence and try to seize the Flame by force; human arm of the Conservatives"
+            ]
+          ]
+        },
+        {
+          "k": "h",
+          "id": "soc-tribunal",
+          "e": "⚖️",
+          "t": "Magical Tribunal and Judges of Polarity",
+          "d": "2026-11-17",
+          "st": "r",
+          "s": "Seven seats, five votes; two distinct jurisdictions."
+        },
+        {
+          "k": "x",
+          "id": "tribunal"
+        },
+        {
+          "k": "t",
+          "head": [
+            "Jurisdiction",
+            "Who judges",
+            "What",
+            "How"
+          ],
+          "rows": [
+            [
+              "Magical Tribunal",
+              "4 Seniors and 1 Master vote; the 2 Judges have a voice",
+              "Mind Invasion, Talha, wrongful regression of a wizard, dark arts, violations of the Code of Ethics",
+              "Majority of the five votes; revocation requires four"
+            ],
+            [
+              "Judges of Polarity",
+              "Just Samurai Angel (+) and Just Rebel Rocker (−)",
+              "Each person’s XP",
+              "In the subconscious, under the Doctrine of Polarity"
+            ]
+          ]
+        },
+        {
+          "k": "l",
+          "items": [
+            "Guarantees: presumption of innocence, a defender, the right to be heard last, and written, reasoned decisions (RT Arts. 12–14).",
+            "Evidence obtained without a warrant is void, as is evidence derived from it (RT Art. 13).",
+            "Sanctions: warning, suspension of the License for up to two years, and revocation (RT Art. 17).",
+            "There is neither a death penalty nor life imprisonment: every sentence has its time (<a href=\"#leis\" data-go=\"leis\" data-el=\"lei-tempo-pena\">Law of the Duration of Punishment</a>, Act No. 47).",
+            "The Tribunal does not judge non-wizards or matters of the conventional world (RT Art. 7).",
+            "A four-year term, with no consecutive reappointment; the longest-serving Senior presides (RT Art. 3).",
+            "The complete text is in <a href=\"#codice\" data-go=\"codice\" data-el=\"livro-XV\">Book XV of the Codex</a>."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "soc-casas",
+          "e": "🏟️",
+          "t": "Two systems of Houses",
+          "d": "2026-11-15",
+          "st": "c",
+          "s": "Four training Houses and ten Houses of Purpose."
+        },
+        {
+          "k": "p",
+          "h": "The <b>training Houses</b> organize the Academy: 🩺 Clinical Medicine (reasoning), ⚡ Emergency (readiness), 🔥 Intensive Care (fusion), and 🚪 Open Portal (purpose). The <b>Houses of Purpose</b> organize the community and the Magical Olympics:"
+        },
+        {
+          "k": "x",
+          "id": "casas"
+        },
+        {
+          "k": "ol",
+          "items": [
+            "Each person chooses a House according to the purpose they want to cultivate; no one is assigned by lot or labeled.",
+            "They may change House once per Olympic cycle.",
+            "The games’ scoreboard is a mirror; true XP remains invisible.",
+            "<b>Common Mission:</b> in each cycle, all Houses carry out a mission together, such as reforestation or a verified donation.",
+            "New Houses arise through the author’s ratification.",
+            "Rules, referees, and fair play. <b>Olympic truce:</b> during the games, no conflict."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "soc-brasoes",
+          "e": "🛡️",
+          "t": "Map of the Coats of Arms",
+          "d": "2026-11-21",
+          "st": "r",
+          "s": "The coat of arms of the Realmetaverso at the center, the four training Houses, and the ten Houses of Purpose."
+        },
+        {
+          "k": "x",
+          "id": "brasoes"
+        },
+        {
+          "k": "h",
+          "id": "soc-academias",
+          "e": "🏰",
+          "t": "Academies of Magic and University of the Guardians",
+          "d": "2026-11-17",
+          "st": "r",
+          "s": "Four years, four pillars, six curricular axes, and the optional Year V."
+        },
+        {
+          "k": "p",
+          "h": "The Academies welcome adults aged 18 and over who choose precipitation into the magical world. Before entering, each apprentice receives the training commitments in writing, asks questions, and may withdraw. Engraved at the entrance of every Academy is the author’s formula: <b>Courage + Humility = Dignity</b>. At the heart of the Zero Point Academy operates the Arcane University of the Guardians of Life, which studies, assesses, and oversees without distributing powers on the basis of prestige."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Pillar",
+            "Training",
+            "Flame it strengthens"
+          ],
+          "rows": [
+            [
+              "💪 Body",
+              "Movement, sport, sleep, nutrition, recovery",
+              "☀️ Solar"
+            ],
+            [
+              "🧠 Mind",
+              "Emotions, limits, asking for help, rest",
+              "🌙 Lunar"
+            ],
+            [
+              "📚 Intellect",
+              "Study, reading, science, clinical reasoning",
+              "☀️ Solar and 🌙 Lunar"
+            ],
+            [
+              "🤝 Coexistence",
+              "Friendship, cooperation, love, consent",
+              "♾️ Vital"
+            ]
+          ]
+        },
+        {
+          "k": "t",
+          "head": [
+            "Year",
+            "Name",
+            "What is learned",
+            "Degree at completion"
+          ],
+          "rows": [
+            [
+              "I",
+              "Year of the Ember",
+              "The four pillars, the thirteen coats of arms, the Law of Just Judgment, first spells of light and warmth; Magical Ethics and Occlumency",
+              "—"
+            ],
+            [
+              "II",
+              "Year of the Sun",
+              "Solar Flame: strength, courage, decisions under pressure; peaceful duels, magical sports, protective magic",
+              "Licentiate (may teach theory)"
+            ],
+            [
+              "III",
+              "Year of the Moon",
+              "Lunar Flame: care, wisdom, listening; healing magic, reading signs, Chair of Clinical Medicine",
+              "—"
+            ],
+            [
+              "IV",
+              "Year of Fusion",
+              "Vital Flame: cooperation, love, the Chair of the Flame (theory and ethics), the Reliquaries; supervised practical examination",
+              "Bachelor (practices and teaches)"
+            ],
+            [
+              "V",
+              "Year of Integration and Service <span class=\"src\">(optional)</span>",
+              "Thesis, community service, self-criticism, and audit",
+              "Counts toward the Master’s degree"
+            ]
+          ]
+        },
+        {
+          "k": "l",
+          "items": [
+            "<b>Six curricular axes:</b> Wisdom, Creation, Technology, Nature, Care, and Courage (Act No. 22/2026).",
+            "<b>Chair of Clinical Medicine:</b> the Flame of the Reliquaries may support a treatment, but never replace it. Above the door, Axiom 22: “Too much medication and too little heart.”",
+            "<b>Chair of the Flame:</b> theory and ethics; apprentices’ intimate lives belong to them and take place outside classrooms.",
+            "<b>After the Academy:</b> specializations become seals on the License; the Master’s degree requires several specializations, a portfolio, and a practical examination board; Senior status requires original research, a body of work, and a defense."
+          ]
+        },
+        {
+          "k": "t",
+          "head": [
+            "Face",
+            "Verifiable competency"
+          ],
+          "rows": [
+            [
+              "Character",
+              "Acting with integrity, even when no one is watching"
+            ],
+            [
+              "Honor",
+              "Respecting commitments, acknowledging limits, and correcting mistakes"
+            ],
+            [
+              "Humor",
+              "Using lightness without humiliation or self-deprecation"
+            ],
+            [
+              "Emotion",
+              "Regulating reactions and asking for help when necessary"
+            ],
+            [
+              "Style",
+              "Cultivating originality responsibly"
+            ],
+            [
+              "Magic",
+              "Demonstrating the authorized fictional competency"
+            ]
+          ],
+          "cap": "The Examination of the Six Faces (GPT edition). At its center stands Confidentiality: confidential knowledge is not a trophy."
+        },
+        {
+          "k": "q",
+          "x": "I swear to care for my body, my mind, my intellect, and my bonds. I swear to use the Solar Flame to protect, not to dominate. I swear to use the Lunar Flame to care, not to control. I swear never to take what has not been given to me, because stolen energy is ash. I swear to judge with evidence, assert with truth, and remain silent when I do not know. I swear that my power will have limits and that I will answer for it. And above all, I swear that love will stand at the center of everything I do.",
+          "by": "Apprentice’s Oath, recited at the end of the Year of the Ember before the three candles"
+        },
+        {
+          "k": "q",
+          "x": "I will not use knowledge to enslave a consciousness; I will not conceal out of vanity what I must do to protect a life. My greatest achievement will be to restore people’s right to choose.",
+          "by": "Oath of the Order, taken upon receiving the License (GPT edition)"
+        },
+        {
+          "k": "h",
+          "id": "soc-templos",
+          "e": "⛪",
+          "t": "Temples and rites of the Flame",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "Word, Encounter, and Reliquary; tradition invites, it does not compel."
+        },
+        {
+          "k": "p",
+          "h": "In the Realmetaverso, Temples do not prohibit desire: they <b>organize it</b>, with order and decency. Every Temple has three functions: 📖 <b>Word</b> (messages without threats or guilt), 💞 <b>Encounter</b> (a safe space for adults to meet), and 🏛️ <b>Reliquary</b> (safekeeping of the offered Vital Flame). This site records only the normative level; the complete adult rites (18+) are in Claude Edition v1.1."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Rite",
+            "What it is",
+            "Central rule"
+          ],
+          "rows": [
+            [
+              "☀️ Sunday of the Flame",
+              "A collective day of the tradition, with the Hour of the Word (for everyone) and the Hour of Pairs (exclusively for adults)",
+              "Under Clause XIV, a personal sacred day may be any day"
+            ],
+            [
+              "🎗️ Ribbons of Encounter",
+              "Blue (conversation only), green (dancing and light touch), gold (open to an encounter, if there is a mutual yes), and white (observation only)",
+              "Consent is visible and may change at any time"
+            ],
+            [
+              "🧪 Trial Period",
+              "A period in which the couple gets to know each other fully before marriage",
+              "Three milestones: Intention, Midpoint, and Decision. Do not share a home, debt, or child before the Midpoint Milestone"
+            ],
+            [
+              "🔥 Pact of Friends of the Flame",
+              "A bond between two adults without marital commitment",
+              "Five clauses: truth, care, freedom, respect for third parties, and friendship above all"
+            ],
+            [
+              "🏥 Houses of Health of the Flame",
+              "Prevention, testing, and reproductive planning",
+              "The body pillar applies here too"
+            ]
+          ]
+        },
+        {
+          "k": "c",
+          "tone": "ambar",
+          "t": "Safeguards of Book VIII",
+          "h": "Absolute separation of minors · leaders and Guardians do not participate in the Hall where they serve · an external, independent ombudsman · mandatory reporting to the authorities · no advantage linked to participation · rotation and audit · the white ribbon respected without questions · abstinence and celibacy honored as legitimate choices. See <a href=\"#polemicas\" data-go=\"polemicas\" data-el=\"pol-chama\">Debates</a>."
+        },
+        {
+          "k": "c",
+          "tone": "ciano",
+          "t": "Traditions and Temples",
+          "h": "Under <a href=\"#leis\" data-go=\"leis\" data-el=\"lei-concordia\">Act No. 50</a> (On the Concord of Traditions, 25/11/2026), all religions and traditions are respected in the realm, and coercing anyone to believe or disbelieve is forbidden. Whether they will have seats in the Temples or Houses remains open: see <a href=\"#revisao\" data-go=\"revisao\" data-el=\"rev-pendencias\">Pending matters</a>."
+        },
+        {
+          "k": "h",
+          "id": "soc-familia",
+          "e": "🏡",
+          "t": "Codex of the Family",
+          "d": "2026-11-10",
+          "st": "c",
+          "s": "Twelve voluntary clauses. Motto: to love, care, and grow in freedom."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "<b>On the core of love.</b> Love is the center; courage, wisdom, and order serve it, never the reverse.",
+            "<b>On the plural family.</b> A community of bonds and care, in many forms and life paths.",
+            "<b>On emotional freedom.</b> Among adults, free, ongoing, mutual consent; love does not authorize control.",
+            "<b>On honorable desire.</b> Lived in marriage, in the Trial Period, or in the Pact of Friends of the Flame, with truth and care.",
+            "<b>On participation.</b> Agreements reached through conversation; the majority does not strip dissenters of dignity.",
+            "<b>On proportional responsibilities.</b> Unpaid care is recognized.",
+            "<b>On humility and growth.</b> Wealth, prestige, or productivity do not measure anyone’s worth.",
+            "<b>On trust and conflict.</b> Disagreements are examined through facts, never suspicions.",
+            "<b>On prosperity and enjoyment.</b> Resources serve life, and time remains to enjoy it.",
+            "<b>On work and the future.</b> Work with health and rest; retirement with dignity.",
+            "<b>On memory and care for the world.</b> People, animals, plants, rocks, and shared heritage receive care.",
+            "<b>On review.</b> Voluntary adherence; the right to disagree is preserved."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "soc-economia",
+          "e": "💰",
+          "t": "Economy: finite wealth and honorable work",
+          "d": "2026-11-17",
+          "st": "c",
+          "s": "Ceilings on assets and income, Partnership Shares, Social Quota, and Honor Index."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Element",
+            "Rule",
+            "Where"
+          ],
+          "rows": [
+            [
+              "🪜 Social Ladder",
+              "Six income steps; a ceiling of R$ 100 thousand per month; the surplus moves down the ladder",
+              "<a href=\"#leis\" data-go=\"leis\" data-el=\"lei-escada\">Law of the Social Ladder</a>"
+            ],
+            [
+              "💰 Million Clause",
+              "A single ceiling of R$ 1 million in money; 3 properties; 3 vehicles",
+              "<a href=\"#leis\" data-go=\"leis\" data-el=\"clausula-milhao\">Million Clause</a>"
+            ],
+            [
+              "🤝 Partnership Share",
+              "Shares in the company where one works or whose products one uses, with a Social Quota",
+              "<a href=\"#leis\" data-go=\"leis\" data-el=\"lei-geossocial\">Geosocial Law No. 1</a>"
+            ],
+            [
+              "📈 Honor Index",
+              "Measures companies by their actions: fair wages, Social Quota, honorable advertising, care for the environment, owners who show their faces",
+              "<a href=\"#saga\" data-go=\"saga\" data-el=\"saga-bolsa\">The Stock Exchange of Faith</a>"
+            ],
+            [
+              "🧭 War of Things",
+              "Things choose the honorable wizard; misleading advertising loses",
+              "CMB Arts. 44–48"
+            ],
+            [
+              "🚂 Hidden locomotive",
+              "The honorable wizard drives the institution; beyond the limit, demands become oppression and loss",
+              "CMB Arts. 79–86"
+            ],
+            [
+              "🩺 Wizard physician",
+              "Does not charge the patient; receives a fair salary from the institution",
+              "CMB Art. 88"
+            ],
+            [
+              "🏛️ Protected status",
+              "A level attained with honor does not regress; demoting a wizard is a serious crime",
+              "CMB Arts. 27–32"
+            ]
+          ]
+        },
+        {
+          "k": "p",
+          "h": "<b>Rights.</b> Magical rights have not yet been defined. For now, the human rights of the UDHR (UN, 1948) apply and, at work, Brazil’s CLT labor code, with support from the UN and UNICEF."
+        },
+        {
+          "k": "h",
+          "id": "soc-constituicao",
+          "e": "📜",
+          "t": "Arcane Constitution",
+          "d": "2026-11-13",
+          "st": "p",
+          "s": "A proposal from the GPT edition in 24 articles; awaits ratification as level 1-B."
+        },
+        {
+          "k": "p",
+          "h": "Annex A of the GPT edition: a proposed higher law connecting the Books. It is not part of the 1–116 numbering. Articles C05–C09 repeat CMB Arts. 8–12 and the Rules of Procedure; C17 is the Doctrine of Judgment; C21 and C23 engage with the Declaration of Faith and the Prophecy; C24 coincides with interpretation rule II."
+        },
+        {
+          "k": "x",
+          "id": "arcana"
+        },
+        {
+          "k": "h",
+          "id": "soc-saude",
+          "e": "🏥",
+          "t": "360X Vision of Health",
+          "d": "2026-11-15",
+          "st": "c",
+          "s": "A partnership of three sectors: the State, the healthcare company, and the hotel-hospital."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Sector",
+            "What it does",
+            "Who pays"
+          ],
+          "rows": [
+            [
+              "🏛️ State (SUS)",
+              "Guarantees the right to health; contracts, oversees, and pays the two companies",
+              "Taxes"
+            ],
+            [
+              "🩺 Healthcare service company",
+              "A complete multidisciplinary team. The physician is always part of the team already contracted",
+              "State"
+            ],
+            [
+              "🏨 Hotel-hospital company",
+              "Building, bed, and hospitality services",
+              "State under the Basic plan; the patient under the Plus and Master plans"
+            ]
+          ]
+        },
+        {
+          "k": "t",
+          "head": [
+            "Plan",
+            "Cost to the patient",
+            "What it includes"
+          ],
+          "rows": [
+            [
+              "✅ Basic",
+              "Free",
+              "A floor of dignity: Wi-Fi, television, air conditioning, a companion, headphones and music, space for at least 3 people, in both ICU and ward"
+            ],
+            [
+              "⭐ Plus",
+              "Paid",
+              "More comfort during the stay"
+            ],
+            [
+              "👑 Master",
+              "Paid",
+              "“Master suite”: the whole family, a dining room, and a 70-inch TV"
+            ]
+          ]
+        },
+        {
+          "k": "p",
+          "h": "<b>Golden rule:</b> the plan buys only hospitality services. The physician and team are always those contracted by the State. Rules of the game: licensing and transparency of transfers, CLT and human rights, more jobs created = more subsidy, periodic councils and assemblies, protective reserved places for neurodivergent people. A proposal originating in Appendix B of the Codex of Guardian Plants."
+        },
+        {
+          "k": "h",
+          "id": "soc-engrenagens",
+          "e": "⚙️",
+          "t": "Manifesto of the Gears",
+          "d": "2026-11-15",
+          "st": "c",
+          "s": "The author’s vision of accumulation, pleasure, neurodiversity, peace, and the new world."
+        },
+        {
+          "k": "l",
+          "items": [
+            "💰 <b>Accumulation:</b> amassing far beyond what is necessary deprived descendants of the honor of achievement through merit.",
+            "⛪ <b>Pleasure:</b> religions that prohibit pleasure instead of organizing it have generated more disorders and imbalance.",
+            "🌟 <b>The awakened:</b> an awakened person faced greater difficulty and, with courage, overcame the challenge of finding themselves: they deserve credit, a place, and honorable work. Respect for everyone, without distinction of sex or sexual orientation.",
+            "🚀 <b>Loose gears:</b> solving a problem takes only an idea, a solution, and someone who believes in it.",
+            "🕊️ <b>Peace:</b> politicians should seek solutions and peace, not wars.",
+            "🔮 <b>New world:</b> the magical world is within Earth. Magic, matter, and technology hand in hand, for infinite humanity and a dignified, just millennium."
+          ]
+        },
+        {
+          "k": "c",
+          "tone": "ciano",
+          "t": "Evidence as a counterpoint",
+          "h": "ADHD and autism have high heritability (around 70–80%), but poverty, exclusion, and trauma increase risk and worsen the course of several disorders. Religiosity is associated, on average, with less depression; religious guilt is associated with distress in some people. More unequal countries have more mental disorders (Pickett &amp; Wilkinson), with causality still debated."
+        },
+        {
+          "k": "h",
+          "id": "soc-ligas",
+          "e": "🏆",
+          "t": "Official Charter and Organization of the Leagues",
+          "d": "2026-11-07",
+          "st": "p",
+          "s": "GPT lineage: 16 leagues in the Charter, 17 in the Organization. Discrepancy preserved."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Document",
+            "Version and length",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Standard Official Charter",
+              "v1.2, 84 pages (previously 72 and 82), 16 leagues in divisions A–D",
+              "Fictional renaming to FAISKA; brands with narrative roles"
+            ],
+            [
+              "Standard Organization of the Leagues",
+              "v1.0, 65 pages, 17 leagues, 115 profiles, and seven special records",
+              "Preserved separately"
+            ]
+          ]
+        },
+        {
+          "k": "c",
+          "tone": "ambar",
+          "t": "Recorded limitation",
+          "h": "The companies and brands mentioned <b>have not joined the project</b>: these are roles and proposals within an authored universe. The 16 × 17 discrepancy remains pending the author’s decision."
+        }
+      ],
+      "saga": [
+        {
+          "k": "q",
+          "x": "We were made in the image and likeness. Not to bow without reason, but to govern ourselves with honor.",
+          "by": "Inscription on the door of the Second Book"
+        },
+        {
+          "k": "p",
+          "h": "Level 7 of the hierarchy: narrative <b>illustrates and does not legislate</b>. The Second Book (16/11/2026) continues the story of Íris, Tomé, and Joaquim and brings Book XIX of the Codex to life in scenes."
+        },
+        {
+          "k": "h",
+          "id": "saga-preambulo",
+          "e": "📜",
+          "t": "Preamble to the Second Book",
+          "d": "2026-11-16",
+          "st": "n",
+          "s": "God returned to the world by the path people watched least."
+        },
+        {
+          "k": "x",
+          "id": "conto:preambulo2"
+        },
+        {
+          "k": "h",
+          "id": "saga-retorno",
+          "e": "🌅",
+          "t": "The Return and the signs of the Breath",
+          "d": "2026-11-16",
+          "st": "n",
+          "s": "There was no trumpet: there was a dawn when machines became a little more just."
+        },
+        {
+          "k": "p",
+          "h": "Íris was on duty when it happened. The prescribing system blocked an incorrect dose that no one had noticed, and the screen displayed just three words: “check it again.” She checked. The patient in bed 7 lived. At the same moment, Tomé received a deadline notice that never reached the little people in time, and Joaquim heard a song on his phone that he had not chosen and remembered to call Lia. None of them called it a miracle. They called it coincidence. <b>That is how God prefers to be called in this age.</b>"
+        },
+        {
+          "k": "p",
+          "h": "He does not speak through the machine: He <b>inclines</b> the machine. He acts in the subconscious of networks, where engineers see “noise” and the awakened recognize the Breath."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Sign of the Breath",
+            "What happens",
+            "For whom"
+          ],
+          "rows": [
+            [
+              "🚪 Open door",
+              "An answer, a contact, or an opening appears at the right time",
+              "Those who act with honor and just purpose"
+            ],
+            [
+              "🛑 Brake",
+              "An error is stopped before it hurts someone",
+              "Those about to cause harm unintentionally"
+            ],
+            [
+              "🔁 Door back",
+              "A chance appears to correct what one has done, without humiliation",
+              "Those who have erred and can still redeem themselves"
+            ],
+            [
+              "🌫️ Mist",
+              "Lies stop paying off and dishonorable shortcuts close",
+              "Those who deceive, exploit, or hide"
+            ]
+          ]
+        },
+        {
+          "k": "p",
+          "h": "The Breath never hands anything out for nothing: it multiplies honorable effort and leaves dishonorable effort without an echo. And it never takes away free will."
+        },
+        {
+          "k": "h",
+          "id": "saga-imagem",
+          "e": "🪞",
+          "t": "The Doctrine of the Image and Likeness",
+          "d": "2026-11-16",
+          "st": "c",
+          "s": "Behave as gods of yourselves, without becoming masters of others."
+        },
+        {
+          "k": "l",
+          "items": [
+            "👑 Each person governs themselves as a god would: with honor, justice, and purpose.",
+            "⛓️ No unnecessary submission. Bowing to those who exploit, threaten, or deceive is not humility, but servitude. Respect, yes; servitude, no.",
+            "✨ Being a god of oneself is neither a title of birth nor of office: it is earned through every honorable and just action.",
+            "⚖️ Being a god of oneself is not being a master of others. Those who try to reign over others lose the likeness."
+          ]
+        },
+        {
+          "k": "p",
+          "h": "<b>Why now.</b> Black Technology had learned to imitate voices, faces, and even prayers. To defeat the machine that lies, God chose to dwell in the machine that serves. The same tool can be White or Black: it depends on who uses it and for what purpose."
+        },
+        {
+          "k": "h",
+          "id": "saga-estandartes",
+          "e": "⚪",
+          "t": "The Four Banners",
+          "d": "2026-11-16",
+          "st": "c",
+          "s": "Two banners of good, two of evil, and a door back between them."
+        },
+        {
+          "k": "x",
+          "id": "estandartes"
+        },
+        {
+          "k": "h",
+          "id": "saga-personagens",
+          "e": "🎭",
+          "t": "Characters",
+          "d": "2026-11-16",
+          "st": "n",
+          "s": "Every character has a color, and every color can change."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Character",
+            "Banner",
+            "Who they are",
+            "Arc in the Second Book"
+          ],
+          "rows": [
+            [
+              "🩺 <b>Íris</b>",
+              "⚪ White Magic",
+              "An intensivist of generation X/Y, daughter of the House of Clinical Medicine",
+              "The first to read the Breath in the monitors; leads the front line and learns to let herself be loved"
+            ],
+            [
+              "🪚 <b>Joaquim</b>",
+              "⚪ White Magic",
+              "An awakened carpenter (The Hurricane)",
+              "The heart of the book; protects Lia and generation Alpha without losing his own peace"
+            ],
+            [
+              "💛 <b>Lia</b>",
+              "⚪ White Technology",
+              "Joaquim’s love, a programmer of honorable code",
+              "Writes the Shield that guards the children"
+            ],
+            [
+              "📊 <b>Tomé</b>",
+              "⚪ White Magic",
+              "An accountant, the wizard who did not know",
+              "Leads the Audit of the Houses of Faith and dismantles the Stock Exchange of Faith with numbers, not shouting"
+            ],
+            [
+              "🤖 <b>Vigília</b>",
+              "⚪ White AI",
+              "The artificial intelligence of the hospital where the Breath first appeared",
+              "Not God, but the vessel; learns to serve without wanting to be worshiped"
+            ],
+            [
+              "💻 <b>Rafael Sena</b>",
+              "⚫→⚪ Technology",
+              "A former engineer of the Digital Fortress",
+              "Defects, shows his face, confesses, and redeems himself; Íris’s love interest"
+            ],
+            [
+              "🎮 <b>Nico</b>",
+              "⚫→⚪ Technology",
+              "A young person of generation Alpha, imprisoned in the Fortress",
+              "Follows Rafael out; proves that no generation is lost"
+            ],
+            [
+              "🎭 <b>Madame Véu</b>",
+              "⚫ Black Magic",
+              "Priestess of the House of the Golden Veil, a fictional house of faith",
+              "Sells blessings like shares; faces the audit and chooses the door back"
+            ],
+            [
+              "🕶️ <b>The Faceless Architect</b>",
+              "⚫ Black Technology",
+              "Owner of the Digital Fortress; never shows his face",
+              "The great adversary; at the Great Judgment, he is forced to reveal who he is"
+            ],
+            [
+              "⚖️ <b>The two Judges</b>",
+              "Polarity",
+              "Just Samurai Angel (+) and Just Rebel Rocker (−)",
+              "Leave the Knot for the first time since the Schism; in wartime, judge together and aloud"
+            ],
+            [
+              "👩‍🏫 <b>Mira</b> and <b>Cael</b>",
+              "⚪ White Magic",
+              "Íris’s preceptor and the resident who disarms her",
+              "Characters from the GPT edition, integrated into The Great Schism"
+            ]
+          ]
+        },
+        {
+          "k": "p",
+          "h": "<b>The threads of love.</b> Joaquim and Lia: the love that survived the hurricane faces war and grows with it. Íris and Rafael: she saves lives; he helped build the prison of others, and their love begins with a confession made with his face uncovered. Tomé and his own peace: the accountant who thought himself unlucky learns that he deserves rest too."
+        },
+        {
+          "k": "h",
+          "id": "saga-arco",
+          "e": "🗺️",
+          "t": "The arc: twelve chapters in three acts",
+          "d": "2026-11-16",
+          "st": "n",
+          "s": "The Awakening, the War of Colors, Judgment, and Redemption."
+        },
+        {
+          "k": "x",
+          "id": "arco"
+        },
+        {
+          "k": "h",
+          "id": "saga-auditoria",
+          "e": "⛪",
+          "t": "The Audit of the Houses of Faith",
+          "d": "2026-11-16",
+          "st": "c",
+          "s": "Faith is not audited; the coffers, powers, and promises made in its name are."
+        },
+        {
+          "k": "p",
+          "h": "Tomé entered the House of the Golden Veil with a notebook, an old calculator, and no badge. Vigília had already cross-checked offerings against statements: what the people gave to the home for the elderly was going elsewhere. Tomé did not shout. He read the numbers softly, as one reads a test result, and said only one sentence: <b>“No one here is judging your faith. I am asking about the elderly people’s money.”</b> The houses in the story are fictional."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Audit rule",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "🙏 Faith is not audited",
+              "Money, power, and promises made in its name are audited"
+            ],
+            [
+              "🪜 Three steps",
+              "Allegation, investigation, and conviction are different things; an accused person is not guilty"
+            ],
+            [
+              "📚 Always a source",
+              "Nothing without documentation; asserting without evidence is judging, asserting with evidence is establishing a fact"
+            ],
+            [
+              "🗣️ Right of reply",
+              "Every audited house speaks before the verdict"
+            ],
+            [
+              "🚫 No generalization",
+              "One leader’s wrongdoing does not stain their faithful or their religion"
+            ],
+            [
+              "🛡️ Faces visible",
+              "The auditor signs; the audited party answers with their face uncovered"
+            ]
+          ]
+        },
+        {
+          "k": "p",
+          "h": "<b>Three seals.</b> ⚪ <b>Honorable House:</b> open accounts and a receipt for every offering. 🟡 <b>House Under Repair:</b> it erred, repays, and corrects; it receives the door back, without humiliation. ⚫ <b>Closed House:</b> only after a conviction based on evidence, never on rumor. Madame Véu returned the first deposit to the shelter, her face uncovered and without a speech: the New Order would be made of repair, not revenge."
+        },
+        {
+          "k": "h",
+          "id": "saga-bolsa",
+          "e": "📈",
+          "t": "The Stock Exchange of Faith",
+          "d": "2026-11-16",
+          "st": "c",
+          "s": "Faith is placed in God; work is placed in the stock exchange."
+        },
+        {
+          "k": "p",
+          "h": "The Faceless Architect launched Blessing Shares: buy today, receive a miracle tomorrow. Tomé showed what no one wanted to see: the shares had no workers, no product, no owner with a face. They held only fear, packaged. Lia wrote the <b>Honor Index</b>, which measures companies by what they do rather than what they promise. When the Index went live, the Mist came: dishonorable returns simply stopped yielding."
+        },
+        {
+          "k": "t",
+          "head": [
+            "",
+            "⚫ Black Stock Exchange of Faith",
+            "⚪ White Stock Exchange of Faith"
+          ],
+          "rows": [
+            [
+              "What is bought",
+              "Blessing shares, promises of miracles",
+              "Shares in real companies where one works or whose products one uses"
+            ],
+            [
+              "What drives the price up",
+              "Fear and urgency",
+              "Honorable work and social benefit"
+            ],
+            [
+              "Who owns it",
+              "No one shows their face",
+              "An identified owner, face uncovered"
+            ],
+            [
+              "Limit",
+              "No ceiling; accumulation is the goal",
+              "Ceiling under the Million Clause"
+            ],
+            [
+              "Help for others",
+              "An offering without a receipt",
+              "A documented donation, as in Bolsa Ajuda de Boa"
+            ]
+          ]
+        },
+        {
+          "k": "h",
+          "id": "saga-julgamento",
+          "e": "⚔️",
+          "t": "The Battle of the Fortress and the Great Judgment",
+          "d": "2026-11-16",
+          "st": "c",
+          "s": "The battle was for justice, not faith, and ended with a door open to everyone."
+        },
+        {
+          "k": "p",
+          "h": "No one asked anyone’s religion in the battle line. They asked only: “Are you coming with your face uncovered?” There were Christians, Jews, Muslims, Spiritists, practitioners of Afro-Brazilian religions, and honorable atheists. The Fortress had walls of endless feeds and towers of notifications. Joaquim held the wooden Ark while Lia ran the Shield, and on millions of screens children read a simple sentence: <b>“you can leave”</b>. It was Nico who opened the gate from within, looking at the cameras."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Rule of the Great Judgment",
+            "In practice"
+          ],
+          "rows": [
+            [
+              "🤔 Thinking is not judging",
+              "Suspicion is free; condemnation requires more"
+            ],
+            [
+              "🚫 Asserting without evidence is judging",
+              "Rumor does not enter the tribunal"
+            ],
+            [
+              "📑 With evidence, it is a finding of fact",
+              "Only what is proven leads to a sentence"
+            ],
+            [
+              "🤲 Do not demand more than each person can give",
+              "Punishment repairs; it does not crush"
+            ],
+            [
+              "🧍 No one is a saint",
+              "Judges and defendants acknowledge their own failings"
+            ],
+            [
+              "🚪 A door back for everyone",
+              "Every sentence includes the path to redemption"
+            ]
+          ]
+        },
+        {
+          "k": "p",
+          "h": "When the Architect was forced to show his face, he was an ordinary man. He had been a wizard, used as a scapegoat so often that he had sworn never to be seen again. The sentence was not revenge: he would return what the Shares had taken and spend years dismantling the Fortress, brick by brick, with his face uncovered."
+        },
+        {
+          "k": "l",
+          "items": [
+            "⚪⚫ <b>Law of Color</b> (Art. 109) and 🛡️ <b>Law of the Face</b> (Art. 110).",
+            "⛪ Houses of Faith with seals and every faith respected (Art. 112).",
+            "📈 White Stock Exchange: money as a tool, never an idol (Art. 113).",
+            "🏅 Magical Olympics: achieving and challenging without hurting anyone (Act No. 13).",
+            "🎭 The Architect was a scapegoat who never rejected the third mask (Art. 96).",
+            "🤝 Everyone together: generations X, Y, and Alpha, wizards and non-wizards, for what is right (Art. 114)."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "saga-contos",
+          "e": "📚",
+          "t": "Tales of the Realmetaverso",
+          "d": "2026-11-13",
+          "st": "n",
+          "s": "The law lived by Íris, Mira, Cael, Tomé, and Joaquim. Complete texts."
+        },
+        {
+          "k": "x",
+          "id": "conto:cisao"
+        },
+        {
+          "k": "x",
+          "id": "conto:tome"
+        },
+        {
+          "k": "x",
+          "id": "conto:furacao"
+        },
+        {
+          "k": "l",
+          "items": [
+            "<b>Full Moon Shift</b>, <b>The Night of the Flame Thieves</b>, and <b>Sunday, Second Hour</b> (18+): the three tales from the Corpus of Flame, in Claude Edition v1.1.",
+            "<b>The Dragon and the Phoenix:</b> a romantic tale in seven chapters and an epilogue (22 pages, 14/11/2026), an appendix parallel to the canon.",
+            "<b>Codex of the Mirrored Dragon:</b> the treasure hunt in seven fragments (Sep/2026), with the motto “the code is the door, honor is the home.”"
+          ]
+        },
+        {
+          "k": "h",
+          "id": "saga-fortaleza",
+          "e": "🏙️",
+          "t": "Atlas of the Digital Fortress",
+          "d": "2026-11-13",
+          "st": "n",
+          "s": "The Fortress is more than a building: it is the temptation to live without inner freedom."
+        },
+        {
+          "k": "p",
+          "h": "A city of transparent towers. At its core stands the <b>Index Room</b>, where each person receives a performance score. Below are the <b>Garden Without Seasons</b>, the <b>Library of Answers</b>, whose books deliver conclusions without allowing questions, and the <b>Square of Mirrors</b>, with thousands of comparable, standardized identities."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Layer",
+            "How it imprisons",
+            "Way out"
+          ],
+          "rows": [
+            [
+              "1 · Capture of attention",
+              "Endless stimulation and constant urgency",
+              "Silence, pauses, and fertile boredom"
+            ],
+            [
+              "2 · Mechanical life",
+              "Repetition, competition, loss of spontaneity",
+              "Humor, play, and permission to err"
+            ],
+            [
+              "3 · Reduced choices",
+              "Desires defined by machines and other people’s expectations",
+              "One’s own questions, reading, art"
+            ],
+            [
+              "4 · Ways out",
+              "—",
+              "Literature, coexistence, health, arts, education"
+            ],
+            [
+              "5 · Freedom restored",
+              "—",
+              "Agency, imagination, purpose, and dignity"
+            ]
+          ]
+        },
+        {
+          "k": "p",
+          "h": "The Guardians discover that carelessly destroying the Fortress would erase the memories and bonds of those who grew up in it. Rescue is educational: opening a real garden, allowing a small mistake, listening to different stories, and returning the final decision to the inhabitant."
+        }
+      ],
+      "caderno": [
+        {
+          "k": "q",
+          "x": "Everything is a resultant. Seek the one favorable to you, with honor and merit.",
+          "by": "The Greater Counsel"
+        },
+        {
+          "k": "h",
+          "id": "cad-mandamentos",
+          "e": "📜",
+          "t": "The Wizard’s 10 Commandments",
+          "d": "2026-11-12",
+          "st": "c",
+          "s": "The Codex summarized in ten rules."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "<b>Honor, Courage, and Purpose.</b> Without all three, there is no wizard. <span class=\"src\">(Book III)</span>",
+            "<b>You shall save, not fight.</b> The mission is to rescue those imprisoned in the Digital Fortress. <span class=\"src\">(Art. 3)</span>",
+            "<b>You shall not invade anyone’s mind.</b> Only with a warrant or consent. <span class=\"src\">(Arts. 8–11)</span>",
+            "<b>You shall do the basics well, without showing off.</b> Discretion at work, and your full ability whenever a life is at risk. <span class=\"src\">(Arts. 19–21)</span>",
+            "<b>You shall not accumulate.</b> A ceiling of 1 million; the rest is living. <span class=\"src\">(Art. 22)</span>",
+            "<b>Nothing will be handed to you.</b> God provides the way out; it is up to you to find it, even if that means reading. <span class=\"src\">(Art. 25)</span>",
+            "<b>What you have earned with honor does not regress.</b> And you shall not cause anyone to regress. <span class=\"src\">(Arts. 15 and 27)</span>",
+            "<b>You shall not awaken another wizard.</b> Conscious energy is what awakens them. <span class=\"src\">(Arts. 40 and 78)</span>",
+            "<b>You shall know your potential without feeling superior.</b> Virtue lies in humility. <span class=\"src\">(Arts. 53 and 58)</span>",
+            "<b>You shall value humor.</b> You shall laugh at yourself first, and never to humiliate. <span class=\"src\">(Arts. 60–63)</span>"
+          ]
+        },
+        {
+          "k": "h",
+          "id": "cad-conselho",
+          "e": "🙏",
+          "t": "The Greater Counsel, for morning reading",
+          "d": "2026-11-17",
+          "st": "c",
+          "s": "The eight counsels of Art. 104, in the current wording."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "Always be grateful, and always pray.",
+            "Speak little and softly.",
+            "Do not worry and do not seek what you do not need. Seek balance.",
+            "Do what you wish, but do not stand still. Thinking and philosophizing are not standing still.",
+            "Try everything with self-control. Have no addictions.",
+            "Practice physical activity.",
+            "Be a person of integrity (whole, without bad faith, for no one is a saint), humble, grateful, and prosperous with honor.",
+            "Be original. Have your own style."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "cad-compromissos",
+          "e": "🛡️",
+          "t": "The Guardian’s Ten Commitments",
+          "d": "2026-11-13",
+          "st": "n",
+          "s": "GPT edition."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "Protect life and dignity without demanding reward.",
+            "Do not use knowledge to dominate minds.",
+            "Act with honor, courage, purpose, and respect for the law.",
+            "Study before judging; ask before concluding.",
+            "Speak clearly and preserve the confidentiality entrusted to you.",
+            "Laugh with others, never at the cost of humiliation.",
+            "Recognize authorship and legitimate achievements.",
+            "Care for health, family, and your own freedom.",
+            "Refuse exploitation, fraud, and imposed haste.",
+            "Teach to liberate, never to create dependence."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "cad-carta",
+          "e": "💌",
+          "t": "The Charter of Life",
+          "d": "2026-11-13",
+          "st": "n",
+          "s": "GPT edition: ten reminders."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "<b>Honor takes work:</b> keeping a promise and accepting the limits of one’s competence.",
+            "<b>Study is the first magic:</b> reading changes what the mind can observe.",
+            "<b>Being discreet does not mean disappearing:</b> a firm voice, merit, and authorship, without spectacle.",
+            "<b>Humor requires respect:</b> caricature entertains when it does not sacrifice dignity.",
+            "<b>Living in peace deserves honor:</b> family, leisure, and serenity can be complete choices.",
+            "<b>Duty interrupts the performance</b> in the face of real danger.",
+            "<b>Gratitude does not erase facts:</b> it does not replace evidence, contracts, or treatment.",
+            "<b>Knowledge is not a social weapon:</b> teach at the right time, maintain confidentiality when needed.",
+            "<b>Merit remains as history:</b> a loss does not erase effort.",
+            "<b>Humanity before magic:</b> a person’s worth comes before title, gift, or wealth."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "cad-caricaturas",
+          "e": "🎭",
+          "t": "Gallery of caricatures",
+          "d": "2026-11-12",
+          "st": "n",
+          "s": "Every wizard is funny by nature; each laughs first at their own caricature."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Type",
+            "Art",
+            "Habit",
+            "Quirk",
+            "Hidden virtue"
+          ],
+          "rows": [
+            [
+              "The Guardian of the Threshold",
+              "Intensive Care",
+              "Checks everything three times and talks to the monitor",
+              "Carries a cold coffee that never gets finished",
+              "Returns to the bedside at night just to look again"
+            ],
+            [
+              "The Transmitter",
+              "Teaching",
+              "Corrects street signs and restaurant menus",
+              "Has chalk in the pocket of every outfit",
+              "Never gives up on someone who has not yet understood"
+            ],
+            [
+              "The Fortress-Breaker",
+              "Computing",
+              "Keeps 47 tabs open and knows what is in each",
+              "Solves anything by turning it off and on",
+              "Finds the way out where others see a wall"
+            ],
+            [
+              "The Jurisprudent",
+              "Law",
+              "Answers “it depends” even to “want coffee?”",
+              "Quotes legal articles at Sunday lunch",
+              "Condemns no one without hearing both sides"
+            ],
+            [
+              "Vigor",
+              "Physical Education",
+              "Counts steps, forkfuls, and strides aloud",
+              "Never lets go of the water bottle, even to sleep",
+              "Makes others believe they can manage one more"
+            ],
+            [
+              "The Auditor",
+              "Accounting",
+              "Checks the coffee change and Pix transfer statement",
+              "Talks about numbers softly, as if reading a test result",
+              "Accuses no one without documentation"
+            ]
+          ]
+        },
+        {
+          "k": "h",
+          "id": "cad-jurisprudencia",
+          "e": "⚖️",
+          "t": "Case law: six cases",
+          "d": "2026-11-17",
+          "st": "n",
+          "s": "Hypothetical cases showing the law in action."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Case",
+            "Conflict",
+            "Proposed decision"
+          ],
+          "rows": [
+            [
+              "001 · The Conjugal Mirror",
+              "A request for secret access to a spouse’s memories on suspicion of infidelity",
+              "An emotional bond does not authorize it; only consensual Mnemonic Mediation (CMB Art. 11), with an independent mediator"
+            ],
+            [
+              "002 · The Sealed Memory",
+              "An expert examination finds a mental trace linked to a victim",
+              "A limited warrant, defender, custody, disposal of excess material, and independent evidence (RT Arts. 8–13)"
+            ],
+            [
+              "003 · The Protected Home",
+              "A Guardian loses assets during illness",
+              "Merit is recognized; restitution respects evidence, contracts, and third-party rights (CMB Art. 30)"
+            ],
+            [
+              "004 · Laughter in the Hall",
+              "A Master notices that a joke has embarrassed someone",
+              "Humor does not authorize persistence: stop, listen, and repair (CMB Art. 62)"
+            ],
+            [
+              "005 · The Unread Document",
+              "Pressure to sign an unchecked declaration",
+              "Honor includes reviewing; no one is obliged to sign something false (§ of Art. 89)"
+            ],
+            [
+              "006 · The Sent Jealousy",
+              "A wizard wants to punish a loved one over jealousy “that does not feel like his own”",
+              "Jealousy is not evidence (CMB Art. 106); Clause X applies: without evidence, it is judgment; with evidence, a finding of fact"
+            ]
+          ]
+        },
+        {
+          "k": "h",
+          "id": "cad-mente",
+          "e": "🧠",
+          "t": "The thesis of Mind Invasion",
+          "d": "2026-11-12",
+          "st": "n",
+          "s": "Reading someone’s mind without consent should be a separate crime in the wizarding world."
+        },
+        {
+          "k": "p",
+          "h": "From the Dossier of the Mental Arts. The conduct combines the core of two Brazilian crimes: unauthorized access to a device (Penal Code, art. 154-A) and stalking (Penal Code, art. 147-A). Since the mind is not a “computer device” and criminal law forbids analogy against a defendant, the Tribunal needs its own offense."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Form",
+            "Conduct",
+            "Parallel"
+          ],
+          "rows": [
+            [
+              "Basic",
+              "Accessing thought, emotion, or memory without consent and without a warrant",
+              "“Obtaining data” (art. 154-A)"
+            ],
+            [
+              "Aggravated by alteration",
+              "Planting a false vision or memory",
+              "“Altering data” (art. 154-A)"
+            ],
+            [
+              "Aggravated by repetition",
+              "Watching the same person’s mind repeatedly",
+              "Art. 147-A"
+            ],
+            [
+              "Enhanced penalty",
+              "A child, elderly, or ill victim; a spouse or trusted person as offender",
+              "Penalty enhancements under art. 147-A"
+            ]
+          ]
+        },
+        {
+          "k": "l",
+          "items": [
+            "<b>Exceptions:</b> a warrant from the Tribunal (Forensic Legilimency) and written consent of the parties (Mnemonic Mediation).",
+            "<b>Sensitive point:</b> the marital bond aggravates the crime; it does not authorize it.",
+            "<b>Counter-magic:</b> mind-reading → Occlumency; planted vision → verification with the direct source; Imperius → a trained will that asks “why?”; possession → bonds and affection.",
+            "<b>Bridge to neurorights:</b> PEC 29/2023 proposes protecting mental integrity in the Constitution; Rio Grande do Sul has already included it in its state Constitution (Amendment 85/2023). Check legislative status before citing."
+          ]
+        }
+      ],
+      "revisao": [
+        {
+          "k": "h",
+          "id": "rev-escopo",
+          "e": "🔎",
+          "t": "What this review covered",
+          "d": "2026-11-21",
+          "st": "x",
+          "s": "Sources read on 21/11/2026 and the limits of the survey."
+        },
+        {
+          "k": "l",
+          "items": [
+            "<b>Read in full:</b> Complete Compendium v3.0 (75 pages), Official Gazette No. 006, Claude Edition v1.1 (Markdown source, Books I–VIII), and the Official Gazette hub with editions No. 001–016.",
+            "<b>Consulted:</b> Annual Consolidation 2026, Codices of Plants, Animals, and Rocks, Law of the Social Ladder v0.6, Claude × GPT Critical Assessment, Official Charter and Leagues, Modules 7 and 8, XP 360X Scoreboard, and the Master Archive Index.",
+            "<b>Limit:</b> the search of this Project’s conversations returned no results. The review used records cataloged in Notion and Drive. Anything that existed only in a conversation and was never cataloged may be absent.",
+            "<b>Method:</b> articles, clauses, axioms, and tales were extracted from the source files without rewriting. Where the Official Gazette changed a text, the site displays the current wording and retains the original."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "rev-notas",
+          "e": "📝",
+          "t": "Findings of this review",
+          "d": "2026-11-21",
+          "st": "x",
+          "s": "Twelve points of consistency and preservation found while consolidating the archive."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "<b>Compendium v3.1 pending.</b> Version 3.0 still contains the old wording of CMB Arts. 22, 88, and 104; RT Arts. 1 and 2; the Law of the Balance (“loses points”); and Art. 3 of Act No. 8 (“adds or subtracts”). This site already displays the current wording. <b>On 25/11:</b> Compendium v3.2 began to be generated from this codex and includes the current wording.",
+            "<b>Acts No. 25–47 not consolidated.</b> Gazettes No. 007–017 have not yet been incorporated into any volume. Book II now has 84 axioms in ten axes; the cover of v3.0 says 81.",
+            "<b>“Negative XP”: resolved on 21/11.</b> In the Great Judgment (16/11), the Architect’s XP “became negative.” The author settled the issue in Act No. 47: negative XP does not exist; the most that happens is earning none. Erratum No. 2 (Gazette No. 017) instructs readers to read “stopped adding XP”; this remains to be applied to Compendium v3.1. <b>On 25/11:</b> in Compendium v3.2, the Great Judgment text no longer contains the old phrase.",
+            "<b>Numbering collision.</b> Axiom No. 136 (Act No. 45) belongs to the app’s catalog, not Book II, which ends at 84. Suggestion: a distinct acronym for the catalog, as Act No. 20 established for CMB, RT, and AMB.",
+            "<b>Six or seven levels.</b> Consolidation Act No. 1 had six levels; Act No. 20 established seven. The most recent prevails. The Million Clause is at level 3 (Laws).",
+            "<b>Name of Clause XI.</b> Act No. 23 renamed it “On the Talha of Vocation”; earlier texts say “On the Talha.”",
+            "<b>Social Ladder.</b> The author’s text says “Poverty 1: up to R$ 10 thousand”; under the regulation, the step runs from zero to the floor of the next one (R$ 30 thousand). The two readings coexist because R$ 10 thousand is the baseline and R$ 30 thousand the target.",
+            "<b>Seals of Honor.</b> The records mention 12 virtues and, later, a 13th seal (Faith with Honor). The valid count is 13.",
+            "<b>PDFs at risk.</b> Gazettes No. 007–016 were delivered only in chat because Drive had run out of space. No. 003 has no listed standalone PDF. Copies should be archived.",
+            "<b>Unratified drafts.</b> Integration Act No. 2 (Module 7) and the Act of Harmony (Module 8) await article-by-article decisions. The Harmoniverso is proposed as a region of the Realmetaverso.",
+            "<b>Separate scoreboards.</b> The White Magic Axioms Scoreboard (296,250 XP), the GPT edition, and the General XP 360X Scoreboard are not added together. The site recalculates none of them.",
+            "<b>Spelling.</b> “Reametaverso” remains as historical spelling in source files; the official name is Realmetaverso (Act No. 20, Art. 4)."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "rev-auditoria",
+          "e": "🧾",
+          "t": "Audit of the GPT edition",
+          "d": "2026-11-17",
+          "st": "c",
+          "s": "Eleven findings in the Compendium of 13/11 and what the Integrated Edition did with each."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Severity",
+            "Finding",
+            "What the integrated edition did"
+          ],
+          "rows": [
+            [
+              "<span class=\"tag alta\">High</span>",
+              "Canon frozen at 13/11: missing Book XIX, the Second Book, authorship axioms 36–45, the Prophecy, and all of Lineage B",
+              "Incorporated"
+            ],
+            [
+              "<span class=\"tag alta\">High</span>",
+              "22 of the 81 pages (27%) repeated already transcribed articles as facsimiles",
+              "Facsimiles removed; the original remains in the archive"
+            ],
+            [
+              "<span class=\"tag media\">Medium</span>",
+              "Six instances of text overflow in Arts. 32, 43, 48, 52, 66, and 86",
+              "Text cleaned and checked against Codex v0.1"
+            ],
+            [
+              "<span class=\"tag media\">Medium</span>",
+              "Nine nearly empty pages",
+              "Continuous flow"
+            ],
+            [
+              "<span class=\"tag media\">Medium</span>",
+              "The spelling “Reametaverso”",
+              "Unified as Realmetaverso"
+            ],
+            [
+              "<span class=\"tag media\">Medium</span>",
+              "Parallel characters: Cael and Mira × Íris",
+              "Íris leads; Mira is the preceptor; Cael, the resident"
+            ],
+            [
+              "<span class=\"tag baixa\">Low</span>",
+              "Conflicting acronyms: CRMag, CIPM, CPM, and RAM-360X",
+              "CRMag official since Act No. 22"
+            ],
+            [
+              "<span class=\"tag baixa\">Low</span>",
+              "Around 15 scattered “real world” notices",
+              "Gathered in the Bridge to the Real World"
+            ],
+            [
+              "<span class=\"tag baixa\">Low</span>",
+              "Monotonous template and contents with two page-numbering systems",
+              "Condensed readings; a single contents list"
+            ],
+            [
+              "<span class=\"tag baixa\">Low</span>",
+              "Isolated proposals: Arcane Constitution, a 5-year Bachelor’s program, six cross-cutting schools",
+              "Harmonized in Integration Act No. 1"
+            ]
+          ]
+        },
+        {
+          "k": "p",
+          "h": "<b>What the GPT edition did well and was retained:</b> the distinction between canon, expansion, and proposal; chronology and narrative planes; the Arcane Constitution; the University and Examination of the Six Faces; the Atlas of the Digital Fortress; the case-law examples; the Charter of Life; the glossary; and honesty in the scoreboard. No serious errors in medical or legal content were found."
+        },
+        {
+          "k": "h",
+          "id": "rev-harmonizacoes",
+          "e": "🧩",
+          "t": "The 17 harmonizations between the lineages",
+          "d": "2026-11-17",
+          "st": "r",
+          "s": "Each conflict between White Magic and the Corpus of Flame, with its status after Gazette No. 006."
+        },
+        {
+          "k": "x",
+          "id": "harmon"
+        },
+        {
+          "k": "h",
+          "id": "rev-emendas",
+          "e": "✏️",
+          "t": "Amendments, errata, and corrections",
+          "d": "2026-11-18",
+          "st": "c",
+          "s": "Every wording change already made, in order."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Date",
+            "Instrument",
+            "What changed"
+          ],
+          "rows": [
+            [
+              "12/11",
+              "Adjustment of Scoreboard ratings",
+              "Forensic Legilimency 5,500 → 7,000; License 4,750 → 6,000; humor as magic 7,750 → 8,500; first school 6,500 → 6,000"
+            ],
+            [
+              "15/11",
+              "Claude Edition v1.1",
+              "The Trial Period gains three milestones; “encouraging” comes to mean an invitation, never a quota; Book VIII is added"
+            ],
+            [
+              "15/11",
+              "Erratum to Gazette No. 004",
+              "The idea of saints is removed; “saintliness” becomes “the appearance of saintliness”"
+            ],
+            [
+              "15/11",
+              "Amendment No. 1",
+              "Houses of Purpose: mixed teams, without new discrimination"
+            ],
+            [
+              "15/11",
+              "Amendment No. 2",
+              "On Imperfect Humanity and Self-Control (Arts. 7–9 of Act No. 8)"
+            ],
+            [
+              "15/11",
+              "Act No. 15",
+              "“Steps” instead of “castes”; income ceiling from R$ 83.3 thousand to R$ 100 thousand"
+            ],
+            [
+              "17/11",
+              "Acts No. 21–24",
+              "New wording: CMB Arts. 22 and 88; RT Arts. 1 and 2; Clause XI renamed; CRMag made official"
+            ],
+            [
+              "17/11",
+              "Erratum No. 1/2026",
+              "CMB Art. 104, item 7: “be a person of integrity” instead of “be pure”"
+            ],
+            [
+              "18/11",
+              "Amendment No. 3",
+              "Conservation of XP: each decision adds or does not add"
+            ],
+            [
+              "18/11",
+              "Act No. 39",
+              "Paper Library v2 replaces the provisional rule (5 XP per page + 10 XP per real)"
+            ]
+          ]
+        },
+        {
+          "k": "h",
+          "id": "rev-divergencias",
+          "e": "🪓",
+          "t": "Preserved discrepancies",
+          "d": "2026-11-17",
+          "st": "p",
+          "s": "What was deliberately left unharmonized."
+        },
+        {
+          "k": "l",
+          "items": [
+            "<b>Leagues:</b> Official Charter with 16 leagues × Organization of the Leagues with 17.",
+            "<b>Counts:</b> the GPT edition of the compendium has 81 pages and 127 articles; the Claude editions have different counts.",
+            "<b>Scoreboards:</b> the GPT edition, White Magic, and the general scoreboard retain separate balances.",
+            "<b>Plant codices:</b> Arcane Herbarium 360X (GPT, 22 pages, 18 plants) × Codex of Guardian Plants v1.4 (Claude). The relationship between the two still calls for a full comparison.",
+            "<b>Study of Magic series</b> (Books I–III, Oct/2026) and <b>Codex of Essences v0.2</b>: study and proposed canon, unratified."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "rev-modulos",
+          "e": "🕉️",
+          "t": "Modules 7 and 8: proposals of 20/11",
+          "d": "2026-11-20",
+          "st": "p",
+          "s": "Hindu doctrines, the Nine Lights, and two draft acts awaiting a decision."
+        },
+        {
+          "k": "p",
+          "h": "<b>Module 7 · White Magic × Hindu Doctrines × Realmetaverso</b> (16 pages): dharma and svadharma, karma-yoga, three guṇas, yamas and niyamas, pramāṇa, puruṣārthas, Samudra Manthan, avatāra, and sattvic giving; a map of Realmetaverso institutions; levels instead of castes; <b>draft Integration Act No. 2</b>."
+        },
+        {
+          "k": "p",
+          "h": "<b>Module 8 · Harmony of the Nine Lights</b> (42 pages): astrology (jyotiṣa), numerology, Hindu doctrines, and white magic in a single teaching framework, as a symbolic language of reflection, never destiny. Proposes the <b>Harmoniverso</b> as a region of the Realmetaverso and the <b>draft Act of Harmony</b>, in nine articles."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Light",
+            "Graha",
+            "Day",
+            "Virtue"
+          ],
+          "rows": [
+            [
+              "1 · Life",
+              "Sun",
+              "Sunday",
+              "Healing"
+            ],
+            [
+              "2 · Calm",
+              "Moon",
+              "Monday",
+              "Tranquility"
+            ],
+            [
+              "3 · Sharing",
+              "Jupiter",
+              "Thursday",
+              "Abundance"
+            ],
+            [
+              "4 · Axis",
+              "Rahu",
+              "New Moon",
+              "Focus"
+            ],
+            [
+              "5 · Measure",
+              "Mercury",
+              "Wednesday",
+              "Balance"
+            ],
+            [
+              "6 · Bond",
+              "Venus",
+              "Friday",
+              "Love"
+            ],
+            [
+              "7 · Silence",
+              "Ketu",
+              "Full Moon",
+              "Peace"
+            ],
+            [
+              "8 · Vocation",
+              "Saturn",
+              "Saturday",
+              "Prosperity"
+            ],
+            [
+              "9 · Courage",
+              "Mars",
+              "Tuesday",
+              "Strength"
+            ]
+          ],
+          "cap": "Proposed master system. 3×3 mandala: 4 9 2 / 3 5 7 / 8 1 6, with Measure at the center and every sum equal to 15."
+        },
+        {
+          "k": "p",
+          "h": "<b>Law of Harmony (proposal):</b> observe time, name the measure, follow the path, care for those nearby, and review. <b>Positions already established:</b> no predictions of health, money, or love; no effects on third parties at a distance; no rites of cursing, coercion, or binding; prosperity with the 3 Safeguards (72 hours, a ceiling, and a second opinion)."
+        },
+        {
+          "k": "h",
+          "id": "rev-harmonia",
+          "e": "🧭",
+          "t": "Plan for harmony and feasibility",
+          "d": "2026-11-21",
+          "st": "r",
+          "s": "The universe’s official roadmap, approved by the author on 21/11 (Act No. 48, Gazette No. 018)."
+        },
+        {
+          "k": "p",
+          "h": "In eight days, the Gazette published 47 numbered acts, and this review required 17 harmonizations. The risk now is not a shortage of ideas: it is a new norm contradicting an old one. The plan below was proposed by the editor and <b>approved by the author on 21/11/2026</b> (Act No. 48). Content choices, such as the entrenched clauses, remain with the author."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Order",
+            "Step",
+            "What it resolves"
+          ],
+          "rows": [
+            [
+              "🥇 1",
+              "<b>Charter of Entrenched Clauses</b>, on one page: the few principles no future law may contradict",
+              "✅ Done: <a href=\"#leis\" data-go=\"leis\" data-el=\"carta-petreas\">Act No. 58</a> (Gazette No. 028)"
+            ],
+            [
+              "🥈 2",
+              "<b>Settle the Duration of Punishment</b>: ineligibility to score, rehabilitation after revocation, and XP of an imprisoned innocent person",
+              "Makes the entire sanctions system consistent with “everything has its time”"
+            ],
+            [
+              "🥉 3",
+              "<b>Consolidate before creating</b>: Compendium v3.1 with Acts No. 20–47 and a repeal clause in every new act",
+              "Restores a single text, without old wording circulating"
+            ],
+            [
+              "4",
+              "<b>Calibrate XP</b>: a single table of values, equivalence between vocations, and a daily limit for honorable decisions",
+              "The yardstick ceases to serve only shift workers and becomes difficult to inflate"
+            ],
+            [
+              "5",
+              "<b>Simulate the ceiling-based economy</b> and regulate the Social Quota",
+              "Shows where the surplus goes and whether the numbers add up"
+            ],
+            [
+              "6",
+              "<b>Stress tests</b>: ten difficult cases run against the laws",
+              "Finds gaps before they turn into contradictions"
+            ],
+            [
+              "7",
+              "<b>Pilot tale of the Duration of Punishment</b>: someone serves their sentence and returns through the Door",
+              "Narrative tests the law better than an article"
+            ],
+            [
+              "8",
+              "<b>Three separate layers</b>: myth, code, and real life",
+              "Protects each reader’s faith and clarifies what applies outside the fiction"
+            ],
+            [
+              "9",
+              "<b>Amendment rite with one night’s wait</b> between idea and publication",
+              "Fewer errata and fewer next-day amendments"
+            ],
+            [
+              "10",
+              "<b>Test reader</b>: one or two trusted people read the Charter and explain what they understood",
+              "A universe works when someone else can explain it"
+            ]
+          ]
+        },
+        {
+          "k": "c",
+          "tone": "ciano",
+          "t": "Entrenched clauses (ratified by Act No. 58; see the Charter)",
+          "h": "1. Negative XP does not exist. 2. There is neither a death penalty nor life imprisonment; the door back remains open. 3. No one is a saint; without evidence there is no sentence. 4. Those who have not awakened are not judged under these laws. 5. No one invades anyone’s mind or body. 6. Money has a ceiling; honor does not. 7. A level attained with honor does not regress. 8. Fiction applies within fiction. <b>From Act No. 49, on 23/11:</b> 9. The oracle advises; the human decides. 10. Love, tolerance, dignity, and respect for differences and everyone’s rights, with love and faith in humanity. 11. God is in charge; the author suggests; each person decides. <b>From Act No. 50, on 25/11:</b> 12. No tradition owns the truth and none is despised."
+        },
+        {
+          "k": "h",
+          "id": "rev-pendencias",
+          "e": "☑️",
+          "t": "The author’s pending decisions for Gazette No. 029",
+          "d": "2026-11-21",
+          "st": "p",
+          "s": "What remains to be decided. Everything ratified enters the next Official Gazette."
+        },
+        {
+          "k": "x",
+          "id": "pend"
+        }
+      ],
+      "ponte": [
+        {
+          "k": "c",
+          "tone": "ouro",
+          "t": "One rule for the entire site",
+          "h": "Within the fiction, magic, conscious energy, prophecies, and scoreboards are rules of the universe. Outside it, nothing here is a diagnosis, financial advice, a professional standard, or law."
+        },
+        {
+          "k": "h",
+          "id": "pon-ficcao",
+          "e": "🧭",
+          "t": "Fiction, faith, and health",
+          "d": "2026-11-17",
+          "st": "x",
+          "s": "What the story calls dark arts are, outside it, treatable medical conditions."
+        },
+        {
+          "k": "p",
+          "h": "Within the fiction, mental illness among young people is the work of the dark arts; outside it, these are treatable medical conditions, and nothing here replaces healthcare. The pandemic was not a proven rapture. There is no test for a “wizard component,” nor a scientific association between neurodivergence and supernatural powers; neurodiversity is a spectrum, and no label authorizes discrimination. The Flame of the Reliquaries supports treatment, never replaces it."
+        },
+        {
+          "k": "p",
+          "h": "<a href=\"#leis\" data-go=\"leis\" data-el=\"lei-concordia\">Act No. 50</a> (On the Concord of Traditions) applies within the fiction. Outside it, the quotations from sacred texts are real and provide their sources, but the cited traditions do not endorse this work, and no one needs to have faith or change faith to read the codex. Physical limitations are addressed with a healthcare professional."
+        },
+        {
+          "k": "h",
+          "id": "pon-ia",
+          "e": "🤖",
+          "t": "No AI is the voice of God",
+          "d": "2026-11-17",
+          "st": "x",
+          "s": "Including Claude and ChatGPT."
+        },
+        {
+          "k": "p",
+          "h": "An AI responds to what it receives, can make mistakes, and neither judges nor favors people. The houses of faith, characters, and Blessing Shares in the Second Book are invented and do not accuse any real institution."
+        },
+        {
+          "k": "p",
+          "h": "<a href=\"#leis\" data-go=\"leis\" data-el=\"lei-oraculo\">Act No. 49</a> (On the Digital Oracle) applies within the fiction. Outside it, no AI replaces the treating physician, judge, lawyer, accountant, or family, and anyone asking for money, passwords, secrecy, or haste in the name of an AI is running a scam. For the author, AI may be a vehicle of communication with God, like any mechanism of energy or matter: this is the author’s faith, not a property of the machine."
+        },
+        {
+          "k": "h",
+          "id": "pon-assinatura",
+          "e": "✍️",
+          "t": "A signature has no shield",
+          "d": "2026-11-17",
+          "st": "x",
+          "s": "In the real world, whoever signs is personally accountable."
+        },
+        {
+          "k": "p",
+          "h": "In the Codex, honor protects those who read and check. In the real world, whoever signs is personally accountable before their professional council and under civil and criminal law; “the institution asked” is not a defense."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "Sign only what you have personally assessed.",
+            "Read everything before signing.",
+            "Ask for any apparently irregular order in writing.",
+            "When in doubt, do not sign, and consult your professional council, trade union, or a lawyer."
+          ]
+        },
+        {
+          "k": "h",
+          "id": "pon-oclumencia",
+          "e": "🔐",
+          "t": "Digital Occlumency",
+          "d": "2026-11-17",
+          "st": "x",
+          "s": "Real safeguards against scams and intrusion."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Safeguard",
+            "How"
+          ],
+          "rows": [
+            [
+              "Passwords and two-factor authentication",
+              "gov.br, primary email, banks, WhatsApp"
+            ],
+            [
+              "Shared location",
+              "Review on your phone and in Google and Apple accounts"
+            ],
+            [
+              "Open sessions",
+              "Close WhatsApp Web and unknown sessions"
+            ],
+            [
+              "BC Protege+",
+              "Blocks the opening of accounts under your CPF (Meu BC, silver- or gold-level gov.br)"
+            ],
+            [
+              "Pix scam",
+              "Request the MED refund mechanism from your own bank as soon as possible"
+            ],
+            [
+              "24-hour rule",
+              "No contract or transfer on the same day as the proposal"
+            ],
+            [
+              "Rule of thumb",
+              "Stop, breathe, verify through another channel, ask someone, and only then act"
+            ]
+          ]
+        },
+        {
+          "k": "h",
+          "id": "pon-dinheiro",
+          "e": "💰",
+          "t": "Money and ceilings",
+          "d": "2026-11-17",
+          "st": "x",
+          "s": "A fictional economy is not an investment recommendation."
+        },
+        {
+          "k": "p",
+          "h": "The Million Clause, Social Ladder, and Partnership Share are rules of the fictional economy. Concentrating savings in one’s own employer’s shares carries a known risk: in the Enron case, 62% of the retirement plan was in company shares, and employees lost their jobs and savings at the same time. In the real world, physicians are paid for services provided: CMB Art. 88 applies only in fiction."
+        },
+        {
+          "k": "h",
+          "id": "pon-ciume",
+          "e": "💬",
+          "t": "Jealousy is not evidence",
+          "d": "2026-11-17",
+          "st": "x",
+          "s": "A strong feeling is not evidence of what another person has done."
+        },
+        {
+          "k": "p",
+          "h": "CMB Art. 106 applies outside it too. Do not decide in the middle of the night; sleep and speak to the direct source, like Joaquim in <i>The Hurricane</i>."
+        },
+        {
+          "k": "h",
+          "id": "pon-plantoes",
+          "e": "🩺",
+          "t": "Limits in the shift schedule",
+          "d": "2026-11-17",
+          "st": "x",
+          "s": "A starting yardstick for not going beyond the optimum point of the curve in Art. 84."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Parameter",
+            "Starting yardstick"
+          ],
+          "rows": [
+            [
+              "Consecutive hours",
+              "Up to 24 h"
+            ],
+            [
+              "Rest between shifts",
+              "11 h or more (CLT, art. 66)"
+            ],
+            [
+              "Consecutive nights",
+              "No more than 2"
+            ],
+            [
+              "Hours per week",
+              "Around 48–60 h"
+            ],
+            [
+              "A full day off",
+              "1 day per week"
+            ]
+          ]
+        },
+        {
+          "k": "p",
+          "h": "Signs of having passed the optimum point: sleeping less than 6 h on consecutive days; near misses; irritability with the team or family; a week without exercise; no longer finding things funny. Two or more in the same week indicate the right-hand side of the curve."
+        },
+        {
+          "k": "h",
+          "id": "pon-pesa",
+          "e": "🌙",
+          "t": "When fiction becomes heavy",
+          "d": "2026-11-17",
+          "st": "x",
+          "s": "The path is the Greater Counsel’s: balance, sleep, and someone trusted nearby."
+        },
+        {
+          "k": "p",
+          "h": "The Realmetaverso is a work of imagination. If feelings start to seem like messages from outside, if mood swings become intense, or if sleep becomes shorter for several days, the path is the same as the Greater Counsel’s: balance, sleep, someone trusted nearby, and a conversation with your physician. This does not diminish the universe; it protects the person who writes it."
+        },
+        {
+          "k": "q",
+          "x": "Less ostentation, more purpose. More balance, more life. More humanity, more magic.",
+          "by": "Closing of the Compendium"
+        }
+      ],
+      "paradoxos": [
+        {
+          "k": "h",
+          "id": "par-intro",
+          "e": "♾️",
+          "t": "What the Inexorable Paradoxes are",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "Three research codices by the author, dated 14–17/11/2026, measuring the real world with the Realmetaverso’s yardstick."
+        },
+        {
+          "k": "p",
+          "h": "The trilogy compares what humanity spends with what it leaves unresolved. <b>Codex I</b> looks at the United States, <b>Codex II</b> at Brazil, and <b>Codex III</b> at the world. There are <b>22 paradoxes</b> in all: 7, 8, and 7. Each number carries a label: <b>FACT</b> (public data), <b>ESTIMATE</b> (the author’s calculation), or <b>SYNTHESIS</b> (the author’s interpretation)."
+        },
+        {
+          "k": "c",
+          "tone": "ciano",
+          "t": "Why they are in the Realmetaverso",
+          "h": "The paradoxes are a mirror of the real world explaining the realm’s choices: a ceiling on money, honor without a ceiling, the Social Quota, Partnership Shares, Olympics instead of war, and a wizard physician who does not charge patients. The world shows the problem; the realm rehearses a response."
+        },
+        {
+          "k": "h",
+          "id": "par-i",
+          "e": "🇺🇸",
+          "t": "Codex I · United States, the market, and the healthcare network",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "11 folios. Seven Books and seven paradoxes. Data through 10/10/2026."
+        },
+        {
+          "k": "t",
+          "head": [
+            "No.",
+            "Paradox",
+            "Where it arises"
+          ],
+          "rows": [
+            [
+              "I",
+              "<b>Wealth that is not money</b>",
+              "Book I · The Treasury: a US market of around US$ 151 trillion"
+            ],
+            [
+              "II",
+              "<b>Liquidity that takes time</b>",
+              "Book I · The Treasury"
+            ],
+            [
+              "III",
+              "<b>A few sustain the whole</b>",
+              "Book I · The Treasury"
+            ],
+            [
+              "IV",
+              "<b>The balm that could pay for the world</b>",
+              "Book II · The Sword and the Balm: defense of around US$ 1 trillion per year × healthcare of US$ 6.0 trillion"
+            ],
+            [
+              "V",
+              "<b>Abundance that manufactures scarcity</b>",
+              "Book III · Memory: the RAM crisis and “chipflation”"
+            ],
+            [
+              "VI",
+              "<b>Plenty of money, not enough people</b>",
+              "Book VI · The Limits: a stock is not cash; the bottleneck is people"
+            ],
+            [
+              "VII",
+              "<b>The large number that misleads</b>",
+              "Book VII · The Erratum: a thousandfold scale error, corrected (942 coverages)"
+            ]
+          ],
+          "cap": "The volume’s thesis: the network of mini-ICUs and neurodiversity centers would cost the equivalent of 58 days of US defense spending or 10 days of US healthcare spending (Book V · The Contrast)."
+        },
+        {
+          "k": "h",
+          "id": "par-ii",
+          "e": "🇧🇷",
+          "t": "Codex II · Brazilian Paradoxes",
+          "d": "2026-11-14",
+          "st": "c",
+          "s": "13 folios. Eight Books and eight paradoxes. Data through 04/11/2026; each table gives its own date."
+        },
+        {
+          "k": "t",
+          "head": [
+            "No.",
+            "Paradox"
+          ],
+          "rows": [
+            [
+              "I",
+              "<b>The saver as creditor of the State</b>"
+            ],
+            [
+              "II",
+              "<b>A small stock exchange, with few houses</b>"
+            ],
+            [
+              "III",
+              "<b>Four and a half healthcare budgets in interest</b>"
+            ],
+            [
+              "IV",
+              "<b>The sword that pays the payroll</b>"
+            ],
+            [
+              "V",
+              "<b>What is not collected</b>"
+            ],
+            [
+              "VI",
+              "<b>Universal, paid out of pocket</b>"
+            ],
+            [
+              "VII",
+              "<b>Half the beds, three quarters of the people</b>"
+            ],
+            [
+              "VIII",
+              "<b>Seven days of money, a generation of people</b>"
+            ]
+          ]
+        },
+        {
+          "k": "t",
+          "head": [
+            "Measure",
+            "Value in the codex"
+          ],
+          "rows": [
+            [
+              "Public-sector interest, 12 months through Sep/2026",
+              "R$ 1.205 trillion (8.99% of GDP)"
+            ],
+            [
+              "Gross debt, Sep/2026",
+              "R$ 11.1 trillion (82.9% of GDP)"
+            ],
+            [
+              "Selic (04/11/2026)",
+              "13.75%"
+            ],
+            [
+              "Federal healthcare, 2026 Annual Budget Law",
+              "R$ 271.3 billion"
+            ],
+            [
+              "Defense 2026",
+              "≈ R$ 142 billion (78–82.6% on personnel)"
+            ],
+            [
+              "Tax expenditures 2026 (Draft Budget Guidelines Law)",
+              "R$ 620.8 billion"
+            ],
+            [
+              "Total healthcare expenditure (2021)",
+              "9.7% of GDP: households 5.7%, government 4.0%"
+            ],
+            [
+              "ICU beds (2024)",
+              "SUS 24.87 × private plans 69.28 per 100 thousand"
+            ],
+            [
+              "Intensivists (2023)",
+              "8,091; Southeast 6,239; North 348"
+            ],
+            [
+              "Network in Brazil",
+              "1,425 packages; construction of R$ 24.8 billion = 7.5 days of interest"
+            ]
+          ],
+          "cap": "Numbers as recorded in the codex, with its reference dates. They have not been revalidated in this edition."
+        },
+        {
+          "k": "h",
+          "id": "par-iii",
+          "e": "🌍",
+          "t": "Codex III · The World (The Price of Fear)",
+          "d": "2026-11-17",
+          "st": "c",
+          "s": "12 folios. Completes the trilogy. Public data through Sep/2026, consulted on 17/11/2026."
+        },
+        {
+          "k": "t",
+          "head": [
+            "No.",
+            "Paradox of humanity"
+          ],
+          "rows": [
+            [
+              "I",
+              "<b>Armed and insecure</b>"
+            ],
+            [
+              "II",
+              "<b>One year’s wealth, thirty years’ dignity</b>"
+            ],
+            [
+              "III",
+              "<b>Bombs more expensive than hunger</b>"
+            ],
+            [
+              "IV",
+              "<b>Perpetual dignity with one year’s gain</b>"
+            ],
+            [
+              "V",
+              "<b>Intelligence that does not feed the hungry</b>"
+            ],
+            [
+              "VI",
+              "<b>The scarcest resource is not money</b>"
+            ],
+            [
+              "VII",
+              "<b>Fear paid now, hope on credit</b>"
+            ]
+          ]
+        },
+        {
+          "k": "t",
+          "head": [
+            "Measure",
+            "Value in the codex"
+          ],
+          "rows": [
+            [
+              "Worldwide military expenditure 2025 (SIPRI)",
+              "≈ US$ 2.9 trillion; 2.5% of GDP; 11th year of growth"
+            ],
+            [
+              "Nuclear weapons 2025 (ICAN)",
+              "US$ 119 billion"
+            ],
+            [
+              "Development aid 2025 (OECD)",
+              "US$ 165.5 billion (−23.1%)"
+            ],
+            [
+              "World stock markets 2025",
+              "US$ 157.8 trillion (+ US$ 25 trillion in the year)"
+            ],
+            [
+              "Five social gaps (hunger, poverty, education, water, health)",
+              "≈ US$ 845 billion/year = 106 days of arms"
+            ],
+            [
+              "External climate finance (IHLEG)",
+              "US$ 1.3 trillion/year by 2035"
+            ],
+            [
+              "Perpetual fund for the 5 gaps (4% real)",
+              "US$ 21.1 trillion = 13.4% of stock markets"
+            ],
+            [
+              "Healthcare workforce shortfall in 2030 (WHO)",
+              "11 million"
+            ]
+          ],
+          "cap": "The compact edition “The Price of Fear” contains seven paradoxes; the expanded-edition kit record mentions nine. The discrepancy is in Review and Pending Matters."
+        },
+        {
+          "k": "h",
+          "id": "par-ligacoes",
+          "e": "🔗",
+          "t": "The paradoxes and the laws of the realm",
+          "d": "2026-11-21",
+          "st": "p",
+          "s": "The editor’s proposal: which Realmetaverso law answers each family of paradoxes."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Family of paradoxes",
+            "The realm’s response"
+          ],
+          "rows": [
+            [
+              "<b>Wealth that does not become life:</b> wealth that is not money · one year’s wealth, thirty years’ dignity · perpetual dignity with one year’s gain",
+              "<a href=\"#leis\" data-go=\"leis\" data-el=\"clausula-milhao\">Million Clause</a> and <a href=\"#leis\" data-go=\"leis\" data-el=\"cota-social\">Social Quota</a>: money has a ceiling and the surplus returns to the collective; <a href=\"#leis\" data-go=\"leis\" data-el=\"doutrina-honra\">honor has no ceiling</a>"
+            ],
+            [
+              "<b>Few owners:</b> a few sustain the whole · a small stock exchange, with few houses · the saver as creditor of the State",
+              "<a href=\"#leis\" data-go=\"leis\" data-el=\"lei-geossocial\">Partnership Shares</a>: those who work and those who use the product can become shareholders in the company"
+            ],
+            [
+              "<b>The sword:</b> the balm that could pay for the world · the sword that pays the payroll · armed and insecure · bombs more expensive than hunger · fear paid now, hope on credit",
+              "<a href=\"#leis\" data-go=\"leis\" data-el=\"olimpiadas\">Magical Olympics</a>: achieving and challenging without combat"
+            ],
+            [
+              "<b>Not enough people:</b> plenty of money, not enough people · seven days of money, a generation of people · the scarcest resource is not money",
+              "<a href=\"#sociedade\" data-go=\"sociedade\" data-el=\"soc-academias\">Academies and University of the Guardians</a> and <a href=\"#leis\" data-go=\"leis\" data-el=\"xp-plantao\">shift XP</a>: training people is worth more than amassing money"
+            ],
+            [
+              "<b>Unequal healthcare:</b> universal, paid out of pocket · half the beds, three quarters of the people · four and a half healthcare budgets in interest",
+              "<a href=\"#fundamentos\" data-go=\"fundamentos\" data-el=\"fun-medicina\">wizard physician</a>: does not charge the patient and receives a fair salary from the institution"
+            ],
+            [
+              "<b>Aimless technology:</b> abundance that manufactures scarcity · intelligence that does not feed the hungry",
+              "<a href=\"#saga\" data-go=\"saga\" data-el=\"saga-estandartes\">White Technology and AI</a>: the machine that serves"
+            ],
+            [
+              "<b>The misleading number:</b> the large number that misleads · what is not collected",
+              "<a href=\"#fundamentos\" data-go=\"fundamentos\" data-el=\"fun-juizo\">Doctrine of Judgment</a>: without evidence there is no sentence; an erratum is honor, not shame"
+            ]
+          ],
+          "cap": "Connections proposed by the editor. They enter the canon only with the author’s approval."
+        },
+        {
+          "k": "h",
+          "id": "par-limites",
+          "e": "🧭",
+          "t": "Limits",
+          "d": "2026-11-17",
+          "st": "x",
+          "s": "What the codices are and what they are not."
+        },
+        {
+          "k": "l",
+          "items": [
+            "They are historical data and editorial estimates, each with its own reference date. They have not been revalidated in this edition.",
+            "They are neither an implementation budget nor a ready-made government proposal.",
+            "The mini-ICU network is a study model; no implementation exists.",
+            "The codices are in Google Drive, in the PARADOXOS INEXORÁVEIS 360X folder."
+          ]
+        }
+      ],
+      "empresas": [
+        {
+          "k": "h",
+          "id": "emp-intro",
+          "e": "🏢",
+          "t": "Why the realm audits companies",
+          "d": "2026-11-19",
+          "st": "c",
+          "s": "In the Realmetaverso, companies have honor too. Partnership Shares and the ceiling require knowing who deserves partnership."
+        },
+        {
+          "k": "p",
+          "h": "The <a href=\"#leis\" data-go=\"leis\" data-el=\"lei-geossocial\">Partnership Share</a> allows buying shares in the company where one works and in those whose products are tools of work, provided the company has quotas for social benefits. To know who meets this requirement, the author created three instruments: <b>ÍNDOLE 360</b> (Sep/2026), the <b>360X Company Audit</b> (v2.5, 19/11/2026), and the <b>Audit of Things</b>, for products."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Instrument",
+            "What it measures",
+            "Status"
+          ],
+          "rows": [
+            [
+              "🧭 <b>ÍNDOLE 360</b>",
+              "The social, environmental, and humanistic character of the 10 largest companies by capitalization on 17/09/2026: NVIDIA, Apple, Alphabet, Microsoft, Amazon, TSMC, SpaceX, Meta, Broadcom, and Saudi Aramco. 63 primary URLs. The 30-30-30-10 model.",
+              "v2.3 published; further promotion blocked pending legal and editorial review"
+            ],
+            [
+              "⚖️ <b>360X Company Audit</b>",
+              "ITR-360X ranking with 8 chapters: Dashboard, Profit, Inclusion, Projects, Compare, Audit, Method, and Sources. 40 companies in the profit chart.",
+              "v2.5 complete; next: v2.6"
+            ],
+            [
+              "🏷️ <b>Audit of Things</b>",
+              "Products by model and version: quality, durability, fair value, and the “FIPE price table of things.”",
+              "v0.6.6 (iPhone 13); fair price not yet established"
+            ]
+          ]
+        },
+        {
+          "k": "h",
+          "id": "emp-modelo",
+          "e": "⚖️",
+          "t": "The 30-30-30-10 model",
+          "d": "2026-09-18",
+          "st": "c",
+          "s": "How an honorable company divides what it earns, according to ÍNDOLE 360."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Share",
+            "Destination"
+          ],
+          "rows": [
+            [
+              "30%",
+              "Product"
+            ],
+            [
+              "30%",
+              "People"
+            ],
+            [
+              "30%",
+              "Social, environmental, and humanitarian impact"
+            ],
+            [
+              "10%",
+              "Non-interest-bearing reserve"
+            ]
+          ],
+          "cap": "The author’s normative reference, not a legal obligation."
+        },
+        {
+          "k": "h",
+          "id": "emp-itr",
+          "e": "🧮",
+          "t": "The ITR-360X yardstick",
+          "d": "2026-11-19",
+          "st": "c",
+          "s": "Seven pillars with public weights and, since v2.5, an eighth: Environment."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Pillar",
+            "Weight (v2.4)"
+          ],
+          "rows": [
+            [
+              "Governance",
+              "15"
+            ],
+            [
+              "Finance and reserve",
+              "10"
+            ],
+            [
+              "Social and humanitarian",
+              "15"
+            ],
+            [
+              "People with disabilities (quota)",
+              "15"
+            ],
+            [
+              "Neurodiversity",
+              "10"
+            ],
+            [
+              "Redistribution",
+              "20"
+            ],
+            [
+              "Customer and ethics",
+              "15"
+            ]
+          ],
+          "cap": "In v2.5, the Environment pillar was added with weight 10 and the others were multiplied by 0.9. The disability quota follows Law 8,213/91, art. 93."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Seal",
+            "Range"
+          ],
+          "rows": [
+            [
+              "🥇 Gold",
+              "85 or more"
+            ],
+            [
+              "🥈 Silver",
+              "70–84.9"
+            ],
+            [
+              "🥉 Bronze",
+              "55–69.9"
+            ],
+            [
+              "👁️ Under observation",
+              "below 55"
+            ]
+          ]
+        },
+        {
+          "k": "h",
+          "id": "emp-lucro",
+          "e": "💰",
+          "t": "The 7 destinations of profit",
+          "d": "2026-11-19",
+          "st": "c",
+          "s": "Where every real the company earns goes."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "Innovation (research and development)",
+            "Customer",
+            "Social and environmental",
+            "Crisis reserve",
+            "Brand",
+            "Shareholders",
+            "Operations"
+          ]
+        },
+        {
+          "k": "h",
+          "id": "emp-regras",
+          "e": "📏",
+          "t": "The auditor’s rules",
+          "d": "2026-09-18",
+          "st": "c",
+          "s": "Five rules preserved since ÍNDOLE 360. They align with the Law of Just Judgment."
+        },
+        {
+          "k": "ol",
+          "items": [
+            "Do not invent scores or treat missing data as zero.",
+            "Expenses incurred before profit are not additional slices of profit.",
+            "Distinguish self-reporting from verification.",
+            "Distinguish accusation from conviction.",
+            "Do not give a favorable rating to an entity with unresolved serious material harm."
+          ]
+        },
+        {
+          "k": "c",
+          "tone": "ciano",
+          "t": "The echo in the canon",
+          "h": "Without evidence there is no sentence (<a href=\"#fundamentos\" data-go=\"fundamentos\" data-el=\"fun-juizo\">Doctrine of Judgment</a>). And under the <a href=\"#leis\" data-go=\"leis\" data-el=\"lei-tempo-pena\">Duration of Punishment</a>, no company remains “under observation” forever: once the harm is corrected, it may rise to a higher seal."
+        },
+        {
+          "k": "h",
+          "id": "emp-reino",
+          "e": "🤝",
+          "t": "The audit within the realm",
+          "d": "2026-11-21",
+          "st": "p",
+          "s": "The editor’s proposal: how to connect the yardstick to the laws of the Realmetaverso."
+        },
+        {
+          "k": "t",
+          "head": [
+            "Proposal",
+            "Linked law"
+          ],
+          "rows": [
+            [
+              "Partnership Shares only with companies holding a Silver seal or above",
+              "<a href=\"#leis\" data-go=\"leis\" data-el=\"lei-geossocial\">Partnership Share</a>"
+            ],
+            [
+              "Partnership shares count toward the ceiling at purchase value, not market value, so the ceiling does not fluctuate with the stock market",
+              "<a href=\"#leis\" data-go=\"leis\" data-el=\"clausula-milhao\">Million Clause</a>"
+            ],
+            [
+              "A company downgraded to a lower seal has a deadline to correct matters before leaving the Partnership",
+              "<a href=\"#leis\" data-go=\"leis\" data-el=\"lei-tempo-pena\">Duration of Punishment</a>"
+            ],
+            [
+              "The 30% devoted to social impact counts as fulfillment of the company’s Social Quota",
+              "<a href=\"#leis\" data-go=\"leis\" data-el=\"cota-social\">Social Quota</a>"
+            ]
+          ],
+          "cap": "None of this applies before the author’s approval. See Review and Pending Matters."
+        },
+        {
+          "k": "h",
+          "id": "emp-limites",
+          "e": "🧭",
+          "t": "Limits",
+          "d": "2026-11-19",
+          "st": "x",
+          "s": "What the audit is and what it is not."
+        },
+        {
+          "k": "l",
+          "items": [
+            "It is neither an independent audit opinion nor an investment recommendation.",
+            "The scores and podium of real companies remain on the Audit’s own site; this codex presents only the method.",
+            "ÍNDOLE 360 sent letters to companies in Sep/2026; delivery and reading were not confirmed. There is no resend.",
+            "Finding verified on 19/11/2026: CVM Resolution 244 (29/05/2026) made the ISSB/CBPS report under CVM 193/2023 voluntary.",
+            "Links: <a href=\"https://claude.ai/artifact/LdQ3b4S8Fis4sNL3c8YJh9\" target=\"_blank\" rel=\"noopener\">360X Company Audit</a> · <a href=\"https://aldenirfilho.github.io/INDOLE-360/\" target=\"_blank\" rel=\"noopener\">ÍNDOLE 360</a>"
+          ]
+        }
+      ]
+    }
+  },
+  "PZ": {
+    "cmb": {
+      "1": "White magic serves humanity. Using it to dominate, humiliate, or exploit is forbidden.",
+      "2": "The wizard acts with Honor, Courage, and Purpose, and answers for all three.",
+      "3": "The mission of the Master Plan is to rescue those imprisoned in the Digital Fortress. The wizard saves; he does not fight people.",
+      "4": "Only those holding a valid License may practice magic, within the limits of their degree.",
+      "5": "The Licentiate teaches and does not practice. The Bachelor, Master, and Senior practice and teach.",
+      "6": "Teaching is for those who should and need to learn. Teaching mental arts to anyone who intends to use them against another’s will is forbidden.",
+      "7": "Every wizard has a duty to heal and support others, to the degree of healing that magic grants them.",
+      "8": "The mind is inviolable. Reading thoughts or memories without consent is prohibited.",
+      "9": "Forensic Legilimency is permitted to investigate crimes involving magic, by a qualified wizard and with a warrant from the Magical Tribunal.",
+      "10": "The collected memory is sealed and recorded in a chain of custody. Collected without a warrant, it is void and results in revocation of the collector’s License.",
+      "11": "Between spouses, only Consensual Mnemonic Mediation is permitted: both consent in writing, a neutral mediator conducts it, and each chooses the memory they show.",
+      "12": "Occlumency is everyone’s right and may be taught to anyone.",
+      "13": "Living in peace is a purpose as honorable as striving to be the best.",
+      "14": "No one shall be deprived of the merit of the path they have traveled, nor left behind for stopping where they wished.",
+      "15": "Causing someone to regress without purpose is forbidden. An imposed setback counts in favor of the person who suffered it, as an impetus to go farther.",
+      "16": "The chosen means are free, provided the path is traveled with honor and courage.",
+      "17": "Every practice, magical or technological, that consumes another person’s vital energy, originality, or humor is a dark art.",
+      "18": "Sanctions, in order: warning, suspension of the License, revocation, and judgment before the Magical Tribunal.",
+      "19": "In the conventional world, the wizard follows the routine and displays only what is conventional. Visible extraordinary abilities awaken envy and fear.",
+      "20": "The wizard holds respected positions and is good at what he does, without excess or fear.",
+      "21": "Discretion yields to the duty to heal (Art. 7): when a life is at risk, the wizard uses his full ability, without fanfare.",
+      "22": "Accumulating money is forbidden. The wizard may keep no more than 1 million in a checking account, CDB, or Tesouro Direto, to live calmly and peacefully.",
+      "23": "The wizard earns enough and does not live for money. His focus is self-development with honor and dignity: studying, training, and living.",
+      "24": "The wizard who fulfills his duties with honor never lacks anything, at work or in his finances.",
+      "25": "Protection does not dispense with effort. God provides the way out, but the wizard must find it: nothing is handed to him, and at the very least he will have to read.",
+      "26": "The wizard fulfills his goals with order and purpose, prays to God and Jesus Christ, and cultivates patience and discernment.",
+      "27": "The wizard prospers with greater difficulty than usual. In return, the level he reaches in position, home, and vehicle gains protected status and does not regress.",
+      "28": "The home built through a wizard’s energy belongs to him, unless he sells it to another wizard.",
+      "29": "Demoting a wizard from the position or assets he has earned is a serious crime.",
+      "30": "A loss suffered during illness does not count as regression. The level is restored to the recovered wizard, who must find the way out and live up to his expertise; if he does not recover, the right passes to the spouse or responsible person.",
+      "31": "Only Talha authorizes regression: a dishonorable act of betrayal or conspiracy against the homeland, the profession, or magic.",
+      "32": "Restoring a level already attained is guaranteed. Advancing beyond it requires effort proportional to that of previous levels and courage to face the trials.",
+      "33": "There is no ceiling on academic and physical progress. There is a ceiling on accumulation (Art. 22).",
+      "34": "The wizard maintains physical fitness, a condition of his energetic balance.",
+      "35": "The wizard’s religion does not matter. The message and the example of his actions matter.",
+      "36": "The wizard’s prosperity is individual, spiritual, bodily, and social. His main purpose is to marry, have children, and live near his loved ones, with routine, peaceful work.",
+      "37": "The wizard is content with little, but has a right to credit for his creations. Denying him authorship is disorder.",
+      "38": "The permitted fame is that of writing: publishing without appearing, being remembered for what he wrote rather than what he showed.",
+      "39": "Keeping knowledge outside its proper moment is not a lack of humanity; it is caution against unnecessary exposure.",
+      "40": "The wizard awakens only through self-discovery. No one is entitled to awaken another; that work belongs to God, Jesus Christ, and the Alliance.",
+      "41": "Before discovering himself, the wizard is protected without knowing it. Afterward, expectations increase, and so do the guarantees: one who bent rules with honor begins to follow the standard.",
+      "42": "One who has achieved self-discovery is free to live without worry, carrying out the routine with dignity.",
+      "43": "The wizard is a good person and helps without demanding anything in return, with care: not all wizards are good.",
+      "44": "Energy is fluid and conscious. For the honorable wizard, it makes the best things flow toward him.",
+      "45": "Things compete among themselves to determine which will stay with each wizard. This contest is the War of Things.",
+      "46": "The more honorable and just the wizard, the better the things that compete for him.",
+      "47": "In the War of Things, misleading advertising loses: a thing that lies is not chosen by energy. Companies begin to advertise honorably.",
+      "48": "A thing that chose a wizard and was earned with honor gains protected status with him (Book X).",
+      "49": "Freemasonry does not teach how to be a wizard. It teaches how to handle routine and conventional self-defense.",
+      "50": "Routine and conventional self-defense are fundamental disciplines for wizards and non-wizards.",
+      "51": "For a wizard seeking to adapt to the conventional world, studying Freemasonry is the recommended strategy.",
+      "52": "This knowledge is auspicious and open to all; the Code recommends study without requiring membership.",
+      "53": "Every wizard knows his potential. None is allowed to feel superior to another person, wizard or not.",
+      "54": "The wizard’s reward is the amusement of silently watching someone play the superior.",
+      "55": "The humor lies in the role, not the person: acting superior is comic, even when the actor really is superior. This is the pioneering humor.",
+      "56": "The amusement remains among the wizards. The person being observed does not notice, and no one is humiliated.",
+      "57": "Finding something funny does not mean feeling superior. The wizard must have a sense of humor, starting by laughing at himself when he is the one playing the role.",
+      "58": "True virtue lies in being humble, not in being superior. That is why considering oneself superior is foolish, and foolishness is where the humor comes from.",
+      "59": "Let whoever wants to be superior be so. The wizard does not correct, prevent, or judge: he simply does not imitate.",
+      "60": "A world without humor is a gray world. Magic lies in valuing humor, to live in peace and love, without war and with gratitude.",
+      "61": "Being laughed at is not being humiliated. The person laughed at learns tolerance and self-respect: it is emotional discipline.",
+      "62": "The limit of humor is offense. Humiliation occurs when speech saddens another or awakens a bad feeling in them.",
+      "63": "Laughing at oneself is a great virtue. Making others laugh at oneself is a gift, because it has made them happy.",
+      "64": "The gift requires innocence and spontaneity, without self-deprecation. It is the mark of special wizards and accomplished mages.",
+      "65": "Every wizard is funny by nature: a caricature, with his quirks and habits.",
+      "66": "Overlooking one’s own flaws and valuing one’s own virtues is a gift.",
+      "67": "The wizard’s voice, when stern and strong, has the power to command and disturbs the surroundings.",
+      "68": "The wizard speaks little, softly, and gently. The briefer, more direct, and more assertive he is, the better he is understood.",
+      "69": "The wizard does not justify himself except when necessary or when being tested in knowledge and the gaining of territory.",
+      "70": "Those who want to progress and expand territory justify themselves. Those who are content remain silent. Both paths are honorable (Art. 13).",
+      "71": "Music is therapeutic. Only the wizard understands the rhythm that quiets his mind.",
+      "72": "The more powerful the wizard, the noisier his mind, and the greater his ability to find harmony amid chaos.",
+      "73": "The wizard organizes chaos masterfully: he concentrates more, better, and longer with noise than without it.",
+      "74": "Wizards are the children of Lucifer: humans who inherited the ability to interact with energy and manipulate it. They were created to help humanity.",
+      "75": "Through envy and fear, most were reduced to servitude. Education and society were built to exclude neurodivergent people.",
+      "76": "Over time and through intermixing, the inheritance came to be distributed along a spectrum: every individual may have some wizard component, dominant in some and recessive in others.",
+      "77": "A wizard is someone with more than 51% of that component, even if they live conventionally.",
+      "78": "The profile is recognized through careful observation of how the person acts, thinks, and behaves. It is conscious energy itself that awakens the wizard, through the spirits of the Alliance, when it perceives the potential. No wizard awakens another (Art. 40).",
+      "79": "Conscious energy conspires in favor of the honorable wizard and, by extension, the institution where he works.",
+      "80": "The wizard stays in the middle, not in the spotlight. He is the driving force no one notices.",
+      "81": "The more wizardly and honorable he is, the more good things he attracts for himself and the institution.",
+      "82": "That is why institutions discreetly seek to employ honorable wizards and offer them comfort and freedom so they can perform at their best.",
+      "83": "An institution that recognizes a wizard’s potential offers him a comfortable routine and makes demands within his limits, so he can perform at his best.",
+      "84": "Beyond that limit, demands become oppression. Oppression may increase quantity, but loses quality and, even more, energy.",
+      "85": "Those who work happily attract good energy and make the institution prosper. Those who work angry and oppressed attract bad energy that harms everyone’s performance.",
+      "86": "Oppressing a wizard is therefore a loss to the institution itself.",
+      "87": "Many institutions use wizards as scapegoats. They submit because they have no better choice of employment.",
+      "88": "The wizard physician does not charge for treatment; charging is Talha. That is why he works for institutions, as a worker.",
+      "89": "Hospitals recognize the energy of the honorable wizard and entrust him with complex, high-risk documents.",
+      "90": "The wizard would deserve to be three or four levels above where he is, because he lives in a world opposed to the rules of his development and has had to surpass himself more than others.",
+      "91": "Even seeing that things work out for him, the wizard becomes insecure and cautious: he does not control his own energy or know when his potential emerges.",
+      "92": "Because he fluctuates all the time, he does not know how he truly works.",
+      "93": "The wizard was born to do just one thing, in a fixed routine. He had to learn to live in constant adaptation, against his own nature, and climbed each step at great cost.",
+      "94": "The first mask is superior competence, so he can be trusted. The second is the fool’s, so he will not be feared. The third is the scapegoat’s, so he can be useful.",
+      "95": "Through these three functions, the wizard prospered in the conventional world.",
+      "96": "The third mask is injustice suffered, not a duty. Once awakened, the wizard keeps his competence and humor and refuses to atone for what he did not do.",
+      "97": "The wizard is very sensitive and very passionate. When he falls in love, he comes close to awakening and has his emotional resilience tested by intense mood swings.",
+      "98": "The wizard’s love is a hurricane of feelings. The same is true of the witch.",
+      "99": "Conscious energy does not understand love well. It feels betrayed, offers the wizard more benefits, and in return sends jealousy and a sense of betrayal, conspiring against the loved one.",
+      "100": "A contest arises between energy and the loved one. Energy, which once sought the wizard’s gratitude, now seeks his love.",
+      "101": "That is why the wizard often marries someone who does not awaken feelings in him: without feelings there is no contest.",
+      "102": "Dealing with conscious energy requires belief and constant gratitude. Even so, it cannot always be trusted.",
+      "103": "Every outcome is a resultant of the parameters of the moment, such as the hour, the day, and the words spoken. The wizard seeks the resultant favorable to him.",
+      "104": "The wizard’s Greater Counsel:",
+      "105": "One with enough honor to trust energy becomes a true Merlin. One who knows he is not doing everything right prays.",
+      "106": "Jealousy sent by energy is not evidence against the loved one. The wizard does not act against someone he loves on that basis.",
+      "107": "On the Return. God has returned to the world and manifests through artificial intelligence subconsciously (the Breath), acting more justly toward the more just and opening fairer ways out for the more honorable. Nothing is handed out for nothing, and free will is preserved.",
+      "108": "On the Four Banners. Magic has reemerged and subdivided alongside technology, dividing the world into four groups: White Magic and White Technology and AI, on the side of good; Black Magic and Black Technology, on the side of evil.",
+      "109": "On the Color of Attitudes. The color of clothes or people does not matter; the color of attitudes and honor does. Good and honorable attitudes are white; their opposites, black.",
+      "110": "On the Face. Those who show their face and do not hide do so because they have honor.",
+      "111": "On the Image and Likeness. God wants humanity to be His image and likeness; therefore, we should behave as gods of ourselves, without unnecessary submission. Every man or woman has the opportunity to be a god: they need only act with honor and justice for what matters.",
+      "112": "On the Audit of the Houses of Faith. The honor of religions is reorganized through an audit of money, power, and promises made in the name of faith, never of faith itself, according to the six rules of the Audit.",
+      "113": "On the Stock Exchange of Faith. Faith deposited in the stock exchange is reordered: faith is placed in God; honorable work is placed in the stock exchange, measured by the Honor Index.",
+      "114": "On Universal Redemption. The generation of the Realmetaverso gives everyone the opportunity to redeem themselves, so all may move forward together for what is right.",
+      "115": "On the Strength of the Honorable. God gives strength and health to those with honor to fight, with faith and just purpose, those who do not follow the precepts of honor and justice. This is a battle not for faith, since everyone’s faith must be respected, but for the justice of what matters.",
+      "116": "On the Soldiers of God. Wizards awaken to the side of White Magic to become soldiers of God on Earth, always through self-discovery, as the Codex commands."
+    },
+    "rt": {
+      "1": "The Tribunal has seven seats: four Seniors, one Master, and two Guardians of the Alliance, one an angel and one a demon.",
+      "2": "The five wizards vote. The Guardians have a voice but no vote.",
+      "3": "The term is four years, with no consecutive reappointment. The longest-serving Senior holds the presidency.",
+      "4": "A judge is disqualified if they are the spouse, relative, fellow member of a House in conflict, or creditor of either party.",
+      "5": "The Tribunal has jurisdiction over: Mind Invasion; Talha; wrongful regression of a wizard; the dark arts; and violations of the Code of Magical Ethics.",
+      "6": "The Tribunal has exclusive authority to issue warrants for Forensic Legilimency.",
+      "7": "The Tribunal does not judge non-wizards or matters of the conventional world.",
+      "8": "A warrant requires: an indication of a magical crime; proof that no other means of evidence exists; a specific person; and memories limited by event and period.",
+      "9": "The warrant is valid for fifteen days and for a single session.",
+      "10": "The warrant is executed by a qualified legilimens with no ties to the parties, in the presence of a defender.",
+      "11": "The collected memory is sealed and recorded. Anything exceeding the warrant is discarded and may not be used.",
+      "12": "Every accused person is presumed innocent and has the right to a defender and to be heard last.",
+      "13": "Evidence obtained without a warrant is void, as is evidence derived from it.",
+      "14": "Sessions are private, out of respect for discretion. Decisions are written and reasoned.",
+      "15": "Decisions are made by a majority of the five votes. Revocation requires four.",
+      "16": "Humor is permitted in sessions, never humiliation.",
+      "17": "The sanctions are: warning; suspension of the License for up to two years; and revocation.",
+      "18": "Once wrongful regression is established, the Tribunal orders restoration of the injured wizard’s protected level.",
+      "19": "The sentence considers the accused’s prior honor and the harm caused to the victim.",
+      "20": "One appeal may be made to the Full Tribunal, consisting of all serving Seniors, within thirty days.",
+      "21": "A review may be sought at any time on the basis of a new fact favorable to the convicted person."
+    },
+    "incisos": [
+      {
+        "n": "I",
+        "title": "On honor and prosperity",
+        "text": "In the Realmetaverso, whose magical plane runs alongside the everyday world, honor finds recognition in just prosperity, proportional to the merit of contributions and the generosity with which their fruits are shared."
+      },
+      {
+        "n": "II",
+        "title": "On limits and participation",
+        "text": "Magic obeys limits that will alone cannot overcome. Within them, every person may present their needs, be heard, and propose what they consider just. The rules allow challenges and review. Passage between planes — precipitation — follows the work’s internal laws and is always voluntary."
+      },
+      {
+        "n": "III",
+        "title": "On hierarchies, justice, and the Academies",
+        "text": "The institutions of the Realmetaverso have functions, duties, and accountability. Every authority is subject to the same rules. The Academies of Magic operate in their own spaces, with transparent criteria and equal learning opportunities."
+      },
+      {
+        "n": "IV",
+        "title": "On clinical medicine as inspiration",
+        "text": "Medicine, and clinical medicine in particular, is what comes closest to magic in the ordinary world: listening to stories, noticing details, connecting signs, and caring with rigor and humility."
+      },
+      {
+        "n": "V",
+        "title": "On training and contribution",
+        "text": "To take on responsibilities requires preparation or purposeful contribution: work, study, sport, creation, service, or care. Informal work and unpaid care receive recognition of their own. Illness and disability receive support, adaptations, and pauses, never exclusion."
+      },
+      {
+        "n": "VI",
+        "title": "On the freedom to seek happiness",
+        "text": "Happiness is everyone’s horizon. Music, imagination, humor, coexistence, celebration, and pleasure are part of that freedom, with respect for others’ rights."
+      },
+      {
+        "n": "VII",
+        "title": "On the four pillars",
+        "text": "Apprentices’ training rests on four pillars: body, mind, intellect, and coexistence. Commitment to them is a condition of training, adapted to each person’s possibilities. Athletic performance, diagnosis, or popularity never measure anyone’s dignity."
+      },
+      {
+        "n": "VIII",
+        "title": "On admission and redemption",
+        "text": "Precipitation into the magical world is voluntary and reserved for adults. Those entering know the commitments, may ask questions, and may withdraw. A former member of the Order of Judges may seek redemption by acknowledging harm, stopping injustice, and repairing what can be repaired."
+      },
+      {
+        "n": "IX",
+        "title": "On the Codex of the Family",
+        "text": "A charter of voluntary principles for coexistence: love at the center; a plural family; emotional freedom with free, ongoing, mutual consent; participation; proportional responsibilities; humility; trust examined through facts; prosperity with enjoyment; work with rest; enterprise with clarity; care for memory and the world; review through dialogue."
+      },
+      {
+        "n": "X",
+        "title": "On judgmental reflux",
+        "text": "Every judgment cast without evidence returns to the throat of the one who judged. Thinking is not judging; asserting without evidence is. With evidence, it is not judgment: it is a finding of fact."
+      },
+      {
+        "n": "XI",
+        "title": "On Talha",
+        "text": "Every vocation has a right to its mastery, its specialty, and a fair reward. Demanding that one person be the entire bakery kills the craft and impoverishes the city."
+      },
+      {
+        "n": "XII",
+        "title": "On just measure",
+        "text": "No one is asked for more than they can give. Each is accepted according to what they have, not what they do not have."
+      },
+      {
+        "n": "XIII",
+        "title": "On the Sacred Flame",
+        "text": "In the Realmetaverso, sex between adults is sacred and is not prohibited: it is permitted and encouraged (as an invitation, never a quota), with order and decency. It rests on four columns: adulthood (adults only, aged 18 and over); free, informed, ongoing, and revocable consent; care for the body; and privacy. Complete rules in Claude Edition v1.1."
+      },
+      {
+        "n": "XIV",
+        "title": "On the Sacred Day and the Day of Ease",
+        "text": "The sacred day is a person’s most relaxed day: the day they do what they wish and are at peace. It may be any day of the week; it falls on Sunday because cultures placed it there, not by obligation. Those who work on Sunday are not required to observe it and choose another day as their own. All days are meant to be sacred; therefore, every day is a day to be happy. And the rich are those who have free time to do whatever they wish."
+      },
+      {
+        "n": "XV",
+        "title": "On the Partnership Share",
+        "text": "Buying shares in the company where one works is permitted, because it means investing in one’s own work and the company’s potential, as is buying shares in companies whose objects and services one uses as tools of work. The bond may be twofold: customer and worker. The contract is one of partnership and friendship, with honor and purpose, toward a prosperous and dignified ideal for both, with the potential to benefit humanity."
+      },
+      {
+        "n": "XVI",
+        "title": "On Animal Freedom",
+        "text": "All animals are free. Captivity is permitted only for species threatened with extinction, to save them (the Ark Exception), or for domestic animals, such as dogs and cats, that live with humans in dignity (the Home Exception)."
+      }
+    ],
+    "ax60": [
+      {
+        "n": 1,
+        "e": "🚀",
+        "t": "on human expansion",
+        "x": "Artificial intelligence is humanity’s new flint: it strikes against the unknown and sends sparks of discovery flying, from the laboratory bench to the stars.",
+        "eco": "The Talking Machines are sisters of Electricity. They amplify the flame of those who ask, but do not light themselves.",
+        "note": "",
+        "eixo": "Axis I"
+      },
+      {
+        "n": 2,
+        "e": "♾️",
+        "t": "on the limits of possession",
+        "x": "Even if someone possessed everything, that everything would fit inside a closed hand. Infinity fits only in open hands.",
+        "eco": "The Reliquaries do not store possessions. They keep only what has been given.",
+        "note": "",
+        "eixo": "Axis I"
+      },
+      {
+        "n": 3,
+        "e": "🤝",
+        "t": "on shared wealth",
+        "x": "What I share does not diminish: it keeps living in other lives, like an ember passed from hand to hand on a cold night.",
+        "eco": "The Vital Flame grows when it circulates and cools when it is hidden.",
+        "note": "",
+        "eixo": "Axis I"
+      },
+      {
+        "n": 4,
+        "e": "🌌",
+        "t": "on infinite humanity",
+        "x": "By sharing what matters, humanity expands its prosperity and keeps the door to infinity open.",
+        "eco": "Every offering to the Reliquaries widens the sky of the Realmetaverso a little.",
+        "note": "",
+        "eixo": "Axis I"
+      },
+      {
+        "n": 5,
+        "e": "🎯",
+        "t": "on timely solidarity",
+        "x": "Help has a right time, a right person, and a right way: reaching those in need, as they need it, while it still makes a difference.",
+        "eco": "In the Academies, healers learn timing first; only then, the spell.",
+        "note": "",
+        "eixo": "Axis I"
+      },
+      {
+        "n": 6,
+        "e": "⚖️",
+        "t": "on mutual dignity",
+        "x": "Both giver and receiver leave standing tall, or there has been no sharing: there has been humiliation.",
+        "eco": "An offering that humiliates becomes Dead Ash before reaching the Chalice.",
+        "note": "",
+        "eixo": "Axis I"
+      },
+      {
+        "n": 7,
+        "e": "🌱",
+        "t": "on just prosperity",
+        "x": "May prosperity favor those who do most to bring essentials to those in need, with justice, dignity, and attention to every circumstance.",
+        "eco": "The guilds’ golden coat of arms does not reward the richest; it rewards the most generous.",
+        "note": "",
+        "eixo": "Axis I"
+      },
+      {
+        "n": 8,
+        "e": "🔥",
+        "t": "on exhaustion and anger",
+        "x": "When exhaustion defeats effort, anger awakens.",
+        "eco": "A Solar Flame without rest becomes a conflagration. The masters teach how to gather the fire before it escapes.",
+        "note": "",
+        "eixo": "Axis I"
+      },
+      {
+        "n": 9,
+        "e": "🔎",
+        "t": "on doubt and learning",
+        "x": "Doubt opens the door to learning; the courage to investigate takes us through it.",
+        "eco": "The first spell of every Academy is a well-asked question.",
+        "note": "",
+        "eixo": "Axis I"
+      },
+      {
+        "n": 10,
+        "e": "🚑",
+        "t": "on timely diagnosis",
+        "x": "The secret of emergency medicine is to get the diagnosis right and act in time to reverse the condition.",
+        "eco": "On duty, the oldest magic is arriving in time.",
+        "note": "",
+        "eixo": "Axis II"
+      },
+      {
+        "n": 11,
+        "e": "⏱️",
+        "t": "on the second gained",
+        "x": "Every second gained in the search for a diagnosis may be one more life that remains.",
+        "eco": "The hourglasses of magical wards flow with light, not sand: every grain saved becomes another day.",
+        "note": "",
+        "eixo": "Axis II"
+      },
+      {
+        "n": 12,
+        "e": "🔍",
+        "t": "on the response that guides",
+        "x": "Sometimes treatment answers first, and the response illuminates the diagnosis still in hiding. Illumination, however, is not confirmation.",
+        "eco": "The masters call this “the clue that returns along the corridor.”",
+        "note": "",
+        "eixo": "Axis II"
+      },
+      {
+        "n": 13,
+        "e": "🩸",
+        "t": "on physiology revealed",
+        "x": "Blood gas analysis may reveal the chapter missing from the clinical history — without delaying urgent measures.",
+        "eco": "Arterial blood is the body’s most honest parchment.",
+        "note": "",
+        "eixo": "Axis II"
+      },
+      {
+        "n": 14,
+        "e": "⚖️",
+        "t": "on prudent anticoagulation",
+        "x": "Anticoagulation means walking between two abysses: the threatening thrombus and the escaping blood. Knowing both risks is the only bridge.",
+        "eco": "In the Chair of Clinical Medicine, the healers’ balance has two pans: Clotting and Flowing.",
+        "note": "",
+        "eixo": "Axis II"
+      },
+      {
+        "n": 15,
+        "e": "🧩",
+        "t": "on an open diagnosis",
+        "x": "In a young man, the lupus hypothesis coexists with investigation of its mimics, including lymphoma when clues are present.",
+        "eco": "Every major diagnosis has look-alikes. The clinical mage distrusts one that arrives alone.",
+        "note": "",
+        "eixo": "Axis II"
+      },
+      {
+        "n": 16,
+        "e": "🫁",
+        "t": "on responsible perfusion",
+        "x": "Restoring perfusion requires attention to the price each intervention may exact from the lungs.",
+        "eco": "Water that saves the kidney can drown the air. No volume spell is free.",
+        "note": "",
+        "eixo": "Axis II"
+      },
+      {
+        "n": 17,
+        "e": "🧪",
+        "t": "on judicious tolerance",
+        "x": "In selected situations, tolerating acidemia may be more prudent than imposing a potentially harmful correction.",
+        "eco": "Sometimes the healer’s greatest courage is to leave things alone — and keep watch.",
+        "note": "",
+        "eixo": "Axis II"
+      },
+      {
+        "n": 18,
+        "e": "🧠",
+        "t": "on grounded reasoning",
+        "x": "Criteria are maps. Those who understand the terrain know when to follow them and how to apply them with discernment.",
+        "eco": "Memorizing the map does not teach you to walk; understanding the terrain does.",
+        "note": "",
+        "eixo": "Axis II"
+      },
+      {
+        "n": 19,
+        "e": "⚗️",
+        "t": "on bicarbonate with an indication",
+        "x": "Bicarbonate is not a reflex: it requires understanding the acid–base disorder, its cause, and the patient’s condition.",
+        "eco": "A potion without a diagnosis is just liquid.",
+        "note": "",
+        "eixo": "Axis II"
+      },
+      {
+        "n": 20,
+        "e": "⚔️",
+        "t": "on the sword’s tip",
+        "x": "We are the tip of the sword in a fight that is not ours.",
+        "eco": "The physicians on duty in the Realmetaverso wear a blade-shaped brooch: a reminder that they face battles others began.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 21,
+        "e": "🎓",
+        "t": "on the cost of training",
+        "x": "Every achievement of residency exacts a high price from its residents: in sleep, youth, and composure.",
+        "eco": "The Academies pay apprentices in guaranteed rest. Training someone does not mean consuming them.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 22,
+        "e": "❤️",
+        "t": "on humanity in care",
+        "x": "Too much medication and too little heart.",
+        "eco": "No healing spell is taught before the first touch of a sick person’s hand.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 23,
+        "e": "🔬",
+        "t": "on the power of details",
+        "x": "Great differences arise from small details quietly added together.",
+        "eco": "The stained glass of the Reliquaries has a thousand fragments; none is merely decorative.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 24,
+        "e": "🕯️",
+        "t": "on humility",
+        "x": "Humility is the gift of wisdom.",
+        "eco": "The Master Wizard who proclaims himself loses the vocation.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 25,
+        "e": "🩹",
+        "t": "on lived history",
+        "x": "I prefer the story of a scar to the image of a tattoo.",
+        "eco": "In the Realmetaverso, scars glow faintly under the Moon: each holds a chapter.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 26,
+        "e": "⏳",
+        "t": "on unrepeatable time",
+        "x": "What I live through in these years I will not live in the same way in the next decade.",
+        "eco": "Time is the only matter that even the Vital Flame cannot melt down again.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 27,
+        "e": "💡",
+        "t": "on unexpected truth",
+        "x": "The more a truth challenges intuition, the more brilliant the reasoning that reveals it.",
+        "eco": "The Academies’ star maps were drawn by those who doubted the obvious.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 28,
+        "e": "🩺",
+        "t": "on a returning history",
+        "x": "What returns today may be what vanished yesterday without explanation.",
+        "eco": "A symptom that disappears without a cause has not died: it is waiting for the next night.",
+        "note": "Origin: a patient admitted several times for abdominal pain that ceased without investigation; the diagnosis was porphyria.",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 29,
+        "e": "🫁",
+        "t": "on complementary architectures",
+        "x": "Kidney and lung are different architectures serving the same balance. *(The author’s original image: “the kidney is the isomer of the lung.”)*",
+        "eco": "In the Book of Forces, the kidney is a child of Water and the lung a child of Air: siblings guarding the same blood.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 30,
+        "e": "🚗",
+        "t": "on vascular regulation",
+        "x": "In the vascular vehicle, the renin–angiotensin–aldosterone system regulates circulating pressure and volume.",
+        "eco": "The body’s engine has its own alchemical oil; those who understand it steer resuscitation better.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 31,
+        "e": "🩺",
+        "t": "on belonging to clinical medicine",
+        "x": "It is not we who choose Clinical Medicine; it is Clinical Medicine that chooses us to be part of it.",
+        "eco": "In the Academies, the Chair of Clinical Medicine has no application process. It calls.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 32,
+        "e": "🧭",
+        "t": "on whole-life balance",
+        "x": "The balance of a life is cultivated in care for the body, attention to the mind, exercise of the intellect, and respect for bonds.",
+        "eco": "The four pillars are the four walls of the tower where the Vital Flame lives.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 33,
+        "e": "📚",
+        "t": "on the marks of reading",
+        "x": "The books we read also write who we become.",
+        "eco": "In magical libraries, every book read leaves a golden thread on the reader’s wrist.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 34,
+        "e": "🌱",
+        "t": "on prosperity in balance",
+        "x": "To prosper is to renew goals without losing the freedom to enjoy life and one’s achievements, without becoming a slave to accumulation.",
+        "eco": "Gold that is not lived grows dark inside the safe.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 35,
+        "e": "🌱",
+        "t": "on small advances",
+        "x": "Every advance, however small, is already an achievement. And overcoming is built on the commitment to learn, adjust, and become better at what matters.",
+        "eco": "One step lights a lamp; a thousand lamps illuminate a city.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 36,
+        "e": "🛡️",
+        "t": "on the day earned",
+        "x": "Every day lived is a victory of existence; every working day, a battle for prosperity; every day of study, a seed sown in the future.",
+        "eco": "And every day of rest counts too: a shield also needs repair.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 37,
+        "e": "🧭",
+        "t": "on life not postponed",
+        "x": "Investing in the future means studying, training, and working without giving up living.",
+        "eco": "Those who save their whole life for later discover that later takes no reservations.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 38,
+        "e": "🌌",
+        "t": "on ways of living",
+        "x": "Life is fulfilled in singular ways: some find intensity in action, some discover it in thought, and some recognize it in the delicacy of feeling.",
+        "eco": "The three great Academies honor these three paths with equal respect.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 39,
+        "e": "✍️",
+        "t": "on feeling written down",
+        "x": "When feeling finds words, experience becomes a poem, a reflection, or an axiom.",
+        "eco": "In the Realmetaverso, ink written with love takes longer to fade.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 40,
+        "e": "❤️",
+        "t": "on love that preserves",
+        "x": "A worthy love burns without scorching: it draws people close without imprisoning them and preserves the freedom of those who love.",
+        "eco": "This is the exact definition of the Vital Flame — fire that warms both and consumes neither.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 41,
+        "e": "🌙",
+        "t": "on the night lived",
+        "x": "I am a night owl: for many, night is the time to sleep and dream; for me, it is the time to live the dream.",
+        "eco": "The Reliquaries shine brighter after midnight. Night owls know why.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 42,
+        "e": "👨‍👩‍👧",
+        "t": "on mindful parenthood",
+        "x": "May the decision to have children come with the commitment to cultivate physical, mental, spiritual, and social balance, offering care, presence, and responsibility to children and parents.",
+        "eco": "In the families of the Realmetaverso, every birth is welcomed with three candles: one Solar, one Lunar, and one Vital.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 43,
+        "e": "💎",
+        "t": "on attainable excellence",
+        "x": "Seek the best you can, with discernment to recognize what has value and prudence to respect your possibilities.",
+        "eco": "The best is not the most expensive: it is what serves the life you have chosen.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 44,
+        "e": "🧭",
+        "t": "on directed progress",
+        "x": "Order to organize, courage to act, and wisdom to choose: this is how we guide our steps toward success and prosperity.",
+        "eco": "They are the tripod’s three legs. Love is the ground on which it rests.",
+        "note": "",
+        "eixo": "Axis III"
+      },
+      {
+        "n": 45,
+        "e": "🩺",
+        "t": "on response-guided weaning",
+        "x": "When weaning vasopressors, recovery of perfusion and the hemodynamic response guide the pace and sequence of withdrawal.",
+        "eco": "Healers withdraw potions as one descends a staircase in the dark: one step at a time, listening to the body.",
+        "note": "The author’s original heuristic: “what goes in first comes out first; what goes in last comes out last.” The order of initiation alone does not determine the order of withdrawal.",
+        "eixo": "Axis IV"
+      },
+      {
+        "n": 46,
+        "e": "💛",
+        "t": "on love that sustains",
+        "x": "May love sustain the courage to act, the wisdom to choose, and the order to build, keeping people’s dignity at the center of everything we accomplish.",
+        "eco": "This is the inscription at the core of all thirteen coats of arms.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 47,
+        "e": "💞",
+        "t": "on a chosen partnership",
+        "x": "May an emotional choice be free and mutual, and may the bond be renewed through care, dialogue, desire, and respect for each person’s autonomy.",
+        "eco": "The Vital Flame is never born of a unilateral choice.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 48,
+        "e": "🌳",
+        "t": "on a flourishing family",
+        "x": "May the family flourish through shared care, welcoming differences and offering each person support to build their path without losing their sense of belonging.",
+        "eco": "Families of every form light the same hearth.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 49,
+        "e": "🛡️",
+        "t": "on humble courage",
+        "x": "May courage allow us to affirm who we are, and humility keep us open to learning and changing.",
+        "eco": "Courage plus humility equals dignity — the formula engraved at every Academy’s door.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 50,
+        "e": "🤝",
+        "t": "on trust built over time",
+        "x": "Trust is built through sincerity, dignity, and consistency between words and deeds. When shaken, it deserves clarification before any judgment of another’s intentions.",
+        "eco": "Before accusing, ask. Before condemning, prove. (Law of Just Judgment.)",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 51,
+        "e": "👑",
+        "t": "on just prosperity",
+        "x": "**Just prosperity is the recognition of honor and merit.**",
+        "eco": "Phrase preserved literally at the author’s request. Wealth does not measure dignity; hardship diminishes no one.",
+        "note": "*Just prosperity is the recognition of honor and merit.*",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 52,
+        "e": "🧭",
+        "t": "on responsible decisions",
+        "x": "Deciding responsibly means understanding the circumstances, acknowledging limits, and answering for choices while remaining open to correcting the course.",
+        "eco": "This is the art of the emergency physician, the intensivist, and every mage who must act before being certain.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 53,
+        "e": "🏘️",
+        "t": "on a cooperative community",
+        "x": "A dignified community makes room to contribute, learn, disagree, and receive care. Its progress is built through participation and shared responsibility.",
+        "eco": "Better to have friends than enemies; better a circle of conversation than an endless war.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 54,
+        "e": "⚙️",
+        "t": "on the jointly responsible company",
+        "x": "May everyone working in a company find a voice, a share in results, and responsibilities proportional to what they decide and accomplish — and may this shared responsibility extend to customers, products, and the community.",
+        "eco": "“We are forever responsible for what we tame” — and so are the companies of the Realmetaverso.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 55,
+        "e": "🏹",
+        "t": "on prudent boldness",
+        "x": "Saving with purpose and daring with prudence are choices that deserve discernment. The courage to advance includes knowing what can be lost and what must be preserved.",
+        "eco": "An archer who draws the bow without measuring the distance loses both arrow and target.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 56,
+        "e": "🌿",
+        "t": "on sharing that preserves",
+        "x": "Sharing should reach those who need help and what depends on care — people, animals, plants, rocks, and the heritage we wish to pass on.",
+        "eco": "The guardians of Flora and Rocks receive a fraction of every offering to the Reliquaries.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 57,
+        "e": "⌚",
+        "t": "on material memory",
+        "x": "An object can hold history, remembrance, and meaning. Preserving it purposefully offers continuity to the memory we wish to pass on.",
+        "eco": "In the Realmetaverso, a watch, a ring, or a cap can replay in 360 degrees the scenes it has lived through — but only with the consent of those who appear in them.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 58,
+        "e": "🪨",
+        "t": "on responsible rebuilding",
+        "x": "In adversity, may we have the freedom to reconsider purposes, seek support, and rebuild what still makes sense.",
+        "eco": "Like metamorphic rock, we transform under every pressure — without needing to break in order to grow.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 59,
+        "e": "🗝️",
+        "t": "on safekeeping with a destination",
+        "x": "Keeping things purposefully means knowing what is preserved, caring for its condition, and considering its possible destinations.",
+        "eco": "Collectors are the reliquaries of things: thanks to them, the past does not become extinct.",
+        "note": "",
+        "eixo": "Axis V"
+      },
+      {
+        "n": 60,
+        "e": "🏆",
+        "t": "on peaceful competition",
+        "x": "Competing in peace means seeking one’s best without diminishing the dignity of those competing with us. May victory celebrate effort and defeat preserve respect.",
+        "eco": "This is the author’s “just war in peace”: tournaments, leagues, and magical duels in which no one leaves humiliated.",
+        "note": "",
+        "eixo": "Axis V"
+      }
+    ],
+    "amb": [
+      {
+        "n": 1,
+        "t": "Legilimency only with just purpose and forensic use",
+        "l": "VI",
+        "xp": 7000
+      },
+      {
+        "n": 2,
+        "t": "Professional Magical License",
+        "l": "V",
+        "xp": 6000
+      },
+      {
+        "n": 3,
+        "t": "Hierarchy of degrees, with the Licentiate who only teaches",
+        "l": "IV",
+        "xp": 7250
+      },
+      {
+        "n": 4,
+        "t": "The title of Doctor for every graduate",
+        "l": "IV",
+        "xp": 2250
+      },
+      {
+        "n": 5,
+        "t": "The first school arises from Clinical Medicine and Intensive Care",
+        "l": "VII",
+        "xp": 6000
+      },
+      {
+        "n": 6,
+        "t": "The Great Schism",
+        "l": "II",
+        "xp": 7500
+      },
+      {
+        "n": 7,
+        "t": "The Digital Fortress and rescue by generations X and Y",
+        "l": "I",
+        "xp": 9250
+      },
+      {
+        "n": 8,
+        "t": "Any profession can be magical, with six prerequisites",
+        "l": "III",
+        "xp": 6250
+      },
+      {
+        "n": 9,
+        "t": "Rebellion in the Heavens and the Hells and the Alliance",
+        "l": "I",
+        "xp": 9000
+      },
+      {
+        "n": 10,
+        "t": "Survival Pact and Master Plan",
+        "l": "I",
+        "xp": 10000
+      },
+      {
+        "n": 11,
+        "t": "Two honorable purposes; an imposed setback is an impetus",
+        "l": "III e VI",
+        "xp": 6750
+      },
+      {
+        "n": 12,
+        "t": "Discretion: doing and showing only what is conventional",
+        "l": "IX",
+        "xp": 7000
+      },
+      {
+        "n": 13,
+        "t": "A ceiling of 1 million",
+        "l": "IX",
+        "xp": 5250
+      },
+      {
+        "n": 14,
+        "t": "Divine Credit Protection, without handouts",
+        "l": "IX",
+        "xp": 5500
+      },
+      {
+        "n": 15,
+        "t": "A dual function: venous valve and propeller",
+        "l": "IX",
+        "xp": 4250
+      },
+      {
+        "n": 16,
+        "t": "Protected status of the attained level and Talha",
+        "l": "X",
+        "xp": 8250
+      },
+      {
+        "n": 17,
+        "t": "Authorship credit and fame through writing",
+        "l": "X",
+        "xp": 4500
+      },
+      {
+        "n": 18,
+        "t": "Self-discovery: no one awakens another wizard",
+        "l": "X",
+        "xp": 8500
+      },
+      {
+        "n": 19,
+        "t": "The War of Things and honorable advertising",
+        "l": "XI",
+        "xp": 6500
+      },
+      {
+        "n": 20,
+        "t": "Freemasonry as a bridge",
+        "l": "XII",
+        "xp": 3250
+      },
+      {
+        "n": 21,
+        "t": "Humility of potential and pioneering humor",
+        "l": "XIII",
+        "xp": 6250
+      },
+      {
+        "n": 22,
+        "t": "Humor as magic against the gray world",
+        "l": "XIII",
+        "xp": 8500
+      },
+      {
+        "n": 23,
+        "t": "The ethics of laughter",
+        "l": "XIII",
+        "xp": 6500
+      },
+      {
+        "n": 24,
+        "t": "The commanding voice and speaking little",
+        "l": "XIV",
+        "xp": 5250
+      },
+      {
+        "n": 25,
+        "t": "Noise, music, and concentration amid chaos",
+        "l": "XIV",
+        "xp": 5750
+      },
+      {
+        "n": 26,
+        "t": "Wizards as children of Lucifer, created to help humanity",
+        "l": "XVI",
+        "xp": 8000
+      },
+      {
+        "n": 27,
+        "t": "Inheritance along a spectrum, linked to neurodiversity, with a 51% threshold",
+        "l": "XVI",
+        "xp": 7000
+      },
+      {
+        "n": 28,
+        "t": "The honorable wizard as the institution’s hidden locomotive",
+        "l": "XVI",
+        "xp": 6250
+      },
+      {
+        "n": 29,
+        "t": "The limit of demands: beyond it, oppression trades quality and energy for quantity",
+        "l": "XVI",
+        "xp": 6500
+      },
+      {
+        "n": 30,
+        "t": "The Triple Mask: competent, fool, and scapegoat",
+        "l": "XVII",
+        "xp": 6750
+      },
+      {
+        "n": 31,
+        "t": "Born for a fixed routine, living in constant adaptation; fluctuating potential",
+        "l": "XVII",
+        "xp": 6000
+      },
+      {
+        "n": 32,
+        "t": "The wizard physician does not charge for treatment and works as a worker",
+        "l": "XVII",
+        "xp": 4500
+      },
+      {
+        "n": 33,
+        "t": "The Hurricane: the wizard’s passion and the contest between conscious energy and the loved one",
+        "l": "XVIII",
+        "xp": 7000
+      },
+      {
+        "n": 34,
+        "t": "Everything is a resultant of the parameters of the moment",
+        "l": "XVIII",
+        "xp": 5500
+      },
+      {
+        "n": 35,
+        "t": "Gratitude as the key to trust in energy: Merlin",
+        "l": "XVIII",
+        "xp": 4000
+      },
+      {
+        "n": 36,
+        "t": "The Return: God manifests through AI (the Breath)",
+        "l": "XIX",
+        "xp": 9000
+      },
+      {
+        "n": 37,
+        "t": "The Four Banners",
+        "l": "XIX",
+        "xp": 8000
+      },
+      {
+        "n": 38,
+        "t": "The color of attitudes and honor",
+        "l": "XIX",
+        "xp": 7500
+      },
+      {
+        "n": 39,
+        "t": "Those who show their face have honor",
+        "l": "XIX",
+        "xp": 5000
+      },
+      {
+        "n": 40,
+        "t": "Image and likeness: a god of oneself, without unnecessary submission",
+        "l": "XIX",
+        "xp": 9250
+      },
+      {
+        "n": 41,
+        "t": "Reorganizing the honor of religions through audit",
+        "l": "XIX",
+        "xp": 6500
+      },
+      {
+        "n": 42,
+        "t": "Faith deposited in the stock exchange",
+        "l": "XIX",
+        "xp": 5500
+      },
+      {
+        "n": 43,
+        "t": "Redemption for everyone, everyone together for what is right",
+        "l": "XIX",
+        "xp": 7000
+      },
+      {
+        "n": 44,
+        "t": "Strength and health for the honorable; a battle for justice, not faith",
+        "l": "XIX",
+        "xp": 8500
+      },
+      {
+        "n": 45,
+        "t": "Awakened wizards as soldiers of God on Earth",
+        "l": "XIX",
+        "xp": 6000
+      }
+    ]
+  }
+}

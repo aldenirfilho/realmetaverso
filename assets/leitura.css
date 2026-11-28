@@ -1,0 +1,32 @@
+/* Shared bilingual reading controls. OpenDyslexic is served locally under SIL OFL 1.1. */
+@font-face{font-family:OpenDyslexic;src:url('fonts/OpenDyslexic-Regular.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url('fonts/OpenDyslexic-Bold.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url('fonts/OpenDyslexic-Italic.woff2') format('woff2');font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url('fonts/OpenDyslexic-BoldItalic.woff2') format('woff2');font-style:italic;font-weight:700;font-display:swap}
+:root[data-fonte=dys]{--f-corpo:OpenDyslexic,'Atkinson Hyperlegible',system-ui,sans-serif;--body:OpenDyslexic,system-ui,sans-serif}
+:root[data-fonte=dys] body,:root[data-fonte=dys] button,:root[data-fonte=dys] input,:root[data-fonte=dys] select,:root[data-fonte=dys] textarea{font-family:var(--f-corpo)!important;line-height:1.75}
+:root[data-fonte=dys] main p,:root[data-fonte=dys] main li,:root[data-fonte=dys] article p{letter-spacing:.012em;word-spacing:.025em}
+:root[data-fonte=dys] h1,:root[data-fonte=dys] h2,:root[data-fonte=dys] h3,:root[data-fonte=dys] h4{font-family:OpenDyslexic,system-ui,sans-serif;line-height:1.45;letter-spacing:0}
+:root[data-pele=pergaminho]{--fundo:#f4ecd8;--painel:#fff9eb;--painel2:#eadebf;--tinta:#292719;--tinta2:#5d5745;--ouro:#79520d;--ouro2:#63450e;--ciano:#075963;--ambar:#8e4a08;--linha:rgba(94,72,30,.3);--linha2:rgba(60,45,20,.18);--bg:#f4ecd8;--paper:#fff9eb;--ink:#292719;--muted:#5d5745;--gold:#79520d;--cyan:#075963;color-scheme:light}
+:root[data-pele=pergaminho] body{background-color:var(--fundo);background-image:radial-gradient(ellipse at top,#fffdf4a0,transparent 65%),repeating-linear-gradient(2deg,#8e723503 0,#8e723503 1px,transparent 1px,transparent 5px);color:var(--tinta)}
+.rm-reading-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65rem 1rem;margin:0 auto;padding:.65rem max(1rem,env(safe-area-inset-left));background:var(--painel,#111727);color:var(--tinta,#ece4d0);border-bottom:1px solid var(--linha,#d9b25f66);font:400 .875rem/1.6 var(--f-corpo,system-ui,sans-serif)}
+.rm-reading-bar nav,.rm-reading-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem}
+.rm-reading-bar a,.rm-reading-bar button{display:inline-flex;align-items:center;justify-content:center;min-height:2.65rem;padding:.35rem .75rem;border:1px solid var(--linha,#d9b25f66);border-radius:.45rem;background:transparent;color:inherit;font:inherit;text-decoration:none;cursor:pointer}
+.rm-reading-bar [aria-current=page],.rm-reading-bar [aria-pressed=true]{background:var(--painel2,#19213a);border-color:var(--ciano,#4fd8e8);font-weight:700}
+.rm-reading-bar :focus-visible{outline:3px solid var(--ciano,#4fd8e8);outline-offset:3px}
+.rm-reader-ready #b-pele,.rm-reader-ready #b-fonte{display:none!important}
+.rm-reading-bar .rm-reading-caption{font-size:.8rem;color:var(--tinta2,#aba795)}
+body:has(.lombada)>.rm-reading-bar{margin-left:var(--lomb,264px)}
+@media(max-width:900px){body:has(.lombada)>.rm-reading-bar{margin-left:0}.rm-reading-bar{padding:.6rem .9rem;gap:.5rem}.rm-reading-caption{display:none}.rm-reading-bar a,.rm-reading-bar button{font-size:.8rem;padding:.3rem .6rem}}
+@media print{.rm-reading-bar{display:none!important}}
+/* Satellite editions also share these reading preferences. */
+:root[data-fonte=dys]{--f-display:OpenDyslexic,system-ui,sans-serif}
+:root[data-fonte=dys] body{--f-corpo:OpenDyslexic,'Atkinson Hyperlegible',system-ui,sans-serif;--f-display:OpenDyslexic,system-ui,sans-serif}
+:root[data-fonte=dys] #conteudo blockquote,:root[data-fonte=dys] #conteudo .prayer p:first-child,:root[data-fonte=dys] #conteudo .brand,:root[data-fonte=dys] #conteudo .number{font-family:var(--f-corpo)!important}
+:root[data-pele=pergaminho]{--panel:var(--painel);--line:var(--linha);--verde:#286a3d;--sombra:0 8px 22px rgba(90,70,25,.16)}
+:root[data-pele=pergaminho] header.capa{background:radial-gradient(ellipse at top,var(--painel2) 0,var(--fundo) 70%)}
+:root[data-pele=pergaminho] #conteudo h1,:root[data-pele=pergaminho] #conteudo h3,:root[data-pele=pergaminho] #conteudo .button,:root[data-pele=pergaminho] #conteudo a:hover{color:var(--ouro2)}
+:root[data-pele=pergaminho] #conteudo .button.primary{background:var(--ouro);color:var(--painel)}
+:root[data-pele=pergaminho] #conteudo .paper{background:var(--painel);color:var(--tinta)}
+:root[data-pele=pergaminho] #conteudo .prayer{background:var(--painel2);color:var(--tinta)}
+:root[data-pele=pergaminho] #conteudo .prayer p:first-child{color:var(--ouro2)}

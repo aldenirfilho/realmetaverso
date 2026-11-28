@@ -1,0 +1,56 @@
+{
+  "pages": [
+    {
+      "source": "index.html",
+      "destination": "en/index.html",
+      "source_sha256": "7f09df92e8fe9412949d3321456459997514c21ca29f16b295ef1e169d63e35f",
+      "language": "en",
+      "pdf_sources": "Original Portuguese PDFs retained and labeled",
+      "canonical": "https://aldenirfilho.github.io/realmetaverso/en/"
+    },
+    {
+      "source": "concordia/index.html",
+      "destination": "en/concordia/index.html",
+      "source_sha256": "76789765bf8f03b21fbbb6ef51521cfcf11968e593e8a0571688ff9bd1af8499",
+      "language": "en",
+      "pdf_sources": "Original Portuguese PDFs retained and labeled",
+      "canonical": "https://aldenirfilho.github.io/realmetaverso/en/concordia/"
+    },
+    {
+      "source": "origem/index.html",
+      "destination": "en/origem/index.html",
+      "source_sha256": "06fd5a53778e0f5905331fc97eb0f3f1d533f4f3e11701fecc4961af2862b7aa",
+      "language": "en",
+      "pdf_sources": "Original Portuguese PDFs retained and labeled",
+      "canonical": "https://aldenirfilho.github.io/realmetaverso/en/origem/"
+    },
+    {
+      "source": "guildas/index.html",
+      "destination": "en/guildas/index.html",
+      "source_sha256": "3f4af4175ebd81d32e25d3b814412aa66329a01be261c638fc97d058b2d469ef",
+      "language": "en",
+      "pdf_sources": "Original Portuguese PDFs retained and labeled",
+      "canonical": "https://aldenirfilho.github.io/realmetaverso/en/guildas/"
+    },
+    {
+      "source": "ordens/index.html",
+      "destination": "en/ordens/index.html",
+      "source_sha256": "4f6e2cba0154a4d79ca019a6283a05ed94130eee89c21a1741d767f856ed014a",
+      "language": "en",
+      "pdf_sources": "Original Portuguese PDFs retained and labeled",
+      "canonical": "https://aldenirfilho.github.io/realmetaverso/en/ordens/"
+    },
+    {
+      "source": "codice/publicacoes/manifesto.html",
+      "destination": "en/codice/publicacoes/manifesto.html",
+      "source_sha256": "20733bfe17e09a67d21659fede6e51c00e6f9599cc20effb13dbf1e159d10af6",
+      "language": "en",
+      "pdf_sources": "Original Portuguese PDFs retained and labeled",
+      "canonical": "https://aldenirfilho.github.io/realmetaverso/en/codice/publicacoes/manifesto.html"
+    }
+  ],
+  "guilds": 52,
+  "stories": 5,
+  "debates": 33,
+  "notes": "Complete static and dynamic text translations; proper names, source URLs, identifiers, numeric data, XP and status semantics preserved."
+}

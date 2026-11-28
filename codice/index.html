@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-language-peer="/realmetaverso/en/codice/" data-pele="pergaminho" data-fonte="dys">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -326,6 +326,11 @@ details.ac .ac-c{padding:2px 16px 16px;border-top:1px solid var(--linha2)}
 <script src="assets/edicao-ilustrada.js"></script>
 <link rel="stylesheet" href="assets/portal-360x.css">
 <script src="assets/portal-360x.js"></script>
+<link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/realmetaverso/codice/" data-rmv-bilingual>
+<link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/realmetaverso/en/codice/" data-rmv-bilingual>
+<link rel="alternate" hreflang="x-default" href="https://aldenirfilho.github.io/realmetaverso/codice/" data-rmv-bilingual>
+<link rel="stylesheet" href="/realmetaverso/assets/leitura.css" data-rmv-bilingual>
+<script src="/realmetaverso/assets/leitura.js" defer data-rmv-bilingual></script>
 </head>
 <body>
 <aside class="lombada" id="lombada" aria-label="Índice do códice">
@@ -337,7 +342,7 @@ details.ac .ac-c{padding:2px 16px 16px;border-top:1px solid var(--linha2)}
   <button class="btn btn-menu" id="b-menu" type="button" aria-expanded="false" aria-controls="lombada" aria-label="Índice">☰ <span class="rot-b">Índice</span></button>
   <div class="busca"><input id="busca" type="search" role="combobox" aria-autocomplete="list" aria-controls="resultados" aria-expanded="false" placeholder="Buscar em tudo: artigo, lei, axioma, personagem…" aria-label="Buscar em todo o códice" autocomplete="off"><div class="resultados" id="resultados" role="listbox" aria-label="Resultados da busca"></div></div>
   <button class="btn" id="b-pele" type="button" aria-pressed="false" aria-label="Pele de pergaminho">📜 <span class="rot-b">Pergaminho</span></button>
-  <button class="btn" id="b-fonte" type="button" aria-pressed="false" aria-label="Fonte de leitura">🔤 <span class="rot-b">Fonte de leitura</span></button>
+  <button class="btn" id="b-fonte" type="button" aria-pressed="false" aria-label="OpenDyslexic">🔤 <span class="rot-b">OpenDyslexic</span></button>
 </div>
 <main id="main"></main>
 <script>
@@ -2055,10 +2060,10 @@ const root=document.documentElement;
 function pref(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){}return null;}
 function setPele(on){if(on)root.setAttribute('data-pele','pergaminho');else root.removeAttribute('data-pele');$('#b-pele').setAttribute('aria-pressed',on);}
 function setFonte(on){if(on)root.setAttribute('data-fonte','dys');else root.removeAttribute('data-fonte');$('#b-fonte').setAttribute('aria-pressed',on);}
-setPele(pref('rmv-pele')==='1');setFonte(pref('rmv-fonte')==='1');
+setPele(pref('rmv-pele')!=='0');setFonte(pref('rmv-fonte')!=='0');
 $('#b-pele').addEventListener('click',()=>{const on=root.getAttribute('data-pele')!=='pergaminho';setPele(on);pref('rmv-pele',on?'1':'0');});
 $('#b-fonte').addEventListener('click',()=>{const on=root.getAttribute('data-fonte')!=='dys';setFonte(on);pref('rmv-fonte',on?'1':'0');});
-$('#b-fonte').title='Troca a fonte do texto para OpenDyslexic, se instalada neste aparelho, ou Lexend';
+$('#b-fonte').title='Troca a fonte do texto para OpenDyslexic, incluída neste site';
 $('#b-menu').addEventListener('click',()=>{const o=$('#lombada').classList.toggle('aberta');$('#b-menu').setAttribute('aria-expanded',o);});
 
 /* ───────── partida ───────── */

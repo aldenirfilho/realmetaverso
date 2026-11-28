@@ -21,7 +21,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v3-20261128';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v4-bilingual-20261128';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -31,11 +31,15 @@ const FONTES_GOOGLE = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = ['./', 'concordia/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
-  'codice/assets/aplicativo.js', 'manifest.webmanifest', 'codice/assets/app/icone-192.png'];
+  'codice/assets/aplicativo.js', 'assets/leitura.css', 'assets/leitura.js', 'manifest-en.webmanifest',
+  'en/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
+  'en/codice/assets/portal-360x.js', 'en/codice/assets/edicao-ilustrada.js', 'en/codice/assets/aplicativo.js', 'en/codice/assets/mesa.json',
+  'assets/fonts/OpenDyslexic-Regular.woff2', 'assets/fonts/OpenDyslexic-Bold.woff2', 'manifest.webmanifest', 'codice/assets/app/icone-192.png'];
 
 /* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As três artes novas também
    ficam disponíveis ampliadas. As demais pranchas ampliadas e os PDFs são guardados ao abrir. */
-const EXTRAS = ['assets/brasao-oraculo.svg',
+const EXTRAS = ['assets/brasao-oraculo.svg', 'en/codice/publicacoes/manifesto.html',
+  'assets/fonts/OpenDyslexic-Italic.woff2', 'assets/fonts/OpenDyslexic-BoldItalic.woff2',
   'assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2', 'assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2',
   'assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2', 'assets/fonts/atkinson-hyperlegible-latin-700-italic.woff2',
   'assets/fonts/cinzel-latin-500-normal.woff2', 'assets/fonts/cinzel-latin-700-normal.woff2',

@@ -162,7 +162,7 @@ function entrar(cx,raiz){
     if(s&&typeof s.sec==='string'&&typeof s.title==='string'&&(!s.id||/^[A-Za-z0-9-]+$/.test(s.id)))ultimo=s;}catch(e){}
   function retomar(){
     if(!ultimo||!SEC[ultimo.sec])return '';
-    return '<p class="rv-resume" id="rv-retomar">Continuar a leitura: '+lk(ultimo.sec,ultimo.id,esc(ultimo.title))+' <small>Ponto guardado só neste navegador.</small></p>';
+    return '<p class="rv-resume" id="rv-retomar">Continuar a leitura: '+lk(ultimo.sec,ultimo.id,esc(T.get(ultimo.sec+(ultimo.id?'/'+ultimo.id:''))||SEC[ultimo.sec].t))+' <small>Ponto guardado só neste navegador.</small></p>';
   }
   function percursos(){
     return '<section class="rv-percursos" id="rv-percursos" aria-labelledby="rv-percursos-t"><h2 id="rv-percursos-t">Escolha seu caminho de leitura</h2>'+
