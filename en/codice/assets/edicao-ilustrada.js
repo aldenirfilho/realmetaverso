@@ -15,7 +15,8 @@
    seção, e recebe de volta { aoAbrir(secao, trecho) }.
 
    Artes: quatro ilustrações originais geradas com IA (ChatGPT, 23/11/2026) e a prancha V (A Luz que Curvou),
-   vetorial, desenhada por Claude em 25/11/2026 (fonte em assets/luz-fonte.svg); sem pessoas reais nem marcas.
+   vetorial, desenhada por Claude em 25/11/2026 (fonte em assets/luz-fonte.svg), e a prancha IX (O Arco das
+   Treze Pedras), vetorial de Claude em 05/12/2026 (fonte em assets/carta-fonte.svg); sem pessoas reais nem marcas.
    Primeira edição ilustrada: ChatGPT. Revisão, auditoria e esta versão: Claude. */
 (function(){
 'use strict';
@@ -341,7 +342,8 @@ function entrar(cx,raiz){
     const botao=v.querySelector('[data-rv-mesa-ler]');
     if(comFoco&&botao)botao.focus();
   }
-  /* Lê a página do blog só até achar os dois blocos de dados: eles vêm antes das imagens, que são o grosso do peso. */
+  /* Primeiro o resumo leve que o blog publica (mesa.json, só folhas e diário, ~12 KB); se ele faltar ou vier
+     estranho, lê a página do blog só até achar os dois blocos de dados. */
   async function lerBlog(){
     const response=await fetch('assets/mesa.json',{credentials:'same-origin'});
     if(!response.ok)throw new Error('English reading cards unavailable');

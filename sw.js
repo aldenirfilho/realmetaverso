@@ -1,32 +1,34 @@
 /* Realmetaverso · aplicativo · cópia para ler sem internet (service worker)
    ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X
 
-   Onde mora: na raiz do site (…/realmetaverso/sw.js). A fonte fica no repositório do Códice,
-   em aplicativo/sw.js, e os testes em tests/test_aplicativo.py.
+   Onde mora: na raiz do site (…/realmetaverso/sw.js). Este arquivo é a fonte: desde a edição bilíngue de
+   28/11 o site é mantido direto neste repositório.
 
    O que faz:
    - guarda neste aparelho as páginas principais do site, o código e as artes, para ler sem internet;
    - com internet, páginas e código vêm sempre do servidor; a cópia só entra se a rede falhar ou demorar;
-   - imagens e fontes saem da cópia e se renovam por trás.
+   - imagens e fontes saem da cópia e se renovam por trás;
+   - todas as fontes moram no próprio site (assets/fonts/): nenhuma chamada a servidor de fora;
+   - "Guardar tudo" (botão do aplicativo) guarda de uma vez as páginas, as artes e os PDFs dos Diários Oficiais
+     e do Manifesto, para ler tudo sem internet. Sem esse pedido, um PDF só entra na cópia quando é aberto.
 
    O que não faz:
    - não toca em nada fora da pasta do site. O domínio aldenirfilho.github.io é dividido com outros
      sites e aplicativos do autor (o blog Mensagens que Importam, a Bíblia Sem Jaula 365): pedidos a
      eles passam direto, e as cópias deles não são lidas nem apagadas aqui. Este arquivo só apaga
      cópias cujo nome começa com "realmetaverso-";
-   - não guarda pedaços de arquivo (respostas a pedidos com Range), respostas de erro nem PDFs que
-     ninguém abriu: só entra na cópia resposta inteira e bem-sucedida (200).
+   - não guarda pedaços de arquivo (respostas a pedidos com Range) nem respostas de erro: só entra na cópia
+     resposta inteira e bem-sucedida (200).
 
    Para desligar o aplicativo em todos os aparelhos: publique no lugar deste o arquivo
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v6-ato59-20261205';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v7-guardar-tudo-20261205';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
 const ESPERA = 3500;               // ms à espera do servidor antes de abrir a cópia, quando ela existe
-const FONTES_GOOGLE = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = ['./', 'concordia/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
@@ -55,12 +57,20 @@ const EXTRAS = ['assets/brasao-oraculo.svg', 'en/codice/publicacoes/manifesto.ht
   'codice/assets/conselho-800.webp', 'codice/assets/conselho-1672.webp',
   'codice/assets/carta-800.webp', 'codice/assets/carta-1672.webp', 'codice/assets/carta-selo.webp'];
 
+/* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
+   se a página aberta tiver link para ele). */
+const PDFS = ['pdf/Diario_Oficial_Realmetaverso_n019_Ato_49_Do_Oraculo_Digital_2026-11-23_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'pdf/Diario_Oficial_Realmetaverso_n020_Ato_50_Da_Concordia_das_Tradicoes_2026-11-25_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'pdf/Diario_Oficial_Realmetaverso_n021_Ato_51_Da_Cidade_Origem_2026-11-25_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'codice/publicacoes/Manifesto_Amor_Fe_Humanidade_360X.pdf'];
+/* As páginas que "Guardar tudo" também confere (as essenciais já entram ao instalar). */
+const PAGINAS = ['codice/publicacoes/manifesto.html', 'en/codice/publicacoes/manifesto.html'];
+
 const noSite = url => url.origin === self.location.origin && url.href.startsWith(RAIZ);
-const eFonte = url => FONTES_GOOGLE.includes(url.hostname);
 const ePagina = url => /\/$|\.html$/.test(url.pathname);
+const ePdf = url => /\.pdf$/i.test(url.pathname);
 const eArte = url => /\.(?:webp|png|jpe?g|gif|avif|svg|ico|woff2?)$/i.test(url.pathname);
 const guardavel = r => !!r && r.status === 200 && (r.type === 'basic' || r.type === 'cors');
-const pedidoDeFonte = endereco => new Request(endereco, { mode: 'cors', credentials: 'omit' });
 
 /* O endereço sob o qual uma resposta fica guardada. Uma página vale pela pasta: "codice/index.html",
    "codice/" e "codice/?origem=..." são a mesma cópia. */
@@ -149,16 +159,29 @@ function semConexao() {
   return new Response(html, { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
 }
 
+/* Um intervalo (Range) servido da cópia inteira de um PDF, quando a rede falhou. */
+async function pedacoDaCopia(p, k) {
+  const r = await daCopia(k);
+  if (!r) return Response.error();
+  const dados = await r.arrayBuffer(), n = dados.byteLength;
+  const m = /^bytes=(\d*)-(\d*)$/.exec((p.headers.get('range') || '').trim());
+  let ini = 0, fim = n - 1;
+  if (m && m[1] !== '') { ini = Number(m[1]); if (m[2] !== '') fim = Math.min(Number(m[2]), n - 1); }
+  else if (m && m[2] !== '') ini = Math.max(0, n - Number(m[2]));
+  if (!m || ini > fim || ini >= n) return new Response(null, { status: 416, headers: { 'Content-Range': 'bytes */' + n } });
+  return new Response(dados.slice(ini, fim + 1), { status: 206, headers: { 'Content-Type': r.headers.get('Content-Type') || 'application/pdf',
+    'Content-Range': 'bytes ' + ini + '-' + fim + '/' + n, 'Content-Length': String(fim - ini + 1), 'Accept-Ranges': 'bytes' } });
+}
+
 /* ───────── cada pedido das páginas do site ───────── */
 self.addEventListener('fetch', e => {
   const p = e.request;
   if (p.method !== 'GET') return;
-  // PDFs e mídia podem pedir só um intervalo: preserve a resposta parcial do servidor.
-  if (p.headers.has('range')) return;
   const url = new URL(p.url);
-  if (eFonte(url)) {
-    /* refeito em modo CORS: assim a resposta pode ser guardada pelo tamanho real, sem reserva de espaço */
-    e.respondWith(copiaPrimeiro(e, pedidoDeFonte(p.url), p.url, url.hostname === 'fonts.googleapis.com'));
+  // PDFs e mídia podem pedir só um intervalo: preserve a resposta parcial do servidor. Sem internet, um PDF
+  // guardado inteiro responde o pedaço pedido a partir da cópia.
+  if (p.headers.has('range')) {
+    if (noSite(url) && ePdf(url)) e.respondWith(fetch(p).catch(() => pedacoDaCopia(p, chave(p.url, true))));
     return;
   }
   if (!noSite(url)) return;        // outro site, do mesmo domínio ou não: passa direto
@@ -171,48 +194,50 @@ self.addEventListener('fetch', e => {
 });
 
 /* ───────── a página pede: "guarde o que eu já carreguei e o que falta para ler sem internet" ───────── */
-/* Os arquivos de fonte citados numa folha de estilo do Google. Ela traz um bloco por alfabeto; o português
-   cabe inteiro no bloco "latin", então só ele é buscado de antemão. Os outros, se a página usar, ficam
-   guardados quando forem pedidos. */
-async function arquivosDeFonte(resposta) {
-  const css = await resposta.text(), blocos = [];
-  const re = /(?:\/\*\s*([\w-]+)\s*\*\/\s*)?@font-face\s*\{([^}]*)\}/g;
-  let m;
-  while ((m = re.exec(css))) {
-    const u = /url\((["']?)(https:\/\/fonts\.gstatic\.com\/[^)"']+)\1\)/.exec(m[2]);
-    if (u) blocos.push({ alfabeto: m[1] || '', endereco: u[2] });
+async function guardarLista(c, lista, avisar) {
+  const vistos = new Set();
+  let feitos = 0, falhas = 0, pdfs = 0;
+  const total = Math.min(lista.length, 300);
+  for (const endereco of lista.slice(0, 300)) {
+    feitos++;
+    try {
+      const url = new URL(endereco);
+      if (!noSite(url)) continue;
+      const k = chave(url.href, ePagina(url) || ePdf(url));
+      if (vistos.has(k)) continue;
+      vistos.add(k);
+      if (!(await c.match(k, { ignoreVary: true }))) {
+        const r = await fetch(url.href, { cache: 'no-cache' });
+        if (!guardavel(r)) { falhas++; continue; }
+        await c.put(k, await limpa(r));
+      }
+      if (ePdf(url)) pdfs++;
+    } catch (erro) { falhas++; /* um arquivo que falhou não impede os outros */ }
+    if (avisar && (feitos % 4 === 0 || feitos === total)) avisar({ tipo: 'progresso', feitos, total });
   }
-  const latinos = blocos.filter(b => b.alfabeto === 'latin');
-  return (latinos.length ? latinos : blocos).slice(0, 24).map(b => b.endereco);
+  return { falhas, pdfs };
 }
 
 self.addEventListener('message', e => {
   const d = e.data || {};
-  if (d.tipo !== 'aquecer') return;
-  e.waitUntil((async () => {
-    const c = await aCopia(), vistos = new Set();
-    const fila = (Array.isArray(d.urls) ? d.urls.slice(0, 200) : []).concat(d.extras ? EXTRAS.map(u => new URL(u, RAIZ).href) : []);
-    while (fila.length) {
-      const endereco = fila.shift();
-      if (vistos.has(endereco) || vistos.size > 300) continue;
-      vistos.add(endereco);
-      try {
-        const url = new URL(endereco);
-        const fonte = eFonte(url);
-        if (!fonte && !noSite(url)) continue;
-        if (/\.pdf$/i.test(url.pathname)) continue;
-        const k = fonte ? url.href : chave(url.href, ePagina(url));
-        let r = await c.match(k, { ignoreVary: true });
-        if (!r) {
-          r = await fetch(fonte ? pedidoDeFonte(url.href) : url.href);
-          if (!guardavel(r)) continue;
-          const paraGuardar = r.clone();
-          await c.put(k, await limpa(paraGuardar));
-        }
-        if (url.hostname === 'fonts.googleapis.com') fila.push(...await arquivosDeFonte(r));
-      } catch (erro) { /* um arquivo que falhou não impede os outros */ }
-    }
-    const arquivos = (await c.keys()).length;
-    if (e.source) e.source.postMessage({ tipo: 'copia', arquivos, versao: VERSAO });
-  })());
+  const responder = m => { if (e.source) e.source.postMessage(m); };
+  const doSite = lista => (Array.isArray(lista) ? lista : []).filter(u => typeof u === 'string');
+  if (d.tipo === 'aquecer') {
+    e.waitUntil((async () => {
+      const c = await aCopia();
+      /* PDFs só entram aqui pelo "Guardar tudo": aquecer não gasta os dados de quem não pediu */
+      const lista = doSite(d.urls).slice(0, 200).filter(u => { try { return !ePdf(new URL(u)); } catch (x) { return false; } })
+        .concat(d.extras ? EXTRAS.map(u => new URL(u, RAIZ).href) : []);
+      await guardarLista(c, lista, null);
+      responder({ tipo: 'copia', arquivos: (await c.keys()).length, versao: VERSAO });
+    })());
+  } else if (d.tipo === 'guardar-tudo') {
+    e.waitUntil((async () => {
+      const c = await aCopia();
+      const lista = ESSENCIAIS.concat(PAGINAS, EXTRAS, PDFS).map(u => new URL(u, RAIZ).href).concat(doSite(d.pdfs).slice(0, 40));
+      const { falhas, pdfs } = await guardarLista(c, lista, responder);
+      responder({ tipo: 'tudo', arquivos: (await c.keys()).length, pdfs, falhas, versao: VERSAO });
+      responder({ tipo: 'copia', arquivos: (await c.keys()).length, versao: VERSAO });
+    })());
+  }
 });
