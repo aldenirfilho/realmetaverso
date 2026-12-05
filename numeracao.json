@@ -99,6 +99,15 @@
    "apostilas": [
     "Apostila nº 1 ao Ato nº 56"
    ]
+  },
+  {
+   "edicao": "029",
+   "atos": [
+    59
+   ],
+   "titulo": "Da Ponte entre os Paradoxos e as Leis",
+   "onde": "codice/#diario--do-029",
+   "estado": "reservada"
   }
  ],
  "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
