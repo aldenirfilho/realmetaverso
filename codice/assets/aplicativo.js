@@ -3,7 +3,8 @@
 
    O que este arquivo faz, nas três páginas do site (Diário nº 019, Concórdia e Códice Vivo):
    registra a cópia para ler sem internet (o sw.js da raiz do site), põe o convite "Instalar
-   aplicativo" com o passo a passo de cada aparelho, avisa quando a conexão cai, avisa quando
+   aplicativo" com o passo a passo de cada aparelho, põe o botão "Guardar tudo" (páginas, artes
+   e os PDFs dos Diários Oficiais na cópia sem internet), avisa quando a conexão cai, avisa quando
    há edição mais nova e acerta a cor da barra do aparelho com a pele escolhida.
 
    Onde ele liga: só no endereço do aplicativo. A página diz qual é com
@@ -37,7 +38,11 @@ try { matchMedia('(display-mode: standalone)').addEventListener('change', () => 
 /* ───────── aparência: usa as cores e as fontes da página, nas duas peles ───────── */
 doc.head.insertAdjacentHTML('beforeend', '<style id="app-estilo">' +
   '.app-solo [data-app-instalar],.app-instalado [data-app-instalar]{display:none!important}' +
-  '.app-lomb{padding:10px 12px}.app-lomb .btn{display:flex;gap:10px;align-items:center;width:100%;text-align:left}' +
+  '.app-lomb{padding:10px 12px;display:grid;gap:8px}.app-lomb .btn{display:flex;gap:10px;align-items:center;width:100%;text-align:left}' +
+  '.app-tudo .app-guardar-n{font-weight:700}.app-guardar-caixa{margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--linha,rgba(217,178,95,.3))}' +
+  '.app-guardar-caixa h3{margin:0;font-family:var(--f-display,Georgia,serif);font-size:1.02rem;color:var(--ouro2,#f2d38a)}' +
+  '.app-barra{height:6px;margin:10px 0 0;border-radius:3px;background:var(--fundo,#0a0d16);overflow:hidden}.app-barra[hidden]{display:none}' +
+  '.app-barra i{display:block;height:100%;width:0;background:var(--ouro,#d9b25f);transition:width .2s}' +
   '.app-janela{width:min(92vw,31rem);max-height:92vh;padding:0;border:1px solid var(--linha,rgba(217,178,95,.3));border-radius:12px;background:var(--painel,#111727);color:var(--tinta,#ece4d0);font-family:var(--f-corpo,system-ui,sans-serif);box-shadow:0 18px 50px rgba(0,0,0,.55)}' +
   '.app-janela::backdrop{background:rgba(4,6,12,.74)}.app-janela-c{padding:22px 24px 20px}' +
   '.app-janela h2{margin:0;font-family:var(--f-display,Georgia,serif);font-size:1.25rem;line-height:1.25;color:var(--ouro2,#f2d38a)}' +
@@ -52,7 +57,7 @@ doc.head.insertAdjacentHTML('beforeend', '<style id="app-estilo">' +
   '.app-avisos{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:80;display:flex;flex-direction:column;gap:8px;align-items:center;width:max-content;max-width:calc(100vw - 24px);pointer-events:none}' +
   '.app-aviso{pointer-events:auto;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:center;padding:9px 16px;border-radius:20px;border:1px solid var(--linha,rgba(217,178,95,.3));background:var(--painel2,#19213a);color:var(--tinta,#ece4d0);font-family:var(--f-corpo,system-ui,sans-serif);font-size:.9rem;line-height:1.35;box-shadow:0 8px 24px rgba(0,0,0,.45)}' +
   '.app-aviso button{font:inherit;font-weight:700;min-height:32px;padding:4px 12px;border-radius:8px;border:1px solid var(--ouro,#d9b25f);background:none;color:var(--ouro2,#f2d38a);cursor:pointer}' +
-  '@media print{.app-avisos,.app-lomb,[data-app-instalar]{display:none!important}}' +
+  '@media print{.app-avisos,.app-lomb,[data-app-instalar],[data-app-guardar]{display:none!important}}' +
   '</style>');
 
 /* ───────── convite para instalar ───────── */
@@ -64,15 +69,25 @@ function gatilho() {
   b.innerHTML = '<span aria-hidden="true">📲</span> <span>Instalar aplicativo</span>';
   return b;
 }
+function gatilhoGuardar() {
+  const b = doc.createElement('button');
+  b.type = 'button';
+  b.className = 'btn';
+  b.setAttribute('data-app-guardar', '');
+  b.title = 'Guarda neste aparelho as páginas, as artes e os PDFs dos Diários Oficiais, para ler tudo sem internet';
+  b.innerHTML = '<span aria-hidden="true">📥</span> <span>Guardar tudo</span>';
+  return b;
+}
 const pe = doc.querySelector('#lombada .lomb-pe');           // Códice: no pé do índice
 if (pe) {
   const d = doc.createElement('div');
   d.className = 'app-lomb';
   d.appendChild(gatilho());
+  d.appendChild(gatilhoGuardar());
   pe.parentNode.insertBefore(d, pe);
 }
 const acoes = doc.querySelector('.capa .acoes');             // Diário nº 019 e Concórdia: entre as ações da capa
-if (acoes) acoes.appendChild(gatilho());
+if (acoes) { acoes.appendChild(gatilho()); acoes.appendChild(gatilhoGuardar()); }
 
 const aparelho = () => {
   const ua = navigator.userAgent || '';
@@ -106,10 +121,15 @@ doc.body.insertAdjacentHTML('beforeend', '<dialog class="app-janela" id="app-jan
   '<ol class="app-passos"></ol><p class="app-menor app-estado" role="status"></p>' +
   '<p class="app-botoes"><button type="button" class="app-b app-forte" data-app-agora hidden>Instalar agora</button>' +
   '<button type="button" class="app-b" data-app-fechar>Fechar</button></p>' +
+  '<div class="app-guardar-caixa"><h3>📥 Guardar tudo</h3>' +
+  '<p>Leva para a cópia sem internet também os PDFs dos Diários Oficiais e do Manifesto: cerca de 2 MB, uma vez só.</p>' +
+  '<div class="app-barra" hidden><i></i></div><p class="app-menor app-guardar-estado" role="status" aria-live="polite"></p>' +
+  '<p class="app-botoes"><button type="button" class="app-b" data-app-guardar>Guardar tudo</button></p></div>' +
   '<p class="app-menor">Para desfazer, apague o aplicativo como qualquer outro. A cópia fica só neste aparelho: nada é enviado a ninguém.</p>' +
   '</div></dialog><div class="app-avisos"></div>');
 const janela = doc.getElementById('app-janela'), avisos = doc.querySelector('.app-avisos');
-let oferta = null, quemAbriu = null, copiaFalhou = false;
+let oferta = null, quemAbriu = null, copiaFalhou = false, guardando = false;
+const GUARDADO = 'rmv-app-guardar-tudo';
 
 function estado() {
   const n = raiz.dataset.appCopia;
@@ -125,6 +145,7 @@ function abrirJanela() {
   janela.querySelector('.app-passos').innerHTML = PASSOS[aparelho()].map(p => '<li>' + p + '</li>').join('');
   janela.querySelector('[data-app-agora]').hidden = !oferta;
   estado();
+  lembrete();
   if (!janela.open) { if (janela.showModal) janela.showModal(); else janela.setAttribute('open', ''); }
 }
 function fecharJanela() { if (janela.open) { if (janela.close) janela.close(); else janela.removeAttribute('open'); } }
@@ -149,6 +170,7 @@ doc.addEventListener('click', e => {
   if (g) { e.preventDefault(); quemAbriu = g; if (oferta) chamarOferta(); else abrirJanela(); return; }
   if (alvo.closest('[data-app-agora]')) { fecharJanela(); if (oferta) chamarOferta(); return; }
   if (alvo.closest('[data-app-fechar]')) { fecharJanela(); return; }
+  if (alvo.closest('[data-app-guardar]')) { e.preventDefault(); guardarTudo(); return; }
   if (alvo.closest('[data-app-recarregar]')) { location.reload(); return; }
   if (alvo === janela) {             // clique fora da caixa, sobre o fundo escurecido
     const b = janela.getBoundingClientRect();
@@ -207,12 +229,78 @@ const cor = () => { if (metaCor) metaCor.setAttribute('content', raiz.getAttribu
 try { new MutationObserver(cor).observe(raiz, { attributes: true, attributeFilter: ['data-pele'] }); } catch (e) {}
 cor();
 
+/* ───────── Guardar tudo: páginas, artes e PDFs dos Diários na cópia sem internet ───────── */
+const caixaGuardar = janela.querySelector('.app-guardar-caixa');
+const dataBR = iso => { const p = String(iso).slice(0, 10).split('-'); return p[2] + '/' + p[1] + '/' + p[0]; };
+function estadoGuardar(texto, fracao) {
+  caixaGuardar.querySelector('.app-guardar-estado').textContent = texto;
+  const barra = caixaGuardar.querySelector('.app-barra');
+  barra.hidden = typeof fracao !== 'number';
+  if (!barra.hidden) barra.firstChild.style.width = Math.round(fracao * 100) + '%';
+}
+function lembrete() {
+  try {
+    const g = JSON.parse(localStorage.getItem(GUARDADO) || 'null');
+    if (g && g.em && !guardando) estadoGuardar('Guardado por completo neste aparelho em ' + dataBR(g.em) + ', com ' + g.pdfs + ' PDFs. Pode guardar de novo para conferir.');
+  } catch (e) {}
+}
+function pdfsDaPagina() {
+  try {
+    return [...doc.querySelectorAll('a[href]')].map(a => a.href.split('#')[0])
+      .filter(u => /\.pdf$/i.test(u.split('?')[0]) && u.startsWith(casa.href));
+  } catch (e) { return []; }
+}
+async function guardarTudo() {
+  if (guardando) return;
+  if (navigator.onLine === false) {
+    aviso('app-guardar', null);
+    aviso('app-guardar', '<span>Sem conexão: para guardar tudo, conecte-se à internet e toque de novo.</span>');
+    estadoGuardar('Sem conexão: para guardar tudo, conecte-se à internet e toque de novo.');
+    setTimeout(() => aviso('app-guardar', null), 6000);
+    return;
+  }
+  guardando = true;
+  estadoGuardar('Preparando…', 0);
+  aviso('app-guardar', null);
+  aviso('app-guardar', '<span>📥 Guardando tudo para ler sem internet… <span class="app-guardar-n"></span></span>');
+  try {
+    const reg = await Promise.race([sw.ready, new Promise((ok, erro) => setTimeout(() => erro(new Error('demorou')), 15000))]);
+    if (!reg || !reg.active) throw new Error('sem cópia ativa');
+    reg.active.postMessage({ tipo: 'guardar-tudo', pdfs: pdfsDaPagina() });
+  } catch (e) {
+    guardando = false;
+    aviso('app-guardar', null);
+    estadoGuardar('Não foi possível começar agora. Recarregue a página e tente de novo.');
+  }
+}
+function progressoGuardar(d) {
+  if (d.tipo === 'progresso' && Number.isInteger(d.feitos) && Number.isInteger(d.total) && d.total > 0) {
+    const n = doc.querySelector('#app-guardar .app-guardar-n');
+    if (n) n.textContent = d.feitos + ' de ' + d.total;
+    estadoGuardar('Guardando ' + d.feitos + ' de ' + d.total + ' arquivos…', d.feitos / d.total);
+    return;
+  }
+  if (d.tipo !== 'tudo') return;
+  guardando = false;
+  const pdfs = Number(d.pdfs) || 0, falhas = Number(d.falhas) || 0;
+  aviso('app-guardar', null);
+  if (falhas) {
+    aviso('app-guardar', '<span>Guardado em parte: ' + falhas + ' arquivos falharam. Tente de novo com uma conexão melhor.</span><button type="button" data-app-guardar>Tentar de novo</button>');
+    estadoGuardar('Guardado em parte: ' + falhas + ' arquivos falharam. Tente de novo com uma conexão melhor.', 1);
+  } else {
+    try { localStorage.setItem(GUARDADO, JSON.stringify({ em: new Date().toISOString(), pdfs, versao: d.versao })); } catch (e) {}
+    aviso('app-guardar', '<span>✅ Tudo guardado: ' + d.arquivos + ' arquivos, com ' + pdfs + ' PDFs. Os Diários abrem sem internet.</span>');
+    estadoGuardar('✅ Tudo guardado: ' + d.arquivos + ' arquivos, com ' + pdfs + ' PDFs. Os Diários abrem sem internet.', 1);
+    setTimeout(() => aviso('app-guardar', null), 8000);
+  }
+}
+
 /* ───────── cópia para ler sem internet ───────── */
 function aquecer(reg) {
   if (!reg || !reg.active) return;
   let urls = [ENDERECO];
   try {
-    urls = urls.concat([...doc.querySelectorAll('link[rel~="stylesheet"][href]')].map(l => l.href),   // inclui as fontes do Google
+    urls = urls.concat([...doc.querySelectorAll('link[rel~="stylesheet"][href]')].map(l => l.href),
       performance.getEntriesByType('resource').map(r => r.name));
   } catch (e) {}
   const economia = !!(navigator.connection && navigator.connection.saveData);   // quem pediu economia de dados só guarda o que já abriu
@@ -225,6 +313,7 @@ function registrar() {
     if (d.tipo === 'copia' && Number.isInteger(d.arquivos) && d.arquivos > 0) {
       copiaFalhou = false; raiz.dataset.appCopia = String(d.arquivos); rede();
     }
+    progressoGuardar(d);
   });
   try { sw.startMessages(); } catch (e) {}
   const falhou = () => { copiaFalhou = true; estado(); };

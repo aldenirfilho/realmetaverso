@@ -342,10 +342,12 @@ function entrar(cx,raiz){
     const botao=v.querySelector('[data-rv-mesa-ler]');
     if(comFoco&&botao)botao.focus();
   }
-  /* Lê a página do blog só até achar os dois blocos de dados: eles vêm antes das imagens, que são o grosso do peso. */
+  /* Primeiro o resumo leve que o blog publica (mesa.json, só folhas e diário, ~12 KB); se ele faltar ou vier
+     estranho, lê a página do blog só até achar os dois blocos de dados. */
   async function lerBlog(){
     const corte=new AbortController(),relogio=setTimeout(()=>corte.abort(),MESA_LIMITE);
     try{
+      try{return await lerResumo(corte.signal);}catch(erro){if(corte.signal.aborted)throw erro;aviso(erro);}
       const r=await fetch(SITE_MENSAGENS,{credentials:'omit',signal:corte.signal});
       if(!r.ok)throw new Error('HTTP '+r.status);
       let pagina='',folhas=null,diario=null;
@@ -364,6 +366,13 @@ function entrar(cx,raiz){
       if(!folhas)throw new Error('o blog mudou de formato');
       return resumoDoBlog(JSON.parse(folhas),diario?JSON.parse(diario):[]);
     }finally{clearTimeout(relogio);}
+  }
+  async function lerResumo(sinal){
+    const r=await fetch(SITE_MENSAGENS+'mesa.json',{credentials:'omit',cache:'no-cache',signal:sinal});
+    if(!r.ok)throw new Error('mesa.json: HTTP '+r.status);
+    const j=await r.json();
+    if(!j||j.v!==1||!Array.isArray(j.folhas))throw new Error('mesa.json em formato desconhecido');
+    return resumoDoBlog(j.folhas,Array.isArray(j.diario)?j.diario:[]);
   }
   let mesaLendo=null;
   function atualizarMesa(forcar){
