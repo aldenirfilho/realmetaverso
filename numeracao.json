@@ -108,6 +108,18 @@
    "titulo": "Da Ponte entre os Paradoxos e as Leis",
    "onde": "codice/#diario--do-029",
    "estado": "reservada"
+  },
+  {
+   "edicao": "030",
+   "atos": [
+    60
+   ],
+   "titulo": "Do Mandado diante da Cláusula nº 5 e da Ratificação das Guildas",
+   "onde": "codice/#diario--do-030",
+   "estado": "reservada",
+   "apostilas": [
+    "Apostila nº 2 ao Ato nº 56 (Hospital Dom Walfrido na pandemia)"
+   ]
   }
  ],
  "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
