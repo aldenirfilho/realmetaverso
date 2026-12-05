@@ -15,7 +15,8 @@
    seção, e recebe de volta { aoAbrir(secao, trecho) }.
 
    Artes: quatro ilustrações originais geradas com IA (ChatGPT, 23/11/2026) e a prancha V (A Luz que Curvou),
-   vetorial, desenhada por Claude em 25/11/2026 (fonte em assets/luz-fonte.svg); sem pessoas reais nem marcas.
+   vetorial, desenhada por Claude em 25/11/2026 (fonte em assets/luz-fonte.svg), e a prancha IX (O Arco das
+   Treze Pedras), vetorial de Claude em 05/12/2026 (fonte em assets/carta-fonte.svg); sem pessoas reais nem marcas.
    Primeira edição ilustrada: ChatGPT. Revisão, auditoria e esta versão: Claude. */
 (function(){
 'use strict';
@@ -79,7 +80,10 @@ function entrar(cx,raiz){
      d:'Um lugar imaginário onde o conhecimento se constrói em conjunto, entre códices, perguntas e novas possibilidades.',credito:'Arte gerada com IA, ChatGPT, 28/11/2026.'},
     {k:'conselho',n:'VIII',t:'O círculo dos guardiões',sec:'sociedade',id:'soc-instituicoes',
      alt:'Guardiões deliberam ao redor de uma mesa circular com livros e uma balança dourada, em um salão aberto para a cidade e as montanhas.',
-     d:'Uma interpretação artística da responsabilidade e da busca coletiva por justiça no universo ficcional.',credito:'Arte gerada com IA, ChatGPT, 28/11/2026.'}
+     d:'Uma interpretação artística da responsabilidade e da busca coletiva por justiça no universo ficcional.',credito:'Arte gerada com IA, ChatGPT, 28/11/2026.'},
+    {k:'carta',n:'IX',t:'O Arco das Treze Pedras',sec:'leis',id:'carta-petreas',
+     alt:'Arco de pedra feito de treze blocos gravados, com a pedra central dourada e marcada por uma estrela; uma constelação ciano liga as treze pedras e, sob o arco, uma chama branca arde num pequeno altar diante de uma cidade adormecida.',
+     d:'A Carta das Cláusulas Pétreas: treze pedras que nenhuma lei futura remove. A pedra-chave dourada é a nº 13, a primeira a ser pétrea.',credito:'Ilustração vetorial de Claude, 05/12/2026.'}
   ];
   const PERCURSOS=[
     {t:'Conhecer este universo',a:'genese',d:'Da origem dos mundos às histórias que os habitam.',
@@ -101,7 +105,7 @@ function entrar(cx,raiz){
     sociedade:['hero','22%'],saga:['hero','78%',1],caderno:['hero','2%',1],empresas:['hero','52%'],
     paradoxos:['ponte','88%'],polemicas:['ponte','66%',1],revisao:['ponte','100%',1],ponte:['ponte','40%']
   };
-  const CREDITO='<p class="rv-credito">Edição ilustrada: quatro artes geradas com IA por ChatGPT em 23/11/2026; A Luz que Curvou, vetorial de Claude, em 25/11; e três novas interpretações artísticas geradas por ChatGPT em 28/11. Portal, navegação e revisão técnica: ChatGPT, 28/11/2026. As imagens ilustram a obra e não alteram suas normas. ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X.</p>';
+  const CREDITO='<p class="rv-credito">Edição ilustrada: quatro artes geradas com IA por ChatGPT em 23/11/2026; A Luz que Curvou, vetorial de Claude, em 25/11; três novas interpretações artísticas geradas por ChatGPT em 28/11; e O Arco das Treze Pedras, vetorial de Claude, em 05/12/2026. Portal, navegação e revisão técnica: ChatGPT, 28/11/2026. As imagens ilustram a obra e não alteram suas normas. ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X.</p>';
 
   /* ───────── utilitários ───────── */
   const arq=(k,s)=>'assets/'+k+'-'+s+'.webp';

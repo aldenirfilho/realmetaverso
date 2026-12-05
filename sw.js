@@ -21,7 +21,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v4-bilingual-20261128';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v5-carta-20261205';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -52,7 +52,8 @@ const EXTRAS = ['assets/brasao-oraculo.svg', 'en/codice/publicacoes/manifesto.ht
   'codice/assets/luz-800.webp', 'codice/assets/luz-friso.webp', 'codice/assets/luz-selo.webp',
   'codice/assets/aurora-sobral-800.webp', 'codice/assets/aurora-sobral-1672.webp',
   'codice/assets/universidade-800.webp', 'codice/assets/universidade-1672.webp',
-  'codice/assets/conselho-800.webp', 'codice/assets/conselho-1672.webp'];
+  'codice/assets/conselho-800.webp', 'codice/assets/conselho-1672.webp',
+  'codice/assets/carta-800.webp', 'codice/assets/carta-1672.webp', 'codice/assets/carta-selo.webp'];
 
 const noSite = url => url.origin === self.location.origin && url.href.startsWith(RAIZ);
 const eFonte = url => FONTES_GOOGLE.includes(url.hostname);
