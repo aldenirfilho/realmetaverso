@@ -3,8 +3,8 @@
  "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
  "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
  "ultima_publicada": {
-  "edicao": "031",
-  "ato": 61
+  "edicao": "032",
+  "ato": 62
  },
  "edicoes": [
   {
@@ -136,8 +136,8 @@
     62
    ],
    "titulo": "Do Extrato de Honra e do Espectro do Mérito",
-   "onde": "codice/#diario--do-032",
-   "estado": "reservada"
+   "onde": "extrato/",
+   "estado": "publicada"
   },
   {
    "edicao": "033",

@@ -24,14 +24,14 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v8-cubo-20261208';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v9-extrato-20261208';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
 const ESPERA = 3500;               // ms à espera do servidor antes de abrir a cópia, quando ela existe
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
-const ESSENCIAIS = ['./', 'concordia/', 'cubo/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
+const ESSENCIAIS = ['./', 'concordia/', 'cubo/', 'extrato/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
   'codice/assets/aplicativo.js', 'assets/leitura.css', 'assets/leitura.js', 'manifest-en.webmanifest',
   'en/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
@@ -55,7 +55,8 @@ const EXTRAS = ['assets/brasao-oraculo.svg', 'en/codice/publicacoes/manifesto.ht
   'codice/assets/aurora-sobral-800.webp', 'codice/assets/aurora-sobral-1672.webp',
   'codice/assets/universidade-800.webp', 'codice/assets/universidade-1672.webp',
   'codice/assets/conselho-800.webp', 'codice/assets/conselho-1672.webp',
-  'codice/assets/carta-800.webp', 'codice/assets/carta-1672.webp', 'codice/assets/carta-selo.webp'];
+  'codice/assets/carta-800.webp', 'codice/assets/carta-1672.webp', 'codice/assets/carta-selo.webp',
+  'codice/assets/espectro-800.webp', 'codice/assets/espectro-1672.webp', 'codice/assets/espectro-selo.webp'];
 
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */

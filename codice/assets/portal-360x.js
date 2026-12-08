@@ -59,6 +59,7 @@
       ['../origem/', 'Cidade-Origem', 'Sobral e a Luz que Curvou'],
       ['../concordia/', 'Concórdia das Tradições', 'Muitas vozes à mesma mesa'],
       ['../cubo/', 'Cubo da Constância', 'O Relógio Cúbico que parte de Sobral'],
+      ['../extrato/', 'Extrato de Honra', 'O Espectro do Mérito em 91 camadas'],
       ['../guildas/', 'Junta das Guildas', 'Registro e simulador das guildas'],
       ['../ordens/', 'Arena e Traje', 'Casas, brasões e Olimpíadas']
     ].map(x => '<a href="' + x[0] + '"><strong>' + x[1] + '</strong><span>' + x[2] + '</span></a>').join('') + '</div>';
