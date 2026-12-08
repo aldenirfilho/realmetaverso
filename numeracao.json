@@ -137,7 +137,10 @@
    ],
    "titulo": "Do Extrato de Honra e do Espectro do Mérito",
    "onde": "extrato/",
-   "estado": "publicada"
+   "estado": "publicada",
+   "apostilas": [
+    "Apostila nº 1 ao Ato nº 62 (Do Anjo da Guarda, parceiro de batalha)"
+   ]
   },
   {
    "edicao": "033",
