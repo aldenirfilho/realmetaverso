@@ -91,6 +91,56 @@ table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left
 .rodape{border-top:1px solid var(--linha2);margin-top:40px;padding:24px clamp(16px,4vw,40px) 40px;color:var(--tinta2);font-size:.93rem;text-align:center}.rodape p{margin:4px 0}.rodape strong{font-family:var(--f-display);letter-spacing:.05em}
 @media(max-width:860px){.capa{grid-template-columns:minmax(0,1fr)}.placar{grid-template-columns:repeat(2,minmax(0,1fr))}.fi .duas{grid-template-columns:minmax(0,1fr)}.marca span{display:none}.rot{display:none}}
 @media(max-width:600px){.marca{font-size:.95rem}.topo{gap:6px}.btn{padding:7px 10px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--linha2)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--tinta2)}.lista li{grid-template-columns:1.8em minmax(0,1fr)}.lista li>label,.lista li>.est{grid-column:2}}
+/* ═══ Nova Era · reestilização de 08/12/2026 (Ato nº 64) ═══
+   Vidro fosco, aurora ao fundo, cantos maiores, cartões que flutuam e chips em pílula.
+   Vale nas duas peles; a aurora só aparece na pele escura. */
+:root{--raio:18px;--raio2:26px;--vidro:color-mix(in srgb,var(--painel) 72%,transparent);--brilho:0 0 0 1px var(--linha2),0 18px 50px -18px rgba(0,0,0,.65);--grad:linear-gradient(120deg,var(--ouro2),var(--ciano) 55%,#b79cff)}
+:root[data-pele="pergaminho"]{--vidro:color-mix(in srgb,var(--painel) 85%,transparent);--brilho:0 0 0 1px var(--linha2),0 14px 34px -16px rgba(90,70,25,.35);--grad:linear-gradient(120deg,var(--ouro),var(--ciano))}
+:root:not([data-pele="pergaminho"]) body{background:radial-gradient(1200px 600px at 85% -10%,rgba(79,216,232,.13),transparent 60%),radial-gradient(900px 520px at -10% 10%,rgba(183,156,255,.14),transparent 60%),radial-gradient(900px 700px at 50% 120%,rgba(217,178,95,.10),transparent 60%),var(--fundo);background-attachment:fixed}
+.topo{background:var(--vidro);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 8px 30px -20px rgba(0,0,0,.8)}
+.btn{border-radius:999px;padding:7px 14px;transition:transform .18s ease,border-color .18s,background .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px -8px var(--ouro)}
+.btn.forte{background:var(--grad);border:0;color:#0d0b14}
+.capa h1{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.02em}
+.capa .ementa{border-left:0;padding:14px 18px;background:var(--vidro);border-radius:var(--raio);box-shadow:var(--brilho)}
+.placar div,.filtros,.caixa,.aviso p,.lista li,.vazio{border-radius:var(--raio);background:var(--vidro);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.placar div{box-shadow:var(--brilho);border:0;position:relative;overflow:hidden}
+.placar div::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--grad)}
+.placar strong{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.filtros input,.filtros select{border-radius:12px}
+.grade{gap:16px}
+.carta{border-radius:var(--raio2);background:var(--vidro);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:0;box-shadow:var(--brilho);transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s}
+.carta:hover{transform:translateY(-4px);box-shadow:0 0 0 1px var(--ouro),0 24px 50px -20px rgba(0,0,0,.7)}
+.chip{border-radius:999px;background:color-mix(in srgb,var(--painel2) 70%,transparent)}
+dialog{border-radius:var(--raio2);background:color-mix(in srgb,var(--fundo) 94%,transparent);backdrop-filter:blur(14px)}
+table.stack{border-radius:var(--raio);overflow:hidden}
+h2{letter-spacing:.015em}
+.sec>h2::after{content:"";display:block;width:72px;height:3px;border-radius:3px;margin-top:10px;background:var(--grad)}
+@media (prefers-reduced-motion:reduce){.carta:hover,.btn:hover{transform:none}}
+/* Ato nº 64 · Espelho da Índole */
+.selo-novo{display:inline-block;margin-bottom:10px;padding:4px 12px;border-radius:999px;font-size:.85rem;font-weight:700;background:var(--grad);color:#0d0b14}
+.resumo64{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 20px}
+.r64{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border-radius:var(--raio);background:var(--vidro);box-shadow:var(--brilho)}
+.r64 span{font-size:1.6rem;line-height:1}.r64 b{font-family:var(--f-display);font-size:1.08rem}.r64 small{color:var(--tinta2);font-size:.88rem;line-height:1.35}
+.ilus64{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;align-items:start;margin-bottom:10px}
+.ilus64 figure{margin:0;padding:14px;border-radius:var(--raio2);background:var(--vidro);box-shadow:var(--brilho)}
+.ilus64 svg{width:100%;height:auto;display:block}
+.ilus64 figcaption{color:var(--tinta2);font-size:.86rem;margin-top:8px;text-align:center}
+.lado64{display:grid;gap:16px}
+.q-fundo{fill:color-mix(in srgb,var(--painel2) 60%,transparent);stroke:var(--linha2)}
+.q-fx{opacity:.5}.f-clara{fill:rgba(127,212,155,.10)}.f-serena{fill:rgba(79,216,232,.07)}.f-lapid{fill:rgba(183,156,255,.07)}.f-ref{fill:rgba(237,166,58,.05)}
+.q-diag{stroke:var(--ouro);stroke-dasharray:5 6;stroke-width:1.5;opacity:.7}
+.q-banda{stroke:var(--ciano);stroke-opacity:.35}
+.q-rot{fill:var(--ouro2);font:700 15px var(--f-corpo)}.q-sub{fill:var(--tinta2);font:13px var(--f-corpo)}.q-giro{fill:var(--ciano)}
+.q-pt circle:not([fill]){fill:var(--ciano);stroke:var(--fundo);stroke-width:2}.q-pt.nev circle:not([fill]){fill:none;stroke:var(--ciano);stroke-width:2.5;stroke-dasharray:3 3}
+.q-pt text{fill:var(--tinta);font:600 13px var(--f-corpo)}
+.q-eixo text{fill:var(--tinta2);font:13px var(--f-corpo)}
+.fx-t text{fill:var(--tinta);font:600 13px var(--f-corpo);text-anchor:middle}.fx-s{fill:var(--tinta2);font:12px var(--f-corpo)}
+.br-t{fill:var(--ouro2);font:700 12px var(--f-display);letter-spacing:.08em}
+.brasao64 svg{max-width:220px;margin:0 auto}
+.credito64{text-align:center;font-family:var(--f-display);letter-spacing:.06em;margin:22px 0 0;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+.rodape-credito{text-align:center;padding:26px 16px 34px;color:var(--tinta2);font-size:.9rem}.rodape-credito strong{display:block;font-family:var(--f-display);letter-spacing:.06em}
+@media (max-width:860px){.resumo64{grid-template-columns:repeat(2,minmax(0,1fr))}.ilus64{grid-template-columns:minmax(0,1fr)}}
 </style>
 <link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/realmetaverso/guildas/" data-rmv-bilingual>
 <link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/realmetaverso/en/guildas/" data-rmv-bilingual>
@@ -99,7 +149,7 @@ table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left
 <script src="/realmetaverso/assets/leitura.js" defer data-rmv-bilingual></script>
 </head><body>
 <a class="pular" href="#registro">Pular para o registro</a>
-<div class="topo"><a class="marca" href="../">Realmetaverso<span>Junta das Guildas</span></a><button class="btn" id="b-pele" type="button" aria-pressed="false">📜 <span class="rot">Pergaminho</span></button><button class="btn" id="b-fonte" type="button" aria-pressed="false">🔤 <span class="rot">Fonte de leitura</span></button><a class="btn" href="../codice/">📖 <span class="rot">Códice Vivo</span></a><a class="btn" href="#ato">⚖️ <span class="rot">Ato </span>nº 53</a><a class="btn forte" href="#ato63">🏰 <span class="rot">Ato </span>nº 63</a></div>
+<div class="topo"><a class="marca" href="../">Realmetaverso<span>Junta das Guildas</span></a><button class="btn" id="b-pele" type="button" aria-pressed="false">📜 <span class="rot">Pergaminho</span></button><button class="btn" id="b-fonte" type="button" aria-pressed="false">🔤 <span class="rot">Fonte de leitura</span></button><a class="btn" href="../codice/">📖 <span class="rot">Códice Vivo</span></a><a class="btn" href="#ato">⚖️ <span class="rot">Ato </span>nº 53</a><a class="btn" href="#ato63">🏰 <span class="rot">Ato </span>nº 63</a><a class="btn forte" href="#ato64">🪞 <span class="rot">Ato </span>nº 64</a></div>
 
 <header class="cx capa" id="inicio">
 <div><p class="edicao">Diário Oficial nº 023 · Ato nº 53 · 25/11/2026</p><h1>Junta das Guildas</h1>
@@ -108,7 +158,7 @@ table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left
 <figure class="mesa" style="margin:0"><svg id="mesa" viewBox="0 0 640 380" role="group" aria-label="A Mesa da Junta: treze escudos de ofício em volta do Brasão da Empresa. Toque num escudo para filtrar o registro."></svg><p>Toque num escudo para ver só aquele ofício.</p></figure>
 </header>
 
-<div class="cx aviso"><p><b>⚠️ Ponte com o mundo real (Art. 50-B):</b> as empresas aparecem como homenagem e não endossam esta obra; nenhuma é ligada, na realidade, à magia ou ao reino. Os números vêm de fontes públicas e da Auditoria das Empresas 360X v2.5 (método próprio e preliminar). \1 Pelo <a href="#ato63">Ato nº 63, Art. 20</a>, notas, selos, XP, graus e pódio das empresas reais ficam fora do ar até a revisão jurídica.</p></div>
+<div class="cx aviso"><p><b>⚠️ Ponte com o mundo real (Art. 50-B):</b> as empresas aparecem como homenagem e não endossam esta obra; nenhuma é ligada, na realidade, à magia ou ao reino. Os números vêm de fontes públicas e da Auditoria das Empresas 360X v2.5 (método próprio e preliminar). Pelo <a href="#ato63">Ato nº 63, Art. 20</a>, notas, selos, XP, graus e pódio das empresas reais ficam fora do ar até a revisão jurídica.</p></div>
 
 <section class="cx" aria-label="Placar da Junta"><div class="placar" id="placar"></div></section>
 
@@ -204,6 +254,97 @@ table{border-collapse:collapse;width:100%;font-size:.95rem}th,td{text-align:left
 <ol class="art"><li>Ficam os nomes <b>Guildas Encantadas</b> e <b>Tesouro de Honra</b>.</li><li><b>Degrau 1.000</b> e <b>Semente 2.000</b> XP por pessoa.</li><li><b>Regra dos Três Terços</b> em partes iguais.</li><li><b>Nenhuma empresa é destruída</b>: 12 meses de Caminho de Correção, 4 divisões, rebaixamento e acesso com Subsídio Cósmico (Título VII). Fecha a pendência do Ato nº 59.</li><li>A página <b>Junta das Guildas</b> deixa de mostrar notas, selos, XP, graus e pódio das empresas reais até a revisão jurídica (Art. 20).</li><li>A <b>ratificação das Guildas</b> (Art. 3º) entra neste Ato; o Diário nº 030 fica com o Mandado e a Apostila nº 2 ao Ato nº 56.</li></ol>
 
 </div></section>
+
+<section class="cx sec" id="ato64"><div class="selo-novo">✨ Novo · 08/12/2026</div><h2>🪞 Ato nº 64 · Do Espelho da Índole</h2><p class="lead">Diário Oficial nº 034, de 8 de dezembro de 2026. Ratificado pelo autor, com o Art. 9º aprovado. Completa o Título IV do <a href="#ato63">Ato nº 63</a>: além dos números do Brasão, cada guilda passa a ter a sua <b>Aura</b>, a conduta medida pelo método Índole 360.</p>
+
+<div class="resumo64">
+<div class="r64"><span>🔷</span><b>Mana</b><small>nota do Brasão (ITR-360X): os números</small></div>
+<div class="r64"><span>✨</span><b>Aura</b><small>nota de Índole (10 eixos, 0 a 100): a conduta</small></div>
+<div class="r64"><span>⚖️</span><b>Reflexo</b><small>Aura − Mana: o que falta, transparência ou conduta</small></div>
+<div class="r64"><span>🌟</span><b>Guardiã da Conduta</b><small>Aura 75+ com painel completo: +5.000 XP por ciclo</small></div>
+</div>
+
+<div class="ilus64">
+<figure class="quadro">
+<svg viewBox="0 0 560 470" role="img" aria-labelledby="q64t q64d"><title id="q64t">O Espelho da Índole: Aura × Mana</title><desc id="q64d">Gráfico com a Mana no eixo horizontal e a Aura no vertical. A faixa diagonal é o Espelho Alinhado; acima dela fica o Livro Fechado e abaixo a Torre de Números. Seis guildas inventadas mostram cada caso.</desc>
+<defs><linearGradient id="q64g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#4fd8e8" stop-opacity=".10"/><stop offset="1" stop-color="#d9b25f" stop-opacity=".22"/></linearGradient>
+<radialGradient id="q64a" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f2d38a"/><stop offset="1" stop-color="#f2d38a" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(60,20)">
+<rect width="460" height="400" rx="14" class="q-fundo"/>
+<!-- faixas da Aura (y): 0..100 -> 400..0 ; x: 0..100 -> 0..460 -->
+<rect y="0" width="460" height="100" class="q-fx f-clara"/><rect y="100" width="460" height="60" class="q-fx f-serena"/><rect y="160" width="460" height="80" class="q-fx f-lapid"/><rect y="240" width="460" height="160" class="q-fx f-ref"/>
+<!-- Espelho Alinhado: Aura entre Mana-10 e Mana+20 -->
+<polygon points="0,320 368,0 460,0 460,40 46,400 0,400" fill="url(#q64g)" class="q-banda"/>
+<line x1="0" y1="400" x2="460" y2="0" class="q-diag"/>
+<text x="40" y="40" class="q-rot">📕 Livro Fechado</text><text x="40" y="58" class="q-sub">conduta acima dos dados abertos</text>
+<text x="300" y="360" class="q-rot">🏛️ Torre de Números</text><text x="300" y="378" class="q-sub">números acima da conduta</text>
+<text x="58" y="322" class="q-rot q-giro" transform="rotate(-41 58 322)">⚖️ Espelho Alinhado</text>
+<g class="q-pt"><circle cx="322" cy="76" r="22" fill="url(#q64a)"/><circle cx="322" cy="76" r="8"/><text x="334" y="70">Cristais da Ibiapaba 🌟</text></g>
+<g class="q-pt"><circle cx="331" cy="104" r="8"/><text x="343" y="112">Pão do Acaraú</text></g>
+<g class="q-pt nev"><circle cx="138" cy="148" r="8"/><text x="150" y="146">Lápis de Sobral ☁️</text></g>
+<g class="q-pt"><circle cx="386" cy="136" r="8"/><text x="292" y="160">Velas de Jericoacoara</text></g>
+<g class="q-pt"><circle cx="230" cy="208" r="8"/><text x="242" y="214">Cura do Jaguaribe</text></g>
+<g class="q-pt"><circle cx="189" cy="260" r="8"/><text x="201" y="266">Ferro do Cariri</text></g>
+</g>
+<g class="q-eixo"><text x="290" y="455" text-anchor="middle">🔷 Mana (nota do Brasão) →</text><text x="22" y="220" text-anchor="middle" transform="rotate(-90 22 220)">✨ Aura (Índole) →</text>
+<text x="60" y="438">0</text><text x="512" y="438">100</text><text x="40" y="424">0</text><text x="30" y="28">100</text></g>
+</svg>
+<figcaption>Guildas inventadas [M], só para mostrar o método. As Auras de empresas reais estão em revisão jurídica (Ato nº 59, Art. 4º).</figcaption>
+</figure>
+
+<div class="lado64">
+<figure class="faixas">
+<svg viewBox="0 0 420 120" role="img" aria-label="As cinco faixas da Aura"><defs><linearGradient id="fx64" x1="0" x2="1"><stop offset="0" stop-color="#7a6a9e"/><stop offset=".4" stop-color="#4fd8e8"/><stop offset=".75" stop-color="#7fd49b"/><stop offset="1" stop-color="#f2d38a"/></linearGradient></defs>
+<rect x="10" y="40" width="400" height="22" rx="11" fill="url(#fx64)"/>
+<g class="fx-t"><text x="50" y="30">🔧 Reforma</text><text x="150" y="30">💠 Lapidação</text><text x="255" y="30">🌤️ Serena</text><text x="330" y="30">🌟 Clara</text><text x="392" y="30">☀️</text>
+<text x="10" y="82">0</text><text x="164" y="82">40</text><text x="244" y="82">60</text><text x="304" y="82">75</text><text x="364" y="82">90</text><text x="396" y="82">100</text></g>
+<text x="210" y="110" text-anchor="middle" class="fx-s">☁️ Aura em névoa: painel com mais de 30% dos eixos sem dado público</text>
+</svg></figure>
+
+<figure class="brasao64">
+<svg viewBox="0 0 200 252" role="img" aria-label="Brasão da Guardiã da Conduta: escudo com espelho e estrela">
+<defs><linearGradient id="br64" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2350"/><stop offset="1" stop-color="#0f1a33"/></linearGradient><linearGradient id="br64o" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f2d38a"/><stop offset="1" stop-color="#b8862b"/></linearGradient><radialGradient id="br64e" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#e9fbff"/><stop offset=".6" stop-color="#4fd8e8"/><stop offset="1" stop-color="#1f6b84"/></radialGradient></defs>
+<path d="M100 8 L184 36 V108 C184 160 148 198 100 222 C52 198 16 160 16 108 V36 Z" fill="url(#br64)" stroke="url(#br64o)" stroke-width="6"/>
+<ellipse cx="100" cy="102" rx="44" ry="56" fill="url(#br64e)" stroke="url(#br64o)" stroke-width="5"/>
+<path d="M78 74 q10 -12 26 -10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+<path d="M100 82 l7 15 16 2 -12 11 3 16 -14 -8 -14 8 3 -16 -12 -11 16 -2 z" fill="url(#br64o)"/>
+<path d="M58 176 h84" stroke="url(#br64o)" stroke-width="4" stroke-linecap="round"/>
+<text x="100" y="246" text-anchor="middle" class="br-t">GUARDIÃ DA CONDUTA</text>
+</svg>
+<figcaption>🌟 Brasão da Guardiã da Conduta: o espelho que mostra a estrela por dentro.</figcaption>
+</figure>
+</div>
+</div>
+
+<h3 class="apost">📐 Artigos</h3>
+<p class="art"><b>Art. 1º · Do Espelho.</b> Cada guilda com painel Índole 360 passa a exibir, ao lado da <b>Mana</b> (nota do Brasão, ITR-360X), a sua <b>Aura</b> (nota de Índole, 0 a 100).</p>
+<p class="art"><b>Art. 2º · Das faixas da Aura.</b> ☀️ <b>Solar</b> (90 a 100) · 🌟 <b>Clara</b> (75 a 89) · 🌤️ <b>Serena</b> (60 a 74) · 💠 <b>Em lapidação</b> (40 a 59) · 🔧 <b>Em reforma</b> (abaixo de 40).</p>
+<p class="art"><b>Art. 3º · Da Aura em névoa.</b> Painel provisório, com mais de 30% dos eixos sem dado público, leva o sinal ☁️. Aura em névoa não se compara com Aura completa e não concede título.</p>
+<p class="art"><b>Art. 4º · Lei do Duplo Espelho.</b> <b>Reflexo = Aura − Mana.</b> 📕 <b>Livro Fechado</b> (+20 ou mais): a conduta conhecida é melhor que os dados auditados que a guilda publica; missão: abrir os livros. 🏛️ <b>Torre de Números</b> (−10 ou menos): os números são fortes, mas a conduta ainda fica abaixo deles; missão: transformar resultado em conduta. ⚖️ <b>Espelho Alinhado</b>: as duas medidas contam a mesma história. Livro Fechado não é acusação: é falta de transparência, nunca prova de má conduta.</p>
+<p class="art"><b>Art. 5º · Da Guardiã da Conduta.</b> A guilda com Aura Clara ou Solar <b>e</b> painel completo recebe o título de 🌟 <b>Guardiã da Conduta</b>, renovado a cada nova auditoria.</p>
+<p class="art"><b>Art. 6º · Do Santuário Comum da Cura.</b> O sistema público de saúde, que não tem lucro nem acionistas, entra no reino como <b>Santuário</b>, fora da Junta e do XP. Sua Aura resume evidências de várias gestões e não avalia governo algum.</p>
+<p class="art"><b>Art. 7º · Da Aura por revelar.</b> A guilda ainda sem painel Índole recebe o sinal 🔮 <b>Aura por revelar</b>, e a Missão ganha a tarefa “receber o painel Índole 360”. Não ter Aura não reduz XP nem Brasão.</p>
+<p class="art"><b>Art. 8º · Da presunção de inocência e do conflito declarado.</b> Fato não é acusação, acusação não é condenação, e todo caso se lê pelo desfecho. O redator (Claude) é modelo da Anthropic, guilda avaliada pelo mesmo método; o conflito fica declarado.</p>
+<p class="art"><b>Art. 9º · Da Bênção da Aura</b> (aprovado pelo autor). A Guardiã da Conduta soma <b>+5.000 XP de Honra</b> por ciclo de auditoria, enquanto mantiver o título. Entra no Tesouro de Honra como parte da fonte <b>Obra</b> (Ato nº 63, Art. 5º), porque a Aura também vem de evidência auditada.</p>
+<p class="art"><b>Art. 10 · Da divulgação.</b> Pelo Ato nº 59, Art. 4º, e pelo Ato nº 63, Art. 20, as Auras de empresas reais só vão ao site público depois de revisão jurídica. Até lá, esta página mostra o método com guildas inventadas.</p>
+<p class="art"><b>Art. 11 · Do uso nominativo.</b> As marcas pertencem aos seus titulares e aparecem como homenagem, sem afiliação nem endosso (Art. 50-B).</p>
+
+<h3 class="apost">🧪 Exemplo de leitura (guildas inventadas [M])</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Guilda</th><th>Ofício</th><th>🔷 Mana</th><th>✨ Aura</th><th>Reflexo</th><th>Sinal</th></tr></thead><tbody>
+<tr><td><b>Cristais da Ibiapaba</b></td><td>💎 Cristais</td><td>70</td><td>81 🌟 Clara</td><td>+11</td><td>⚖️ Alinhado · 🌟 Guardiã (+5.000 XP)</td></tr>
+<tr><td><b>Pão do Acaraú</b></td><td>🌾 Celeiro</td><td>72</td><td>74 🌤️ Serena</td><td>+2</td><td>⚖️ Alinhado</td></tr>
+<tr><td><b>Velas de Jericoacoara</b></td><td>🛞 Rotas</td><td>84</td><td>66 🌤️ Serena</td><td>−18</td><td>🏛️ Torre de Números</td></tr>
+<tr><td><b>Lápis de Sobral</b></td><td>🪶 Escribas</td><td>30</td><td>63 ☁️ em névoa</td><td>+33</td><td>📕 Livro Fechado</td></tr>
+<tr><td><b>Cura do Jaguaribe</b></td><td>⚕️ Cura</td><td>50</td><td>48 💠 Em lapidação</td><td>−2</td><td>⚖️ Alinhado</td></tr>
+<tr><td><b>Ferro do Cariri</b></td><td>🔥 Forja</td><td>41</td><td>35 🔧 Em reforma</td><td>−6</td><td>⚖️ Alinhado</td></tr>
+</tbody></table></div>
+
+<h3 class="apost">🤓 Curiosidades</h3>
+<p class="art">✨ <b>Aura</b> vem do grego <i>aúra</i>, “brisa, sopro”: o que se percebe em volta de alguém sem ser o corpo. Por isso a Aura mede a conduta, e a Mana, os números. 🛡️ No mito, Perseu venceu a Medusa olhando o reflexo no escudo polido; o Espelho da Índole também olha a empresa pelo reflexo das provas, sem se petrificar no julgamento.</p>
+<p class="art"><b>Vigência (Ato nº 48).</b> Cria: a Aura, o Reflexo, a Guardiã da Conduta e o Santuário Comum da Cura. Altera: soma a Bênção da Aura à fonte Obra do Ato nº 63, Art. 5º. Revoga: nada. Mantém: a Lei do XP Auditado, o Ato nº 59, Art. 4º, e todo o cânone.</p>
+<p class="nota">Nota do redator: a pedido do autor (“INTEGRE AO REALMETAVERSO”), com ratificação em 08/12/2026. O Diário completo, com as Auras das 36 guildas avaliadas, está em PDF no projeto da Auditoria, fora do site até a revisão jurídica.</p>
+<p class="credito64">ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</p>
+</section>
 
 <footer class="rodape"><p><strong>ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</strong></p><p>Autor e assessor estratégico do Realmetaverso: o que ele fornece são sugestões. Redação, cálculo e revisão: Claude, com a Equipe 360X. Sobral, Ceará, 25 de novembro de 2026.</p><p>Obra de ficção, filosofia e worldbuilding. As normas valem apenas dentro do Realmetaverso. Grato desde já!</p></footer>
 
