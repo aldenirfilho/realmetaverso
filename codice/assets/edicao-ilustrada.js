@@ -89,7 +89,10 @@ function entrar(cx,raiz){
      d:'Do Cubo sobre Sobral partem as 13 Faixas de 7 tons do Espectro do Mérito, que alcançam cidades e continentes.',credito:'Ilustração vetorial de Claude, 08/12/2026.'},
     {k:'chamas',n:'XI',t:'As Treze Chamas da Junta',sec:'leis',id:'lei-guildas-encantadas',
      alt:'O Cubo dourado flutua no céu noturno sobre uma praça de quatro terraços em anel, de fora para dentro Base, Bronze, Prata e Ouro; em volta, treze braseiros com chamas acesas, cada um com o nome de um Ofício, mandam fios de luz dourada ao Cubo.',
-     d:'As 13 guildas-ofício guardam a sua Chama, que nunca se apaga, em volta do Cubo; os quatro terraços são as divisões da Junta, e a fortuna de cada uma é medida em honra.',credito:'Ilustração vetorial de Claude, 08/12/2026.'}
+     d:'As 13 guildas-ofício guardam a sua Chama, que nunca se apaga, em volta do Cubo; os quatro terraços são as divisões da Junta, e a fortuna de cada uma é medida em honra.',credito:'Ilustração vetorial de Claude, 08/12/2026.'},
+    {k:'anjo',n:'XII',t:'A Antítese que guarda a honra',sec:'leis',id:'lei-anjo',
+     alt:'No céu noturno sobre Sobral, duas figuras de luz lado a lado, na mesma altura, seguram juntas um escudo: a da esquerda em vermelho, a da direita, com asas, em verde, a cor complementar. Atrás delas, uma escada de luz sobe até três clarões dourados.',
+     d:'A pessoa e o seu Anjo da Guarda, de cores complementares, no mesmo patamar; acima, a Escada Celeste do Ato nº 66.',credito:'Ilustração vetorial de Claude, 08/12/2026.'}
   ];
   const PERCURSOS=[
     {t:'Conhecer este universo',a:'genese',d:'Da origem dos mundos às histórias que os habitam.',

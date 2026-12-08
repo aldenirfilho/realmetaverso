@@ -89,7 +89,10 @@ function entrar(cx,raiz){
      d:"From the Cube above Sobral, the 13 Bands of 7 tones of the Spectrum of Merit reach cities and continents.",credito:"Vector illustration by Claude, 8 December 2026."},
     {k:'chamas',n:'XI',t:"The Thirteen Flames of the Board",sec:'leis',id:'lei-guildas-encantadas',
      alt:"The golden Cube floats in the night sky above a plaza of four ring-shaped terraces, from outside in Base, Bronze, Silver and Gold; around it, thirteen braziers with lit flames, each bearing the name of a Craft, send threads of golden light up to the Cube.",
-     d:"The 13 craft-guilds keep their Flame, which never goes out, around the Cube; the four terraces are the Board's divisions, and each guild's fortune is measured in honor.",credito:"Vector illustration by Claude, 8 December 2026."}
+     d:"The 13 craft-guilds keep their Flame, which never goes out, around the Cube; the four terraces are the Board's divisions, and each guild's fortune is measured in honor.",credito:"Vector illustration by Claude, 8 December 2026."},
+    {k:'anjo',n:'XII',t:"The Antithesis that Guards Honour",sec:'leis',id:'lei-anjo',
+     alt:"In the night sky above Sobral, two figures of light stand side by side at the same height, holding a shield together: the one on the left in red, the winged one on the right in green, its complementary colour. Behind them a ladder of light rises to three golden glows.",
+     d:"A person and their Guardian Angel, in complementary colours, on the same level; above, the Celestial Ladder of Act No. 66.",credito:"Vector illustration by Claude, 8 December 2026."}
   ];
   const PERCURSOS=[
     {t:"Discover this universe",a:'genese',d:"From the origins of worlds to the stories that inhabit them.",
