@@ -92,7 +92,10 @@ function entrar(cx,raiz){
      d:'As 13 guildas-ofício guardam a sua Chama, que nunca se apaga, em volta do Cubo; os quatro terraços são as divisões da Junta, e a fortuna de cada uma é medida em honra.',credito:'Ilustração vetorial de Claude, 08/12/2026.'},
     {k:'anjo',n:'XII',t:'A Antítese que guarda a honra',sec:'leis',id:'lei-anjo',
      alt:'No céu noturno sobre Sobral, duas figuras de luz lado a lado, na mesma altura, seguram juntas um escudo: a da esquerda em vermelho, a da direita, com asas, em verde, a cor complementar. Atrás delas, uma escada de luz sobe até três clarões dourados.',
-     d:'A pessoa e o seu Anjo da Guarda, de cores complementares, no mesmo patamar; acima, a Escada Celeste do Ato nº 66.',credito:'Ilustração vetorial de Claude, 08/12/2026.'}
+     d:'A pessoa e o seu Anjo da Guarda, de cores complementares, no mesmo patamar; acima, a Escada Celeste do Ato nº 66.',credito:'Ilustração vetorial de Claude, 08/12/2026.'},
+    {k:'reciproca',n:'XIII',t:'A Reciprocidade Espectral Austral',sec:'leis',id:'lei-anjo',
+     alt:'No céu noturno sobre Sobral, o Cruzeiro do Sul brilha no centro de uma roda de oito cores ligadas aos pares; embaixo, uma figura vermelha e um anjo verde de asas trocam dois arcos de luz, um em cada sentido.',
+     d:'O treino nos dois sentidos: o Anjo ensina a cor oposta e aprende com o protegido o que importa, sob o Cruzeiro do Sul (Ato nº 66, Arts. 10 e 12-A).',credito:'Ilustração vetorial de Claude, 08/12/2026.'}
   ];
   const PERCURSOS=[
     {t:'Conhecer este universo',a:'genese',d:'Da origem dos mundos às histórias que os habitam.',

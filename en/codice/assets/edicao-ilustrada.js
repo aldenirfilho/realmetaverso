@@ -92,7 +92,10 @@ function entrar(cx,raiz){
      d:"The 13 craft-guilds keep their Flame, which never goes out, around the Cube; the four terraces are the Board's divisions, and each guild's fortune is measured in honor.",credito:"Vector illustration by Claude, 8 December 2026."},
     {k:'anjo',n:'XII',t:"The Antithesis that Guards Honour",sec:'leis',id:'lei-anjo',
      alt:"In the night sky above Sobral, two figures of light stand side by side at the same height, holding a shield together: the one on the left in red, the winged one on the right in green, its complementary colour. Behind them a ladder of light rises to three golden glows.",
-     d:"A person and their Guardian Angel, in complementary colours, on the same level; above, the Celestial Ladder of Act No. 66.",credito:"Vector illustration by Claude, 8 December 2026."}
+     d:"A person and their Guardian Angel, in complementary colours, on the same level; above, the Celestial Ladder of Act No. 66.",credito:"Vector illustration by Claude, 8 December 2026."},
+    {k:'reciproca',n:'XIII',t:"The Southern Spectral Reciprocity",sec:'leis',id:'lei-anjo',
+     alt:"In the night sky above Sobral, the Southern Cross shines at the centre of a wheel of eight colours linked in pairs; below, a red figure and a winged green angel exchange two arcs of light, one in each direction.",
+     d:"Training in both directions: the Angel teaches the opposite colour and learns from the person what matters, under the Southern Cross (Act No. 66, Arts. 10 and 12-A).",credito:"Vector illustration by Claude, 8 December 2026."}
   ];
   const PERCURSOS=[
     {t:"Discover this universe",a:'genese',d:"From the origins of worlds to the stories that inhabit them.",
