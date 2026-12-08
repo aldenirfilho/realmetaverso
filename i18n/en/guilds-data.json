@@ -207,19 +207,6 @@
       "setor": "Software and cloud",
       "oficio": "espelhos",
       "casa": "inc",
-      "itr": 93.0,
-      "selo": "Ouro",
-      "cob": 8,
-      "p": {
-        "fin": 100,
-        "ino": 100,
-        "acio": 100,
-        "soc": 100,
-        "inc": 100,
-        "eti": 88,
-        "esp": 40,
-        "amb": 100
-      },
       "pr": {
         "5": [
           "p",
@@ -242,9 +229,6 @@
         6,
         4
       ],
-      "base": 92980,
-      "xp": 122980,
-      "grau": "Oficial",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "Highest net profit in the group and the only company with a neurodiverse hiring program.",
       "fontes": [
@@ -272,19 +256,6 @@
       "setor": "Banking and financial services",
       "oficio": "tesouro",
       "casa": "soc",
-      "itr": 85.1,
-      "selo": "Ouro",
-      "cob": 7,
-      "p": {
-        "fin": 100,
-        "ino": null,
-        "acio": 78,
-        "soc": 100,
-        "inc": 70,
-        "eti": 88,
-        "esp": 60,
-        "amb": 100
-      },
       "pr": {
         "2": [
           "p",
@@ -312,9 +283,6 @@
         4,
         3
       ],
-      "base": 85079,
-      "xp": 125079,
-      "grau": "Mestre",
       "instr": "Stock options (Law 6,404, Art. 168) + profit-sharing (Law 10,101)",
       "destaque": "Highest profit in Brazilian banking history (R$46.8 billion) and R$867.6 million in social investment.",
       "fontes": [
@@ -342,19 +310,6 @@
       "setor": "Electronics and semiconductors",
       "oficio": "cristais",
       "casa": "amb",
-      "itr": 78.9,
-      "selo": "Prata",
-      "cob": 8,
-      "p": {
-        "fin": 68,
-        "ino": 100,
-        "acio": 100,
-        "soc": 75,
-        "inc": 30,
-        "eti": 100,
-        "esp": 40,
-        "amb": 100
-      },
       "pr": {
         "7": [
           "p",
@@ -377,9 +332,6 @@
         6,
         2
       ],
-      "base": 78872,
-      "xp": 103872,
-      "grau": "Oficial",
       "instr": "Employee share ownership association (우리사주조합)",
       "destaque": "R&D of ₩37.7 trillion, 11% of revenue: the highest innovation intensity in the group.",
       "fontes": [
@@ -407,19 +359,6 @@
       "setor": "Consumer technology",
       "oficio": "espelhos",
       "casa": "fin",
-      "itr": 73.8,
-      "selo": "Prata",
-      "cob": 8,
-      "p": {
-        "fin": 100,
-        "ino": 96,
-        "acio": 76,
-        "soc": 80,
-        "inc": 30,
-        "eti": 88,
-        "esp": 40,
-        "amb": 70
-      },
       "pr": {
         "8": [
           "p",
@@ -432,9 +371,6 @@
         10,
         6
       ],
-      "base": 73800,
-      "xp": 83800,
-      "grau": "Aprendiz",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "Highest profit in the group and record R&D, with 74% of profit returned to shareholders.",
       "fontes": [
@@ -462,19 +398,6 @@
       "setor": "Oil, gas, and energy",
       "oficio": "forja",
       "casa": "esp",
-      "itr": 73.8,
-      "selo": "Prata",
-      "cob": 6,
-      "p": {
-        "fin": 100,
-        "ino": null,
-        "acio": 100,
-        "soc": 75,
-        "inc": 0,
-        "eti": 88,
-        "esp": 100,
-        "amb": 70
-      },
       "pr": {
         "2": [
           "p",
@@ -492,9 +415,6 @@
         10,
         8
       ],
-      "base": 73787,
-      "xp": 93787,
-      "grau": "Oficial",
       "instr": "Stock options (Law 6,404, Art. 168) + profit-sharing (Law 10,101)",
       "destaque": "Earned R$110 billion, distributed R$45.2 billion, and sponsors Olympic and Paralympic athletes.",
       "fontes": [
@@ -522,28 +442,12 @@
       "setor": "Social media and AI",
       "oficio": "espelhos",
       "casa": "fin",
-      "itr": 73.6,
-      "selo": "Prata",
-      "cob": 7,
-      "p": {
-        "fin": 100,
-        "ino": 100,
-        "acio": 98,
-        "soc": 55,
-        "inc": 30,
-        "eti": 88,
-        "esp": 0,
-        "amb": 100
-      },
       "pr": {},
       "missao": [
         5,
         6,
         2
       ],
-      "base": 73555,
-      "xp": 73555,
-      "grau": "Aprendiz",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "Net margin of 30% and US$72 billion in AI capex; no sports sponsorship identified.",
       "fontes": [
@@ -571,28 +475,12 @@
       "setor": "Beverages",
       "oficio": "celeiro",
       "casa": "fin",
-      "itr": 71.0,
-      "selo": "Prata",
-      "cob": 7,
-      "p": {
-        "fin": 100,
-        "ino": null,
-        "acio": 83,
-        "soc": 80,
-        "inc": 35,
-        "eti": 88,
-        "esp": 40,
-        "amb": 70
-      },
       "pr": {},
       "missao": [
         5,
         9,
         10
       ],
-      "base": 70990,
-      "xp": 70990,
-      "grau": "Aprendiz",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "Operating margin of 28.7% and Olympic sponsorship since 1928.",
       "fontes": [
@@ -620,28 +508,12 @@
       "setor": "Search, YouTube, cloud, and AI",
       "oficio": "espelhos",
       "casa": "fin",
-      "itr": 69.2,
-      "selo": "Bronze",
-      "cob": 8,
-      "p": {
-        "fin": 100,
-        "ino": 100,
-        "acio": 100,
-        "soc": 55,
-        "inc": 30,
-        "eti": 60,
-        "esp": 40,
-        "amb": 55
-      },
       "pr": {},
       "missao": [
         5,
         10,
         2
       ],
-      "base": 69175,
-      "xp": 69175,
-      "grau": "Aprendiz",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "First on the list to exceed US$400 billion in revenue, with US$61 billion in R&D; found liable for monopoly practices in the USA and Europe.",
       "fontes": [
@@ -669,19 +541,6 @@
       "setor": "Commercial aviation and airport services (dnata)",
       "oficio": "rotas",
       "casa": "esp",
-      "itr": 69.2,
-      "selo": "Bronze",
-      "cob": 7,
-      "p": {
-        "fin": 70,
-        "ino": null,
-        "acio": 100,
-        "soc": 30,
-        "inc": 30,
-        "eti": 95,
-        "esp": 100,
-        "amb": 70
-      },
       "pr": {
         "5": [
           "parcial",
@@ -699,9 +558,6 @@
         7,
         8
       ],
-      "base": 69151,
-      "xp": 84151,
-      "grau": "Oficial",
       "instr": "Dubai state-owned company, with no publicly traded shares: profit-sharing only",
       "destaque": "World’s most profitable airline in 2025–26 and the first certified to welcome autistic passengers.",
       "fontes": [
@@ -729,19 +585,6 @@
       "setor": "Retail and cloud",
       "oficio": "mercado",
       "casa": "ino",
-      "itr": 68.1,
-      "selo": "Bronze",
-      "cob": 8,
-      "p": {
-        "fin": 54,
-        "ino": 100,
-        "acio": 100,
-        "soc": 55,
-        "inc": 30,
-        "eti": 60,
-        "esp": 40,
-        "amb": 85
-      },
       "pr": {
         "8": [
           "p",
@@ -754,9 +597,6 @@
         10,
         2
       ],
-      "base": 68052,
-      "xp": 78052,
-      "grau": "Aprendiz",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "Highest revenue in the group; pays no dividends and reinvests profit.",
       "fontes": [
@@ -784,19 +624,6 @@
       "setor": "Electric cars and batteries",
       "oficio": "rotas",
       "casa": "esp",
-      "itr": 63.7,
-      "selo": "Bronze",
-      "cob": 7,
-      "p": {
-        "fin": 20,
-        "ino": 79,
-        "acio": 100,
-        "soc": 75,
-        "inc": 0,
-        "eti": 60,
-        "esp": 100,
-        "amb": 70
-      },
       "pr": {
         "8": [
           "p",
@@ -809,9 +636,6 @@
         10,
         12
       ],
-      "base": 63745,
-      "xp": 73745,
-      "grau": "Aprendiz",
       "instr": "Employee share plan on the listing exchange",
       "destaque": "Invests almost twice its profit in R&D, but carries the Camaçari case.",
       "fontes": [
@@ -839,19 +663,6 @@
       "setor": "Beverages",
       "oficio": "celeiro",
       "casa": "esp",
-      "itr": 59.4,
-      "selo": "Bronze",
-      "cob": 6,
-      "p": {
-        "fin": 91,
-        "ino": null,
-        "acio": 30,
-        "soc": 55,
-        "inc": 0,
-        "eti": 100,
-        "esp": 100,
-        "amb": 65
-      },
       "pr": {
         "6": [
           "p",
@@ -874,9 +685,6 @@
         2,
         1
       ],
-      "base": 59378,
-      "xp": 84378,
-      "grau": "Oficial",
       "instr": "Stock options (Law 6,404, Art. 168) + profit-sharing (Law 10,101)",
       "destaque": "Margin of 18% and sponsor of the Brazilian National Team (men’s and women’s) since 2001.",
       "fontes": [
@@ -904,19 +712,6 @@
       "setor": "AI chips and graphics cards",
       "oficio": "cristais",
       "casa": "fin",
-      "itr": 58.8,
-      "selo": "Bronze",
-      "cob": 6,
-      "p": {
-        "fin": 100,
-        "ino": 86,
-        "acio": 100,
-        "soc": 30,
-        "inc": 0,
-        "eti": 88,
-        "esp": 0,
-        "amb": 50
-      },
       "pr": {
         "7": [
           "p",
@@ -929,9 +724,6 @@
         2,
         6
       ],
-      "base": 58849,
-      "xp": 68849,
-      "grau": "Aprendiz",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "Highest profit on the list (US$120 billion) and revenue up 65%; has an internal support group for employees with ADHD.",
       "fontes": [
@@ -959,19 +751,6 @@
       "setor": "Chips and semiconductor factories",
       "oficio": "cristais",
       "casa": "inc",
-      "itr": 58.8,
-      "selo": "Bronze",
-      "cob": 6,
-      "p": {
-        "fin": 0,
-        "ino": 100,
-        "acio": null,
-        "soc": 30,
-        "inc": 65,
-        "eti": 100,
-        "esp": 0,
-        "amb": 65
-      },
       "pr": {
         "5": [
           "p",
@@ -994,9 +773,6 @@
         6,
         12
       ],
-      "base": 58757,
-      "xp": 83757,
-      "grau": "Oficial",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "Score of 100 for disability inclusion, but posted a loss in 2025 and cut approximately 24,000 jobs.",
       "fontes": [
@@ -1024,19 +800,6 @@
       "setor": "Cosmetics and beauty",
       "oficio": "herbario",
       "casa": "soc",
-      "itr": 58.2,
-      "selo": "Bronze",
-      "cob": 6,
-      "p": {
-        "fin": 10,
-        "ino": 63,
-        "acio": null,
-        "soc": 100,
-        "inc": 30,
-        "eti": 100,
-        "esp": 0,
-        "amb": 70
-      },
       "pr": {
         "2": [
           "p",
@@ -1059,9 +822,6 @@
         6,
         9
       ],
-      "base": 58196,
-      "xp": 83196,
-      "grau": "Oficial",
       "instr": "Stock options (Law 6,404, Art. 168) + profit-sharing (Law 10,101)",
       "destaque": "All profit from the Crer Para Ver range goes to public education: over R$610 million in 30 years.",
       "fontes": [
@@ -1089,19 +849,6 @@
       "setor": "Computers, servers, and phones",
       "oficio": "cristais",
       "casa": "esp",
-      "itr": 57.7,
-      "selo": "Bronze",
-      "cob": 8,
-      "p": {
-        "fin": 12,
-        "ino": 30,
-        "acio": 100,
-        "soc": 30,
-        "inc": 35,
-        "eti": 100,
-        "esp": 100,
-        "amb": 65
-      },
       "pr": {
         "5": [
           "p",
@@ -1129,9 +876,6 @@
         8,
         12
       ],
-      "base": 57704,
-      "xp": 92704,
-      "grau": "Mestre",
       "instr": "Employee share plan on the listing exchange",
       "destaque": "Best year in its history and recognized for disability inclusion in Brazil as well.",
       "fontes": [
@@ -1159,19 +903,6 @@
       "setor": "Mobile phones",
       "oficio": "cristais",
       "casa": "esp",
-      "itr": 57.7,
-      "selo": "Bronze",
-      "cob": 8,
-      "p": {
-        "fin": 12,
-        "ino": 30,
-        "acio": 100,
-        "soc": 30,
-        "inc": 35,
-        "eti": 100,
-        "esp": 100,
-        "amb": 65
-      },
       "pr": {
         "5": [
           "p",
@@ -1194,9 +925,6 @@
         8,
         7
       ],
-      "base": 57704,
-      "xp": 82704,
-      "grau": "Oficial",
       "instr": "Through Lenovo Group, on the Hong Kong Stock Exchange",
       "destaque": "Lenovo Group’s mobile phone brand: group figures, its own sports activities.",
       "fontes": [
@@ -1224,19 +952,6 @@
       "setor": "Stationery, art supplies, and cosmetics",
       "oficio": "escribas",
       "casa": "amb",
-      "itr": 57.6,
-      "selo": "Em apuração",
-      "cob": 3,
-      "p": {
-        "fin": null,
-        "ino": null,
-        "acio": null,
-        "soc": 80,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 100
-      },
       "pr": {
         "8": [
           "parcial",
@@ -1259,9 +974,6 @@
         6,
         2
       ],
-      "base": 57647,
-      "xp": 72647,
-      "grau": "Oficial",
       "instr": "Privately held family business: internal participation, with Germany’s €2,000/year exemption",
       "destaque": "Family-owned for 9 generations; the world’s largest pencil factory is in São Carlos (São Paulo). Profit not disclosed.",
       "fontes": [
@@ -1289,19 +1001,6 @@
       "setor": "Phones, electronics, and electric cars",
       "oficio": "cristais",
       "casa": "acio",
-      "itr": 57.5,
-      "selo": "Bronze",
-      "cob": 7,
-      "p": {
-        "fin": 45,
-        "ino": 72,
-        "acio": 100,
-        "soc": 55,
-        "inc": 30,
-        "eti": 88,
-        "esp": 0,
-        "amb": 35
-      },
       "pr": {
         "8": [
           "p",
@@ -1314,9 +1013,6 @@
         6,
         2
       ],
-      "base": 57477,
-      "xp": 67477,
-      "grau": "Aprendiz",
       "instr": "Employee share plan on the listing exchange",
       "destaque": "R&D of CN¥33.1 billion, almost as large as profit; electric cars exceeded CN¥100 billion in revenue.",
       "fontes": [
@@ -1344,19 +1040,6 @@
       "setor": "Games, music, cinema, and sensors",
       "oficio": "arenas",
       "casa": "acio",
-      "itr": 56.8,
-      "selo": "Bronze",
-      "cob": 7,
-      "p": {
-        "fin": 42,
-        "ino": 61,
-        "acio": 100,
-        "soc": 55,
-        "inc": 30,
-        "eti": 100,
-        "esp": 0,
-        "amb": 35
-      },
       "pr": {
         "5": [
           "p",
@@ -1374,9 +1057,6 @@
         2,
         8
       ],
-      "base": 56771,
-      "xp": 71771,
-      "grau": "Oficial",
       "instr": "Employee share ownership association (持株会)",
       "destaque": "Created an adapted controller for players with disabilities and maintains a company specifically to employ people with disabilities.",
       "fontes": [
@@ -1404,28 +1084,12 @@
       "setor": "Automobiles",
       "oficio": "rotas",
       "casa": "acio",
-      "itr": 56.3,
-      "selo": "Bronze",
-      "cob": 8,
-      "p": {
-        "fin": 38,
-        "ino": 30,
-        "acio": 100,
-        "soc": 55,
-        "inc": 30,
-        "eti": 88,
-        "esp": 40,
-        "amb": 70
-      },
       "pr": {},
       "missao": [
         5,
         8,
         2
       ],
-      "base": 56280,
-      "xp": 56280,
-      "grau": "Aprendiz",
       "instr": "Employee share ownership association (持株会)",
       "destaque": "First Japanese company with revenue above ¥50 trillion; profit fell 19% amid US tariffs.",
       "fontes": [
@@ -1453,19 +1117,6 @@
       "setor": "Sporting goods",
       "oficio": "atletas",
       "casa": "esp",
-      "itr": 56.1,
-      "selo": "Bronze",
-      "cob": 7,
-      "p": {
-        "fin": 33,
-        "ino": null,
-        "acio": 69,
-        "soc": 30,
-        "inc": 30,
-        "eti": 100,
-        "esp": 100,
-        "amb": 30
-      },
       "pr": {
         "2": [
           "p",
@@ -1488,9 +1139,6 @@
         7,
         8
       ],
-      "base": 56060,
-      "xp": 81060,
-      "grau": "Oficial",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "Lives through sport: equips the Brazilian National Team and returned US$2.5 billion to shareholders.",
       "fontes": [
@@ -1514,19 +1162,6 @@
       "setor": "Telecommunications, phones, cloud, and smart cars",
       "oficio": "cristais",
       "casa": "ino",
-      "itr": 54.4,
-      "selo": "Em observação",
-      "cob": 7,
-      "p": {
-        "fin": 39,
-        "ino": 100,
-        "acio": 45,
-        "soc": 55,
-        "inc": 30,
-        "eti": 88,
-        "esp": 0,
-        "amb": 35
-      },
       "pr": {
         "1": [
           "p",
@@ -1544,9 +1179,6 @@
         2,
         6
       ],
-      "base": 54404,
-      "xp": 74404,
-      "grau": "Oficial",
       "instr": "Already employee-owned through the union: a model to study",
       "destaque": "Record R&D of CN¥192.3 billion (21.8% of revenue); the company belongs to its employees.",
       "fontes": [
@@ -1574,19 +1206,6 @@
       "setor": "Electronics and home appliances",
       "oficio": "lares",
       "casa": "acio",
-      "itr": 53.4,
-      "selo": "Em observação",
-      "cob": 7,
-      "p": {
-        "fin": 7,
-        "ino": 59,
-        "acio": 100,
-        "soc": 30,
-        "inc": 30,
-        "eti": 100,
-        "esp": 0,
-        "amb": 70
-      },
       "pr": {
         "10": [
           "parcial",
@@ -1599,9 +1218,6 @@
         5,
         6
       ],
-      "base": 53386,
-      "xp": 58386,
-      "grau": "Aprendiz",
       "instr": "Employee share ownership association (우리사주조합)",
       "destaque": "Record revenue, but a margin of 1.4%; no evidence yet identified for social impact and sport.",
       "fontes": [
@@ -1629,19 +1245,6 @@
       "setor": "Automaker",
       "oficio": "rotas",
       "casa": "esp",
-      "itr": 53.3,
-      "selo": "Em observação",
-      "cob": 7,
-      "p": {
-        "fin": 11,
-        "ino": 60,
-        "acio": 100,
-        "soc": 55,
-        "inc": 0,
-        "eti": 60,
-        "esp": 100,
-        "amb": 35
-      },
       "pr": {
         "6": [
           "p",
@@ -1654,9 +1257,6 @@
         10,
         2
       ],
-      "base": 53338,
-      "xp": 63338,
-      "grau": "Aprendiz",
       "instr": "Employee shares with a €2,000/year exemption (§ 3 No. 39 EStG)",
       "destaque": "Invests €19.4 billion in R&D, but was convicted in Brazil over slave labor during the dictatorship.",
       "fontes": [
@@ -1684,19 +1284,6 @@
       "setor": "Commercial aviation and air cargo",
       "oficio": "rotas",
       "casa": "esp",
-      "itr": 51.2,
-      "selo": "Em apuração",
-      "cob": 5,
-      "p": {
-        "fin": 42,
-        "ino": null,
-        "acio": null,
-        "soc": 25,
-        "inc": 0,
-        "eti": 88,
-        "esp": 100,
-        "amb": 70
-      },
       "pr": {
         "6": [
           "p",
@@ -1709,9 +1296,6 @@
         2,
         7
       ],
-      "base": 51181,
-      "xp": 61181,
-      "grau": "Aprendiz",
       "instr": "Qatar state-owned company, with no publicly traded shares: profit-sharing only",
       "destaque": "Named the world’s best airline by Skytrax in 2025 and largest air-cargo carrier, with 12% of the market.",
       "fontes": [
@@ -1739,19 +1323,6 @@
       "setor": "Video games",
       "oficio": "arenas",
       "casa": "fin",
-      "itr": 51.1,
-      "selo": "Em observação",
-      "cob": 6,
-      "p": {
-        "fin": 92,
-        "ino": 77,
-        "acio": 90,
-        "soc": 25,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 0
-      },
       "pr": {
         "10": [
           "parcial",
@@ -1764,9 +1335,6 @@
         2,
         6
       ],
-      "base": 51091,
-      "xp": 56091,
-      "grau": "Aprendiz",
       "instr": "Employee share ownership association (持株会)",
       "destaque": "Revenue almost doubled with the Switch 2; no evidence identified for social impact, inclusion, or sport.",
       "fontes": [
@@ -1794,19 +1362,6 @@
       "setor": "Computers and printing",
       "oficio": "cristais",
       "casa": "esp",
-      "itr": 50.1,
-      "selo": "Em observação",
-      "cob": 7,
-      "p": {
-        "fin": 23,
-        "ino": 29,
-        "acio": 74,
-        "soc": 30,
-        "inc": 0,
-        "eti": 95,
-        "esp": 100,
-        "amb": 70
-      },
       "pr": {
         "6": [
           "p",
@@ -1824,9 +1379,6 @@
         2,
         7
       ],
-      "base": 50114,
-      "xp": 70114,
-      "grau": "Oficial",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "Returned 76% of profit to shareholders and sponsors Ferrari in F1.",
       "fontes": [
@@ -1854,19 +1406,6 @@
       "setor": "Motors, energy, and automation",
       "oficio": "forja",
       "casa": "fin",
-      "itr": 49.8,
-      "selo": "Em observação",
-      "cob": 6,
-      "p": {
-        "fin": 78,
-        "ino": 34,
-        "acio": 90,
-        "soc": 55,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 35
-      },
       "pr": {
         "5": [
           "p",
@@ -1884,9 +1423,6 @@
         8,
         2
       ],
-      "base": 49790,
-      "xp": 64790,
-      "grau": "Oficial",
       "instr": "Stock options (Law 6,404, Art. 168) + profit-sharing (Law 10,101)",
       "destaque": "Record revenue of R$40.8 billion, a margin of 15.6%, and R$1.4 billion in R&D and innovation.",
       "fontes": [
@@ -1914,19 +1450,6 @@
       "setor": "Sporting goods",
       "oficio": "atletas",
       "casa": "esp",
-      "itr": 49.4,
-      "selo": "Em apuração",
-      "cob": 5,
-      "p": {
-        "fin": 28,
-        "ino": null,
-        "acio": 100,
-        "soc": 0,
-        "inc": 0,
-        "eti": 100,
-        "esp": 100,
-        "amb": 20
-      },
       "pr": {
         "10": [
           "parcial",
@@ -1939,9 +1462,6 @@
         5,
         7
       ],
-      "base": 49387,
-      "xp": 54387,
-      "grau": "Aprendiz",
       "instr": "Employee shares with a €2,000/year exemption (§ 3 No. 39 EStG)",
       "destaque": "Record year: revenue of €24.8 billion and profit almost 70% higher.",
       "fontes": [
@@ -1965,19 +1485,6 @@
       "setor": "Commercial, executive, and defense aircraft",
       "oficio": "rotas",
       "casa": "acio",
-      "itr": 48.0,
-      "selo": "Em apuração",
-      "cob": 5,
-      "p": {
-        "fin": 16,
-        "ino": null,
-        "acio": 100,
-        "soc": 55,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 35
-      },
       "pr": {
         "8": [
           "p",
@@ -1995,9 +1502,6 @@
         6,
         2
       ],
-      "base": 48045,
-      "xp": 63045,
-      "grau": "Oficial",
       "instr": "Stock options (Law 6,404, Art. 168) + profit-sharing (Law 10,101)",
       "destaque": "Record revenue of R$41.9 billion and a US$31.6 billion order book; US tariffs depressed profit.",
       "fontes": [
@@ -2025,28 +1529,12 @@
       "setor": "Health technology and personal care",
       "oficio": "cura",
       "casa": "ino",
-      "itr": 46.8,
-      "selo": "Em observação",
-      "cob": 6,
-      "p": {
-        "fin": 25,
-        "ino": 96,
-        "acio": 62,
-        "soc": 55,
-        "inc": 0,
-        "eti": 60,
-        "esp": 0,
-        "amb": 35
-      },
       "pr": {},
       "missao": [
         5,
         10,
         6
       ],
-      "base": 46844,
-      "xp": 46844,
-      "grau": "Aprendiz",
       "instr": "Employee share plan (local tax rules)",
       "destaque": "Paid over €1 billion in Respironics recall settlements in 2025.",
       "fontes": [
@@ -2074,19 +1562,6 @@
       "setor": "Computers and servers",
       "oficio": "cristais",
       "casa": "inc",
-      "itr": 45.4,
-      "selo": "Em observação",
-      "cob": 7,
-      "p": {
-        "fin": 26,
-        "ino": 28,
-        "acio": 30,
-        "soc": 30,
-        "inc": 70,
-        "eti": 100,
-        "esp": 0,
-        "amb": 70
-      },
       "pr": {
         "5": [
           "p",
@@ -2109,9 +1584,6 @@
         1,
         8
       ],
-      "base": 45412,
-      "xp": 70412,
-      "grau": "Oficial",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "Second company on the list with a neurodiverse hiring program; returned more to shareholders than it earned.",
       "fontes": [
@@ -2139,19 +1611,6 @@
       "setor": "Consumer, professional, and automotive audio",
       "oficio": "arenas",
       "casa": "amb",
-      "itr": 45.1,
-      "selo": "Em apuração",
-      "cob": 5,
-      "p": {
-        "fin": 49,
-        "ino": null,
-        "acio": null,
-        "soc": 30,
-        "inc": 0,
-        "eti": 88,
-        "esp": 40,
-        "amb": 70
-      },
       "pr": {
         "5": [
           "parcial",
@@ -2174,9 +1633,6 @@
         10,
         6
       ],
-      "base": 45103,
-      "xp": 70103,
-      "grau": "Oficial",
       "instr": "Through Samsung Electronics on the Seoul exchange (employee share ownership association)",
       "destaque": "Harman’s (Samsung) audio brand turns 80 in 2026; many JBL speakers sold in Brazil are produced in Manaus.",
       "fontes": [
@@ -2204,19 +1660,6 @@
       "setor": "Hygiene, beauty, and food",
       "oficio": "herbario",
       "casa": "amb",
-      "itr": 44.3,
-      "selo": "Em observação",
-      "cob": 7,
-      "p": {
-        "fin": 61,
-        "ino": 17,
-        "acio": 53,
-        "soc": 30,
-        "inc": 30,
-        "eti": 100,
-        "esp": 0,
-        "amb": 70
-      },
       "pr": {
         "10": [
           "parcial",
@@ -2229,9 +1672,6 @@
         5,
         8
       ],
-      "base": 44290,
-      "xp": 49290,
-      "grau": "Aprendiz",
       "instr": "SIP or SAYE, with tax benefits (HMRC)",
       "destaque": "Margin of 12%; spun off the ice cream business (Magnum) in 2025.",
       "fontes": [
@@ -2259,19 +1699,6 @@
       "setor": "Mining",
       "oficio": "forja",
       "casa": "fin",
-      "itr": 44.0,
-      "selo": "Em observação",
-      "cob": 7,
-      "p": {
-        "fin": 100,
-        "ino": 18,
-        "acio": 11,
-        "soc": 55,
-        "inc": 35,
-        "eti": 60,
-        "esp": 0,
-        "amb": 100
-      },
       "pr": {
         "5": [
           "p",
@@ -2284,9 +1711,6 @@
         10,
         2
       ],
-      "base": 43977,
-      "xp": 53977,
-      "grau": "Aprendiz",
       "instr": "Stock options (Law 6,404, Art. 168) + profit-sharing (Law 10,101)",
       "destaque": "World’s largest iron-ore producer, still paying the costs of Mariana and Brumadinho.",
       "fontes": [
@@ -2314,19 +1738,6 @@
       "setor": "Energy, infrastructure, and components",
       "oficio": "forja",
       "casa": "eti",
-      "itr": 43.0,
-      "selo": "Em apuração",
-      "cob": 5,
-      "p": {
-        "fin": 53,
-        "ino": null,
-        "acio": null,
-        "soc": 30,
-        "inc": 0,
-        "eti": 100,
-        "esp": 40,
-        "amb": 35
-      },
       "pr": {
         "10": [
           "parcial",
@@ -2339,9 +1750,6 @@
         2,
         7
       ],
-      "base": 42964,
-      "xp": 47964,
-      "grau": "Aprendiz",
       "instr": "Privately held since 2023: internal plan only",
       "destaque": "Delisted since 2023; record profit driven by nonrecurring gains.",
       "fontes": [
@@ -2361,28 +1769,12 @@
       "setor": "Electric cars and energy",
       "oficio": "rotas",
       "casa": "acio",
-      "itr": 42.6,
-      "selo": "Em apuração",
-      "cob": 5,
-      "p": {
-        "fin": 20,
-        "ino": 68,
-        "acio": 100,
-        "soc": 0,
-        "inc": 0,
-        "eti": 60,
-        "esp": 0,
-        "amb": 70
-      },
       "pr": {},
       "missao": [
         2,
         5,
         10
       ],
-      "base": 42568,
-      "xp": 42568,
-      "grau": "Aprendiz",
       "instr": "ESPP with a discount of up to 15% (IRC § 423), or ESOP",
       "destaque": "First revenue decline in its history (−3%); a US jury found an Autopilot defect in a fatal crash.",
       "fontes": [
@@ -2410,19 +1802,6 @@
       "setor": "Home appliances",
       "oficio": "lares",
       "casa": "amb",
-      "itr": 42.1,
-      "selo": "Em apuração",
-      "cob": 4,
-      "p": {
-        "fin": 10,
-        "ino": null,
-        "acio": null,
-        "soc": 55,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 70
-      },
       "pr": {
         "10": [
           "parcial",
@@ -2435,9 +1814,6 @@
         6,
         2
       ],
-      "base": 42112,
-      "xp": 47112,
-      "grau": "Aprendiz",
       "instr": "Through Whirlpool on the NYSE",
       "destaque": "Consulado da Mulher, established in 2002, is the oldest Brazilian social project on the list.",
       "fontes": [
@@ -2465,28 +1841,12 @@
       "setor": "Food and beverages",
       "oficio": "celeiro",
       "casa": "amb",
-      "itr": 39.3,
-      "selo": "Em observação",
-      "cob": 6,
-      "p": {
-        "fin": 50,
-        "ino": 18,
-        "acio": 64,
-        "soc": 30,
-        "inc": 0,
-        "eti": 88,
-        "esp": 0,
-        "amb": 70
-      },
       "pr": {},
       "missao": [
         5,
         2,
         8
       ],
-      "base": 39309,
-      "xp": 39309,
-      "grau": "Aprendiz",
       "instr": "Employee share plan (local tax rules)",
       "destaque": "Profit fell 17%; recalled infant formula in approximately 60 countries.",
       "fontes": [
@@ -2514,19 +1874,6 @@
       "setor": "Physical and digital retail",
       "oficio": "mercado",
       "casa": "soc",
-      "itr": 36.6,
-      "selo": "Em apuração",
-      "cob": 5,
-      "p": {
-        "fin": 3,
-        "ino": null,
-        "acio": 17,
-        "soc": 55,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 65
-      },
       "pr": {
         "10": [
           "parcial",
@@ -2539,9 +1886,6 @@
         1,
         2
       ],
-      "base": 36598,
-      "xp": 41598,
-      "grau": "Aprendiz",
       "instr": "Stock options (Law 6,404, Art. 168) + profit-sharing (Law 10,101)",
       "destaque": "An anti-domestic-violence button in its app since 2019; profit fell 54% amid interest rates of 15%.",
       "fontes": [
@@ -2569,28 +1913,12 @@
       "setor": "Automobiles",
       "oficio": "rotas",
       "casa": "inc",
-      "itr": 36.2,
-      "selo": "Em observação",
-      "cob": 8,
-      "p": {
-        "fin": 7,
-        "ino": 46,
-        "acio": 0,
-        "soc": 30,
-        "inc": 35,
-        "eti": 88,
-        "esp": 40,
-        "amb": 30
-      },
       "pr": {},
       "missao": [
         2,
         1,
         5
       ],
-      "base": 36182,
-      "xp": 36182,
-      "grau": "Aprendiz",
       "instr": "Through General Motors on the NYSE",
       "destaque": "Owner of the Chevrolet brand; profit fell 55% following electric-vehicle write-downs.",
       "fontes": [
@@ -2618,19 +1946,6 @@
       "setor": "Printers and projectors",
       "oficio": "escribas",
       "casa": "esp",
-      "itr": 35.4,
-      "selo": "Em observação",
-      "cob": 6,
-      "p": {
-        "fin": 6,
-        "ino": 33,
-        "acio": 26,
-        "soc": 0,
-        "inc": 0,
-        "eti": 100,
-        "esp": 60,
-        "amb": 65
-      },
       "pr": {
         "6": [
           "p",
@@ -2648,9 +1963,6 @@
         5,
         1
       ],
-      "base": 35426,
-      "xp": 50426,
-      "grau": "Oficial",
       "instr": "Employee share ownership association (持株会)",
       "destaque": "Names the women’s golf development tour; profit fell 67% following an accounting write-down.",
       "fontes": [
@@ -2678,19 +1990,6 @@
       "setor": "Automobiles",
       "oficio": "rotas",
       "casa": "eti",
-      "itr": 34.1,
-      "selo": "Em observação",
-      "cob": 7,
-      "p": {
-        "fin": 2,
-        "ino": 44,
-        "acio": 11,
-        "soc": 30,
-        "inc": 0,
-        "eti": 100,
-        "esp": 40,
-        "amb": 35
-      },
       "pr": {
         "10": [
           "parcial",
@@ -2703,9 +2002,6 @@
         2,
         1
       ],
-      "base": 34093,
-      "xp": 39093,
-      "grau": "Aprendiz",
       "instr": "Employee share ownership association (持株会)",
       "destaque": "Profit fell 76%; in Brazil, the brand’s cars are produced under license in Catalão (Goiás).",
       "fontes": [
@@ -2733,19 +2029,6 @@
       "setor": "Stationery and art supplies",
       "oficio": "escribas",
       "casa": "eti",
-      "itr": 33.8,
-      "selo": "Em apuração",
-      "cob": 4,
-      "p": {
-        "fin": 23,
-        "ino": null,
-        "acio": null,
-        "soc": 30,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 35
-      },
       "pr": {
         "8": [
           "p",
@@ -2763,9 +2046,6 @@
         2,
         6
       ],
-      "base": 33794,
-      "xp": 48794,
-      "grau": "Oficial",
       "instr": "Controlled by privately held PLUS: internal plan only",
       "destaque": "Since April 2026 the company has been named Astrum; Pentel continues as a brand within the PLUS Group.",
       "fontes": [
@@ -2793,19 +2073,6 @@
       "setor": "General-interest publisher (nonfiction, personal development, and fiction)",
       "oficio": "escribas",
       "casa": "eti",
-      "itr": 28.6,
-      "selo": "Em apuração",
-      "cob": 2,
-      "p": {
-        "fin": null,
-        "ino": null,
-        "acio": null,
-        "soc": 0,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 35
-      },
       "pr": {
         "10": [
           "parcial",
@@ -2818,9 +2085,6 @@
         5,
         7
       ],
-      "base": 28571,
-      "xp": 33571,
-      "grau": "Aprendiz",
       "instr": "Privately held publisher: profit-sharing (Law 10,101) as a first step",
       "destaque": "Described as Brazil’s best-selling publisher; in 2026 acquired approximately 50 titles from Benvirá’s catalog.",
       "fontes": [
@@ -2848,19 +2112,6 @@
       "setor": "Home health devices (blood pressure, glucose, thermometers, nebulizers)",
       "oficio": "cura",
       "casa": "eti",
-      "itr": 22.7,
-      "selo": "Em apuração",
-      "cob": 1,
-      "p": {
-        "fin": null,
-        "ino": null,
-        "acio": null,
-        "soc": 0,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 0
-      },
       "pr": {
         "10": [
           "parcial",
@@ -2873,9 +2124,6 @@
         5,
         7
       ],
-      "base": 22689,
-      "xp": 27689,
-      "grau": "Aprendiz",
       "instr": "Privately held limited company: profit-sharing (Law 10,101) as a first step",
       "destaque": "“Great” reputation on Reclame Aqui; the GP400 wrist blood pressure monitor has a 5-year manufacturer warranty.",
       "fontes": [
@@ -2903,19 +2151,6 @@
       "setor": "Phone and audio accessories (chargers, cables, headphones, speakers)",
       "oficio": "cristais",
       "casa": "eti",
-      "itr": 22.7,
-      "selo": "Em apuração",
-      "cob": 1,
-      "p": {
-        "fin": null,
-        "ino": null,
-        "acio": null,
-        "soc": 0,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 0
-      },
       "pr": {
         "10": [
           "parcial",
@@ -2928,9 +2163,6 @@
         5,
         7
       ],
-      "base": 22689,
-      "xp": 27689,
-      "grau": "Aprendiz",
       "instr": "Brand owner unidentified: no instrument possible until the CNPJ is confirmed",
       "destaque": "Brand without a company identified in public sources; its chargers have a 3-month warranty, equal to the Consumer Protection Code’s statutory 90-day period.",
       "fontes": [
@@ -2954,19 +2186,6 @@
       "setor": "Scientific and technical publisher (medicine and health), and children’s/young adult publisher (Amarylis imprint)",
       "oficio": "escribas",
       "casa": "eti",
-      "itr": 22.7,
-      "selo": "Em apuração",
-      "cob": 1,
-      "p": {
-        "fin": null,
-        "ino": null,
-        "acio": null,
-        "soc": 0,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 0
-      },
       "pr": {
         "10": [
           "parcial",
@@ -2979,9 +2198,6 @@
         5,
         7
       ],
-      "base": 22689,
-      "xp": 27689,
-      "grau": "Aprendiz",
       "instr": "Privately held publisher: profit-sharing (Law 10,101) as a first step",
       "destaque": "Founded by Romanian Dinu Manole, who survived World War II and began selling medical books across inland Brazil in a Kombi van; now run by his daughters Amarylis and Daniela.",
       "fontes": [
@@ -3005,19 +2221,6 @@
       "setor": "Medical and health sciences publisher",
       "oficio": "escribas",
       "casa": "eti",
-      "itr": 22.7,
-      "selo": "Em apuração",
-      "cob": 1,
-      "p": {
-        "fin": null,
-        "ino": null,
-        "acio": null,
-        "soc": 0,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 0
-      },
       "pr": {
         "10": [
           "parcial",
@@ -3030,9 +2233,6 @@
         5,
         7
       ],
-      "base": 22689,
-      "xp": 27689,
-      "grau": "Aprendiz",
       "instr": "Privately held publisher: profit-sharing (Law 10,101) as a first step",
       "destaque": "Founded in 1928, publishes primarily Brazilian authors in medicine and health, with over 550 digital titles.",
       "fontes": [
@@ -3052,19 +2252,6 @@
       "setor": "Fiction and nonfiction publisher",
       "oficio": "escribas",
       "casa": "eti",
-      "itr": 22.7,
-      "selo": "Em apuração",
-      "cob": 1,
-      "p": {
-        "fin": null,
-        "ino": null,
-        "acio": null,
-        "soc": 0,
-        "inc": 0,
-        "eti": 100,
-        "esp": 0,
-        "amb": 0
-      },
       "pr": {
         "10": [
           "parcial",
@@ -3077,9 +2264,6 @@
         5,
         7
       ],
-      "base": 22689,
-      "xp": 27689,
-      "grau": "Aprendiz",
       "instr": "Privately held publisher: profit-sharing (Law 10,101) as a first step",
       "destaque": "Founded by Paulo Rocco in 1975, turned 50 in 2025; publishes Harry Potter, The Hunger Games, and Clarice Lispector’s work in Brazil.",
       "fontes": [
@@ -3099,28 +2283,12 @@
       "setor": "Privacy-focused browser and search engine",
       "oficio": "espelhos",
       "casa": "eti",
-      "itr": 20.0,
-      "selo": "Em apuração",
-      "cob": 1,
-      "p": {
-        "fin": null,
-        "ino": null,
-        "acio": null,
-        "soc": 0,
-        "inc": 0,
-        "eti": 88,
-        "esp": 0,
-        "amb": 0
-      },
       "pr": {},
       "missao": [
         2,
         5,
         7
       ],
-      "base": 19966,
-      "xp": 19966,
-      "grau": "Aprendiz",
       "instr": "Privately held in the USA: employee stock options, with no public offering",
       "destaque": "Open-source browser that blocks trackers by default; those who agree to view Brave’s own ads receive 70% of their revenue.",
       "fontes": [

@@ -3,8 +3,8 @@
  "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
  "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
  "ultima_publicada": {
-  "edicao": "032",
-  "ato": 62
+  "edicao": "033",
+  "ato": 63
  },
  "edicoes": [
   {
@@ -149,7 +149,7 @@
    ],
    "titulo": "Das Guildas Encantadas e do Tesouro de Honra",
    "onde": "guildas/#ato63",
-   "estado": "reservada"
+   "estado": "publicada"
   }
  ],
  "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
