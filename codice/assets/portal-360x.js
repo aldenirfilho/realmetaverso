@@ -60,7 +60,8 @@
       ['../concordia/', 'Concórdia das Tradições', 'Muitas vozes à mesma mesa'],
       ['../cubo/', 'Cubo da Constância', 'O Relógio Cúbico que parte de Sobral'],
       ['../extrato/', 'Extrato de Honra', 'O Espectro do Mérito em 91 camadas'],
-      ['../anjo/', 'Anjo Antítese', 'O Anjo da cor complementar, a Escada Celeste e a calculadora da cor'],
+      ['../anjo/', 'Anjo Antítese', 'O Anjo da cor complementar e a Escada Celeste'],
+      ['../cor/', 'Qual é a sua cor?', 'Calculadora da Cor de Nascimento e do seu Anjo'],
       ['../guildas/', 'Junta das Guildas', 'Registro e simulador das guildas'],
       ['../ordens/', 'Arena e Traje', 'Casas, brasões e Olimpíadas']
     ].map(x => '<a href="' + x[0] + '"><strong>' + x[1] + '</strong><span>' + x[2] + '</span></a>').join('') + '</div>';
