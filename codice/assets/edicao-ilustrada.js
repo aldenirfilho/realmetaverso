@@ -86,7 +86,10 @@ function entrar(cx,raiz){
      d:'A Carta das Cláusulas Pétreas: treze pedras que nenhuma lei futura remove. A pedra-chave dourada é a nº 13, a primeira a ser pétrea.',credito:'Ilustração vetorial de Claude, 05/12/2026.'},
     {k:'espectro',n:'X',t:'O Espectro que nasce em Sobral',sec:'leis',id:'lei-extrato',
      alt:'Um cubo dourado brilha no céu noturno sobre a pequena silhueta de Sobral, com a torre da igreja; dele saem, em leque, treze feixes de luz em cores do arco-íris, cada um com sete fios, que descem e tocam o horizonte curvo do planeta, onde se acendem cidades.',
-     d:'Do Cubo sobre Sobral partem as 13 Faixas de 7 tons do Espectro do Mérito, que alcançam cidades e continentes.',credito:'Ilustração vetorial de Claude, 08/12/2026.'}
+     d:'Do Cubo sobre Sobral partem as 13 Faixas de 7 tons do Espectro do Mérito, que alcançam cidades e continentes.',credito:'Ilustração vetorial de Claude, 08/12/2026.'},
+    {k:'chamas',n:'XI',t:'As Treze Chamas da Junta',sec:'leis',id:'lei-guildas-encantadas',
+     alt:'O Cubo dourado flutua no céu noturno sobre uma praça de quatro terraços em anel, de fora para dentro Base, Bronze, Prata e Ouro; em volta, treze braseiros com chamas acesas, cada um com o nome de um Ofício, mandam fios de luz dourada ao Cubo.',
+     d:'As 13 guildas-ofício guardam a sua Chama, que nunca se apaga, em volta do Cubo; os quatro terraços são as divisões da Junta, e a fortuna de cada uma é medida em honra.',credito:'Ilustração vetorial de Claude, 08/12/2026.'}
   ];
   const PERCURSOS=[
     {t:'Conhecer este universo',a:'genese',d:'Da origem dos mundos às histórias que os habitam.',
@@ -108,7 +111,7 @@ function entrar(cx,raiz){
     sociedade:['hero','22%'],saga:['hero','78%',1],caderno:['hero','2%',1],empresas:['hero','52%'],
     paradoxos:['ponte','88%'],polemicas:['ponte','66%',1],revisao:['ponte','100%',1],ponte:['ponte','40%']
   };
-  const CREDITO='<p class="rv-credito">Edição ilustrada: quatro artes geradas com IA por ChatGPT em 23/11/2026; A Luz que Curvou, vetorial de Claude, em 25/11; três novas interpretações artísticas geradas por ChatGPT em 28/11; O Arco das Treze Pedras, vetorial de Claude, em 05/12/2026; e O Espectro que nasce em Sobral, vetorial de Claude, em 08/12/2026. Portal, navegação e revisão técnica: ChatGPT, 28/11/2026. As imagens ilustram a obra e não alteram suas normas. ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X.</p>';
+  const CREDITO='<p class="rv-credito">Edição ilustrada: quatro artes geradas com IA por ChatGPT em 23/11/2026; A Luz que Curvou, vetorial de Claude, em 25/11; três novas interpretações artísticas geradas por ChatGPT em 28/11; O Arco das Treze Pedras, vetorial de Claude, em 05/12/2026; O Espectro que nasce em Sobral e As Treze Chamas da Junta, vetoriais de Claude, em 08/12/2026. Portal, navegação e revisão técnica: ChatGPT, 28/11/2026. As imagens ilustram a obra e não alteram suas normas. ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X.</p>';
 
   /* ───────── utilitários ───────── */
   const arq=(k,s)=>'assets/'+k+'-'+s+'.webp';
