@@ -168,6 +168,15 @@
       "titulo": "Dos Espectros do Conselho",
       "onde": "guildas/#ato65",
       "estado": "publicada"
+    },
+    {
+      "edicao": "036",
+      "atos": [
+        66
+      ],
+      "titulo": "Do Anjo da Guarda, antítese de honra, e da Escada Celeste",
+      "onde": "anjo/",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
