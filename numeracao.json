@@ -1,174 +1,174 @@
 {
- "titulo": "Registro de numeração do Diário Oficial do Realmetaverso",
- "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
- "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
- "ultima_publicada": {
-  "edicao": "034",
-  "ato": 64
- },
- "edicoes": [
-  {
-   "edicao": "019",
-   "atos": [
-    49
-   ],
-   "titulo": "Do Oráculo Digital",
-   "onde": "./",
-   "estado": "publicada"
+  "titulo": "Registro de numeração do Diário Oficial do Realmetaverso",
+  "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
+  "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
+  "ultima_publicada": {
+    "edicao": "035",
+    "ato": 65
   },
-  {
-   "edicao": "020",
-   "atos": [
-    50
-   ],
-   "titulo": "Da Concórdia das Tradições",
-   "onde": "concordia/",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "021",
-   "atos": [
-    51
-   ],
-   "titulo": "Da Cidade-Origem",
-   "onde": "origem/",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "022",
-   "atos": [
-    52
-   ],
-   "titulo": "Da Ratificação da Cidade-Origem",
-   "onde": "codice/#diario--do-022",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "023",
-   "atos": [
-    53
-   ],
-   "titulo": "Das Guildas Empresariais",
-   "onde": "guildas/",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "024",
-   "atos": [
-    54
-   ],
-   "titulo": "Das Ordens da Arena e do Traje",
-   "onde": "ordens/",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "025",
-   "atos": [
-    55
-   ],
-   "titulo": "Das Olimpíadas Mágicas",
-   "onde": "ordens/#ato55",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "026",
-   "atos": [
-    56
-   ],
-   "titulo": "Da Rede da Cura",
-   "onde": "codice/#diario--do-026",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "027",
-   "atos": [
-    57
-   ],
-   "titulo": "Da Ordem da Cúpula da Nova Era",
-   "onde": "codice/#diario--do-027",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "028",
-   "atos": [
-    58
-   ],
-   "titulo": "Da Carta das Cláusulas Pétreas",
-   "onde": "codice/#diario--do-028",
-   "estado": "publicada",
-   "apostilas": [
-    "Apostila nº 1 ao Ato nº 56"
-   ]
-  },
-  {
-   "edicao": "029",
-   "atos": [
-    59
-   ],
-   "titulo": "Das Pontes do Reino e do Fecho do Tempo da Pena",
-   "onde": "codice/#diario--do-029",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "030",
-   "atos": [
-    60
-   ],
-   "titulo": "Do Mandado diante da Cláusula nº 5",
-   "onde": "codice/#diario--do-030",
-   "estado": "reservada",
-   "apostilas": [
-    "Apostila nº 2 ao Ato nº 56 (Hospital Dom Walfrido na pandemia)"
-   ]
-  },
-  {
-   "edicao": "031",
-   "atos": [
-    61
-   ],
-   "titulo": "Do Cubo da Constância",
-   "onde": "cubo/",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "032",
-   "atos": [
-    62
-   ],
-   "titulo": "Do Extrato de Honra e do Espectro do Mérito",
-   "onde": "extrato/",
-   "estado": "publicada",
-   "apostilas": [
-    "Apostila nº 1 ao Ato nº 62 (Do Anjo da Guarda, parceiro de batalha)"
-   ]
-  },
-  {
-   "edicao": "033",
-   "atos": [
-    63
-   ],
-   "titulo": "Das Guildas Encantadas e do Tesouro de Honra",
-   "onde": "guildas/#ato63",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "034",
-   "atos": [
-    64
-   ],
-   "titulo": "Do Espelho da Índole",
-   "onde": "guildas/#ato64",
-   "estado": "publicada"
-  },
-  {
-   "edicao": "035",
-   "atos": [
-    65
-   ],
-   "titulo": "Dos Espectros do Conselho",
-   "onde": "guildas/#ato65",
-   "estado": "reservada"
-  }
- ],
- "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
+  "edicoes": [
+    {
+      "edicao": "019",
+      "atos": [
+        49
+      ],
+      "titulo": "Do Oráculo Digital",
+      "onde": "./",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "020",
+      "atos": [
+        50
+      ],
+      "titulo": "Da Concórdia das Tradições",
+      "onde": "concordia/",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "021",
+      "atos": [
+        51
+      ],
+      "titulo": "Da Cidade-Origem",
+      "onde": "origem/",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "022",
+      "atos": [
+        52
+      ],
+      "titulo": "Da Ratificação da Cidade-Origem",
+      "onde": "codice/#diario--do-022",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "023",
+      "atos": [
+        53
+      ],
+      "titulo": "Das Guildas Empresariais",
+      "onde": "guildas/",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "024",
+      "atos": [
+        54
+      ],
+      "titulo": "Das Ordens da Arena e do Traje",
+      "onde": "ordens/",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "025",
+      "atos": [
+        55
+      ],
+      "titulo": "Das Olimpíadas Mágicas",
+      "onde": "ordens/#ato55",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "026",
+      "atos": [
+        56
+      ],
+      "titulo": "Da Rede da Cura",
+      "onde": "codice/#diario--do-026",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "027",
+      "atos": [
+        57
+      ],
+      "titulo": "Da Ordem da Cúpula da Nova Era",
+      "onde": "codice/#diario--do-027",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "028",
+      "atos": [
+        58
+      ],
+      "titulo": "Da Carta das Cláusulas Pétreas",
+      "onde": "codice/#diario--do-028",
+      "estado": "publicada",
+      "apostilas": [
+        "Apostila nº 1 ao Ato nº 56"
+      ]
+    },
+    {
+      "edicao": "029",
+      "atos": [
+        59
+      ],
+      "titulo": "Das Pontes do Reino e do Fecho do Tempo da Pena",
+      "onde": "codice/#diario--do-029",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "030",
+      "atos": [
+        60
+      ],
+      "titulo": "Do Mandado diante da Cláusula nº 5",
+      "onde": "codice/#diario--do-030",
+      "estado": "reservada",
+      "apostilas": [
+        "Apostila nº 2 ao Ato nº 56 (Hospital Dom Walfrido na pandemia)"
+      ]
+    },
+    {
+      "edicao": "031",
+      "atos": [
+        61
+      ],
+      "titulo": "Do Cubo da Constância",
+      "onde": "cubo/",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "032",
+      "atos": [
+        62
+      ],
+      "titulo": "Do Extrato de Honra e do Espectro do Mérito",
+      "onde": "extrato/",
+      "estado": "publicada",
+      "apostilas": [
+        "Apostila nº 1 ao Ato nº 62 (Do Anjo da Guarda, parceiro de batalha)"
+      ]
+    },
+    {
+      "edicao": "033",
+      "atos": [
+        63
+      ],
+      "titulo": "Das Guildas Encantadas e do Tesouro de Honra",
+      "onde": "guildas/#ato63",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "034",
+      "atos": [
+        64
+      ],
+      "titulo": "Do Espelho da Índole",
+      "onde": "guildas/#ato64",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "035",
+      "atos": [
+        65
+      ],
+      "titulo": "Dos Espectros do Conselho",
+      "onde": "guildas/#ato65",
+      "estado": "publicada"
+    }
+  ],
+  "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
 }
