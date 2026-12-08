@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "036",
-    "ato": 66
+    "edicao": "037",
+    "ato": 67
   },
   "edicoes": [
     {
@@ -185,7 +185,7 @@
       ],
       "titulo": "Da Primeira Cadeira Azul",
       "onde": "guildas/#ato67",
-      "estado": "reservada"
+      "estado": "publicada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
