@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v16-reciproca-20261208';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v17-cor-resultante-20261208';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
