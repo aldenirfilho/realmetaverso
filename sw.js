@@ -24,14 +24,14 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v7-conexoes-20261208';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v8-cubo-20261208';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
 const ESPERA = 3500;               // ms à espera do servidor antes de abrir a cópia, quando ela existe
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
-const ESSENCIAIS = ['./', 'concordia/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
+const ESSENCIAIS = ['./', 'concordia/', 'cubo/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
   'codice/assets/aplicativo.js', 'assets/leitura.css', 'assets/leitura.js', 'manifest-en.webmanifest',
   'en/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
@@ -154,7 +154,7 @@ function semConexao() {
     'small{display:block;margin-top:3em;color:#aba795}</style></head><body><main><h1>Sem conexão</h1>' +
     '<p>Esta página ainda não foi guardada neste aparelho. Abra uma das páginas principais que o aplicativo preparou para leitura sem internet.</p>' +
     '<p><a class="ir" href="' + RAIZ + 'codice/">Abrir o Códice Vivo</a><button type="button" onclick="location.reload()">Tentar de novo</button></p>' +
-    '<p><a href="' + RAIZ + '">Diário nº 019 · Do Oráculo Digital</a><br><a href="' + RAIZ + 'concordia/">Concórdia das Tradições</a><br><a href="' + RAIZ + 'origem/">Cidade-Origem</a><br><a href="' + RAIZ + 'guildas/">Junta das Guildas</a><br><a href="' + RAIZ + 'ordens/">Ordens da Arena e do Traje</a></p>' +
+    '<p><a href="' + RAIZ + '">Diário nº 019 · Do Oráculo Digital</a><br><a href="' + RAIZ + 'concordia/">Concórdia das Tradições</a><br><a href="' + RAIZ + 'cubo/">Cubo da Constância</a><br><a href="' + RAIZ + 'origem/">Cidade-Origem</a><br><a href="' + RAIZ + 'guildas/">Junta das Guildas</a><br><a href="' + RAIZ + 'ordens/">Ordens da Arena e do Traje</a></p>' +
     '<small>Realmetaverso · Aldenir Rocha de Oliveira Filho · Projeto 360X</small></main></body></html>';
   return new Response(html, { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
 }
