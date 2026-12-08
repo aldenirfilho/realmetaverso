@@ -97,7 +97,7 @@
     const grupos = [
       ['DESCUBRA', ['inicio', 'panorama', 'genese', 'saga']],
       ['O CÓDICE', ['fundamentos', 'incisos', 'codice', 'leis', 'axiomas', 'diario']],
-      ['VIDA NO REINO', ['sociedade', 'caderno', 'paradoxos', 'empresas', 'polemicas']],
+      ['VIDA NO REINO', ['sociedade', 'caderno', 'paradoxos', 'empresas', 'conexoes', 'polemicas']],
       ['SUA LEITURA', ['estante', 'glossario', 'revisao', 'ponte', 'acervo', 'manifesto', 'mesa']]
     ];
     const nav = document.getElementById('nav');
