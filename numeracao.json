@@ -186,6 +186,15 @@
       "titulo": "Da Primeira Cadeira Azul",
       "onde": "guildas/#ato67",
       "estado": "publicada"
+    },
+    {
+      "edicao": "038",
+      "atos": [
+        68
+      ],
+      "titulo": "Das Guildas da Cura",
+      "onde": "guildas/#ato68",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
