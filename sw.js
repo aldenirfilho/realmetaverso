@@ -58,7 +58,6 @@ const EXTRAS = ['assets/brasao-oraculo.svg', 'en/codice/publicacoes/manifesto.ht
   'codice/assets/carta-800.webp', 'codice/assets/carta-1672.webp', 'codice/assets/carta-selo.webp',
   'codice/assets/espectro-800.webp', 'codice/assets/espectro-1672.webp', 'codice/assets/espectro-selo.webp',
   'codice/assets/chamas-800.webp', 'codice/assets/chamas-1672.webp', 'codice/assets/chamas-selo.webp',
-
   'codice/assets/anjo-800.webp', 'codice/assets/anjo-1672.webp', 'codice/assets/anjo-selo.webp'];
 
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
