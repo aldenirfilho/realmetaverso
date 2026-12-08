@@ -129,6 +129,15 @@
    "titulo": "Do Cubo da Constância",
    "onde": "cubo/",
    "estado": "publicada"
+  },
+  {
+   "edicao": "032",
+   "atos": [
+    62
+   ],
+   "titulo": "Do Extrato de Honra e do Espectro do Mérito",
+   "onde": "codice/#diario--do-032",
+   "estado": "reservada"
   }
  ],
  "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
