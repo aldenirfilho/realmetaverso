@@ -138,6 +138,15 @@
    "titulo": "Do Extrato de Honra e do Espectro do Mérito",
    "onde": "codice/#diario--do-032",
    "estado": "reservada"
+  },
+  {
+   "edicao": "033",
+   "atos": [
+    63
+   ],
+   "titulo": "Das Guildas Encantadas e do Tesouro de Honra",
+   "onde": "guildas/#ato63",
+   "estado": "reservada"
   }
  ],
  "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
