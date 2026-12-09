@@ -66,6 +66,7 @@
       ['../querubins/', 'O Exército dos Querubins', 'Ato nº 73: quatro Castas, doze Ordens e a Grande Restauração'],
       ['../meio-consciente/', 'Meio Consciente e Dupla Proteção', 'Ato nº 71: livre-arbítrio, Leitura Serena e fé e médico juntos'],
       ['../ciclo/', 'O Ciclo da Oportunidade Honrada', 'O que soma XP vira mais oportunidade'],
+      ['../paradoxos/', 'Paradoxos Inexoráveis', 'Os cinco Códices em PDF: O Preço do Medo e o mundo real'],
       ['../guildas/', 'Junta das Guildas', 'Registro e simulador das guildas'],
       ['../ordens/', 'Arena e Traje', 'Casas, brasões e Olimpíadas']
     ].map(x => '<a href="' + x[0] + '"><strong>' + x[1] + '</strong><span>' + x[2] + '</span></a>').join('') + '</div>';
