@@ -119,7 +119,10 @@ function entrar(cx,raiz){
      d:"The discipline and loyalty of the samurai become the guarding of springs, portals and borders (Act No. 73, Art. 18).",credito:"Vector illustration by Claude, 9 December 2026."},
     {k:'insignias',n:'XXI',t:"The insignia of the Army",sec:'leis',id:'lei-querubins',
      alt:"Thirteen insignia climb diagonally, from the green circle of the Seed of Light to the thirteen-rayed sun of the Whole Light, through hexagons, shields and stars bearing one, two or three wings; below, nine medals with coloured ribbons.",
-     d:"The 13 titles the Cherubim reach by the sum of XP, one per Band and the same in every Caste, and the nine Orders of Merit (Apostille No. 1 to Act No. 73).",credito:"Vector illustration by Claude, 9 December 2026."}
+     d:"The 13 titles the Cherubim reach by the sum of XP, one per Band and the same in every Caste, and the nine Orders of Merit (Apostille No. 1 to Act No. 73).",credito:"Vector illustration by Claude, 9 December 2026."},
+    {k:'linhagens',n:'XXII',t:"The two lineages",sec:'leis',id:'lei-querubins',
+     alt:"Four four-winged cherubim: on the left, under a torii, a samurai in a kabuto helmet holding a key and a protector with a headband holding a scale; on the right, before a castle, a knight in a plumed helmet holding a compass and a commander lady with a diadem holding a lifebuoy.",
+     d:"The combat names of the Cherubim: the Samurai Lineage and the Knight Lineage, with their Protectors and Matriarchs, at the same level in every Band (Apostille No. 2 to Act No. 73).",credito:"Vector illustration by Claude, 9 December 2026."}
   ];
   const PERCURSOS=[
     {t:"Discover this universe",a:'genese',d:"From the origins of worlds to the stories that inhabit them.",
