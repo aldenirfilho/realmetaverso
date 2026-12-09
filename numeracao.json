@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "040",
-    "ato": 70
+    "edicao": "042",
+    "ato": 72
   },
   "edicoes": [
     {
@@ -233,7 +233,7 @@
       ],
       "titulo": "Das Guildas do Papel e do Selo Papel Impresso Reciclável",
       "onde": "guildas/#ato72",
-      "estado": "reservada"
+      "estado": "publicada"
     },
     {
       "edicao": "043",
