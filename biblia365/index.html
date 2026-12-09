@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="pt-BR" data-language-peer="/realmetaverso/en/codice/" data-pele="pergaminho" data-fonte="dys"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bíblia Sem Jaula 365 · Realmetaverso</title><meta name="author" content="ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X"><meta name="description" content="O plano de leitura bíblica em 365 dias do autor, com porta no Realmetaverso: veja onde você parou, abra o dia de hoje no app e continue no iPhone ou no Mac."><meta property="og:type" content="article"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Bíblia Sem Jaula 365 no Realmetaverso"><meta property="og:description" content="O plano de leitura bíblica em 365 dias do autor, com porta no Realmetaverso: veja onde você parou, abra o dia de hoje no app e continue no iPhone ou no Mac."><meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/biblia365/"><meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/assets/capa-og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../assets/brasao-oraculo.svg" type="image/svg+xml"><link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/biblia365/">
+<link rel="manifest" href="../manifest.webmanifest" data-app-escopo="/realmetaverso/"><meta name="theme-color" content="#0a0d16"><link rel="apple-touch-icon" href="../codice/assets/app/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Realmetaverso"><meta name="apple-mobile-web-app-status-bar-style" content="black"><style>@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url("../assets/fonts/cinzel-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:700;font-style:normal;font-display:swap;src:url("../assets/fonts/cinzel-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:normal;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:normal;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:italic;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:italic;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-weight:400;font-style:normal;font-display:swap;src:url("../assets/fonts/lexend-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-weight:600;font-style:normal;font-display:swap;src:url("../assets/fonts/lexend-latin-600-normal.woff2") format("woff2")}
+
+:root{--fundo:#0a0d16;--painel:#111727;--painel2:#19213a;--tinta:#ece4d0;--tinta2:#aba795;
+--ouro:#d9b25f;--ouro2:#f2d38a;--ciano:#4fd8e8;--ambar:#eda63a;
+--linha:rgba(217,178,95,.30);--linha2:rgba(236,228,208,.14)}
+
+:root{--sombra:0 12px 34px rgba(0,0,0,.5);--f-display:"Cinzel","Trajan Pro",Georgia,serif;
+--f-corpo:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;color-scheme:dark}
+:root[data-pele="pergaminho"]{--fundo:#f0e6cf;--painel:#faf4e4;--painel2:#eee2c5;--tinta:#2a2316;--tinta2:#685d45;
+--ouro:#86600f;--ouro2:#5f4307;--ciano:#0a6777;--ambar:#a25a00;--linha:rgba(134,96,15,.38);--linha2:rgba(42,35,22,.16);
+--sombra:0 8px 22px rgba(90,70,25,.2);color-scheme:light}
+:root[data-fonte="dys"]{--f-corpo:"OpenDyslexic","Lexend","Atkinson Hyperlegible",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--fundo);scroll-behavior:smooth;scroll-padding-top:78px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--f-corpo);font-size:17px;line-height:1.62;-webkit-text-size-adjust:100%}
+a{color:var(--ciano);text-underline-offset:3px}
+a:hover{color:var(--ouro2)}
+:focus-visible{outline:2px solid var(--ciano);outline-offset:2px;border-radius:4px}
+b{color:var(--ouro2);font-weight:700}
+h1,h2{font-family:var(--f-display);font-weight:700;line-height:1.2;text-wrap:balance;margin:0}
+button{font:inherit;color:inherit}
+.pular{position:absolute;left:-999px;top:0}
+.pular:focus{left:12px;top:12px;z-index:50;background:var(--painel);padding:8px 12px;border-radius:8px}
+.topo{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fundo) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha2);display:flex;gap:10px;align-items:center;padding:10px clamp(16px,4vw,40px);flex-wrap:wrap}
+.marca{font-family:var(--f-display);font-weight:700;color:var(--ouro2);letter-spacing:.04em;text-decoration:none;font-size:1.08rem;margin-right:auto}
+.marca span{font-family:var(--f-corpo);font-weight:400;color:var(--tinta2);font-size:.82rem;letter-spacing:0;margin-left:10px}
+.btn{display:inline-block;background:var(--painel);border:1px solid var(--linha);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:.9rem;color:var(--tinta);text-decoration:none}
+.btn:hover{border-color:var(--ouro);color:var(--ouro2)}
+.btn[aria-pressed="true"]{background:var(--painel2);border-color:var(--ciano);color:var(--ciano)}
+.btn.forte{background:var(--ouro);border-color:var(--ouro);color:#14100a;font-weight:700}
+:root[data-pele="pergaminho"] .btn.forte{color:#fff8e6}
+.btn.forte:hover{background:var(--ouro2);border-color:var(--ouro2);color:#14100a}
+:root[data-pele="pergaminho"] .btn.forte:hover{color:#fff8e6}
+.capa{display:grid;grid-template-columns:minmax(170px,280px) minmax(0,1fr);gap:clamp(22px,5vw,64px);align-items:center;max-width:1120px;margin:0 auto;padding:clamp(28px,6vw,70px) clamp(16px,4vw,40px) clamp(22px,4vw,44px)}
+.capa .brasao svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 38px rgba(0,0,0,.5))}
+.capa .lema{font-family:var(--f-display);font-weight:500;color:var(--ciano);text-align:center;letter-spacing:.16em;font-size:.8rem;margin:12px 0 0;white-space:nowrap}
+.capa .edicao{color:var(--tinta2);margin:0 0 6px}
+.capa h1{font-size:clamp(2.3rem,6.4vw,4.4rem);color:var(--ouro2);letter-spacing:.01em}
+.capa .ato{margin:12px 0 0;font-size:1.06rem}
+.capa .ementa{margin:20px 0 0;max-width:60ch;font-style:italic;font-size:1.08rem;border-left:3px solid var(--ouro);padding-left:16px}
+.capa .autor{margin:20px 0 0;color:var(--tinta2);font-size:.95rem;max-width:64ch}
+.capa .autor strong{display:block;color:var(--ouro2);font-family:var(--f-display);letter-spacing:.05em;font-weight:700;font-size:1rem;margin-bottom:2px}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.aviso{max-width:1120px;margin:0 auto 34px;padding:0 clamp(16px,4vw,40px)}
+.aviso p{margin:0;border:1px solid color-mix(in srgb,var(--ambar) 55%,transparent);border-radius:10px;background:var(--painel);padding:12px 16px;color:var(--tinta);font-size:.95rem}
+.aviso b{color:var(--ambar)}
+.corpo{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 64px;display:grid;grid-template-columns:232px minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:start}
+.indice{position:sticky;top:74px;max-height:calc(100vh - 94px);overflow:auto;border:1px solid var(--linha2);border-radius:12px;background:var(--painel)}
+.indice summary{cursor:pointer;padding:11px 14px;font-weight:700;color:var(--ouro2);font-size:.92rem}
+.indice nav{padding:0 8px 10px;display:flex;flex-direction:column;gap:1px}
+.indice a{display:flex;gap:8px;padding:6px 8px;border-radius:8px;color:var(--tinta);text-decoration:none;font-size:.9rem;line-height:1.35}
+.indice a:hover{background:var(--painel2);color:var(--ouro2)}
+.indice .n{color:var(--ouro);font-weight:700;flex:none;width:3.9em;font-variant-numeric:tabular-nums}
+.indice hr{border:0;border-top:1px solid var(--linha2);margin:6px 8px}
+.sec{margin:0 0 40px}
+.sec>h2{font-size:clamp(1.25rem,2.5vw,1.6rem);color:var(--ouro2);margin:0 0 14px;padding-top:16px;border-top:1px solid var(--linha);display:flex;gap:10px;align-items:baseline}
+.sec>p{max-width:70ch}
+.ementa-i{font-style:italic;margin:0 0 6px;border-left:3px solid var(--ouro);padding-left:14px;max-width:68ch}
+.palavra{margin:0 0 14px;padding:16px 20px;border-left:3px solid var(--ouro);background:var(--painel);border-radius:0 12px 12px 0;max-width:76ch}
+.palavra p{margin:0;font-style:italic;font-size:1.05rem}
+.palavra cite{display:block;margin-top:8px;color:var(--tinta2);font-size:.84rem;font-style:normal}
+.arts{list-style:none;margin:0;padding:0}
+.art{display:grid;grid-template-columns:5.8rem minmax(0,1fr);gap:4px 18px;padding:16px 0;border-top:1px solid var(--linha2);scroll-margin-top:78px}
+.arts>.art:first-child{border-top:0}
+.arts.fecho>.art:first-child{border-top:1px solid var(--linha2)}
+.art .num{font-family:var(--f-display);font-weight:700;color:var(--ouro);font-size:1.15rem;line-height:1.3}
+.art .num .em{display:block;font-size:1.4rem;margin-top:4px}
+.art h3{font-family:var(--f-corpo);font-size:1.03rem;line-height:1.35;color:var(--ouro2);margin:0 0 2px}
+.art p{margin:0;max-width:68ch}
+.art .salv{margin-top:8px;font-size:.93rem;color:var(--tinta2);border-left:3px solid var(--ciano);padding-left:12px}
+.art .salv i{font-style:normal;font-weight:700;color:var(--ciano)}
+.art:target{background:var(--painel);border-radius:12px;padding-left:14px;padding-right:14px;border-top-color:transparent}
+.caixa{margin:0 0 16px;padding:14px 18px;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);max-width:82ch}
+.caixa.t-ouro{border-color:var(--linha)}
+.caixa.t-ciano{border-color:color-mix(in srgb,var(--ciano) 42%,transparent)}
+.caixa.t-ambar{border-color:color-mix(in srgb,var(--ambar) 52%,transparent)}
+.caixa h4{font-size:.98rem;margin:0 0 8px;color:var(--ouro2);line-height:1.35}
+.caixa.t-ciano h4{color:var(--ciano)}.caixa.t-ambar h4{color:var(--ambar)}
+.caixa p{margin:0;font-size:.97rem}
+dl.vig{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:6px 14px;margin:0;font-size:.97rem}
+dl.vig.larga{grid-template-columns:minmax(9rem,14rem) minmax(0,1fr)}
+dl.vig dt{font-weight:700;color:var(--ouro)}dl.vig dd{margin:0}
+ul.efe{list-style:none;margin:0;padding:0;font-size:.97rem}
+ul.efe li{display:grid;grid-template-columns:1.9rem minmax(0,1fr);padding:4px 0}
+.tw{overflow-x:auto;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);max-width:82ch}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--linha2)}
+th{font-size:.8rem;color:var(--ouro);background:var(--painel2)}
+tr:last-child td{border-bottom:0}
+.rodape{max-width:1120px;margin:0 auto;padding:18px clamp(16px,4vw,40px) 48px;color:var(--tinta2);font-size:.86rem;border-top:1px solid var(--linha)}
+.rodape strong{color:var(--ouro2);font-family:var(--f-display);letter-spacing:.05em;font-weight:700}
+.rodape p{margin:0 0 6px;max-width:84ch}
+@media (max-width:860px){
+ .corpo{grid-template-columns:minmax(0,1fr)}
+ .indice{position:static;max-height:none}
+ .capa{grid-template-columns:minmax(0,1fr)}
+ .capa .emblema{max-width:230px;margin:0 auto}
+ .marca span{display:none}
+}
+@media (max-width:520px){
+ .art{grid-template-columns:minmax(0,1fr)}
+ .art .num{display:flex;gap:10px;align-items:center}
+ .art .num .em{margin:0;font-size:1.2rem}
+ dl.vig,dl.vig.larga{grid-template-columns:minmax(0,1fr);gap:2px}
+ dl.vig dd{margin-bottom:8px}
+ .rot{display:none}
+}
+
+.vozes{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;max-width:68ch}
+.vozes li{display:grid;grid-template-columns:1.9rem minmax(0,1fr);gap:0 6px;padding:9px 12px;background:var(--painel);border:1px solid var(--linha2);border-radius:10px;font-size:.97rem}
+.vozes .q{font-style:italic}
+.vozes cite{display:block;font-style:normal;font-size:.8rem;color:var(--tinta2);margin-top:2px}
+.art .gesto{margin-top:10px;font-size:.95rem}
+.art .gesto b{color:var(--ciano)}
+.art .anc{margin-top:6px;font-family:var(--f-display);font-weight:700;color:var(--ouro2);letter-spacing:.02em}
+.art .tw{margin-top:12px;max-width:none}
+td i{color:var(--tinta2)}
+.gestos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:82ch}
+.gestos li{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:4px;padding:12px 14px;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);font-size:.97rem}
+.fontes{margin:0;padding-left:1.2rem;font-size:.9rem;color:var(--tinta2);display:grid;gap:4px}
+@media (max-width:640px){
+ .gestos{grid-template-columns:minmax(0,1fr)}
+ .tw.pilha{border:0;background:none;overflow:visible;border-radius:0}
+ .tw.pilha thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ .tw.pilha table,.tw.pilha tbody,.tw.pilha tr,.tw.pilha td{display:block}
+ .tw.pilha tr{border:1px solid var(--linha2);border-radius:12px;background:var(--painel);margin-bottom:10px;overflow:hidden}
+ .tw.pilha td{padding:8px 12px}
+ .tw.pilha td:first-child{background:var(--painel2);font-weight:700;color:var(--ouro2)}
+ .tw.pilha tr td:last-child{border-bottom:0}
+ .tw.pilha td[data-l]::before{content:attr(data-l);display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ouro);margin-bottom:2px}
+}
+</style>
+<link rel="stylesheet" href="/realmetaverso/assets/leitura.css" data-rmv-bilingual>
+<script src="/realmetaverso/assets/leitura.js" defer data-rmv-bilingual></script>
+<style>
+.painel{border:1px solid var(--linha);border-radius:14px;background:var(--painel);padding:16px 18px;max-width:82ch}
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:0 0 14px}
+.numero{border:1px solid var(--linha2);border-radius:12px;background:var(--painel2);padding:10px 12px}
+.numero b{display:block;font-family:var(--f-display);font-size:1.6rem;line-height:1.15;color:var(--ouro2);font-variant-numeric:tabular-nums}
+.numero span{font-size:.86rem;color:var(--tinta2)}
+.barra{height:12px;border-radius:999px;background:var(--painel2);border:1px solid var(--linha2);overflow:hidden;margin:4px 0 6px}
+.barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ciano),var(--ouro));border-radius:999px;transition:width .6s ease}
+@media (prefers-reduced-motion:reduce){.barra i{transition:none}}
+.nota-p{font-size:.9rem;color:var(--tinta2);margin:6px 0 0;max-width:70ch}
+.dia{border:1px solid var(--linha);border-top:5px solid var(--ouro);border-radius:14px;background:var(--painel);padding:16px 18px;max-width:82ch}
+.dia .sem{font-size:.86rem;color:var(--tinta2);margin:0 0 4px}
+.dia h3{font-family:var(--f-display);font-size:clamp(1.15rem,2.6vw,1.45rem);color:var(--ouro2);margin:0 0 8px;line-height:1.25}
+.dia .refs{margin:0 0 10px;font-weight:700;color:var(--ciano)}
+.dia dl{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:8px 14px;margin:10px 0 0}
+.dia dt{font-weight:700;color:var(--ouro)}.dia dd{margin:0}
+.dia .acoes{margin-top:16px}
+.carregando{color:var(--tinta2);font-style:italic}
+.pdfs{display:flex;flex-wrap:wrap;gap:10px;align-items:center;max-width:82ch}
+.pdfs select{flex:1 1 260px;min-width:0;min-height:40px;border-radius:8px;border:1px solid var(--linha);background:var(--painel);color:var(--tinta);padding:6px 10px;font:inherit;font-size:.95rem}
+.pontes{list-style:none;margin:0;padding:0;display:grid;gap:8px;max-width:82ch}
+.pontes a{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:2px 8px;padding:10px 14px;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);text-decoration:none;color:var(--tinta)}
+.pontes a:hover{border-color:var(--ouro)}
+.pontes a .e{grid-row:1/span 2}.pontes a strong{grid-column:2;color:var(--ouro2)}.pontes a .d{grid-column:2;font-size:.92rem;color:var(--tinta2)}
+.gestos .q{display:block;font-family:var(--f-display);font-weight:700;color:var(--ouro2);line-height:1.35;margin-bottom:4px}
+.gestos cite{display:block;font-style:normal;font-size:.82rem;color:var(--tinta2);margin-top:6px}
+.gestos a{font-size:.9rem}
+@media (max-width:520px){.dia dl{grid-template-columns:minmax(0,1fr);gap:2px}.dia dd{margin-bottom:8px}}
+</style></head><body><a class="pular" href="#parou">Pular para onde você parou</a>
+<div class="topo"><a class="marca" href="../">Realmetaverso<span>Portais</span></a><button class="btn" id="b-pele" type="button" aria-pressed="false" aria-label="Pele de pergaminho">📜 <span class="rot">Pergaminho</span></button><button class="btn" id="b-fonte" type="button" aria-pressed="false" aria-label="Fonte de leitura">🔤 <span class="rot">Fonte de leitura</span></button><a class="btn forte" href="/biblia-sem-jaula-365/">📖 <span class="rot">Abrir o </span>app</a></div><header class="capa" id="inicio"><div class="emblema"><div class="brasao"><svg viewBox="0 0 240 296" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brasão da Bíblia Sem Jaula 365: escudo de obsidiana com um livro aberto dourado, uma chama que sobe dele e sai pelo alto de uma jaula aberta, e o número 365."><defs><linearGradient id="bj-ouro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2d38a"/><stop offset="1" stop-color="#b08a3c"/></linearGradient><radialGradient id="bj-luz" cx="50%" cy="44%" r="56%"><stop offset="0" stop-color="#4fd8e8" stop-opacity=".22"/><stop offset="1" stop-color="#4fd8e8" stop-opacity="0"/></radialGradient><linearGradient id="bj-chama" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#eda63a"/><stop offset=".62" stop-color="#f2d38a"/><stop offset="1" stop-color="#fff3cf"/></linearGradient></defs><path d="M24 18H216V138C216 206 170 250 120 276C70 250 24 206 24 138Z" fill="#0d1220" stroke="url(#bj-ouro)" stroke-width="3.2" stroke-linejoin="round"/><path d="M36 30H204V138C204 198 163 238 120 261C77 238 36 198 36 138Z" fill="url(#bj-luz)" stroke="#d9b25f" stroke-opacity=".5" stroke-width="1"/><g fill="none" stroke="#d9b25f" stroke-width="2.4" stroke-linecap="round"><path d="M72 196V134C72 94 88 70 108 63"/><path d="M168 196V134C168 94 152 70 132 63"/><path d="M96 72V102Q96 112 84 118"/><path d="M144 72V102Q144 112 156 118"/><path d="M64 198H176"/></g><path d="M120 34L122.4 41.6L130 44L122.4 46.4L120 54L117.6 46.4L110 44L117.6 41.6Z" fill="#4fd8e8"/><circle cx="104" cy="38" r="1.8" fill="#4fd8e8"/><circle cx="137" cy="33" r="1.5" fill="#4fd8e8"/><circle cx="141" cy="50" r="1.2" fill="#4fd8e8" fill-opacity=".7"/><path d="M120 164C103 151 105 132 113 120C115 131 121 133 121 127C121 115 115 104 120 84C133 104 139 123 135 140C133 152 128 158 120 164Z" fill="url(#bj-chama)"/><path d="M120 160C112 152 113 142 118 134C119 142 124 144 125 140C128 148 126 156 120 160Z" fill="#fff3cf" fill-opacity=".85"/><g stroke="url(#bj-ouro)" stroke-width="2.4" stroke-linejoin="round" fill="#0a0d16"><path d="M120 194C108 186 92 184 78 188V158C92 154 108 156 120 164Z"/><path d="M120 194C132 186 148 184 162 188V158C148 154 132 156 120 164Z"/></g><g fill="none" stroke="#4fd8e8" stroke-width="1.5" stroke-linecap="round"><path d="M86 168C96 166 106 167 113 171"/><path d="M86 176C96 174 106 175 113 179"/><path d="M127 171C134 167 144 166 154 168"/><path d="M127 179C134 175 144 174 154 176"/></g><g stroke="#d9b25f" stroke-width="1.8" stroke-linecap="round"><path d="M66 233H86"/><path d="M154 233H174"/></g><text x="120" y="243" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-weight="700" font-size="30" letter-spacing="4" fill="url(#bj-ouro)">365</text></svg></div><p class="lema">Um dia de cada vez</p></div><div><p class="edicao">Portal do Realmetaverso · acervo do autor</p><h1>Bíblia Sem Jaula 365</h1><p class="ato">Plano de leitura bíblica em 365 dias · app, PDFs e caderno</p><p class="ementa">A trilha de leitura do autor, agora com porta no Realmetaverso: cerca de 9 minutos por dia, um conceito para pensar e uma missão para viver. Esta página enxerga o seu progresso neste aparelho e leva você de volta ao dia em que parou.</p><p class="autor"><strong>ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</strong>Autor do plano e do Realmetaverso. Texto bíblico: Almeida, reimpressão de 1911 (domínio público). App, PDFs e esta página: Claude, com a Equipe 360X · Sobral, Ceará.</p><div class="acoes"><a class="btn forte" id="b-continuar" href="/biblia-sem-jaula-365/#/hoje">📖 Abrir a leitura de hoje</a><a class="btn" id="b-semana" href="/biblia-sem-jaula-365/pdf/semana-01.pdf">📄 PDF da semana</a><a class="btn" href="/biblia-sem-jaula-365/#/sincronizar">☁️ iPhone ↔ Mac</a></div></div></header><div class="aviso"><p><b>Portal, não edição do Diário Oficial.</b> Esta página não cria norma nem ratifica pendências. A leitura usa a Almeida de 1911, de domínio público; conceitos, sabedorias e missões são texto do autor, não versículos. As tradições reais não endossam a obra.</p></div><div class="corpo"><details class="indice" id="indice" open><summary>Nesta página</summary><nav aria-label="Nesta página"><a href="#parou"><span class="n">🧭</span>Onde você parou</a><a href="#hoje"><span class="n">📜</span>O dia de hoje</a><a href="#mesa"><span class="n">🕊️</span>A trilha à mesa do Realmetaverso</a><a href="#aparelhos"><span class="n">☁️</span>Continuar em outro aparelho</a><a href="#pdfs"><span class="n">📄</span>PDFs</a><a href="#continuar"><span class="n">🔗</span>Para continuar</a></nav></details><main>
+<section class="sec" id="parou"><h2><span>🧭</span>Onde você parou</h2><div class="painel" id="progresso" aria-live="polite"><div class="numeros"><div class="numero"><b id="p-atual">1</b><span>dia atual</span></div><div class="numero"><b id="p-feitos">0</b><span>de 365 dias lidos</span></div><div class="numero"><b id="p-seq">0</b><span>dias seguidos</span></div><div class="numero"><b id="p-notas">0</b><span>notas no caderno</span></div></div><div class="barra" role="progressbar" aria-label="Progresso no plano" aria-valuemin="0" aria-valuemax="365" aria-valuenow="0" id="p-barra"><i></i></div><p id="p-msg">Ainda não há leitura guardada neste aparelho. Comece pelo Dia 1 ou ligue a sincronização para trazer o progresso do outro aparelho.</p><p id="p-nuvem" class="nota-p">☁️ Sincronização desligada neste aparelho.</p></div><p class="nota-p">🔒 O app e o Realmetaverso moram no mesmo endereço (aldenirfilho.github.io), por isso esta página consegue ler o progresso que o app guardou neste aparelho. Ela só lê: não muda nada e não envia nada a ninguém.</p></section>
+<section class="sec" id="hoje"><h2><span>📜</span>O dia de hoje</h2><article class="dia" id="dia"><p class="carregando">Abrindo o dia no plano…</p></article><p class="nota-p">O texto completo, a nota do dia e o botão <b>Concluir</b> ficam no app. Assim o progresso continua um só, em todos os aparelhos.</p></section>
+<section class="sec" id="mesa"><h2><span>🕊️</span>A trilha à mesa do Realmetaverso</h2><p>Quatro pontes com atos já publicados. Elas mostram onde a leitura diária se encaixa no universo do autor.</p><ul class="gestos"><li><span>🕊️</span><div><span class="q">“Muitas casas, uma só mesa.”</span>A Bíblia é uma das casas sentadas à mesa. Todas as religiões e tradições são respeitadas, e também quem não tem religião; respeitar não é fundir.<cite>Concórdia das Tradições · Ato nº 50, Art. 6º</cite><a href="../concordia/#art-6">Ler o artigo</a></div></li><li><span>🏆</span><div><span class="q">“A crença, sozinha, não pontua; pontua o ato honrado.”</span>Na trilha, a leitura abre o dia; a <b>missão do dia</b> é o ato.<cite>Concórdia das Tradições · Ato nº 50, Art. 10</cite><a href="../concordia/#art-10">Ler o artigo</a></div></li><li><span>🧱</span><div><span class="q">“Nenhuma tradição é dona da verdade e nenhuma é desprezada.”</span>Ler sem jaula é ler com perguntas, sem desprezar quem lê outro livro.<cite>Cláusula pétrea nº 12 · Carta das Cláusulas Pétreas (Ato nº 58)</cite><a href="../codice/#leis--carta-petreas">Ver no Códice Vivo</a></div></li><li><span>🪑</span><div><span class="q">Mesa das Mensagens</span>O blog Mensagens que Importam, reconhecido como a Mesa das Mensagens, mora na mesma casa do app.<cite>Concórdia das Tradições · Ato nº 50, Art. 8º</cite><a href="../codice/#mesa">Abrir a Mesa</a></div></li></ul><div class="caixa t-ambar" style="margin-top:14px"><h4>✍️ Leitura do redator</h4><p>As frases entre aspas são dos atos citados. O texto ao lado de cada uma é do redator (Claude): aplica atos já publicados e não cria norma. Se o autor quiser dar à trilha um lugar no cânone, por exemplo como currículo de uma Casa ou de uma Academia, isso pede um ato próprio no Diário Oficial.</p></div></section>
+<section class="sec" id="aparelhos"><h2><span>☁️</span>Continuar em outro aparelho</h2><p>O app abre no último dia lido, no iPhone ou no Mac. Use o jeito que der no momento:</p><ul class="gestos"><li><span>☁️</span><div><b>Automático.</b> Liga uma vez em cada aparelho, com uma chave do GitHub só para “gist”. Depois sincroniza sozinho.</div></li><li><span>📲</span><div><b>Por link, sem chave.</b> “Enviar meu progresso” gera um link para abrir no outro aparelho (AirDrop, WhatsApp para você mesmo, Notas).</div></li><li><span>📄</span><div><b>Leu no PDF ou no papel.</b> “Li até o dia X” marca de uma vez e abre o dia seguinte.</div></li><li><span>🔒</span><div><b>A chave é só sua.</b> Fica no navegador do aparelho e só vai para o GitHub. Nunca a envie a ninguém.</div></li></ul><div class="acoes"><a class="btn forte" href="/biblia-sem-jaula-365/#/sincronizar">☁️ Abrir “Continuar em outro aparelho”</a></div></section>
+<section class="sec" id="pdfs"><h2><span>📄</span>PDFs</h2><p>Para estudar fora da tela: uma semana por vez, ou o volume inteiro.</p><div class="pdfs"><label class="pular" for="s-semana">Escolha a semana</label><select id="s-semana"><option value="01">Semana 01 · O portal: Palavra, caos e pergunta</option><option value="02">Semana 02 · Criação: dignidade, trabalho e descanso</option><option value="03">Semana 03 · Fratura: desejo, vergonha e responsabilidade</option><option value="04">Semana 04 · Abraão: chamado, promessa e ambiguidade</option><option value="05">Semana 05 · Jacó e José: família, feridas e providência</option><option value="06">Semana 06 · Êxodo: opressão, chamado e coragem</option><option value="07">Semana 07 · Mar aberto: liberdade, memória e adoração</option><option value="08">Semana 08 · Sinai: liberdade com forma</option><option value="09">Semana 09 · Deserto: fome, medo e formação</option><option value="10">Semana 10 · Deuteronômio: memória e escolha</option><option value="11">Semana 11 · Josué: coragem, terra e responsabilidade</option><option value="12">Semana 12 · Juízes: o ciclo da desordem</option><option value="13">Semana 13 · Rute: lealdade, desejo e redenção</option><option value="14">Semana 14 · Samuel: escuta, instituição e transição</option><option value="15">Semana 15 · Saul e Davi: coragem, ciúme e poder</option><option value="16">Semana 16 · Davi: queda, verdade e arrependimento</option><option value="17">Semana 17 · Salomão: sabedoria, desejo e rachadura</option><option value="18">Semana 18 · Reinos divididos: idolatria e decadência</option><option value="19">Semana 19 · Elias e Eliseu: resistência e cuidado</option><option value="20">Semana 20 · Queda e exílio: quando o sistema colhe</option><option value="21">Semana 21 · Retorno: reconstrução, identidade e risco</option><option value="22">Semana 22 · Jó: sofrimento sem respostas baratas</option><option value="23">Semana 23 · Salmos: oração em todas as frequências</option><option value="24">Semana 24 · Provérbios: inteligência para a rua</option><option value="25">Semana 25 · Eclesiastes: sentido sob o sol</option><option value="26">Semana 26 · Cântico dos Cânticos: desejo sem vergonha</option><option value="27">Semana 27 · Isaías: santidade e justiça</option><option value="28">Semana 28 · Isaías: Servo e nova criação</option><option value="29">Semana 29 · Jeremias: lágrimas e nova aliança</option><option value="30">Semana 30 · Ezequiel: responsabilidade e reconstrução</option><option value="31">Semana 31 · Daniel: resistência dentro do império</option><option value="32">Semana 32 · Doze profetas: justiça, misericórdia e esperança</option><option value="33">Semana 33 · Encarnação: Deus entra na poeira</option><option value="34">Semana 34 · Batismo, tentação e chamado</option><option value="35">Semana 35 · Sermão do Monte: revolução do caráter</option><option value="36">Semana 36 · Parábolas: bombas-relógio narrativas</option><option value="37">Semana 37 · Sinais e compaixão: poder para restaurar</option><option value="38">Semana 38 · Discipulado: perder, seguir e servir</option><option value="39">Semana 39 · João: sinais e os grandes &#x27;Eu sou&#x27;</option><option value="40">Semana 40 · Conflito: religião, hipocrisia e discernimento</option><option value="41">Semana 41 · Paixão: a cruz sem romantização</option><option value="42">Semana 42 · Ressurreição: futuro invade o presente</option><option value="43">Semana 43 · Atos: Espírito, comunidade e fronteiras</option><option value="44">Semana 44 · Romanos: graça, mente e vida pública</option><option value="45">Semana 45 · Corinto: corpo, desejo, dons e amor</option><option value="46">Semana 46 · Gálatas e Efésios: liberdade, unidade e armadura</option><option value="47">Semana 47 · Filipenses e Colossenses: alegria e mente</option><option value="48">Semana 48 · Tessalonicenses: esperança sem fuga</option><option value="49">Semana 49 · Cartas pastorais: caráter e cuidado</option><option value="50">Semana 50 · Hebreus e Tiago: perseverança praticável</option><option value="51">Semana 51 · Pedro, João e Judas: identidade e discernimento</option><option value="52">Semana 52 · Apocalipse: resistência e nova criação</option><option value="53">Semana 53 · Encore: o manifesto da vida</option></select><a class="btn forte" id="b-pdf" href="/biblia-sem-jaula-365/pdf/semana-01.pdf">⬇️ Abrir a semana</a><a class="btn" href="/biblia-sem-jaula-365/pdf/Biblia-Sem-Jaula-365_Volume-Completo.pdf">📚 Volume completo · 439 páginas</a></div></section>
+<section class="sec" id="continuar"><h2><span>🔗</span>Para continuar</h2><ul class="pontes"><li><a href="/biblia-sem-jaula-365/"><span class="e" aria-hidden="true">📖</span><strong>App Bíblia Sem Jaula 365</strong><span class="d">Leitura, missão, nota e caderno; funciona sem internet depois da primeira visita</span></a></li><li><a href="../concordia/"><span class="e" aria-hidden="true">🕊️</span><strong>Concórdia das Tradições</strong><span class="d">Diário Oficial nº 020 · Ato nº 50</span></a></li><li><a href="../codice/#mesa"><span class="e" aria-hidden="true">🪑</span><strong>Mesa das Mensagens</strong><span class="d">A folha do dia e as últimas mensagens do blog, lidas pelo Códice Vivo</span></a></li><li><a href="/biblia-sem-jaula-365/blog/"><span class="e" aria-hidden="true">✠</span><strong>Blog Mensagens que Importam</strong><span class="d">Mensagens das tradições, lado a lado</span></a></li><li><a href="../codice/#panorama"><span class="e" aria-hidden="true">📖</span><strong>Códice Vivo</strong><span class="d">Panorama e portais do Realmetaverso</span></a></li></ul></section>
+</main></div><footer class="rodape" id="creditos"><p><strong>ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</strong></p><p>Autor do plano Bíblia Sem Jaula 365 e do Realmetaverso. Texto bíblico: João Ferreira de Almeida, reimpressão de 1911, domínio público (módulo PorAlmeida1911, CrossWire Bible Society). App, PDFs e esta página: Claude, com a Equipe 360X. Sobral, Ceará, 9 de dezembro de 2026.</p><p>Obra de ficção, filosofia e worldbuilding: as normas valem apenas dentro do Realmetaverso. Grato desde já!</p></footer>
+<script>
+(function(){
+  var r=document.documentElement,bp=document.getElementById('b-pele'),bf=document.getElementById('b-fonte'),ix=document.getElementById('indice');
+  function pref(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){}return null;}
+  function liga(b,a,val,on){if(on)r.setAttribute(a,val);else r.removeAttribute(a);b.setAttribute('aria-pressed',on?'true':'false');}
+  liga(bp,'data-pele','pergaminho',pref('rm-pele')==='1');
+  liga(bf,'data-fonte','dys',pref('rm-fonte')==='1');
+  bp.addEventListener('click',function(){var on=bp.getAttribute('aria-pressed')!=='true';liga(bp,'data-pele','pergaminho',on);pref('rm-pele',on?'1':'0');});
+  bf.addEventListener('click',function(){var on=bf.getAttribute('aria-pressed')!=='true';liga(bf,'data-fonte','dys',on);pref('rm-fonte',on?'1':'0');});
+  if(window.matchMedia&&window.matchMedia('(max-width:860px)').matches)ix.removeAttribute('open');
+})();
+/* Bíblia Sem Jaula 365 · lê (sem alterar) o progresso que o app guardou neste aparelho.
+   O app mora em /biblia-sem-jaula-365/ no mesmo domínio: mesmo armazenamento local. */
+(function(){
+  var APP='/biblia-sem-jaula-365/',PDF=APP+'pdf/';
+  function ler(k){try{return JSON.parse(localStorage.getItem(k)||'null');}catch(e){return null;}}
+  function el(id){return document.getElementById(id);}
+  function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function dois(n){return(n<10?'0':'')+n;}
+  function data(ts){var d=new Date(ts);return d.getFullYear()+'-'+dois(d.getMonth()+1)+'-'+dois(d.getDate());}
+  var E=ler('bsj365.codice.v1')||{},S=ler('bsj365.sync.v1')||{},F=E.feitos||{};
+  var feitos=Object.keys(F).filter(function(k){return(+F[k]||0)>0;});
+  var atual=Math.min(365,Math.max(1,parseInt(E.atual,10)||1));
+  var notas=Object.keys(E.notas||{}).filter(function(k){return E.notas[k]&&String(E.notas[k]).trim();}).length;
+  var dias={};feitos.forEach(function(k){dias[data(+F[k])]=1;});
+  var seq=0,c=new Date();c.setHours(12,0,0,0);
+  if(!dias[data(c.getTime())])c.setDate(c.getDate()-1);
+  while(dias[data(c.getTime())]){seq++;c.setDate(c.getDate()-1);}
+  var tem=feitos.length>0||atual>1||!!E.atualT;
+  var semana=Math.ceil(atual/7);
+  el('p-atual').textContent=atual;el('p-feitos').textContent=feitos.length;el('p-seq').textContent=seq;el('p-notas').textContent=notas;
+  var pb=el('p-barra');pb.setAttribute('aria-valuenow',String(feitos.length));
+  requestAnimationFrame(function(){pb.firstChild.style.width=(feitos.length/365*100).toFixed(1)+'%';});
+  if(tem)el('p-msg').innerHTML='Você está no <b>Dia '+atual+'</b>, semana '+semana+' de 53, com <b>'+feitos.length+'</b> '+(feitos.length===1?'dia lido':'dias lidos')+' ('+Math.round(feitos.length/365*100)+'% do plano).';
+  if(S&&S.token){var h=S.ultimo?new Date(S.ultimo):null;el('p-nuvem').textContent='☁️ Sincronização ligada neste aparelho'+(h?' · última vez em '+h.toLocaleDateString('pt-BR')+' às '+h.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}):'')+'. O que você ler aqui aparece no outro aparelho.';}
+  var bc=el('b-continuar');bc.href=APP+'#/dia/'+atual;bc.textContent=tem?'📖 Continuar no Dia '+atual:'📖 Começar pelo Dia 1';
+  var bs=el('b-semana');bs.href=PDF+'semana-'+dois(semana)+'.pdf';bs.textContent='📄 PDF da semana '+semana;
+  var sel=el('s-semana'),bpdf=el('b-pdf');
+  function pdf(){bpdf.href=PDF+'semana-'+sel.value+'.pdf';bpdf.textContent='⬇️ Abrir a semana '+parseInt(sel.value,10);}
+  sel.value=dois(semana);pdf();sel.addEventListener('change',pdf);
+  var caixa=el('dia');
+  fetch(APP+'data/estudo.json').then(function(res){if(!res.ok)throw new Error(res.status);return res.json();}).then(function(D){
+    var d=D.dias[atual-1],s=D.semanas[d.w-1],prox=atual<365?D.dias[atual]:null;
+    caixa.innerHTML='<p class="sem">Semana '+d.w+' · '+esc(s.t)+' · dia '+d.dw+' de 7</p><h3>Dia '+d.n+' · '+esc(d.t)+'</h3><p class="refs">📖 '+esc(d.l)+' · ⏱️ '+d.m+' min</p>'+
+      '<dl><dt>💡 Sabedoria</dt><dd>'+esc(d.sab)+'</dd><dt>🎯 Missão</dt><dd>'+esc(d.mis)+'</dd>'+(prox?'<dt>➡️ Amanhã</dt><dd>Dia '+prox.n+' · '+esc(prox.t)+'</dd>':'')+'</dl>'+
+      '<div class="acoes"><a class="btn forte" href="'+APP+'#/dia/'+d.n+'">📖 Ler o Dia '+d.n+' no app</a><a class="btn" href="'+PDF+'semana-'+dois(d.w)+'.pdf">📄 Semana '+d.w+' em PDF</a></div>';
+  }).catch(function(){
+    caixa.innerHTML='<h3>Dia '+atual+'</h3><p>Não consegui abrir o plano agora (sem internet?). O app guarda uma cópia depois da primeira visita.</p><div class="acoes"><a class="btn forte" href="'+APP+'#/dia/'+atual+'">📖 Abrir o Dia '+atual+' no app</a></div>';
+  });
+})();
+</script><script src="../codice/assets/aplicativo.js"></script></body></html>

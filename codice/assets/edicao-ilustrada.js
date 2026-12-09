@@ -350,7 +350,7 @@ function entrar(cx,raiz){
     lk('leis','lei-concordia','Ato nº 50 · Da Concórdia das Tradições')+' (Art. 8º), publicado no '+lk('diario','do-020','Diário Oficial nº 020')+
     ': o lugar em que as vozes se sentam lado a lado. A Mesa mostra; não julga a fé de ninguém. O que aparece aqui é lido do blog na hora; os textos sagrados citados lá trazem a fonte, '+
     'e as tradições citadas não endossam esta obra.</p></aside>'+
-    '<p class="rv-acoes">'+fora(SITE_MENSAGENS,'Abrir o blog','btn')+fora(SITE_MENSAGENS+'#diario','Diário de mensagens','btn')+fora(SITE_MENSAGENS+'#realmetaverso','O Realmetaverso no blog','btn')+'</p>';
+    '<p class="rv-acoes">'+fora(SITE_MENSAGENS,'Abrir o blog','btn')+fora(SITE_MENSAGENS+'#diario','Diário de mensagens','btn')+fora(SITE_MENSAGENS+'#realmetaverso','O Realmetaverso no blog','btn')+'<a class="btn" href="../biblia365/">📖 Bíblia Sem Jaula 365</a></p>';
   function pintarMesa(estado,m){
     const v=document.getElementById('v-mesa');if(!v)return;
     const st=v.querySelector('.rv-mesa-estado'),corpo=v.querySelector('.rv-mesa-corpo'),comFoco=st.contains(document.activeElement);
