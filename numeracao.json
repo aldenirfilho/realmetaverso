@@ -297,6 +297,15 @@
       "titulo": "Dos Tesoureiros do Reino (bancos presenciais e digitais)",
       "onde": "guildas/#ato79",
       "estado": "publicada"
+    },
+    {
+      "edicao": "050",
+      "atos": [
+        80
+      ],
+      "titulo": "Das Eras Perdidas e dos Guardiões da Memória",
+      "onde": "eras-perdidas/",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
