@@ -104,7 +104,19 @@ function entrar(cx,raiz){
      d:"The Army of the Cherubim: four Castes and twelve Orders in a ring over the Mother Plan, under the 1919 eclipse (Act No. 73).",credito:"Vector illustration by Claude, 9 December 2026."},
     {k:'ciclo',n:'XVI',t:"The Spiral of Opportunity",sec:'leis',id:'lei-meio-consciente',
      alt:"In the night sky of Sobral, a golden spiral grows from a seed of light into three turns, marked with green, blue, gold and orange points; below, a figure of light climbs a stair of glowing steps.",
-     d:"The Cycle of Honoured Opportunity: what earns XP becomes more opportunity, and the cycle returns one step higher (Act No. 71, Art. 2-A).",credito:"Vector illustration by Claude, 9 December 2026."}
+     d:"The Cycle of Honoured Opportunity: what earns XP becomes more opportunity, and the cycle returns one step higher (Act No. 71, Art. 2-A).",credito:"Vector illustration by Claude, 9 December 2026."},
+    {k:'querubins-fases',n:'XVII',t:"The seven phases from Sobral",sec:'leis',id:'lei-querubins',
+     alt:"Seven coloured concentric arcs rise from an eclipse over Sobral and open out to the whole planet, numbered one to seven.",
+     d:"The Army follows seven phases: Sobral, the Acaraú Marches, Ceará, Brazil, South America, the other continents and the whole planet, each by adhesion (Act No. 73, Art. 10).",credito:"Vector illustration by Claude, 9 December 2026."},
+    {k:'querubins-escada',n:'XVIII',t:"The stair of the 13 Bands",sec:'leis',id:'lei-querubins',
+     alt:"Thirteen golden steps climb from left to right; on the sixth, a cherub and a person of light stand side by side.",
+     d:"The Cherubim also earn XP in the same 13 Bands as people, and a mission done together with people counts for more (Act No. 73, Arts. 12 and 13).",credito:"Vector illustration by Claude, 9 December 2026."},
+    {k:'querubins-restauracao',n:'XIX',t:"The Great Restoration",sec:'leis',id:'lei-querubins',
+     alt:"At dawn, a spirit with dark wings and another with golden wings walk towards each other; in the centre, a cherub with one wing of each colour holds a brick.",
+     d:"There are no more angels and demons: the restored spirits work side by side to earn honour (Act No. 73, Arts. 15 to 17).",credito:"Vector illustration by Claude, 9 December 2026."},
+    {k:'querubins-samurai',n:'XX',t:"The Samurai Guardian",sec:'leis',id:'lei-querubins',
+     alt:"Under the moon, a cherub with four blue wings and a samurai helmet holds a key instead of a sword and guards a spring running between the rocks of the hills.",
+     d:"The discipline and loyalty of the samurai become the guarding of springs, portals and borders (Act No. 73, Art. 18).",credito:"Vector illustration by Claude, 9 December 2026."}
   ];
   const PERCURSOS=[
     {t:"Discover this universe",a:'genese',d:"From the origins of worlds to the stories that inhabit them.",

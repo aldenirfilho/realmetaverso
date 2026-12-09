@@ -104,7 +104,19 @@ function entrar(cx,raiz){
      d:'O Exército dos Querubins: quatro Castas e doze Ordens em roda sobre a Planta-Mãe, sob o eclipse de 1919 (Ato nº 73).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
     {k:'ciclo',n:'XVI',t:'A espiral da oportunidade',sec:'leis',id:'lei-meio-consciente',
      alt:'No céu noturno de Sobral, uma espiral dourada nasce de uma semente de luz e se abre em três voltas, com pontos verdes, azuis, dourados e laranja; embaixo, uma pessoa de luz sobe uma escada de degraus luminosos.',
-     d:'O Ciclo da Oportunidade Honrada: o que soma XP vira mais oportunidade, e o ciclo volta um degrau acima (Ato nº 71, Art. 2º-A).',credito:'Ilustração vetorial de Claude, 09/12/2026.'}
+     d:'O Ciclo da Oportunidade Honrada: o que soma XP vira mais oportunidade, e o ciclo volta um degrau acima (Ato nº 71, Art. 2º-A).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
+    {k:'querubins-fases',n:'XVII',t:'As sete fases a partir de Sobral',sec:'leis',id:'lei-querubins',
+     alt:'Sete arcos concêntricos coloridos nascem de um eclipse sobre Sobral e se abrem até o planeta inteiro, numerados de um a sete.',
+     d:'O Exército segue sete fases: Sobral, Marcas do Acaraú, Ceará, Brasil, América do Sul, demais continentes e o planeta inteiro, cada uma por adesão (Ato nº 73, Art. 10).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
+    {k:'querubins-escada',n:'XVIII',t:'A escada das 13 Faixas',sec:'leis',id:'lei-querubins',
+     alt:'Treze degraus dourados sobem da esquerda para a direita; no sexto, um querubim e uma pessoa de luz estão lado a lado.',
+     d:'Os Querubins também somam XP nas mesmas 13 Faixas das pessoas, e a missão feita junto com gente soma mais (Ato nº 73, Arts. 12 e 13).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
+    {k:'querubins-restauracao',n:'XIX',t:'A Grande Restauração',sec:'leis',id:'lei-querubins',
+     alt:'Ao amanhecer, um espírito de asas escuras e outro de asas douradas caminham um para o outro; no centro, um querubim com uma asa de cada cor segura um tijolo.',
+     d:'Não há mais anjos e demônios: os espíritos restaurados trabalham lado a lado para somar honra (Ato nº 73, Arts. 15 a 17).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
+    {k:'querubins-samurai',n:'XX',t:'O Samurai Guardião',sec:'leis',id:'lei-querubins',
+     alt:'Sob a lua, um querubim de quatro asas azuis com elmo de samurai segura uma chave em vez de espada e guarda uma nascente que corre entre as pedras da serra.',
+     d:'A disciplina e a lealdade dos samurais viram guarda de nascentes, portais e fronteiras (Ato nº 73, Art. 18).',credito:'Ilustração vetorial de Claude, 09/12/2026.'}
   ];
   const PERCURSOS=[
     {t:'Conhecer este universo',a:'genese',d:'Da origem dos mundos às histórias que os habitam.',
