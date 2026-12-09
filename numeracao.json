@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "049",
-    "ato": 79
+    "edicao": "050",
+    "ato": 80
   },
   "edicoes": [
     {
@@ -305,7 +305,7 @@
       ],
       "titulo": "Das Eras Perdidas e dos Guardiões da Memória",
       "onde": "eras-perdidas/",
-      "estado": "reservada"
+      "estado": "publicada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
