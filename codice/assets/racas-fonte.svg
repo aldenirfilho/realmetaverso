@@ -2,158 +2,162 @@
 <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0.000" stop-color="#d94a4a"/><stop offset="0.143" stop-color="#e8913a"/><stop offset="0.286" stop-color="#d9b23a"/><stop offset="0.429" stop-color="#4fae5f"/><stop offset="0.571" stop-color="#4a8fd9"/><stop offset="0.714" stop-color="#5a55b8"/><stop offset="0.857" stop-color="#a05ac8"/><stop offset="1.000" stop-color="#cfc9b4"/></linearGradient></defs>
 <rect width="1672" height="941" fill="#0a0d16"/>
 <text x="836.0" y="70" text-anchor="middle" font-size="44" fill="#f2d38a" font-family="DejaVu Serif, serif" letter-spacing="3">O ESPECTRO DAS RAÇAS</text>
-<text x="836.0" y="110" text-anchor="middle" font-size="22" fill="#aba795">48 raças nas oito cores do Conselho, pela função de origem de cada uma</text>
+<text x="836.0" y="110" text-anchor="middle" font-size="22" fill="#aba795">49 raças nas oito cores do Conselho, pela função de origem de cada uma</text>
 <rect x="40" y="140" width="1592" height="16" rx="8" fill="url(#g)"/>
 <rect x="46" y="180" width="187" height="700" rx="14" fill="#111727" stroke="#d94a4a" stroke-width="3"/>
 <rect x="46" y="180" width="187" height="78" rx="14" fill="#d94a4a"/><rect x="46" y="240" width="187" height="18" fill="#d94a4a"/>
 <text x="140" y="216" text-anchor="middle" font-size="26" font-weight="bold" fill="#0a0d16">RUBRO</text>
 <text x="140" y="244" text-anchor="middle" font-size="17" fill="#0a0d16">Arena</text>
-<text x="140" y="300" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-belga</text>
-<text x="140" y="322" text-anchor="middle" font-size="18" fill="#ece4d0">malinois</text>
-<text x="140" y="346" text-anchor="middle" font-size="13" fill="#aba795">Bélgica</text>
-<text x="140" y="396" text-anchor="middle" font-size="18" fill="#ece4d0">Dobermann</text>
-<text x="140" y="420" text-anchor="middle" font-size="13" fill="#aba795">Alemanha</text>
-<text x="140" y="492" text-anchor="middle" font-size="18" fill="#ece4d0">Rhodesian</text>
-<text x="140" y="514" text-anchor="middle" font-size="18" fill="#ece4d0">ridgeback</text>
-<text x="140" y="538" text-anchor="middle" font-size="13" fill="#aba795">África austral</text>
-<text x="140" y="588" text-anchor="middle" font-size="18" fill="#ece4d0">Fila</text>
-<text x="140" y="610" text-anchor="middle" font-size="18" fill="#ece4d0">brasileiro</text>
-<text x="140" y="634" text-anchor="middle" font-size="13" fill="#aba795">Brasil</text>
-<text x="140" y="684" text-anchor="middle" font-size="18" fill="#ece4d0">Dogo argentino</text>
-<text x="140" y="708" text-anchor="middle" font-size="13" fill="#aba795">Argentina</text>
-<text x="140" y="780" text-anchor="middle" font-size="18" fill="#ece4d0">Jack Russell</text>
-<text x="140" y="802" text-anchor="middle" font-size="18" fill="#ece4d0">terrier</text>
-<text x="140" y="826" text-anchor="middle" font-size="13" fill="#aba795">Inglaterra</text>
+<text x="140" y="296" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-belga</text>
+<text x="140" y="318" text-anchor="middle" font-size="18" fill="#ece4d0">malinois</text>
+<text x="140" y="342" text-anchor="middle" font-size="13" fill="#aba795">Bélgica</text>
+<text x="140" y="378" text-anchor="middle" font-size="18" fill="#ece4d0">Dobermann</text>
+<text x="140" y="402" text-anchor="middle" font-size="13" fill="#aba795">Alemanha</text>
+<text x="140" y="460" text-anchor="middle" font-size="18" fill="#ece4d0">Rhodesian</text>
+<text x="140" y="482" text-anchor="middle" font-size="18" fill="#ece4d0">ridgeback</text>
+<text x="140" y="506" text-anchor="middle" font-size="13" fill="#aba795">África austral</text>
+<text x="140" y="542" text-anchor="middle" font-size="18" fill="#ece4d0">Fila</text>
+<text x="140" y="564" text-anchor="middle" font-size="18" fill="#ece4d0">brasileiro</text>
+<text x="140" y="588" text-anchor="middle" font-size="13" fill="#aba795">Brasil</text>
+<text x="140" y="624" text-anchor="middle" font-size="18" fill="#ece4d0">Dogo argentino</text>
+<text x="140" y="648" text-anchor="middle" font-size="13" fill="#aba795">Argentina</text>
+<text x="140" y="706" text-anchor="middle" font-size="18" fill="#ece4d0">Jack Russell</text>
+<text x="140" y="728" text-anchor="middle" font-size="18" fill="#ece4d0">terrier</text>
+<text x="140" y="752" text-anchor="middle" font-size="13" fill="#aba795">Inglaterra</text>
+<text x="140" y="788" text-anchor="middle" font-size="18" fill="#ece4d0">Pit bull</text>
+<text x="140" y="810" text-anchor="middle" font-size="18" fill="#ece4d0">(american pit</text>
+<text x="140" y="832" text-anchor="middle" font-size="18" fill="#ece4d0">bull terrier)</text>
+<text x="140" y="856" text-anchor="middle" font-size="13" fill="#aba795">Estados Unidos</text>
 <rect x="245" y="180" width="187" height="700" rx="14" fill="#111727" stroke="#e8913a" stroke-width="3"/>
 <rect x="245" y="180" width="187" height="78" rx="14" fill="#e8913a"/><rect x="245" y="240" width="187" height="18" fill="#e8913a"/>
 <text x="338" y="216" text-anchor="middle" font-size="26" font-weight="bold" fill="#0a0d16">ÂMBAR</text>
 <text x="338" y="244" text-anchor="middle" font-size="17" fill="#0a0d16">Ofício</text>
-<text x="338" y="300" text-anchor="middle" font-size="18" fill="#ece4d0">Border collie</text>
-<text x="338" y="324" text-anchor="middle" font-size="13" fill="#aba795">Reino Unido</text>
-<text x="338" y="396" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-</text>
-<text x="338" y="418" text-anchor="middle" font-size="18" fill="#ece4d0">australiano</text>
-<text x="338" y="442" text-anchor="middle" font-size="13" fill="#aba795">Estados Unidos</text>
-<text x="338" y="492" text-anchor="middle" font-size="18" fill="#ece4d0">Poodle</text>
-<text x="338" y="516" text-anchor="middle" font-size="13" fill="#aba795">Alemanha e França</text>
-<text x="338" y="588" text-anchor="middle" font-size="18" fill="#ece4d0">Cão d’água</text>
-<text x="338" y="610" text-anchor="middle" font-size="18" fill="#ece4d0">português</text>
-<text x="338" y="634" text-anchor="middle" font-size="13" fill="#aba795">Portugal</text>
-<text x="338" y="684" text-anchor="middle" font-size="18" fill="#ece4d0">Terrier</text>
-<text x="338" y="706" text-anchor="middle" font-size="18" fill="#ece4d0">brasileiro</text>
-<text x="338" y="730" text-anchor="middle" font-size="13" fill="#aba795">Brasil</text>
-<text x="338" y="780" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-de-</text>
-<text x="338" y="802" text-anchor="middle" font-size="18" fill="#ece4d0">shetland</text>
-<text x="338" y="826" text-anchor="middle" font-size="13" fill="#aba795">Escócia</text>
+<text x="338" y="296" text-anchor="middle" font-size="18" fill="#ece4d0">Border collie</text>
+<text x="338" y="320" text-anchor="middle" font-size="13" fill="#aba795">Reino Unido</text>
+<text x="338" y="378" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-</text>
+<text x="338" y="400" text-anchor="middle" font-size="18" fill="#ece4d0">australiano</text>
+<text x="338" y="424" text-anchor="middle" font-size="13" fill="#aba795">Estados Unidos</text>
+<text x="338" y="460" text-anchor="middle" font-size="18" fill="#ece4d0">Poodle</text>
+<text x="338" y="484" text-anchor="middle" font-size="13" fill="#aba795">Alemanha e França</text>
+<text x="338" y="542" text-anchor="middle" font-size="18" fill="#ece4d0">Cão d’água</text>
+<text x="338" y="564" text-anchor="middle" font-size="18" fill="#ece4d0">português</text>
+<text x="338" y="588" text-anchor="middle" font-size="13" fill="#aba795">Portugal</text>
+<text x="338" y="624" text-anchor="middle" font-size="18" fill="#ece4d0">Terrier</text>
+<text x="338" y="646" text-anchor="middle" font-size="18" fill="#ece4d0">brasileiro</text>
+<text x="338" y="670" text-anchor="middle" font-size="13" fill="#aba795">Brasil</text>
+<text x="338" y="706" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-de-</text>
+<text x="338" y="728" text-anchor="middle" font-size="18" fill="#ece4d0">shetland</text>
+<text x="338" y="752" text-anchor="middle" font-size="13" fill="#aba795">Escócia</text>
 <rect x="444" y="180" width="187" height="700" rx="14" fill="#111727" stroke="#d9b23a" stroke-width="3"/>
 <rect x="444" y="180" width="187" height="78" rx="14" fill="#d9b23a"/><rect x="444" y="240" width="187" height="18" fill="#d9b23a"/>
 <text x="538" y="216" text-anchor="middle" font-size="26" font-weight="bold" fill="#0a0d16">OURO</text>
 <text x="538" y="244" text-anchor="middle" font-size="17" fill="#0a0d16">Partilha</text>
-<text x="538" y="300" text-anchor="middle" font-size="18" fill="#ece4d0">Golden</text>
-<text x="538" y="322" text-anchor="middle" font-size="18" fill="#ece4d0">retriever</text>
-<text x="538" y="346" text-anchor="middle" font-size="13" fill="#aba795">Escócia</text>
-<text x="538" y="396" text-anchor="middle" font-size="18" fill="#ece4d0">Beagle</text>
-<text x="538" y="420" text-anchor="middle" font-size="13" fill="#aba795">Inglaterra</text>
-<text x="538" y="492" text-anchor="middle" font-size="18" fill="#ece4d0">Cocker spaniel</text>
-<text x="538" y="514" text-anchor="middle" font-size="18" fill="#ece4d0">inglês</text>
-<text x="538" y="538" text-anchor="middle" font-size="13" fill="#aba795">Inglaterra</text>
-<text x="538" y="588" text-anchor="middle" font-size="18" fill="#ece4d0">Springer</text>
-<text x="538" y="610" text-anchor="middle" font-size="18" fill="#ece4d0">spaniel inglês</text>
-<text x="538" y="634" text-anchor="middle" font-size="13" fill="#aba795">Inglaterra</text>
-<text x="538" y="684" text-anchor="middle" font-size="18" fill="#ece4d0">Pembroke welsh</text>
-<text x="538" y="706" text-anchor="middle" font-size="18" fill="#ece4d0">corgi</text>
-<text x="538" y="730" text-anchor="middle" font-size="13" fill="#aba795">País de Gales</text>
-<text x="538" y="780" text-anchor="middle" font-size="18" fill="#ece4d0">Samoieda</text>
-<text x="538" y="804" text-anchor="middle" font-size="13" fill="#aba795">Sibéria</text>
+<text x="538" y="296" text-anchor="middle" font-size="18" fill="#ece4d0">Golden</text>
+<text x="538" y="318" text-anchor="middle" font-size="18" fill="#ece4d0">retriever</text>
+<text x="538" y="342" text-anchor="middle" font-size="13" fill="#aba795">Escócia</text>
+<text x="538" y="378" text-anchor="middle" font-size="18" fill="#ece4d0">Beagle</text>
+<text x="538" y="402" text-anchor="middle" font-size="13" fill="#aba795">Inglaterra</text>
+<text x="538" y="460" text-anchor="middle" font-size="18" fill="#ece4d0">Cocker spaniel</text>
+<text x="538" y="482" text-anchor="middle" font-size="18" fill="#ece4d0">inglês</text>
+<text x="538" y="506" text-anchor="middle" font-size="13" fill="#aba795">Inglaterra</text>
+<text x="538" y="542" text-anchor="middle" font-size="18" fill="#ece4d0">Springer</text>
+<text x="538" y="564" text-anchor="middle" font-size="18" fill="#ece4d0">spaniel inglês</text>
+<text x="538" y="588" text-anchor="middle" font-size="13" fill="#aba795">Inglaterra</text>
+<text x="538" y="624" text-anchor="middle" font-size="18" fill="#ece4d0">Pembroke welsh</text>
+<text x="538" y="646" text-anchor="middle" font-size="18" fill="#ece4d0">corgi</text>
+<text x="538" y="670" text-anchor="middle" font-size="13" fill="#aba795">País de Gales</text>
+<text x="538" y="706" text-anchor="middle" font-size="18" fill="#ece4d0">Samoieda</text>
+<text x="538" y="730" text-anchor="middle" font-size="13" fill="#aba795">Sibéria</text>
 <rect x="643" y="180" width="187" height="700" rx="14" fill="#111727" stroke="#4fae5f" stroke-width="3"/>
 <rect x="643" y="180" width="187" height="78" rx="14" fill="#4fae5f"/><rect x="643" y="240" width="187" height="18" fill="#4fae5f"/>
 <text x="736" y="216" text-anchor="middle" font-size="26" font-weight="bold" fill="#0a0d16">VERDE</text>
 <text x="736" y="244" text-anchor="middle" font-size="17" fill="#0a0d16">Seiva</text>
-<text x="736" y="300" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-da-</text>
-<text x="736" y="322" text-anchor="middle" font-size="18" fill="#ece4d0">anatólia</text>
-<text x="736" y="346" text-anchor="middle" font-size="13" fill="#aba795">Turquia</text>
-<text x="736" y="396" text-anchor="middle" font-size="18" fill="#ece4d0">Montanhês-dos-</text>
-<text x="736" y="418" text-anchor="middle" font-size="18" fill="#ece4d0">pireneus</text>
-<text x="736" y="442" text-anchor="middle" font-size="13" fill="#aba795">França</text>
-<text x="736" y="492" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-</text>
-<text x="736" y="514" text-anchor="middle" font-size="18" fill="#ece4d0">maremano-</text>
-<text x="736" y="536" text-anchor="middle" font-size="18" fill="#ece4d0">abruzês</text>
-<text x="736" y="560" text-anchor="middle" font-size="13" fill="#aba795">Itália</text>
-<text x="736" y="588" text-anchor="middle" font-size="18" fill="#ece4d0">Boiadeiro-</text>
-<text x="736" y="610" text-anchor="middle" font-size="18" fill="#ece4d0">bernês</text>
-<text x="736" y="634" text-anchor="middle" font-size="13" fill="#aba795">Suíça</text>
-<text x="736" y="684" text-anchor="middle" font-size="18" fill="#ece4d0">Lagotto</text>
-<text x="736" y="706" text-anchor="middle" font-size="18" fill="#ece4d0">romagnolo</text>
-<text x="736" y="730" text-anchor="middle" font-size="13" fill="#aba795">Itália</text>
-<text x="736" y="780" text-anchor="middle" font-size="18" fill="#ece4d0">Ovelheiro</text>
-<text x="736" y="802" text-anchor="middle" font-size="18" fill="#ece4d0">gaúcho</text>
-<text x="736" y="826" text-anchor="middle" font-size="13" fill="#aba795">Brasil</text>
+<text x="736" y="296" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-da-</text>
+<text x="736" y="318" text-anchor="middle" font-size="18" fill="#ece4d0">anatólia</text>
+<text x="736" y="342" text-anchor="middle" font-size="13" fill="#aba795">Turquia</text>
+<text x="736" y="378" text-anchor="middle" font-size="18" fill="#ece4d0">Montanhês-dos-</text>
+<text x="736" y="400" text-anchor="middle" font-size="18" fill="#ece4d0">pireneus</text>
+<text x="736" y="424" text-anchor="middle" font-size="13" fill="#aba795">França</text>
+<text x="736" y="460" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-</text>
+<text x="736" y="482" text-anchor="middle" font-size="18" fill="#ece4d0">maremano-</text>
+<text x="736" y="504" text-anchor="middle" font-size="18" fill="#ece4d0">abruzês</text>
+<text x="736" y="528" text-anchor="middle" font-size="13" fill="#aba795">Itália</text>
+<text x="736" y="542" text-anchor="middle" font-size="18" fill="#ece4d0">Boiadeiro-</text>
+<text x="736" y="564" text-anchor="middle" font-size="18" fill="#ece4d0">bernês</text>
+<text x="736" y="588" text-anchor="middle" font-size="13" fill="#aba795">Suíça</text>
+<text x="736" y="624" text-anchor="middle" font-size="18" fill="#ece4d0">Lagotto</text>
+<text x="736" y="646" text-anchor="middle" font-size="18" fill="#ece4d0">romagnolo</text>
+<text x="736" y="670" text-anchor="middle" font-size="13" fill="#aba795">Itália</text>
+<text x="736" y="706" text-anchor="middle" font-size="18" fill="#ece4d0">Ovelheiro</text>
+<text x="736" y="728" text-anchor="middle" font-size="18" fill="#ece4d0">gaúcho</text>
+<text x="736" y="752" text-anchor="middle" font-size="13" fill="#aba795">Brasil</text>
 <rect x="842" y="180" width="187" height="700" rx="14" fill="#111727" stroke="#4a8fd9" stroke-width="3"/>
 <rect x="842" y="180" width="187" height="78" rx="14" fill="#4a8fd9"/><rect x="842" y="240" width="187" height="18" fill="#4a8fd9"/>
 <text x="936" y="216" text-anchor="middle" font-size="26" font-weight="bold" fill="#0a0d16">AZUL</text>
 <text x="936" y="244" text-anchor="middle" font-size="17" fill="#0a0d16">Repouso</text>
-<text x="936" y="300" text-anchor="middle" font-size="18" fill="#ece4d0">Galgo</text>
-<text x="936" y="322" text-anchor="middle" font-size="18" fill="#ece4d0">(greyhound)</text>
-<text x="936" y="346" text-anchor="middle" font-size="13" fill="#aba795">Reino Unido</text>
-<text x="936" y="396" text-anchor="middle" font-size="18" fill="#ece4d0">Whippet</text>
-<text x="936" y="420" text-anchor="middle" font-size="13" fill="#aba795">Inglaterra</text>
-<text x="936" y="492" text-anchor="middle" font-size="18" fill="#ece4d0">Basset hound</text>
-<text x="936" y="516" text-anchor="middle" font-size="13" fill="#aba795">França</text>
-<text x="936" y="588" text-anchor="middle" font-size="18" fill="#ece4d0">Galgo afegão</text>
-<text x="936" y="612" text-anchor="middle" font-size="13" fill="#aba795">Afeganistão</text>
-<text x="936" y="684" text-anchor="middle" font-size="18" fill="#ece4d0">Chow chow</text>
-<text x="936" y="708" text-anchor="middle" font-size="13" fill="#aba795">China</text>
-<text x="936" y="780" text-anchor="middle" font-size="18" fill="#ece4d0">Maltês</text>
-<text x="936" y="804" text-anchor="middle" font-size="13" fill="#aba795">Mediterrâneo</text>
+<text x="936" y="296" text-anchor="middle" font-size="18" fill="#ece4d0">Galgo</text>
+<text x="936" y="318" text-anchor="middle" font-size="18" fill="#ece4d0">(greyhound)</text>
+<text x="936" y="342" text-anchor="middle" font-size="13" fill="#aba795">Reino Unido</text>
+<text x="936" y="378" text-anchor="middle" font-size="18" fill="#ece4d0">Whippet</text>
+<text x="936" y="402" text-anchor="middle" font-size="13" fill="#aba795">Inglaterra</text>
+<text x="936" y="460" text-anchor="middle" font-size="18" fill="#ece4d0">Basset hound</text>
+<text x="936" y="484" text-anchor="middle" font-size="13" fill="#aba795">França</text>
+<text x="936" y="542" text-anchor="middle" font-size="18" fill="#ece4d0">Galgo afegão</text>
+<text x="936" y="566" text-anchor="middle" font-size="13" fill="#aba795">Afeganistão</text>
+<text x="936" y="624" text-anchor="middle" font-size="18" fill="#ece4d0">Chow chow</text>
+<text x="936" y="648" text-anchor="middle" font-size="13" fill="#aba795">China</text>
+<text x="936" y="706" text-anchor="middle" font-size="18" fill="#ece4d0">Maltês</text>
+<text x="936" y="730" text-anchor="middle" font-size="13" fill="#aba795">Mediterrâneo</text>
 <rect x="1041" y="180" width="187" height="700" rx="14" fill="#111727" stroke="#5a55b8" stroke-width="3"/>
 <rect x="1041" y="180" width="187" height="78" rx="14" fill="#5a55b8"/><rect x="1041" y="240" width="187" height="18" fill="#5a55b8"/>
 <text x="1134" y="216" text-anchor="middle" font-size="26" font-weight="bold" fill="#0a0d16">ÍNDIGO</text>
 <text x="1134" y="244" text-anchor="middle" font-size="17" fill="#0a0d16">Balança</text>
-<text x="1134" y="300" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-alemão</text>
-<text x="1134" y="324" text-anchor="middle" font-size="13" fill="#aba795">Alemanha</text>
-<text x="1134" y="396" text-anchor="middle" font-size="18" fill="#ece4d0">Bloodhound</text>
-<text x="1134" y="420" text-anchor="middle" font-size="13" fill="#aba795">Bélgica e Inglaterra</text>
-<text x="1134" y="492" text-anchor="middle" font-size="18" fill="#ece4d0">Rottweiler</text>
-<text x="1134" y="516" text-anchor="middle" font-size="13" fill="#aba795">Alemanha</text>
-<text x="1134" y="588" text-anchor="middle" font-size="18" fill="#ece4d0">Schnauzer</text>
-<text x="1134" y="610" text-anchor="middle" font-size="18" fill="#ece4d0">gigante</text>
-<text x="1134" y="634" text-anchor="middle" font-size="13" fill="#aba795">Alemanha</text>
-<text x="1134" y="684" text-anchor="middle" font-size="18" fill="#ece4d0">Akita</text>
-<text x="1134" y="708" text-anchor="middle" font-size="13" fill="#aba795">Japão</text>
-<text x="1134" y="780" text-anchor="middle" font-size="18" fill="#ece4d0">Dálmata</text>
-<text x="1134" y="804" text-anchor="middle" font-size="13" fill="#aba795">Croácia</text>
+<text x="1134" y="296" text-anchor="middle" font-size="18" fill="#ece4d0">Pastor-alemão</text>
+<text x="1134" y="320" text-anchor="middle" font-size="13" fill="#aba795">Alemanha</text>
+<text x="1134" y="378" text-anchor="middle" font-size="18" fill="#ece4d0">Bloodhound</text>
+<text x="1134" y="402" text-anchor="middle" font-size="13" fill="#aba795">Bélgica e Inglaterra</text>
+<text x="1134" y="460" text-anchor="middle" font-size="18" fill="#ece4d0">Rottweiler</text>
+<text x="1134" y="484" text-anchor="middle" font-size="13" fill="#aba795">Alemanha</text>
+<text x="1134" y="542" text-anchor="middle" font-size="18" fill="#ece4d0">Schnauzer</text>
+<text x="1134" y="564" text-anchor="middle" font-size="18" fill="#ece4d0">gigante</text>
+<text x="1134" y="588" text-anchor="middle" font-size="13" fill="#aba795">Alemanha</text>
+<text x="1134" y="624" text-anchor="middle" font-size="18" fill="#ece4d0">Akita</text>
+<text x="1134" y="648" text-anchor="middle" font-size="13" fill="#aba795">Japão</text>
+<text x="1134" y="706" text-anchor="middle" font-size="18" fill="#ece4d0">Dálmata</text>
+<text x="1134" y="730" text-anchor="middle" font-size="13" fill="#aba795">Croácia</text>
 <rect x="1240" y="180" width="187" height="700" rx="14" fill="#111727" stroke="#a05ac8" stroke-width="3"/>
 <rect x="1240" y="180" width="187" height="78" rx="14" fill="#a05ac8"/><rect x="1240" y="240" width="187" height="18" fill="#a05ac8"/>
 <text x="1334" y="216" text-anchor="middle" font-size="26" font-weight="bold" fill="#0a0d16">VIOLETA</text>
 <text x="1334" y="244" text-anchor="middle" font-size="17" fill="#0a0d16">Abraço</text>
-<text x="1334" y="300" text-anchor="middle" font-size="18" fill="#ece4d0">Labrador</text>
-<text x="1334" y="324" text-anchor="middle" font-size="13" fill="#aba795">Canadá</text>
-<text x="1334" y="396" text-anchor="middle" font-size="18" fill="#ece4d0">Terra-nova</text>
-<text x="1334" y="420" text-anchor="middle" font-size="13" fill="#aba795">Canadá</text>
-<text x="1334" y="492" text-anchor="middle" font-size="18" fill="#ece4d0">São-bernardo</text>
-<text x="1334" y="516" text-anchor="middle" font-size="13" fill="#aba795">Suíça</text>
-<text x="1334" y="588" text-anchor="middle" font-size="18" fill="#ece4d0">Collie</text>
-<text x="1334" y="612" text-anchor="middle" font-size="13" fill="#aba795">Escócia</text>
-<text x="1334" y="684" text-anchor="middle" font-size="18" fill="#ece4d0">Leonberger</text>
-<text x="1334" y="708" text-anchor="middle" font-size="13" fill="#aba795">Alemanha</text>
-<text x="1334" y="780" text-anchor="middle" font-size="18" fill="#ece4d0">Bichon frisé</text>
-<text x="1334" y="804" text-anchor="middle" font-size="13" fill="#aba795">Mediterrâneo</text>
+<text x="1334" y="296" text-anchor="middle" font-size="18" fill="#ece4d0">Labrador</text>
+<text x="1334" y="320" text-anchor="middle" font-size="13" fill="#aba795">Canadá</text>
+<text x="1334" y="378" text-anchor="middle" font-size="18" fill="#ece4d0">Terra-nova</text>
+<text x="1334" y="402" text-anchor="middle" font-size="13" fill="#aba795">Canadá</text>
+<text x="1334" y="460" text-anchor="middle" font-size="18" fill="#ece4d0">São-bernardo</text>
+<text x="1334" y="484" text-anchor="middle" font-size="13" fill="#aba795">Suíça</text>
+<text x="1334" y="542" text-anchor="middle" font-size="18" fill="#ece4d0">Collie</text>
+<text x="1334" y="566" text-anchor="middle" font-size="13" fill="#aba795">Escócia</text>
+<text x="1334" y="624" text-anchor="middle" font-size="18" fill="#ece4d0">Leonberger</text>
+<text x="1334" y="648" text-anchor="middle" font-size="13" fill="#aba795">Alemanha</text>
+<text x="1334" y="706" text-anchor="middle" font-size="18" fill="#ece4d0">Bichon frisé</text>
+<text x="1334" y="730" text-anchor="middle" font-size="13" fill="#aba795">Mediterrâneo</text>
 <rect x="1439" y="180" width="187" height="700" rx="14" fill="#111727" stroke="#cfc9b4" stroke-width="3"/>
 <rect x="1439" y="180" width="187" height="78" rx="14" fill="#cfc9b4"/><rect x="1439" y="240" width="187" height="18" fill="#cfc9b4"/>
 <text x="1532" y="216" text-anchor="middle" font-size="26" font-weight="bold" fill="#0a0d16">PRISMA</text>
 <text x="1532" y="244" text-anchor="middle" font-size="17" fill="#0a0d16">Luz Inteira</text>
-<text x="1532" y="300" text-anchor="middle" font-size="18" fill="#ece4d0">Vira-lata</text>
-<text x="1532" y="322" text-anchor="middle" font-size="18" fill="#ece4d0">caramelo</text>
-<text x="1532" y="346" text-anchor="middle" font-size="13" fill="#aba795">Brasil</text>
-<text x="1532" y="396" text-anchor="middle" font-size="18" fill="#ece4d0">Vira-lata de</text>
-<text x="1532" y="418" text-anchor="middle" font-size="18" fill="#ece4d0">qualquer cor</text>
-<text x="1532" y="440" text-anchor="middle" font-size="18" fill="#ece4d0">(SRD)</text>
-<text x="1532" y="464" text-anchor="middle" font-size="13" fill="#aba795">Mundo</text>
-<text x="1532" y="492" text-anchor="middle" font-size="18" fill="#ece4d0">Xoloitzcuintle</text>
-<text x="1532" y="516" text-anchor="middle" font-size="13" fill="#aba795">México</text>
-<text x="1532" y="588" text-anchor="middle" font-size="18" fill="#ece4d0">Saluki</text>
-<text x="1532" y="612" text-anchor="middle" font-size="13" fill="#aba795">Oriente Médio</text>
-<text x="1532" y="684" text-anchor="middle" font-size="18" fill="#ece4d0">Basenji</text>
-<text x="1532" y="708" text-anchor="middle" font-size="13" fill="#aba795">África Central</text>
-<text x="1532" y="780" text-anchor="middle" font-size="18" fill="#ece4d0">Lhasa apso</text>
-<text x="1532" y="804" text-anchor="middle" font-size="13" fill="#aba795">Tibete</text>
+<text x="1532" y="296" text-anchor="middle" font-size="18" fill="#ece4d0">Vira-lata</text>
+<text x="1532" y="318" text-anchor="middle" font-size="18" fill="#ece4d0">caramelo</text>
+<text x="1532" y="342" text-anchor="middle" font-size="13" fill="#aba795">Brasil</text>
+<text x="1532" y="378" text-anchor="middle" font-size="18" fill="#ece4d0">Vira-lata de</text>
+<text x="1532" y="400" text-anchor="middle" font-size="18" fill="#ece4d0">qualquer cor</text>
+<text x="1532" y="422" text-anchor="middle" font-size="18" fill="#ece4d0">(SRD)</text>
+<text x="1532" y="446" text-anchor="middle" font-size="13" fill="#aba795">Mundo</text>
+<text x="1532" y="460" text-anchor="middle" font-size="18" fill="#ece4d0">Xoloitzcuintle</text>
+<text x="1532" y="484" text-anchor="middle" font-size="13" fill="#aba795">México</text>
+<text x="1532" y="542" text-anchor="middle" font-size="18" fill="#ece4d0">Saluki</text>
+<text x="1532" y="566" text-anchor="middle" font-size="13" fill="#aba795">Oriente Médio</text>
+<text x="1532" y="624" text-anchor="middle" font-size="18" fill="#ece4d0">Basenji</text>
+<text x="1532" y="648" text-anchor="middle" font-size="13" fill="#aba795">África Central</text>
+<text x="1532" y="706" text-anchor="middle" font-size="18" fill="#ece4d0">Lhasa apso</text>
+<text x="1532" y="730" text-anchor="middle" font-size="13" fill="#aba795">Tibete</text>
 <text x="836.0" y="920" text-anchor="middle" font-size="17" fill="#aba795">Realmetaverso · Os Protetores das Cores (proposta) · qualquer cão adotado serve a qualquer cor</text></svg>
