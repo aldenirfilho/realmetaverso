@@ -1,0 +1,199 @@
+<!DOCTYPE html><html lang="pt-BR" data-pele="pergaminho" data-fonte="dys"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bolsa Ajuda de Boa · Pregão do Bem do Realmetaverso</title><meta name="author" content="ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X"><meta name="description" content="Bolsa Ajuda de Boa: um home broker invertido. Em vez de comprar ações e cobrar lucro, a pessoa registra ajudas com comprovante e acompanha o impacto de cada organização. Não é investimento."><meta property="og:type" content="article"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Bolsa Ajuda de Boa · Pregão do Bem"><meta property="og:description" content="Ajuda comprovada, impacto rastreado: as organizações viram ativos com ticker, e o dividendo é o que elas fizeram com a ajuda."><meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/bolsa/"><meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/assets/capa-og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../assets/brasao-oraculo.svg" type="image/svg+xml"><link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/bolsa/">
+<link rel="manifest" href="../manifest.webmanifest" data-app-escopo="/realmetaverso/"><meta name="theme-color" content="#0a0d16"><link rel="apple-touch-icon" href="../codice/assets/app/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Realmetaverso"><meta name="apple-mobile-web-app-status-bar-style" content="black"><style>@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url("../assets/fonts/cinzel-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:700;font-style:normal;font-display:swap;src:url("../assets/fonts/cinzel-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:normal;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:normal;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:italic;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:italic;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-weight:400;font-style:normal;font-display:swap;src:url("../assets/fonts/lexend-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-weight:600;font-style:normal;font-display:swap;src:url("../assets/fonts/lexend-latin-600-normal.woff2") format("woff2")}
+
+:root{--fundo:#0a0d16;--painel:#111727;--painel2:#19213a;--tinta:#ece4d0;--tinta2:#aba795;
+--ouro:#d9b25f;--ouro2:#f2d38a;--ciano:#4fd8e8;--ambar:#eda63a;
+--linha:rgba(217,178,95,.30);--linha2:rgba(236,228,208,.14)}
+
+:root{--sombra:0 12px 34px rgba(0,0,0,.5);--f-display:"Cinzel","Trajan Pro",Georgia,serif;
+--f-corpo:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;color-scheme:dark}
+:root[data-pele="pergaminho"]{--fundo:#f0e6cf;--painel:#faf4e4;--painel2:#eee2c5;--tinta:#2a2316;--tinta2:#685d45;
+--ouro:#86600f;--ouro2:#5f4307;--ciano:#0a6777;--ambar:#a25a00;--linha:rgba(134,96,15,.38);--linha2:rgba(42,35,22,.16);
+--sombra:0 8px 22px rgba(90,70,25,.2);color-scheme:light}
+:root[data-fonte="dys"]{--f-corpo:"OpenDyslexic","Lexend","Atkinson Hyperlegible",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--fundo);scroll-behavior:smooth;scroll-padding-top:78px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--f-corpo);font-size:17px;line-height:1.62;-webkit-text-size-adjust:100%}
+a{color:var(--ciano);text-underline-offset:3px}
+a:hover{color:var(--ouro2)}
+:focus-visible{outline:2px solid var(--ciano);outline-offset:2px;border-radius:4px}
+b{color:var(--ouro2);font-weight:700}
+h1,h2{font-family:var(--f-display);font-weight:700;line-height:1.2;text-wrap:balance;margin:0}
+button{font:inherit;color:inherit}
+.pular{position:absolute;left:-999px;top:0}
+.pular:focus{left:12px;top:12px;z-index:50;background:var(--painel);padding:8px 12px;border-radius:8px}
+.topo{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fundo) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha2);display:flex;gap:10px;align-items:center;padding:10px clamp(16px,4vw,40px);flex-wrap:wrap}
+.marca{font-family:var(--f-display);font-weight:700;color:var(--ouro2);letter-spacing:.04em;text-decoration:none;font-size:1.08rem;margin-right:auto}
+.marca span{font-family:var(--f-corpo);font-weight:400;color:var(--tinta2);font-size:.82rem;letter-spacing:0;margin-left:10px}
+.btn{display:inline-block;background:var(--painel);border:1px solid var(--linha);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:.9rem;color:var(--tinta);text-decoration:none}
+.btn:hover{border-color:var(--ouro);color:var(--ouro2)}
+.btn[aria-pressed="true"]{background:var(--painel2);border-color:var(--ciano);color:var(--ciano)}
+.btn.forte{background:var(--ouro);border-color:var(--ouro);color:#14100a;font-weight:700}
+:root[data-pele="pergaminho"] .btn.forte{color:#fff8e6}
+.btn.forte:hover{background:var(--ouro2);border-color:var(--ouro2);color:#14100a}
+:root[data-pele="pergaminho"] .btn.forte:hover{color:#fff8e6}
+.capa{display:grid;grid-template-columns:minmax(170px,280px) minmax(0,1fr);gap:clamp(22px,5vw,64px);align-items:center;max-width:1120px;margin:0 auto;padding:clamp(28px,6vw,70px) clamp(16px,4vw,40px) clamp(22px,4vw,44px)}
+.capa .brasao svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 38px rgba(0,0,0,.5))}
+.capa .lema{font-family:var(--f-display);font-weight:500;color:var(--ciano);text-align:center;letter-spacing:.16em;font-size:.8rem;margin:12px 0 0;white-space:nowrap}
+.capa .edicao{color:var(--tinta2);margin:0 0 6px}
+.capa h1{font-size:clamp(2.3rem,6.4vw,4.4rem);color:var(--ouro2);letter-spacing:.01em}
+.capa .ato{margin:12px 0 0;font-size:1.06rem}
+.capa .ementa{margin:20px 0 0;max-width:60ch;font-style:italic;font-size:1.08rem;border-left:3px solid var(--ouro);padding-left:16px}
+.capa .autor{margin:20px 0 0;color:var(--tinta2);font-size:.95rem;max-width:64ch}
+.capa .autor strong{display:block;color:var(--ouro2);font-family:var(--f-display);letter-spacing:.05em;font-weight:700;font-size:1rem;margin-bottom:2px}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.aviso{max-width:1120px;margin:0 auto 34px;padding:0 clamp(16px,4vw,40px)}
+.aviso p{margin:0;border:1px solid color-mix(in srgb,var(--ambar) 55%,transparent);border-radius:10px;background:var(--painel);padding:12px 16px;color:var(--tinta);font-size:.95rem}
+.aviso b{color:var(--ambar)}
+.corpo{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 64px;display:grid;grid-template-columns:232px minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:start}
+.indice{position:sticky;top:74px;max-height:calc(100vh - 94px);overflow:auto;border:1px solid var(--linha2);border-radius:12px;background:var(--painel)}
+.indice summary{cursor:pointer;padding:11px 14px;font-weight:700;color:var(--ouro2);font-size:.92rem}
+.indice nav{padding:0 8px 10px;display:flex;flex-direction:column;gap:1px}
+.indice a{display:flex;gap:8px;padding:6px 8px;border-radius:8px;color:var(--tinta);text-decoration:none;font-size:.9rem;line-height:1.35}
+.indice a:hover{background:var(--painel2);color:var(--ouro2)}
+.indice .n{color:var(--ouro);font-weight:700;flex:none;width:3.9em;font-variant-numeric:tabular-nums}
+.indice hr{border:0;border-top:1px solid var(--linha2);margin:6px 8px}
+.sec{margin:0 0 40px}
+.sec>h2{font-size:clamp(1.25rem,2.5vw,1.6rem);color:var(--ouro2);margin:0 0 14px;padding-top:16px;border-top:1px solid var(--linha);display:flex;gap:10px;align-items:baseline}
+.sec>p{max-width:70ch}
+.ementa-i{font-style:italic;margin:0 0 6px;border-left:3px solid var(--ouro);padding-left:14px;max-width:68ch}
+.palavra{margin:0 0 14px;padding:16px 20px;border-left:3px solid var(--ouro);background:var(--painel);border-radius:0 12px 12px 0;max-width:76ch}
+.palavra p{margin:0;font-style:italic;font-size:1.05rem}
+.palavra cite{display:block;margin-top:8px;color:var(--tinta2);font-size:.84rem;font-style:normal}
+.arts{list-style:none;margin:0;padding:0}
+.art{display:grid;grid-template-columns:5.8rem minmax(0,1fr);gap:4px 18px;padding:16px 0;border-top:1px solid var(--linha2);scroll-margin-top:78px}
+.arts>.art:first-child{border-top:0}
+.arts.fecho>.art:first-child{border-top:1px solid var(--linha2)}
+.art .num{font-family:var(--f-display);font-weight:700;color:var(--ouro);font-size:1.15rem;line-height:1.3}
+.art .num .em{display:block;font-size:1.4rem;margin-top:4px}
+.art h3{font-family:var(--f-corpo);font-size:1.03rem;line-height:1.35;color:var(--ouro2);margin:0 0 2px}
+.art p{margin:0;max-width:68ch}
+.art .salv{margin-top:8px;font-size:.93rem;color:var(--tinta2);border-left:3px solid var(--ciano);padding-left:12px}
+.art .salv i{font-style:normal;font-weight:700;color:var(--ciano)}
+.art:target{background:var(--painel);border-radius:12px;padding-left:14px;padding-right:14px;border-top-color:transparent}
+.caixa{margin:0 0 16px;padding:14px 18px;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);max-width:82ch}
+.caixa.t-ouro{border-color:var(--linha)}
+.caixa.t-ciano{border-color:color-mix(in srgb,var(--ciano) 42%,transparent)}
+.caixa.t-ambar{border-color:color-mix(in srgb,var(--ambar) 52%,transparent)}
+.caixa h4{font-size:.98rem;margin:0 0 8px;color:var(--ouro2);line-height:1.35}
+.caixa.t-ciano h4{color:var(--ciano)}.caixa.t-ambar h4{color:var(--ambar)}
+.caixa p{margin:0;font-size:.97rem}
+dl.vig{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:6px 14px;margin:0;font-size:.97rem}
+dl.vig.larga{grid-template-columns:minmax(9rem,14rem) minmax(0,1fr)}
+dl.vig dt{font-weight:700;color:var(--ouro)}dl.vig dd{margin:0}
+ul.efe{list-style:none;margin:0;padding:0;font-size:.97rem}
+ul.efe li{display:grid;grid-template-columns:1.9rem minmax(0,1fr);padding:4px 0}
+.tw{overflow-x:auto;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);max-width:82ch}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--linha2)}
+th{font-size:.8rem;color:var(--ouro);background:var(--painel2)}
+tr:last-child td{border-bottom:0}
+.rodape{max-width:1120px;margin:0 auto;padding:18px clamp(16px,4vw,40px) 48px;color:var(--tinta2);font-size:.86rem;border-top:1px solid var(--linha)}
+.rodape strong{color:var(--ouro2);font-family:var(--f-display);letter-spacing:.05em;font-weight:700}
+.rodape p{margin:0 0 6px;max-width:84ch}
+@media (max-width:860px){
+ .corpo{grid-template-columns:minmax(0,1fr)}
+ .indice{position:static;max-height:none}
+ .capa{grid-template-columns:minmax(0,1fr)}
+ .capa .emblema{max-width:230px;margin:0 auto}
+ .marca span{display:none}
+}
+@media (max-width:520px){
+ .art{grid-template-columns:minmax(0,1fr)}
+ .art .num{display:flex;gap:10px;align-items:center}
+ .art .num .em{margin:0;font-size:1.2rem}
+ dl.vig,dl.vig.larga{grid-template-columns:minmax(0,1fr);gap:2px}
+ dl.vig dd{margin-bottom:8px}
+ .rot{display:none}
+}
+
+.vozes{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;max-width:68ch}
+.vozes li{display:grid;grid-template-columns:1.9rem minmax(0,1fr);gap:0 6px;padding:9px 12px;background:var(--painel);border:1px solid var(--linha2);border-radius:10px;font-size:.97rem}
+.vozes .q{font-style:italic}
+.vozes cite{display:block;font-style:normal;font-size:.8rem;color:var(--tinta2);margin-top:2px}
+.art .gesto{margin-top:10px;font-size:.95rem}
+.art .gesto b{color:var(--ciano)}
+.art .anc{margin-top:6px;font-family:var(--f-display);font-weight:700;color:var(--ouro2);letter-spacing:.02em}
+.art .tw{margin-top:12px;max-width:none}
+td i{color:var(--tinta2)}
+.gestos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:82ch}
+.gestos li{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:4px;padding:12px 14px;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);font-size:.97rem}
+.fontes{margin:0;padding-left:1.2rem;font-size:.9rem;color:var(--tinta2);display:grid;gap:4px}
+@media (max-width:640px){
+ .gestos{grid-template-columns:minmax(0,1fr)}
+ .tw.pilha{border:0;background:none;overflow:visible;border-radius:0}
+ .tw.pilha thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ .tw.pilha table,.tw.pilha tbody,.tw.pilha tr,.tw.pilha td{display:block}
+ .tw.pilha tr{border:1px solid var(--linha2);border-radius:12px;background:var(--painel);margin-bottom:10px;overflow:hidden}
+ .tw.pilha td{padding:8px 12px}
+ .tw.pilha td:first-child{background:var(--painel2);font-weight:700;color:var(--ouro2)}
+ .tw.pilha tr td:last-child{border-bottom:0}
+ .tw.pilha td[data-l]::before{content:attr(data-l);display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ouro);margin-bottom:2px}
+}
+
+.fita{overflow:hidden;border-block:1px solid var(--linha);background:var(--painel);display:flex;font-variant-numeric:tabular-nums}
+.fita-trilho{list-style:none;margin:0;padding:0;display:flex;flex:none;gap:0;animation:fita 60s linear infinite}
+.fita:hover .fita-trilho,.fita:focus-within .fita-trilho{animation-play-state:paused}
+.fita li{display:flex;gap:8px;align-items:baseline;padding:9px 22px;white-space:nowrap;border-right:1px solid var(--linha2);font-size:.9rem}
+.fita li b{font-family:"Lexend",var(--f-corpo);letter-spacing:.05em}
+.fita li i{font-style:normal;color:#3ccf8e;font-weight:700;font-size:.8rem}
+:root[data-pele="pergaminho"] .fita li i{color:#1b7a4b}
+.fita .fita-rot{color:var(--ciano);font-weight:700;letter-spacing:.08em}
+@keyframes fita{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.fita{overflow-x:auto}.fita-trilho{animation:none}.fita-trilho[aria-hidden]{display:none}}
+.pregao{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;max-width:900px}
+.ativo{border:1px solid var(--linha2);border-radius:12px;background:var(--painel);padding:14px 16px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:78px}
+.ativo:target{border-color:var(--ciano)}
+.ativo-topo{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tk{font-family:"Lexend",var(--f-corpo);font-weight:600;color:var(--ouro2);font-size:1.15rem;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.capa .lema{white-space:normal}
+.selo{font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.selo.ok{color:var(--ciano)}.selo.pend{color:var(--ambar)}
+.ativo h3{font-family:var(--f-corpo);font-size:1rem;margin:0;color:var(--tinta);line-height:1.35}
+.ativo dl{display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:2px 10px;margin:0;font-size:.9rem}
+.ativo dt{color:var(--tinta2)}.ativo dd{margin:0}
+.ativo .btn{margin-top:auto;text-align:center;font-size:.86rem}
+.sem-canal{margin-top:auto;font-size:.84rem;color:var(--ambar)}
+.passos{list-style:none;margin:0;padding:0;display:grid;gap:8px;max-width:76ch;counter-reset:p}
+.passos li{display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:4px 10px;padding:12px 14px;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);counter-increment:p}
+.passos li::before{content:counter(p);font-family:var(--f-display);font-weight:700;color:var(--ouro);font-size:1.3rem;line-height:1.2}
+.passos b{display:block}
+.alerta{margin:12px 0 0;padding:12px 16px;border:1px solid color-mix(in srgb,var(--ambar) 60%,transparent);border-radius:10px;background:var(--painel);max-width:76ch}
+a[href^="https://claude.ai/artifact/"]::after{content:"\00a0🔒";font-size:.8em}
+</style>
+</head><body><a class="pular" href="#pregao">Pular para o pregão</a><div class="topo"><a class="marca" href="#inicio">Realmetaverso<span>Bolsa Ajuda de Boa</span></a><button class="btn" id="b-pele" type="button" aria-pressed="false" aria-label="Pele de pergaminho">📜 <span class="rot">Pergaminho</span></button><button class="btn" id="b-fonte" type="button" aria-pressed="false" aria-label="Fonte de leitura">🔤 <span class="rot">Fonte de leitura</span></button><a class="btn forte" href="../codice/">📖 <span class="rot">Códice </span>Vivo</a></div>
+<header class="capa" id="inicio"><div class="emblema"><div class="brasao"><svg viewBox="0 0 240 296" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brasão da Bolsa Ajuda de Boa: escudo de obsidiana com quatro velas de pregão em ouro e ciano subindo em direção a um coração dourado, sobre uma linha de base em ciano"><defs><linearGradient id="bb-ouro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2d38a"/><stop offset="1" stop-color="#b08a3c"/></linearGradient><radialGradient id="bb-luz" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#4fd8e8" stop-opacity=".18"/><stop offset="1" stop-color="#4fd8e8" stop-opacity="0"/></radialGradient></defs><path d="M24 18H216V138C216 206 170 250 120 276C70 250 24 206 24 138Z" fill="#0d1220" stroke="url(#bb-ouro)" stroke-width="3.2" stroke-linejoin="round"/><path d="M36 30H204V138C204 198 163 238 120 261C77 238 36 198 36 138Z" fill="url(#bb-luz)" stroke="#d9b25f" stroke-opacity=".5" stroke-width="1"/><path d="M120 92C120 92 98 76 98 61C98 52 105 46 112 46C116 46 119 48 120 51C121 48 124 46 128 46C135 46 142 52 142 61C142 76 120 92 120 92Z" fill="url(#bb-ouro)"/><g stroke-linecap="round"><path d="M66 176V214" stroke="#4fd8e8" stroke-width="1.6"/><rect x="59" y="184" width="14" height="22" rx="2" fill="#4fd8e8"/><path d="M98 150V204" stroke="#d9b25f" stroke-width="1.6"/><rect x="91" y="160" width="14" height="32" rx="2" fill="#d9b25f"/><path d="M130 128V188" stroke="#4fd8e8" stroke-width="1.6"/><rect x="123" y="136" width="14" height="40" rx="2" fill="#4fd8e8"/><path d="M162 104V170" stroke="#f2d38a" stroke-width="1.6"/><rect x="155" y="110" width="14" height="48" rx="2" fill="#f2d38a"/></g><path d="M56 196L98 168L130 150L170 112" fill="none" stroke="#f2d38a" stroke-width="2" stroke-dasharray="1 5" stroke-linecap="round"/><path d="M48 222H192" stroke="#4fd8e8" stroke-width="1.8" stroke-linecap="round"/><g fill="#d9b25f"><circle cx="78" cy="66" r="1.7"/><circle cx="162" cy="66" r="1.7"/></g></svg></div><p class="lema">Ajuda comprovada, impacto rastreado</p></div><div><p class="edicao">Projeto 360X · Casa do Realmetaverso</p><h1>Bolsa Ajuda de Boa</h1><p class="ato">O pregão do bem: a bolsa socioambiental humanitária, privada e comprovada</p><p class="ementa">Um home broker invertido. Em vez de comprar ações e cobrar lucro, a pessoa registra ajudas com comprovante, acompanha posições por organização e recebe, como dividendo, o que a organização fez com a ajuda.</p><p class="autor"><strong>ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</strong>Idealizador. Redação e organização: Claude, com a Equipe 360X · Sobral, Ceará.</p><div class="acoes"><a class="btn forte" href="#pregao">📈 Ver o pregão</a><a class="btn" href="#antigolpe">🛡️ Checklist anti-golpe</a><a class="btn" href="../">🔮 Oráculo Digital</a><a class="btn" href="../guildas/">⚜️ Junta das Guildas</a></div></div></header>
+<div class="fita" role="region" aria-label="Fita do pregão: ativos listados"><ul class="fita-trilho"><li class="fita-rot">📈 PREGÃO DO BEM</li><li><b>MSFR11</b><span>🩺 Saúde humanitária</span><i>▲ impacto</i></li><li><b>UNIC11</b><span>🧒 Infância e adolescência</span><i>▲ impacto</i></li><li><b>CAAT4</b><span>🌵 Bioma Caatinga</span><i>▲ impacto</i></li><li><b>APAE5</b><span>♿ Pessoa com deficiência</span><i>▲ impacto</i></li><li><b>VIVA3</b><span>🏠 Acolhimento</span><i>▲ impacto</i></li><li><b>AQUI4</b><span>💧 Água e Amazônia</span><i>▲ impacto</i></li><li><b>TAMA4</b><span>🐢 Vida marinha</span><i>▲ impacto</i></li><li><b>SOSM4</b><span>🌳 Mata Atlântica</span><i>▲ impacto</i></li><li><b>VERD4</b><span>🌿 Meio ambiente</span><i>▲ impacto</i></li></ul><ul class="fita-trilho" aria-hidden="true"><li class="fita-rot">📈 PREGÃO DO BEM</li><li><b>MSFR11</b><span>🩺 Saúde humanitária</span><i>▲ impacto</i></li><li><b>UNIC11</b><span>🧒 Infância e adolescência</span><i>▲ impacto</i></li><li><b>CAAT4</b><span>🌵 Bioma Caatinga</span><i>▲ impacto</i></li><li><b>APAE5</b><span>♿ Pessoa com deficiência</span><i>▲ impacto</i></li><li><b>VIVA3</b><span>🏠 Acolhimento</span><i>▲ impacto</i></li><li><b>AQUI4</b><span>💧 Água e Amazônia</span><i>▲ impacto</i></li><li><b>TAMA4</b><span>🐢 Vida marinha</span><i>▲ impacto</i></li><li><b>SOSM4</b><span>🌳 Mata Atlântica</span><i>▲ impacto</i></li><li><b>VERD4</b><span>🌿 Meio ambiente</span><i>▲ impacto</i></li></ul></div>
+<div class="aviso" style="margin-top:22px"><p><b>Não é investimento nem consultoria fiscal.</b> Doar não rende lucro e esta bolsa não promete retorno financeiro. O site mostra só as regras e os ativos listados: valores, comprovantes e extrato pessoal ficam no painel privado do autor.</p></div>
+<div class="corpo"><details class="indice" id="indice" open><summary>Índice da Bolsa</summary><nav aria-label="Índice da Bolsa"><a href="#tese"><span class="n">🧭</span>A tese</a><a href="#pregao"><span class="n">📈</span>O pregão</a><a href="#dicionario"><span class="n">🔁</span>Dicionário</a><a href="#fluxo"><span class="n">⚙️</span>Como funciona</a><a href="#antigolpe"><span class="n">🛡️</span>Checklist anti-golpe</a><a href="#base"><span class="n">📚</span>Precedentes e lei</a><a href="#roadmap"><span class="n">🗺️</span>Roadmap</a><a href="#principios"><span class="n">🔒</span>Princípios</a><hr><a href="#curiosidades"><span class="n">🤓</span>Curiosidades</a><a href="#pontes"><span class="n">🔗</span>Para continuar</a></nav></details><main>
+<section class="sec" id="tese"><h2><span>🧭</span>A tese</h2><p>O imposto que pagamos some numa caixa-preta: não dá para seguir o percurso do dinheiro. A ajuda direta, ao contrário, <b>pode ser rastreada ponta a ponta</b>: comprovante, organização, prestação de contas e resultado.</p><p>Se a pessoa ajuda, comprova e a organização presta contas, isso deveria valer <b>reciprocidade fiscal</b>. Hoje o Brasil só reconhece isso para fundos e projetos aprovados. A Bolsa propõe ampliar: <b>ajuda comprovada + transparência auditada = crédito fiscal</b>.</p></section>
+<section class="sec" id="pregao"><h2><span>📈</span>O pregão · ativos listados</h2><p>Cada organização apoiada vira um ativo com ticker próprio. O selo <b>✅ canal verificado</b> indica que o link leva ao site oficial da entidade; nos ativos <b>⏳ a confirmar</b>, procure o CNPJ e o canal oficial antes de qualquer doação.</p><ul class="pregao"><li class="ativo" id="msfr11"><div class="ativo-topo"><span class="tk">MSFR11</span><span class="selo ok">✅ canal verificado</span></div><h3><span aria-hidden="true">🩺</span> Médicos Sem Fronteiras</h3><dl><dt>Causa</dt><dd>Saúde humanitária</dd><dt>Onde</dt><dd>Internacional</dd></dl><a class="btn" href="https://www.msf.org.br/como-ajudar/" rel="noopener" target="_blank">Canal oficial · msf.org.br ↗</a></li><li class="ativo" id="unic11"><div class="ativo-topo"><span class="tk">UNIC11</span><span class="selo ok">✅ canal verificado</span></div><h3><span aria-hidden="true">🧒</span> UNICEF</h3><dl><dt>Causa</dt><dd>Infância e adolescência</dd><dt>Onde</dt><dd>Internacional</dd></dl><a class="btn" href="https://www.unicef.org/brazil/faca-parte" rel="noopener" target="_blank">Canal oficial · unicef.org/brazil ↗</a></li><li class="ativo" id="caat4"><div class="ativo-topo"><span class="tk">CAAT4</span><span class="selo ok">✅ canal verificado</span></div><h3><span aria-hidden="true">🌵</span> Associação Caatinga</h3><dl><dt>Causa</dt><dd>Bioma Caatinga</dd><dt>Onde</dt><dd>Ceará</dd></dl><a class="btn" href="https://www.acaatinga.org.br/" rel="noopener" target="_blank">Canal oficial · acaatinga.org.br ↗</a></li><li class="ativo" id="apae5"><div class="ativo-topo"><span class="tk">APAE5</span><span class="selo pend">⏳ a confirmar</span></div><h3><span aria-hidden="true">♿</span> APAE de Fortaleza</h3><dl><dt>Causa</dt><dd>Pessoa com deficiência</dd><dt>Onde</dt><dd>Fortaleza/CE</dd></dl><span class="sem-canal">Canal oficial a confirmar: procure o CNPJ e o site da entidade antes de doar.</span></li><li class="ativo" id="viva3"><div class="ativo-topo"><span class="tk">VIVA3</span><span class="selo pend">⏳ a confirmar</span></div><h3><span aria-hidden="true">🏠</span> Casa Viva a Vida</h3><dl><dt>Causa</dt><dd>Acolhimento</dd><dt>Onde</dt><dd>A confirmar</dd></dl><span class="sem-canal">Canal oficial a confirmar: procure o CNPJ e o site da entidade antes de doar.</span></li><li class="ativo" id="aqui4"><div class="ativo-topo"><span class="tk">AQUI4</span><span class="selo pend">⏳ a confirmar</span></div><h3><span aria-hidden="true">💧</span> Instituto Aquífero Alter · Brigada de Alter</h3><dl><dt>Causa</dt><dd>Água e Amazônia</dd><dt>Onde</dt><dd>Alter do Chão/PA</dd></dl><span class="sem-canal">Canal oficial a confirmar: procure o CNPJ e o site da entidade antes de doar.</span></li><li class="ativo" id="tama4"><div class="ativo-topo"><span class="tk">TAMA4</span><span class="selo ok">✅ canal verificado</span></div><h3><span aria-hidden="true">🐢</span> Fundação Pró-Tamar</h3><dl><dt>Causa</dt><dd>Vida marinha</dd><dt>Onde</dt><dd>Litoral do Brasil</dd></dl><a class="btn" href="https://www.tamar.org.br/" rel="noopener" target="_blank">Canal oficial · tamar.org.br ↗</a></li><li class="ativo" id="sosm4"><div class="ativo-topo"><span class="tk">SOSM4</span><span class="selo ok">✅ canal verificado</span></div><h3><span aria-hidden="true">🌳</span> SOS Mata Atlântica</h3><dl><dt>Causa</dt><dd>Mata Atlântica</dd><dt>Onde</dt><dd>Brasil</dd></dl><a class="btn" href="https://www.sosma.org.br/formas-de-contribuicao" rel="noopener" target="_blank">Canal oficial · sosma.org.br ↗</a></li><li class="ativo" id="verd4"><div class="ativo-topo"><span class="tk">VERD4</span><span class="selo pend">⏳ a confirmar</span></div><h3><span aria-hidden="true">🌿</span> Instituto Verdeluz</h3><dl><dt>Causa</dt><dd>Meio ambiente</dd><dt>Onde</dt><dd>Fortaleza/CE</dd></dl><span class="sem-canal">Canal oficial a confirmar: procure o CNPJ e o site da entidade antes de doar.</span></li></ul><p class="alerta">🚨 <b>Nenhuma chave Pix é publicada aqui de propósito.</b> Chave Pix copiada de site, áudio ou mensagem é a porta preferida do golpe. Doe sempre pelo canal oficial da própria entidade.</p></section>
+<section class="sec" id="dicionario"><h2><span>🔁</span>Dicionário · da B3 para a Bolsa de Ajuda</h2><div class="tw"><table><thead><tr><th>Na B3</th><th>Aqui</th><th>O que significa</th></tr></thead><tbody><tr><td>Ticker (PETR4)</td><td><b>CAAT4</b></td><td>Código da organização + sufixo da causa</td></tr><tr><td>Aporte / compra</td><td>Ajuda registrada</td><td>Dinheiro, bens, tempo, serviço ou sangue, com comprovante</td></tr><tr><td>Posição</td><td>Posição</td><td>Total ajudado por organização e a fatia da carteira</td></tr><tr><td>Patrimônio</td><td>Patrimônio de ajuda</td><td>Soma histórica de tudo o que a pessoa ajudou</td></tr><tr><td>Ibovespa</td><td>IAB</td><td>Índice Ajuda de Boa: o acumulado dos últimos 12 meses</td></tr><tr><td>Dividendo</td><td>Retorno de impacto</td><td>Prestação de contas: o que foi feito com a ajuda</td></tr><tr><td>Rating / governança</td><td>Índice de transparência</td><td>0 a 100: cadastro, habilitação e retornos com evidência</td></tr><tr><td>Book de ofertas</td><td>Book de oportunidades</td><td>Quem precisa agora, com urgência e prazo</td></tr><tr><td>Informe de rendimentos</td><td>Dossiê fiscal</td><td>Dedutível e não dedutível, limites e planilha para o contador</td></tr></tbody></table></div><p class="cap" style="margin-top:10px">Sufixos inspirados na B3, onde 3 é ação ordinária (ON), 4 é preferencial (PN) e 11 é unit. Aqui o sufixo marca a família da causa.</p></section>
+<section class="sec" id="fluxo"><h2><span>⚙️</span>Como funciona</h2><ol class="passos"><li><span><b>O comprovante chega</b>Foto do Pix, recibo, print da vaquinha ou nota das cestas, com uma linha: para quem, quanto e quando.</span></li><li><span><b>O oráculo cataloga</b>Cria o lançamento com data, valor, tipo, organização (ticker), causa e enquadramento fiscal. O oráculo aconselha; quem decide é o autor (Ato nº 49).</span></li><li><span><b>A carteira se atualiza</b>Posições, alocação por causa, IAB, meta anual e painel fiscal, tudo recalculado no painel privado.</span></li><li><span><b>A organização presta contas</b>Relatório, foto, link ou número de atendimentos. Cada retorno com evidência sobe o índice de transparência dela.</span></li><li><span><b>Dossiê fiscal</b>O painel separa o que é dedutível do que não é e prepara a planilha para o contador.</span></li></ol></section>
+<section class="sec" id="antigolpe"><h2><span>🛡️</span>Checklist anti-golpe antes de ajudar</h2><ol class="passos"><li><span><b>O CNPJ existe e bate com o nome?</b>Consulta pública na Receita Federal.</span></li><li><span><b>A chave Pix está em nome da entidade?</b>Nunca de pessoa física que se diz “responsável”.</span></li><li><span><b>Chegou por link desconhecido?</b>Não pague pelo link de WhatsApp ou Instagram: vá ao site ou canal oficial.</span></li><li><span><b>Urgência + segredo + pressão</b>é sinal vermelho. Ajuda de verdade aceita “eu confiro e volto amanhã”.</span></li><li><span><b>Peça recibo na hora.</b>Organização séria emite.</span></li><li><span><b>Regra das 24 horas.</b>Registre primeiro como oportunidade no book e ajude com a cabeça fria.</span></li></ol><p class="alerta">🔮 No Realmetaverso, é <b>falso oráculo</b> quem pede dinheiro, senha, segredo ou pressa, manda esconder algo da família ou afasta a pessoa de quem a protege (<a href="../#art-5">Ato nº 49, Art. 5º</a>).</p></section>
+<section class="sec" id="base"><h2><span>📚</span>Precedentes e base legal</h2><ul class="gestos"><li><span class="em">🏛️</span><span><b>BVSA · Bolsa de Valores Socioambientais (Bovespa, 2003).</b> Criada por Celso Grecco, foi pioneira em “vender ações” de projetos sociais e prestar contas aos investidores sociais. Era pública e coletiva; esta é pessoal e privada.</span></li><li><span class="em">⚖️</span><span><b>Leis de incentivo.</b> Já funcionam como crédito fiscal por doação, mas só para fundos e projetos habilitados: Fundos da Criança e do Idoso, cultura, esporte (Lei 11.438/2006), PRONON e PRONAS (Lei 12.715/2012) e reciclagem (Lei 14.260/2021).</span></li><li><span class="em">🕳️</span><span><b>A lacuna.</b> Doação a ONG comum, pessoa física, igreja ou vaquinha não deduz, e não existe padrão de prestação de contas ao doador pessoa física.</span></li><li><span class="em">📝</span><span><b>A proposta.</b> Crédito de Ajuda Comprovada: dedução escalonada pelo índice de transparência da entidade, com recibo digital padronizado e relatório de impacto público.</span></li></ul><p class="cap" style="margin-top:10px">Limites, vigências e enquadramento mudam: confirme sempre com o contador antes de declarar.</p></section>
+<section class="sec" id="roadmap"><h2><span>🗺️</span>Roadmap</h2><div class="tw"><table><thead><tr><th>Fase</th><th>Quando</th><th>O quê</th></tr></thead><tbody><tr><td><b>0</b></td><td>agora</td><td>Chat + painel privado: comprovante no chat, catalogação, carteira, extrato, organizações, impacto e IR.</td></tr><tr><td><b>1</b></td><td>3 meses</td><td>Aplicativo no celular, leitura automática de comprovante, lembrete de recibo e backup.</td></tr><tr><td><b>2</b></td><td>6 a 12 meses</td><td>As organizações enviam a prestação de contas por link ou QR; índice de transparência auditável.</td></tr><tr><td><b>3</b></td><td>12 a 24 meses</td><td>Open Finance para captar comprovantes, recibo digital assinado e acesso para contadores.</td></tr><tr><td><b>4</b></td><td>política pública</td><td>Minuta do Crédito de Ajuda Comprovada e piloto municipal em Sobral.</td></tr></tbody></table></div></section>
+<section class="sec" id="principios"><h2><span>🔒</span>Princípios</h2><ul class="gestos"><li><span class="em">🙈</span><span><b>Privado por padrão.</b> Sem feed, sem ranking público de doadores. O <a href="https://claude.ai/artifact/MtkMzgWnQjqXMpjU8CkRo1">painel com os valores</a> só abre para o autor.</span></li><li><span class="em">🧾</span><span><b>O comprovante é a unidade.</b> Sem comprovante, o lançamento fica marcado.</span></li><li><span class="em">🌱</span><span><b>Retorno é impacto, não lucro.</b> Isto não é investimento.</span></li><li><span class="em">⚖️</span><span><b>Dedução só dentro da lei.</b> O painel estima; o contador confirma.</span></li><li><span class="em">🧊</span><span><b>Ajuda oportuna, não impulsiva.</b> Book primeiro, checklist depois, ajuda por último.</span></li><li><span class="em">🔁</span><span><b>Ninguém perde a vez.</b> Toda ajuda honrada soma, por menor que seja (<a href="../ciclo/">Ciclo da Oportunidade Honrada</a>).</span></li></ul></section>
+<section class="sec" id="curiosidades"><h2><span>🤓</span>Curiosidades</h2><ul class="gestos"><li><span class="em">🔥</span><span><b>Warm glow.</b> James Andreoni (Economic Journal, 1990) mostrou que quem doa também é movido pelo “brilho morno” de ajudar, não só pelo resultado. A Bolsa junta os dois: o brilho e a prova do resultado.</span></li><li><span class="em">🏷️</span><span><b>Por que 3, 4 e 11?</b> Na B3, o número no fim do ticker diz o tipo do papel. A Bolsa Ajuda de Boa reaproveita a convenção para dizer a família da causa.</span></li></ul></section>
+<section class="sec" id="pontes"><h2><span>🔗</span>Para continuar</h2><ul class="gestos"><li><span class="em">🔁</span><span><b><a href="../ciclo/">Ciclo da Oportunidade Honrada</a>.</b> A decisão honrada soma XP.</span></li><li><span class="em">✨</span><span><b><a href="../extrato/">Extrato de Honra</a>.</b> As faixas onde o XP se acumula.</span></li><li><span class="em">⚜️</span><span><b><a href="../guildas/">Junta das Guildas</a>.</b> O registro das empresas e o Tesouro de Honra.</span></li><li><span class="em">📖</span><span><b><a href="../codice/">Códice Vivo</a>.</b> Todas as leis e Diários Oficiais.</span></li></ul></section>
+</main></div><footer class="rodape" id="creditos"><p><strong>ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</strong></p><p>Idealizador da Bolsa Ajuda de Boa. Redação e organização: Claude, com a Equipe 360X. Sobral, Ceará, 9 de dezembro de 2026.</p><p>Não é investimento, consultoria fiscal nem recomendação de doação. Os links de entidades levam aos seus sites oficiais; confira antes de doar.</p></footer>
+<script>
+(function(){
+  var r=document.documentElement,bp=document.getElementById('b-pele'),bf=document.getElementById('b-fonte'),ix=document.getElementById('indice');
+  function pref(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){}return null;}
+  function liga(b,a,val,on){if(on)r.setAttribute(a,val);else r.removeAttribute(a);b.setAttribute('aria-pressed',on?'true':'false');}
+  liga(bp,'data-pele','pergaminho',pref('rm-pele')==='1');
+  liga(bf,'data-fonte','dys',pref('rm-fonte')==='1');
+  bp.addEventListener('click',function(){var on=bp.getAttribute('aria-pressed')!=='true';liga(bp,'data-pele','pergaminho',on);pref('rm-pele',on?'1':'0');});
+  bf.addEventListener('click',function(){var on=bf.getAttribute('aria-pressed')!=='true';liga(bf,'data-fonte','dys',on);pref('rm-fonte',on?'1':'0');});
+  if(window.matchMedia&&window.matchMedia('(max-width:860px)').matches)ix.removeAttribute('open');
+})();
+</script><script src="../codice/assets/aplicativo.js"></script></body></html>
