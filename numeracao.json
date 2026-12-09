@@ -315,6 +315,15 @@
       "titulo": "Do Cubo Vivo: Sistema Único das Casas, das Ordens e dos Povos e do Elo de Sobral",
       "onde": "cubo-vivo/",
       "estado": "reservada"
+    },
+    {
+      "edicao": "052",
+      "atos": [
+        82
+      ],
+      "titulo": "Do Caçador sobre a Cidade-Origem (Orion 360X)",
+      "onde": "orion/#ato82",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
