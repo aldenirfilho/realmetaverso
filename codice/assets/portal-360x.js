@@ -67,6 +67,7 @@
       ['../meio-consciente/', 'Meio Consciente e Dupla Proteção', 'Ato nº 71: livre-arbítrio, Leitura Serena e fé e médico juntos'],
       ['../ciclo/', 'O Ciclo da Oportunidade Honrada', 'O que soma XP vira mais oportunidade'],
       ['../biblia365/', 'Bíblia Sem Jaula 365', 'Leitura bíblica em 365 dias: continue de onde parou'],
+      ['../diversamente/', 'DiversaMente', 'Revista de TDAH e neurodiversidade no Brasil: direitos, vínculos e fé sem estigma'],
       ['../paradoxos/', 'Paradoxos Inexoráveis', 'Os cinco Códices em PDF: O Preço do Medo e o mundo real'],
       ['../guildas/', 'Junta das Guildas', 'Registro e simulador das guildas'],
       ['../ordens/', 'Arena e Traje', 'Casas, brasões e Olimpíadas']
