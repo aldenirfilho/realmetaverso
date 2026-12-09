@@ -61,6 +61,7 @@
       ['../concordia/', 'Concórdia das Tradições', 'Muitas vozes à mesma mesa'],
       ['../tradicoes/', 'A Mesa Ampliada das Tradições', 'Ato nº 85: Espiritismo, Judaísmo e Islã à Mesa, e a Estrela da Manhã'],
       ['../cubo/', 'Cubo da Constância', 'O Relógio Cúbico que parte de Sobral'],
+      ['../cubo-vivo/', 'O Cubo Vivo e o Elo de Sobral', 'Ato nº 81: todas as fés inteiras no mesmo organismo, Islã, Testemunhas de Jeová e o Anel de Einstein'],
       ['../extrato/', 'Extrato de Honra', 'O Espectro do Mérito em 91 camadas'],
       ['../anjo/', 'Anjo Antítese', 'O Anjo da cor complementar e a Escada Celeste'],
       ['../cor/', 'Qual é a sua cor?', 'Calculadora da Cor de Nascimento e do seu Anjo'],
