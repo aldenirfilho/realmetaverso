@@ -57,6 +57,7 @@
     const destinos = () => '<div class="rm-worlds">' + lugares.map(a => link(a.sec, a.id, picture(a.key, a.alt) + '<span class="rm-world-caption"><small>' + a.label + '</small><strong>' + a.title + '</strong><span>' + a.desc + '</span></span>', 'rm-world')).join('') + '</div>';
     const satelites = () => '<div class="rm-satellites">' + [
       ['../origem/', 'Cidade-Origem', 'Sobral e a Luz que Curvou'],
+      ['../orion/', 'Orion 360X', 'Estudo de Órion: ciência, povos, relatos e Sobral sob o Caçador'],
       ['../concordia/', 'Concórdia das Tradições', 'Muitas vozes à mesma mesa'],
       ['../cubo/', 'Cubo da Constância', 'O Relógio Cúbico que parte de Sobral'],
       ['../extrato/', 'Extrato de Honra', 'O Espectro do Mérito em 91 camadas'],
