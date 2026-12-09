@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "realmetaverso"
+version = "0.1.0"
+description = "Núcleo em Python do Códice Vivo do Realmetaverso: dados do cânone, Calculadora da Cor, numeração do Diário Oficial e verificador do site."
+readme = "docs/CODIGO.md"
+requires-python = ">=3.10"
+license = { text = "Todos os direitos reservados ao autor" }
+authors = [{ name = "Aldenir Rocha de Oliveira Filho · Projeto 360X" }]
+keywords = ["worldbuilding", "fiction", "ficção", "realmetaverso", "static-site"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jsonschema>=4", "ruff>=0.6"]
+
+[project.scripts]
+realmetaverso = "realmetaverso.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+src = ["src", "tests"]

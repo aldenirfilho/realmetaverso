@@ -1,0 +1,249 @@
+{
+  "$schema": "./schema/espectros.schema.json",
+  "titulo": "Os oito Espectros de cor e as frequências da Cor de Nascimento",
+  "fontes": [
+    "Ato nº 65 (Espectros do Conselho)",
+    "Ato nº 66, Art. 1º-A (Cor de Nascimento)",
+    "Ato nº 66 (Anjo da Guarda: cor complementar)"
+  ],
+  "aviso": "Obra de ficção. A cor é influência simbólica, não destino (Art. 1º-A, VIII).",
+  "cores": [
+    {
+      "nome": "Rubro",
+      "slug": "rubro",
+      "hex": "#d94a4a",
+      "escola": "Arena",
+      "anjo": "Verde",
+      "lema": "Vencer sem pisar",
+      "perfil": "Ação, superação e disputa limpa",
+      "estilo": "Intenso, direto, de equipe; decide rápido e treina sempre",
+      "polo_de_luz": "Superação com honra: rivalidade que vira festa",
+      "polo_de_sombra": "Soberba e pressa: vencer a qualquer custo",
+      "troca_com_o_anjo": "a pressa ganha raiz; o cuidado ganha coragem"
+    },
+    {
+      "nome": "Âmbar",
+      "slug": "ambar",
+      "hex": "#e8913a",
+      "escola": "Ofício",
+      "anjo": "Azul",
+      "lema": "A obra fala por mim",
+      "perfil": "Ofício, invenção e aprendizado",
+      "estilo": "Mestre e aprendiz; paciente, técnico, curioso",
+      "polo_de_luz": "Ensinar o que sabe e abrir a oficina",
+      "polo_de_sombra": "Saber que não se partilha",
+      "troca_com_o_anjo": "o ofício aprende a parar; o repouso aprende a fazer"
+    },
+    {
+      "nome": "Ouro",
+      "slug": "ouro",
+      "hex": "#d9b23a",
+      "escola": "Partilha",
+      "anjo": "Violeta",
+      "lema": "O que cresce, se reparte",
+      "perfil": "Prosperidade partilhada",
+      "estilo": "Empreendedor e sócio; mede, planeja e divide",
+      "polo_de_luz": "Prosperar levando gente junto",
+      "polo_de_sombra": "Acumular além do teto",
+      "troca_com_o_anjo": "o ganho aprende a abraçar; o abraço aprende a prosperar"
+    },
+    {
+      "nome": "Verde",
+      "slug": "verde",
+      "hex": "#4fae5f",
+      "escola": "Seiva",
+      "anjo": "Rubro",
+      "lema": "Tomo da terra o que devolvo",
+      "perfil": "Cuidado com a vida e a natureza",
+      "estilo": "Sereno, de longo prazo, atento à cadeia inteira",
+      "polo_de_luz": "Proteger a vida que não fala",
+      "polo_de_sombra": "Purismo: cuidar da floresta e esquecer as pessoas",
+      "troca_com_o_anjo": "a pressa ganha raiz; o cuidado ganha coragem"
+    },
+    {
+      "nome": "Azul",
+      "slug": "azul",
+      "hex": "#4a8fd9",
+      "escola": "Repouso",
+      "anjo": "Âmbar",
+      "lema": "Quem cuida também descansa",
+      "perfil": "Repouso, tempo e salário digno",
+      "estilo": "Calmo, humano, que respeita o tempo de cada um",
+      "polo_de_luz": "Dar tempo de viver",
+      "polo_de_sombra": "Acomodação: descanso que vira desânimo",
+      "troca_com_o_anjo": "o ofício aprende a parar; o repouso aprende a fazer"
+    },
+    {
+      "nome": "Índigo",
+      "slug": "indigo",
+      "hex": "#5a55b8",
+      "escola": "Balança",
+      "anjo": "Prisma",
+      "lema": "A regra vale para mim primeiro",
+      "perfil": "Regra clara, transparência e segunda chance",
+      "estilo": "Sóbrio, metódico, de processo justo",
+      "polo_de_luz": "Julgamento justo e instituição digna",
+      "polo_de_sombra": "Frieza burocrática: a regra acima da pessoa",
+      "troca_com_o_anjo": "a regra aprende a escutar; a liberdade ganha forma"
+    },
+    {
+      "nome": "Violeta",
+      "slug": "violeta",
+      "hex": "#a05ac8",
+      "escola": "Abraço",
+      "anjo": "Ouro",
+      "lema": "Ninguém fica de fora",
+      "perfil": "Acolhimento, inclusão e doação",
+      "estilo": "Caloroso, comunitário, que abre a porta",
+      "polo_de_luz": "Casas abertas e doação",
+      "polo_de_sombra": "Paternalismo: ajudar sem ouvir",
+      "troca_com_o_anjo": "o ganho aprende a abraçar; o abraço aprende a prosperar"
+    },
+    {
+      "nome": "Prisma",
+      "slug": "prisma",
+      "hex": "#b9b3a0",
+      "escola": "Luz Inteira",
+      "anjo": "Índigo",
+      "lema": "Ainda escolho a minha cor",
+      "perfil": "Luz que ainda não se refratou",
+      "estilo": "Todas as cores em potência",
+      "polo_de_luz": "Liberdade de escolher",
+      "polo_de_sombra": "Indefinição",
+      "troca_com_o_anjo": "a regra aprende a escutar; a liberdade ganha forma"
+    }
+  ],
+  "signos": {
+    "limites_por_mes": [
+      {
+        "mes": 1,
+        "dia_de_corte": 20,
+        "antes": "Capricórnio",
+        "a_partir": "Aquário"
+      },
+      {
+        "mes": 2,
+        "dia_de_corte": 19,
+        "antes": "Aquário",
+        "a_partir": "Peixes"
+      },
+      {
+        "mes": 3,
+        "dia_de_corte": 21,
+        "antes": "Peixes",
+        "a_partir": "Áries"
+      },
+      {
+        "mes": 4,
+        "dia_de_corte": 20,
+        "antes": "Áries",
+        "a_partir": "Touro"
+      },
+      {
+        "mes": 5,
+        "dia_de_corte": 21,
+        "antes": "Touro",
+        "a_partir": "Gêmeos"
+      },
+      {
+        "mes": 6,
+        "dia_de_corte": 21,
+        "antes": "Gêmeos",
+        "a_partir": "Câncer"
+      },
+      {
+        "mes": 7,
+        "dia_de_corte": 23,
+        "antes": "Câncer",
+        "a_partir": "Leão"
+      },
+      {
+        "mes": 8,
+        "dia_de_corte": 23,
+        "antes": "Leão",
+        "a_partir": "Virgem"
+      },
+      {
+        "mes": 9,
+        "dia_de_corte": 23,
+        "antes": "Virgem",
+        "a_partir": "Libra"
+      },
+      {
+        "mes": 10,
+        "dia_de_corte": 23,
+        "antes": "Libra",
+        "a_partir": "Escorpião"
+      },
+      {
+        "mes": 11,
+        "dia_de_corte": 22,
+        "antes": "Escorpião",
+        "a_partir": "Sagitário"
+      },
+      {
+        "mes": 12,
+        "dia_de_corte": 22,
+        "antes": "Sagitário",
+        "a_partir": "Capricórnio"
+      }
+    ],
+    "cor": {
+      "Áries": "Rubro",
+      "Escorpião": "Rubro",
+      "Capricórnio": "Âmbar",
+      "Leão": "Ouro",
+      "Touro": "Verde",
+      "Virgem": "Verde",
+      "Aquário": "Azul",
+      "Peixes": "Azul",
+      "Libra": "Índigo",
+      "Câncer": "Violeta",
+      "Gêmeos": "Prisma",
+      "Sagitário": "Prisma"
+    }
+  },
+  "lua": {
+    "mes_sinodico_dias": 29.530588853,
+    "lua_nova_de_referencia_utc": "2000-01-06T18:14:00Z",
+    "fases": [
+      {
+        "nome": "Nova",
+        "cor": "Prisma"
+      },
+      {
+        "nome": "Crescente",
+        "cor": "Rubro"
+      },
+      {
+        "nome": "Quarto Crescente",
+        "cor": "Âmbar"
+      },
+      {
+        "nome": "Gibosa Crescente",
+        "cor": "Ouro"
+      },
+      {
+        "nome": "Cheia",
+        "cor": "Verde"
+      },
+      {
+        "nome": "Gibosa Minguante",
+        "cor": "Azul"
+      },
+      {
+        "nome": "Quarto Minguante",
+        "cor": "Índigo"
+      },
+      {
+        "nome": "Minguante",
+        "cor": "Violeta"
+      }
+    ]
+  },
+  "desempate": [
+    "Hora",
+    "Signo",
+    "Nome"
+  ]
+}
