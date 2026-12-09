@@ -59,6 +59,7 @@
       ['../origem/', 'Cidade-Origem', 'Sobral e a Luz que Curvou'],
       ['../orion/', 'Orion 360X', 'Ato nº 82: Sobral, a Fivela do Caçador, e o estudo de Órion'],
       ['../concordia/', 'Concórdia das Tradições', 'Muitas vozes à mesma mesa'],
+      ['../tradicoes/', 'A Mesa Ampliada das Tradições', 'Ato nº 85: Espiritismo, Judaísmo e Islã à Mesa, e a Estrela da Manhã'],
       ['../cubo/', 'Cubo da Constância', 'O Relógio Cúbico que parte de Sobral'],
       ['../extrato/', 'Extrato de Honra', 'O Espectro do Mérito em 91 camadas'],
       ['../anjo/', 'Anjo Antítese', 'O Anjo da cor complementar e a Escada Celeste'],
