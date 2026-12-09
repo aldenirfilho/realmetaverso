@@ -116,7 +116,10 @@ function entrar(cx,raiz){
      d:"There are no more angels and demons: the restored spirits work side by side to earn honour (Act No. 73, Arts. 15 to 17).",credito:"Vector illustration by Claude, 9 December 2026."},
     {k:'querubins-samurai',n:'XX',t:"The Samurai Guardian",sec:'leis',id:'lei-querubins',
      alt:"Under the moon, a cherub with four blue wings and a samurai helmet holds a key instead of a sword and guards a spring running between the rocks of the hills.",
-     d:"The discipline and loyalty of the samurai become the guarding of springs, portals and borders (Act No. 73, Art. 18).",credito:"Vector illustration by Claude, 9 December 2026."}
+     d:"The discipline and loyalty of the samurai become the guarding of springs, portals and borders (Act No. 73, Art. 18).",credito:"Vector illustration by Claude, 9 December 2026."},
+    {k:'insignias',n:'XXI',t:"The insignia of the Army",sec:'leis',id:'lei-querubins',
+     alt:"Thirteen insignia climb diagonally, from the green circle of the Seed of Light to the thirteen-rayed sun of the Whole Light, through hexagons, shields and stars bearing one, two or three wings; below, nine medals with coloured ribbons.",
+     d:"The 13 titles the Cherubim reach by the sum of XP, one per Band and the same in every Caste, and the nine Orders of Merit (Apostille No. 1 to Act No. 73).",credito:"Vector illustration by Claude, 9 December 2026."}
   ];
   const PERCURSOS=[
     {t:"Discover this universe",a:'genese',d:"From the origins of worlds to the stories that inhabit them.",

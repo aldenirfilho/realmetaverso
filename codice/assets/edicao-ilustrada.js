@@ -117,6 +117,9 @@ function entrar(cx,raiz){
     {k:'querubins-samurai',n:'XX',t:'O Samurai Guardião',sec:'leis',id:'lei-querubins',
      alt:'Sob a lua, um querubim de quatro asas azuis com elmo de samurai segura uma chave em vez de espada e guarda uma nascente que corre entre as pedras da serra.',
      d:'A disciplina e a lealdade dos samurais viram guarda de nascentes, portais e fronteiras (Ato nº 73, Art. 18).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
+    {k:'insignias',n:'XXI',t:'As insígnias do Exército',sec:'leis',id:'lei-querubins',
+     alt:'Treze insígnias sobem em diagonal, do círculo verde da Semente de Luz ao sol de treze raios da Luz Inteira, passando por hexágonos, escudos e estrelas com uma, duas ou três asas; embaixo, nove medalhas com fitas coloridas.',
+     d:'Os 13 títulos que os Querubins alcançam pela soma de XP, um por Faixa e iguais em todas as Castas, e as nove Ordens de Mérito (Apostila nº 1 ao Ato nº 73).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
     {k:'bussola',n:'XXI',t:'A Bússola da Intuição',sec:'leis',id:'lei-intuicao',
      alt:'No céu noturno sobre as serras de Sobral, uma bússola de oito pontas, dourada e azul, com um olho aberto no centro; quatro estrelas formam H, O, N e R, e embaixo uma estrada azul e uma dourada se encontram numa pessoa de luz com a estrela A sobre a cabeça.',
      d:'A Inversão das Polaridades: a estrada da prudência e a da coragem chegam ao mesmo ponto, guiadas pelo Protocolo H.O.N.R.A. (Ato nº 74).',credito:'Ilustração vetorial de Claude, 09/12/2026.'}
