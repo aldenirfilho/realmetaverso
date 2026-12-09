@@ -25,19 +25,25 @@ Rubro,Escola da Arena,Volkswagen,🇩🇪
 Âmbar,Escola do Ofício,Cristália,🇧🇷
 Âmbar,Escola do Ofício,Embraer,🇧🇷
 Âmbar,Escola do Ofício,Huawei,🇨🇳
+Âmbar,Escola do Ofício,Johnson & Johnson,🇺🇸
 Âmbar,Escola do Ofício,Natura,🇧🇷
 Âmbar,Escola do Ofício,Pentel,🇯🇵
 Âmbar,Escola do Ofício,Philips,🇳🇱
 Âmbar,Escola do Ofício,Samsung,🇰🇷
+Âmbar,Escola do Ofício,Sanofi,🇫🇷
 Âmbar,Escola do Ofício,Xiaomi,🇨🇳
+Ouro,Escola da Partilha,AbbVie,🇺🇸
 Ouro,Escola da Partilha,Alibaba,🇨🇳
 Ouro,Escola da Partilha,Alphabet (Google),🇺🇸
+Ouro,Escola da Partilha,AstraZeneca,🇬🇧
 Ouro,Escola da Partilha,Coca-Cola,🇺🇸
+Ouro,Escola da Partilha,Eli Lilly,🇺🇸
 Ouro,Escola da Partilha,LG,🇰🇷
 Ouro,Escola da Partilha,Meta,🇺🇸
 Ouro,Escola da Partilha,Nintendo,🇯🇵
 Ouro,Escola da Partilha,Novo Nordisk,🇩🇰
 Ouro,Escola da Partilha,Qualcomm,🇺🇸
+Ouro,Escola da Partilha,Roche,🇨🇭
 Ouro,Escola da Partilha,Spotify,🇸🇪
 Ouro,Escola da Partilha,Tesla,🇺🇸
 Ouro,Escola da Partilha,Toyota,🇯🇵
@@ -47,6 +53,7 @@ Verde,Escola da Seiva,Brastemp,🇧🇷
 Verde,Escola da Seiva,Consul,🇧🇷
 Verde,Escola da Seiva,Faber-Castell,🇩🇪
 Verde,Escola da Seiva,Nestlé,🇨🇭
+Verde,Escola da Seiva,RD Saúde (Raia e Drogasil),🇧🇷
 Verde,Escola da Seiva,Unilever,🇬🇧
 Verde,Escola da Seiva,VAIO,🇯🇵
 Azul,Escola do Repouso,Atom bank,🇬🇧
@@ -54,10 +61,13 @@ Azul,Escola do Repouso,Costco,🇺🇸
 Azul,Escola do Repouso,EMS (Aspirante),🇧🇷
 Azul,Escola do Repouso,Gravity Payments,🇺🇸
 Azul,Escola do Repouso,IKEA (Ingka Group),🇸🇪
+Azul,Escola do Repouso,M. Dias Branco (Aspirante),🇧🇷
 Azul,Escola do Repouso,Novartis,🇨🇭
 Azul,Escola do Repouso,PACCO (Aspirante),🇧🇷
 Azul,Escola do Repouso,Patagonia,🇺🇸
+Azul,Escola do Repouso,Pharlab (Aspirante),🇧🇷
 Índigo,Escola da Balança,Chevrolet,🇺🇸
+Índigo,Escola da Balança,Hypera,🇧🇷
 Violeta,Escola do Abraço,Anthropic,🇺🇸
 Violeta,Escola do Abraço,Arm,🇬🇧
 Violeta,Escola do Abraço,Dell,🇺🇸
@@ -73,28 +83,22 @@ Violeta,Escola do Abraço,Microsoft,🇺🇸
 Violeta,Escola do Abraço,MSD (Merck & Co.),🇺🇸
 Violeta,Escola do Abraço,Nvidia,🇺🇸
 Violeta,Escola do Abraço,OpenAI,🇺🇸
+Violeta,Escola do Abraço,Pague Menos,🇧🇷
 Violeta,Escola do Abraço,Panasonic,🇯🇵
 Violeta,Escola do Abraço,Pfizer,🇺🇸
 Violeta,Escola do Abraço,SK hynix,🇰🇷
 Violeta,Escola do Abraço,Sony,🇯🇵
 Violeta,Escola do Abraço,Vale,🇧🇷
 Violeta,Escola do Abraço,WEG,🇧🇷
-Prisma,Escola da Luz Inteira,AbbVie,🇺🇸
-Prisma,Escola da Luz Inteira,AstraZeneca,🇬🇧
 Prisma,Escola da Luz Inteira,Atheneu,🇧🇷
 Prisma,Escola da Luz Inteira,Brave,🇺🇸
 Prisma,Escola da Luz Inteira,Cohere,🇨🇦
 Prisma,Escola da Luz Inteira,DeepSeek,🇨🇳
-Prisma,Escola da Luz Inteira,Eli Lilly,🇺🇸
 Prisma,Escola da Luz Inteira,G-Tech,🇧🇷
-Prisma,Escola da Luz Inteira,Hypera,🇧🇷
 Prisma,Escola da Luz Inteira,Inova,🇧🇷
-Prisma,Escola da Luz Inteira,Johnson & Johnson,🇺🇸
 Prisma,Escola da Luz Inteira,Manole,🇧🇷
 Prisma,Escola da Luz Inteira,Mistral AI,🇫🇷
 Prisma,Escola da Luz Inteira,Perplexity,🇺🇸
 Prisma,Escola da Luz Inteira,Rocco,🇧🇷
-Prisma,Escola da Luz Inteira,Roche,🇨🇭
-Prisma,Escola da Luz Inteira,Sanofi,🇫🇷
 Prisma,Escola da Luz Inteira,Sextante,🇧🇷
 Prisma,Escola da Luz Inteira,xAI,🇺🇸
