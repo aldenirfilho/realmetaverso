@@ -1,0 +1,8885 @@
+{
+ "descricao": "Casos de referência da Calculadora da Cor (Ato nº 66, Art. 1º-A). 'esperado' é o que a calculadora JavaScript do site (cor/index.html) responde; Python e TypeScript precisam dar o mesmo.",
+ "casos": [
+  {
+   "entrada": {
+    "data": "2000-01-06",
+    "hora": "18:14",
+    "nome": "",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "18:14",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2000 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1919-05-29",
+    "hora": "08:58",
+    "nome": "Eclipse de Sobral",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "08:58",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1919 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2027-05-29",
+    "hora": "",
+    "nome": "",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2027 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1988-02-29",
+    "hora": "00:00",
+    "nome": "Ana",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "00:00",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1988 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Ouro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1999-12-31",
+    "hora": "23:59",
+    "nome": "",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "23:59",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1999 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2024-03-20",
+    "hora": "12:00",
+    "nome": "",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "12:00",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2024 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1972-04-17",
+    "hora": "01:01",
+    "nome": "João",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "01:01",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1972 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Azul",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1987-02-20",
+    "hora": "21:44",
+    "nome": "Luíza",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "21:44",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1987 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1978-02-16",
+    "hora": "",
+    "nome": "Çaré Ñandu",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1978 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1988-09-13",
+    "hora": "21:42",
+    "nome": "Zé",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "21:42",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1988 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1980-09-10",
+    "hora": "05:01",
+    "nome": "Luíza",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "05:01",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1980 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2004-05-09",
+    "hora": "04:03",
+    "nome": "Çaré Ñandu",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "04:03",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2004 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1993-05-17",
+    "hora": "09:19",
+    "nome": "Luíza",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "09:19",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1993 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1935-12-24",
+    "hora": "20:12",
+    "nome": "João",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "20:12",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1935 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1952-08-02",
+    "hora": "",
+    "nome": "Iracema",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1952 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1968-11-13",
+    "hora": "03:44",
+    "nome": "Francisco Évora",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "03:44",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1968 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1994-08-24",
+    "hora": "",
+    "nome": "Luíza",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1994 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1965-02-08",
+    "hora": "",
+    "nome": "Luíza",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1965 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2017-07-01",
+    "hora": "00:44",
+    "nome": "",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "00:44",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2017 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2006-01-09",
+    "hora": "09:54",
+    "nome": "Iracema",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "09:54",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2006 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1903-02-26",
+    "hora": "16:28",
+    "nome": "Francisco Évora",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "16:28",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1903 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Prisma",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1904-05-01",
+    "hora": "14:10",
+    "nome": "",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "14:10",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1904 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1973-03-06",
+    "hora": "02:48",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "02:48",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1973 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1904-08-09",
+    "hora": "",
+    "nome": "Zé",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1904 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1924-01-09",
+    "hora": "05:20",
+    "nome": "Iracema",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "05:20",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1924 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1974-08-11",
+    "hora": "21:12",
+    "nome": "",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "21:12",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1974 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Ouro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1965-04-08",
+    "hora": "22:55",
+    "nome": "",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "22:55",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1965 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1962-08-03",
+    "hora": "22:41",
+    "nome": "Ana",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "22:41",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1962 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1945-10-16",
+    "hora": "08:29",
+    "nome": "Francisco Évora",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "08:29",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Libra",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1945 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1936-02-27",
+    "hora": "01:29",
+    "nome": "Zé",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "01:29",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1936 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1924-08-24",
+    "hora": "14:08",
+    "nome": "Luíza",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "14:08",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1924 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Índigo",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2025-08-24",
+    "hora": "09:43",
+    "nome": "Luíza",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "09:43",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2025 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1940-03-05",
+    "hora": "08:49",
+    "nome": "Iracema",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "08:49",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1940 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1977-05-20",
+    "hora": "",
+    "nome": "Francisco Évora",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1977 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1906-07-13",
+    "hora": "",
+    "nome": "Luíza",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1906 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1947-10-08",
+    "hora": "13:29",
+    "nome": "José da Silva",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "13:29",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Libra",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1947 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2019-02-10",
+    "hora": "04:04",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "04:04",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2019 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1902-11-20",
+    "hora": "",
+    "nome": "Raimundo Nonato",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1902 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1955-04-01",
+    "hora": "02:16",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "02:16",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1955 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1994-01-27",
+    "hora": "",
+    "nome": "Luíza",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1994 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2019-10-16",
+    "hora": "21:56",
+    "nome": "Çaré Ñandu",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "21:56",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Libra",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2019 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2012-12-24",
+    "hora": "04:20",
+    "nome": "Maria Conceição Araújo",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "04:20",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2012 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1967-12-13",
+    "hora": "14:42",
+    "nome": "Francisco Évora",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "14:42",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1967 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Ouro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1996-08-19",
+    "hora": "14:35",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "14:35",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1996 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1959-01-08",
+    "hora": "20:39",
+    "nome": "Luíza",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "20:39",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1959 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Prisma",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1913-01-15",
+    "hora": "19:06",
+    "nome": "Francisco Évora",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "19:06",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1913 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1944-04-24",
+    "hora": "",
+    "nome": "Francisco Évora",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1944 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1918-08-20",
+    "hora": "09:16",
+    "nome": "Çaré Ñandu",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "09:16",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1918 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1970-10-27",
+    "hora": "19:27",
+    "nome": "Ana",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "19:27",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1970 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1942-06-16",
+    "hora": "",
+    "nome": "Maria Conceição Araújo",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1942 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1951-05-05",
+    "hora": "16:44",
+    "nome": "Iracema",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "16:44",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1951 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1909-12-18",
+    "hora": "10:16",
+    "nome": "Raimundo Nonato",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "10:16",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1909 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1964-06-13",
+    "hora": "23:10",
+    "nome": "Zé",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "23:10",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1964 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1958-12-03",
+    "hora": "",
+    "nome": "Luíza",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1958 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1956-02-23",
+    "hora": "00:21",
+    "nome": "Zé",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "00:21",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1956 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1983-03-17",
+    "hora": "02:38",
+    "nome": "Luíza",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "02:38",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1983 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1993-11-21",
+    "hora": "",
+    "nome": "Maria Conceição Araújo",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1993 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1932-05-03",
+    "hora": "14:54",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "14:54",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1932 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1934-07-21",
+    "hora": "23:10",
+    "nome": "Zé",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "23:10",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1934 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1992-09-26",
+    "hora": "10:14",
+    "nome": "Raimundo Nonato",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "10:14",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Libra",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1992 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1914-01-24",
+    "hora": "09:23",
+    "nome": "José da Silva",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "09:23",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1914 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1909-05-15",
+    "hora": "",
+    "nome": "Iracema",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1909 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Ouro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1975-03-20",
+    "hora": "08:24",
+    "nome": "Raimundo Nonato",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "08:24",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1975 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2026-06-08",
+    "hora": "03:18",
+    "nome": "Ana",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "03:18",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2026 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1975-05-13",
+    "hora": "",
+    "nome": "",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1975 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1962-12-26",
+    "hora": "",
+    "nome": "José da Silva",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1962 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1933-03-09",
+    "hora": "17:23",
+    "nome": "",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "17:23",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1933 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1946-01-15",
+    "hora": "14:33",
+    "nome": "Maria Conceição Araújo",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "14:33",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1946 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Ouro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1935-05-26",
+    "hora": "03:13",
+    "nome": "Çaré Ñandu",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "03:13",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1935 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1991-06-07",
+    "hora": "17:22",
+    "nome": "João",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "17:22",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1991 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Prisma",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1980-11-16",
+    "hora": "15:30",
+    "nome": "Maria Conceição Araújo",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "15:30",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1980 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2020-12-28",
+    "hora": "",
+    "nome": "Luíza",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2020 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Verde",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1945-03-18",
+    "hora": "22:25",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "22:25",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1945 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1962-01-20",
+    "hora": "16:40",
+    "nome": "Maria Conceição Araújo",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "16:40",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1962 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Ouro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1926-01-27",
+    "hora": "03:24",
+    "nome": "Iracema",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "03:24",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1926 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1946-12-05",
+    "hora": "09:12",
+    "nome": "Çaré Ñandu",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "09:12",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1946 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Ouro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1908-11-14",
+    "hora": "",
+    "nome": "Raimundo Nonato",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1908 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1944-12-12",
+    "hora": "",
+    "nome": "Iracema",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1944 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2001-03-12",
+    "hora": "14:23",
+    "nome": "Maria Conceição Araújo",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "14:23",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2001 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1914-07-01",
+    "hora": "00:12",
+    "nome": "Çaré Ñandu",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "00:12",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1914 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1960-11-13",
+    "hora": "23:05",
+    "nome": "Zé",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "23:05",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1960 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Verde",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1954-03-17",
+    "hora": "17:30",
+    "nome": "João",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "17:30",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1954 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Azul",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1918-06-06",
+    "hora": "07:10",
+    "nome": "",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "07:10",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1918 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1999-04-09",
+    "hora": "",
+    "nome": "Iracema",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1999 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1968-07-11",
+    "hora": "21:31",
+    "nome": "Luíza",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "21:31",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1968 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1959-05-02",
+    "hora": "01:59",
+    "nome": "",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "01:59",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1959 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1973-03-06",
+    "hora": "06:49",
+    "nome": "Zé",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "06:49",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1973 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Âmbar",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1904-09-01",
+    "hora": "10:05",
+    "nome": "Luíza",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "10:05",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1904 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2029-10-04",
+    "hora": "20:31",
+    "nome": "João",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "20:31",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Libra",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2029 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Índigo",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1937-01-24",
+    "hora": "23:28",
+    "nome": "Luíza",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "23:28",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1937 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1931-10-10",
+    "hora": "13:15",
+    "nome": "Francisco Évora",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "13:15",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Libra",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1931 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2023-02-15",
+    "hora": "23:52",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "23:52",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2023 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2025-10-24",
+    "hora": "00:34",
+    "nome": "Raimundo Nonato",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "00:34",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2025 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1972-07-14",
+    "hora": "",
+    "nome": "João",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1972 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1979-02-27",
+    "hora": "",
+    "nome": "",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1979 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2028-03-02",
+    "hora": "19:23",
+    "nome": "",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "19:23",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2028 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1943-10-05",
+    "hora": "06:31",
+    "nome": "Raimundo Nonato",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "06:31",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Libra",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1943 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1998-09-17",
+    "hora": "05:35",
+    "nome": "Çaré Ñandu",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "05:35",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1998 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1983-06-19",
+    "hora": "06:01",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "06:01",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1983 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2024-09-21",
+    "hora": "07:12",
+    "nome": "",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "07:12",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2024 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1997-02-04",
+    "hora": "20:12",
+    "nome": "Çaré Ñandu",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "20:12",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1997 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1972-01-09",
+    "hora": "18:38",
+    "nome": "Iracema",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "18:38",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1972 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1903-11-17",
+    "hora": "06:21",
+    "nome": "Raimundo Nonato",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "06:21",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1903 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1909-07-18",
+    "hora": "02:11",
+    "nome": "",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "02:11",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1909 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1933-01-11",
+    "hora": "00:29",
+    "nome": "Maria Conceição Araújo",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "00:29",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1933 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1924-03-27",
+    "hora": "19:18",
+    "nome": "Raimundo Nonato",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "19:18",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1924 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1977-09-02",
+    "hora": "11:32",
+    "nome": "",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "11:32",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1977 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1934-06-17",
+    "hora": "02:29",
+    "nome": "Maria Conceição Araújo",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "02:29",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1934 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1941-12-06",
+    "hora": "05:02",
+    "nome": "Luíza",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "05:02",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1941 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2018-07-19",
+    "hora": "06:57",
+    "nome": "Francisco Évora",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "06:57",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2018 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1904-01-09",
+    "hora": "01:35",
+    "nome": "João",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "01:35",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1904 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Índigo",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1945-04-18",
+    "hora": "07:53",
+    "nome": "Luíza",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "07:53",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1945 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1905-06-05",
+    "hora": "23:54",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "23:54",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1905 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1930-05-01",
+    "hora": "18:42",
+    "nome": "João",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "18:42",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1930 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2028-04-16",
+    "hora": "03:04",
+    "nome": "",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "03:04",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2028 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1904-03-19",
+    "hora": "08:20",
+    "nome": "José da Silva",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "08:20",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1904 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2003-07-24",
+    "hora": "10:14",
+    "nome": "Çaré Ñandu",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "10:14",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2003 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1958-04-08",
+    "hora": "",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1958 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1954-01-19",
+    "hora": "01:09",
+    "nome": "Çaré Ñandu",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "01:09",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1954 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Ouro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2029-08-12",
+    "hora": "22:12",
+    "nome": "Zé",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "22:12",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2029 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2028-07-20",
+    "hora": "22:16",
+    "nome": "Ana",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "22:16",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2028 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Violeta",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1954-02-05",
+    "hora": "16:59",
+    "nome": "Ana",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "16:59",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1954 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1983-05-18",
+    "hora": "01:26",
+    "nome": "João",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "01:26",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1983 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1972-09-22",
+    "hora": "14:47",
+    "nome": "Maria Conceição Araújo",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "14:47",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1972 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1909-06-18",
+    "hora": "00:00",
+    "nome": "Iracema",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "00:00",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1909 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1957-08-02",
+    "hora": "17:44",
+    "nome": "Iracema",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "17:44",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1957 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1955-09-08",
+    "hora": "",
+    "nome": "Maria Conceição Araújo",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1955 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1965-06-07",
+    "hora": "18:10",
+    "nome": "Raimundo Nonato",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "18:10",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1965 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1974-10-06",
+    "hora": "18:35",
+    "nome": "",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "18:35",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Libra",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1974 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1918-08-01",
+    "hora": "20:40",
+    "nome": "Ana",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "20:40",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1918 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1986-04-13",
+    "hora": "23:59",
+    "nome": "Çaré Ñandu",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "23:59",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1986 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1974-03-10",
+    "hora": "10:29",
+    "nome": "Çaré Ñandu",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "10:29",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1974 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Violeta",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1997-08-10",
+    "hora": "03:57",
+    "nome": "Ana",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "03:57",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1997 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1983-03-08",
+    "hora": "15:26",
+    "nome": "Iracema",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "15:26",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1983 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Índigo",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1958-12-15",
+    "hora": "",
+    "nome": "João",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1958 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1960-11-02",
+    "hora": "",
+    "nome": "Ana",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1960 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1978-12-17",
+    "hora": "12:00",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "12:00",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1978 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1980-08-25",
+    "hora": "13:56",
+    "nome": "Francisco Évora",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "13:56",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1980 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2024-07-16",
+    "hora": "10:36",
+    "nome": "José da Silva",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "10:36",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2024 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1936-04-22",
+    "hora": "22:57",
+    "nome": "Luíza",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "22:57",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1936 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2014-05-10",
+    "hora": "07:59",
+    "nome": "Iracema",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "07:59",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2014 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Verde",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1973-08-15",
+    "hora": "03:30",
+    "nome": "Zé",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "03:30",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1973 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1925-09-28",
+    "hora": "22:33",
+    "nome": "Maria Conceição Araújo",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "22:33",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Libra",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1925 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2029-05-04",
+    "hora": "17:07",
+    "nome": "Çaré Ñandu",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "17:07",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2029 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1973-11-12",
+    "hora": "",
+    "nome": "Çaré Ñandu",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1973 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1992-02-13",
+    "hora": "15:51",
+    "nome": "Luíza",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "15:51",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1992 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1918-03-23",
+    "hora": "11:30",
+    "nome": "João",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "11:30",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1918 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1924-05-16",
+    "hora": "",
+    "nome": "",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1924 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1904-01-11",
+    "hora": "20:02",
+    "nome": "Çaré Ñandu",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "20:02",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1904 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1947-09-05",
+    "hora": "22:01",
+    "nome": "Çaré Ñandu",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "22:01",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1947 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Verde",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2019-04-20",
+    "hora": "15:35",
+    "nome": "Luíza",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "15:35",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2019 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Índigo",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1963-11-20",
+    "hora": "15:47",
+    "nome": "Ana",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "15:47",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1963 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1987-07-08",
+    "hora": "09:08",
+    "nome": "João",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "09:08",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1987 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1962-04-07",
+    "hora": "14:42",
+    "nome": "Çaré Ñandu",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "14:42",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1962 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1950-05-13",
+    "hora": "22:13",
+    "nome": "Iracema",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "22:13",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1950 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2019-04-08",
+    "hora": "",
+    "nome": "Francisco Évora",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2019 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1952-01-11",
+    "hora": "",
+    "nome": "Raimundo Nonato",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1952 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1972-07-24",
+    "hora": "",
+    "nome": "Luíza",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1972 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Ouro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1968-01-04",
+    "hora": "17:24",
+    "nome": "Ana",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "17:24",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1968 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2000-02-02",
+    "hora": "16:39",
+    "nome": "Raimundo Nonato",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "16:39",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2000 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1980-03-23",
+    "hora": "02:29",
+    "nome": "João",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "02:29",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1980 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1960-12-12",
+    "hora": "06:43",
+    "nome": "Raimundo Nonato",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "06:43",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1960 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2029-03-21",
+    "hora": "23:02",
+    "nome": "Çaré Ñandu",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "23:02",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2029 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1978-11-28",
+    "hora": "03:03",
+    "nome": "Iracema",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "03:03",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1978 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Âmbar",
+    "anjo": "Azul",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1941-02-11",
+    "hora": "02:51",
+    "nome": "Luíza",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "02:51",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1941 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Índigo",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2027-01-04",
+    "hora": "06:15",
+    "nome": "",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "06:15",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Capricórnio",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2027 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2005-10-10",
+    "hora": "12:34",
+    "nome": "Çaré Ñandu",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "12:34",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Libra",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2005 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1943-08-12",
+    "hora": "14:40",
+    "nome": "Raimundo Nonato",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "14:40",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1943 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1985-12-07",
+    "hora": "00:53",
+    "nome": "Raimundo Nonato",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "00:53",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1985 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2025-02-17",
+    "hora": "",
+    "nome": "Maria Conceição Araújo",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2025 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1969-03-21",
+    "hora": "",
+    "nome": "Raimundo Nonato",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1969 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1999-05-19",
+    "hora": "11:00",
+    "nome": "Çaré Ñandu",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "11:00",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1999 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1943-07-10",
+    "hora": "06:37",
+    "nome": "Iracema",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "06:37",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1943 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1997-01-23",
+    "hora": "08:12",
+    "nome": "Luíza",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "08:12",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1997 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Índigo",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1903-08-01",
+    "hora": "00:42",
+    "nome": "José da Silva",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "00:42",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1903 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1972-05-12",
+    "hora": "",
+    "nome": "Iracema",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1972 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2023-01-25",
+    "hora": "",
+    "nome": "José da Silva",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2023 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Azul",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2021-08-06",
+    "hora": "",
+    "nome": "Luíza",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2021 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1908-09-05",
+    "hora": "15:27",
+    "nome": "Raimundo Nonato",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "15:27",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1908 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2016-03-23",
+    "hora": "13:17",
+    "nome": "Çaré Ñandu",
+    "fuso": -4
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "13:17",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2016 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Verde",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1974-09-17",
+    "hora": "13:37",
+    "nome": "José da Silva",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "13:37",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1974 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1983-02-16",
+    "hora": "12:40",
+    "nome": "Maria Conceição Araújo",
+    "fuso": 1
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "12:40",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1983 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1936-08-02",
+    "hora": "",
+    "nome": "João",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Leão",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1936 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2004-11-04",
+    "hora": "17:36",
+    "nome": "",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "17:36",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Escorpião",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2004 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1938-03-22",
+    "hora": "07:51",
+    "nome": "Luíza",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "07:51",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Áries",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1938 (resto 2)",
+      "cor": "Ouro"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Rubro",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1961-02-24",
+    "hora": "17:47",
+    "nome": "Raimundo Nonato",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "17:47",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Crescente",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1961 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1987-01-26",
+    "hora": "15:49",
+    "nome": "Iracema",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "15:49",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1987 (resto 3)",
+      "cor": "Verde"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Violeta",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1913-12-16",
+    "hora": "",
+    "nome": "Ana",
+    "fuso": -2
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1913 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Âmbar",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "2015-03-09",
+    "hora": "23:29",
+    "nome": "Çaré Ñandu",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "23:29",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 2",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2015 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1948-12-08",
+    "hora": "15:07",
+    "nome": "Francisco Évora",
+    "fuso": 0
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "15:07",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Crescente",
+      "cor": "Âmbar"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1948 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Azul",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1913-06-21",
+    "hora": "10:25",
+    "nome": "Iracema",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "10:25",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Gibosa Minguante",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1913 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Âmbar",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1925-05-18",
+    "hora": "",
+    "nome": "Iracema",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 4",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Touro",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Minguante",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1925 (resto 5)",
+      "cor": "Índigo"
+     }
+    ],
+    "cor_de_nascimento": "Verde",
+    "anjo": "Rubro",
+    "segundo_tom": "Azul",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1913-01-28",
+    "hora": "22:02",
+    "nome": "",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "22:02",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Aquário",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1913 (resto 1)",
+      "cor": "Âmbar"
+     }
+    ],
+    "cor_de_nascimento": "Prisma",
+    "anjo": "Índigo",
+    "segundo_tom": "Âmbar",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1926-10-08",
+    "hora": "16:27",
+    "nome": "Luíza",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "16:27",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Libra",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1926 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Índigo",
+    "anjo": "Prisma",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1927-06-03",
+    "hora": "20:42",
+    "nome": "José da Silva",
+    "fuso": -5
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "20:42",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 1",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Gêmeos",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1927 (resto 7)",
+      "cor": "Prisma"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Prisma",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "1964-08-23",
+    "hora": "14:36",
+    "nome": "José da Silva",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "14:36",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 9",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Cheia",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1964 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Verde",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1928-02-21",
+    "hora": "18:01",
+    "nome": "Luíza",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "18:01",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Peixes",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Nova",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1928 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Violeta",
+    "anjo": "Ouro",
+    "segundo_tom": "Rubro",
+    "empate": false
+   }
+  },
+  {
+   "entrada": {
+    "data": "2000-12-19",
+    "hora": "01:48",
+    "nome": "Iracema",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "01:48",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 6",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Sagitário",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "2000 (resto 0)",
+      "cor": "Rubro"
+     }
+    ],
+    "cor_de_nascimento": "Rubro",
+    "anjo": "Verde",
+    "segundo_tom": "Índigo",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1926-09-12",
+    "hora": "06:25",
+    "nome": "Ana",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Hora",
+      "leitura": "06:25",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Data",
+      "leitura": "Caminho 3",
+      "cor": "Ouro"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 7",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Virgem",
+      "cor": "Verde"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Crescente",
+      "cor": "Rubro"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1926 (resto 6)",
+      "cor": "Violeta"
+     }
+    ],
+    "cor_de_nascimento": "Ouro",
+    "anjo": "Violeta",
+    "segundo_tom": "Violeta",
+    "empate": true
+   }
+  },
+  {
+   "entrada": {
+    "data": "1908-07-19",
+    "hora": "",
+    "nome": "Iracema",
+    "fuso": -3
+   },
+   "esperado": {
+    "frequencias": [
+     {
+      "nome": "Data",
+      "leitura": "Caminho 8",
+      "cor": "Prisma"
+     },
+     {
+      "nome": "Nome",
+      "leitura": "Número 5",
+      "cor": "Azul"
+     },
+     {
+      "nome": "Signo",
+      "leitura": "Câncer",
+      "cor": "Violeta"
+     },
+     {
+      "nome": "Lua",
+      "leitura": "Quarto Minguante",
+      "cor": "Índigo"
+     },
+     {
+      "nome": "Ano",
+      "leitura": "1908 (resto 4)",
+      "cor": "Azul"
+     }
+    ],
+    "cor_de_nascimento": "Azul",
+    "anjo": "Âmbar",
+    "segundo_tom": "Índigo",
+    "empate": false
+   }
+  }
+ ]
+}

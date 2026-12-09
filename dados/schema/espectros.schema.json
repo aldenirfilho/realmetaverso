@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aldenirfilho.github.io/realmetaverso/dados/schema/espectros.schema.json",
+  "title": "Espectros de cor do Realmetaverso",
+  "type": "object",
+  "required": ["titulo", "fontes", "cores", "signos", "lua", "desempate"],
+  "properties": {
+    "titulo": {"type": "string"},
+    "fontes": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "aviso": {"type": "string"},
+    "cores": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["nome", "slug", "hex", "escola", "anjo", "lema", "perfil", "estilo", "polo_de_luz", "polo_de_sombra", "troca_com_o_anjo"],
+        "additionalProperties": false,
+        "properties": {
+          "nome": {"type": "string"},
+          "slug": {"type": "string", "pattern": "^[a-z]+$"},
+          "hex": {"type": "string", "pattern": "^#[0-9a-f]{6}$"},
+          "escola": {"type": "string"},
+          "anjo": {"type": "string"},
+          "lema": {"type": "string"},
+          "perfil": {"type": "string"},
+          "estilo": {"type": "string"},
+          "polo_de_luz": {"type": "string"},
+          "polo_de_sombra": {"type": "string"},
+          "troca_com_o_anjo": {"type": "string"}
+        }
+      }
+    },
+    "signos": {
+      "type": "object",
+      "required": ["limites_por_mes", "cor"],
+      "properties": {
+        "limites_por_mes": {
+          "type": "array", "minItems": 12, "maxItems": 12,
+          "items": {
+            "type": "object",
+            "required": ["mes", "dia_de_corte", "antes", "a_partir"],
+            "properties": {
+              "mes": {"type": "integer", "minimum": 1, "maximum": 12},
+              "dia_de_corte": {"type": "integer", "minimum": 1, "maximum": 31},
+              "antes": {"type": "string"},
+              "a_partir": {"type": "string"}
+            }
+          }
+        },
+        "cor": {"type": "object", "additionalProperties": {"type": "string"}, "minProperties": 12, "maxProperties": 12}
+      }
+    },
+    "lua": {
+      "type": "object",
+      "required": ["mes_sinodico_dias", "lua_nova_de_referencia_utc", "fases"],
+      "properties": {
+        "mes_sinodico_dias": {"type": "number"},
+        "lua_nova_de_referencia_utc": {"type": "string", "format": "date-time"},
+        "fases": {
+          "type": "array", "minItems": 8, "maxItems": 8,
+          "items": {"type": "object", "required": ["nome", "cor"], "properties": {"nome": {"type": "string"}, "cor": {"type": "string"}}}
+        }
+      }
+    },
+    "desempate": {"type": "array", "items": {"enum": ["Hora", "Signo", "Nome"]}, "minItems": 3, "maxItems": 3}
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@realmetaverso/codice",
+  "version": "0.1.0",
+  "description": "Núcleo tipado (TypeScript) do Códice Vivo do Realmetaverso: tipos do cânone e Calculadora da Cor de Nascimento.",
+  "type": "module",
+  "private": true,
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "tsc -p . && node --test dist/test/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "license": "UNLICENSED"
+}

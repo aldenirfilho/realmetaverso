@@ -44,6 +44,12 @@ Leia, compartilhe o link com quem gosta de fantasia e worldbuilding e, se a obra
 
 Read, share the link with people who enjoy fantasy and worldbuilding, and give the repository a ⭐ if you find the work useful or inspiring. Navigation, translation, and reading feedback is welcome in [Issues](https://github.com/aldenirfilho/realmetaverso/issues).
 
+## 🧩 Código / Code
+
+Além do site estático, o repositório traz um núcleo em **Python**, **TypeScript** e **JSON Schema**, testado no GitHub Actions: dados do cânone, Calculadora da Cor em três linguagens com o mesmo resultado, registro do Diário Oficial e verificador do site. Veja [docs/CODIGO.md](docs/CODIGO.md).
+
+Besides the static website, the repository includes a **Python**, **TypeScript**, and **JSON Schema** core tested on GitHub Actions: canon data, the Color Calculator in three languages with identical results, the Official Gazette registry, and a site checker. See [docs/CODIGO.md](docs/CODIGO.md).
+
 ## ⚜️ Autoria e créditos / Authorship and credits
 
 **Universo / Universe:** Aldenir Rocha de Oliveira Filho · Projeto 360X. **Redação e organização / Writing and organization:** Claude com / with Equipe 360X. **Portal, tradução inglesa e revisão técnica / Portal, English translation, and technical revision:** ChatGPT, a pedido do autor / at the author's request. A arte de abertura foi gerada com IA por ChatGPT em 28/11/2026; os créditos das oito obras estão na galeria. / The opening artwork was AI-generated with ChatGPT on 28 November 2026; credits for all eight works are in the gallery. [Fontes e histórico / Sources and history](README.en.md#credits-and-sources).
