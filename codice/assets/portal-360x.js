@@ -105,7 +105,7 @@
     eixos.forEach(e => IDX.push({sec: 'panorama', el: null, t: e.t, x: e.d, qt: norm(e.t), q: norm(e.t + ' ' + e.d)}));
 
     const grupos = [
-      ['DESCUBRA', ['inicio', 'panorama', 'genese', 'saga']],
+      ['DESCUBRA', ['inicio', 'panorama', 'genese', 'livro1', 'saga']],
       ['O CÓDICE', ['fundamentos', 'incisos', 'codice', 'leis', 'axiomas', 'diario']],
       ['VIDA NO REINO', ['sociedade', 'caderno', 'paradoxos', 'empresas', 'conexoes', 'polemicas']],
       ['SUA LEITURA', ['estante', 'glossario', 'revisao', 'ponte', 'acervo', 'manifesto', 'mesa']]
