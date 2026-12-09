@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v27-ato74-paradoxos-20261209';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v28-diagramacao-paradoxos-20261209';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
