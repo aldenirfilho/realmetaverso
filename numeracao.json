@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "045",
-    "ato": 75
+    "edicao": "046",
+    "ato": 76
   },
   "edicoes": [
     {
@@ -269,7 +269,7 @@
       ],
       "titulo": "Das Academias do Reino: Auditoria das Universidades do Ceará e do Santuário Comum do Saber",
       "onde": "academias/",
-      "estado": "reservada"
+      "estado": "publicada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."

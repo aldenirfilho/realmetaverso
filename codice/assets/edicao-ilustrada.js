@@ -123,6 +123,9 @@ function entrar(cx,raiz){
     {k:'linhagens',n:'XXII',t:'As duas linhagens',sec:'leis',id:'lei-querubins',
      alt:'Quatro querubins de quatro asas: à esquerda, sob um torii, um samurai de elmo kabuto com uma chave e uma protetora de faixa na testa com uma balança; à direita, diante de um castelo, um cavaleiro de elmo com pluma e um compasso e uma comendadeira de diadema com uma boia.',
      d:'Os nomes de combate dos Querubins: Linhagem dos Samurais e Linhagem dos Cavaleiros, com as suas Protetoras e Matriarcas, no mesmo patamar em cada Faixa (Apostila nº 2 ao Ato nº 73).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
+    {k:'academias',n:'XXIII',t:'A Roda das Academias',sec:'leis',id:'lei-academias',
+     alt:'Uma roda de oito fatias coloridas, uma por Espectro do Conselho, com as Academias do Ceará: as públicas levam uma coroa dourada (UFC e IFCE no Âmbar, UVA no Ouro, URCA no Verde, UECE no Índigo, UNILAB no Violeta e UFCA no Prisma) e as privadas aparecem sem coroa; a fatia Azul mostra uma cadeira à espera.',
+     d:'As Academias do Ceará pelos oito Espectros; a coroa marca o Santuário Comum do Saber (Ato nº 76).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
     {k:'bussola',n:'XXI',t:'A Bússola da Intuição',sec:'leis',id:'lei-intuicao',
      alt:'No céu noturno sobre as serras de Sobral, uma bússola de oito pontas, dourada e azul, com um olho aberto no centro; quatro estrelas formam H, O, N e R, e embaixo uma estrada azul e uma dourada se encontram numa pessoa de luz com a estrela A sobre a cabeça.',
      d:'A Inversão das Polaridades: a estrada da prudência e a da coragem chegam ao mesmo ponto, guiadas pelo Protocolo H.O.N.R.A. (Ato nº 74).',credito:'Ilustração vetorial de Claude, 09/12/2026.'}
