@@ -66,6 +66,7 @@
       ['../protetores/', 'Os Protetores das Cores', 'Cão afim, animais protetores e plantas-amuleto de cada cor'],
       ['../querubins/', 'O Exército dos Querubins', 'Ato nº 73: quatro Castas, doze Ordens e a Grande Restauração'],
       ['../eras-perdidas/', 'As Eras Perdidas', 'Ato nº 80: recuperar eras esquecidas, com Prova e Guardiões da Memória'],
+      ['../recomeco/', 'A Origem e o Recomeço', 'Ato nº 84: a Primeira Cúpula, Sobral 1919, o Recomeço de 2019 e o Catálogo dos Guardados'],
       ['../academias/', 'As Academias do Reino', 'Ato nº 76: universidades do Ceará, Santuário do Saber e as cores'],
       ['../camadas/', 'As Sete Camadas do Cubo', 'Ato nº 83: camadas de consciência, Andarilhos e as Sete Frestas'],
       ['../meio-consciente/', 'Meio Consciente e Dupla Proteção', 'Ato nº 71: livre-arbítrio, Leitura Serena e fé e médico juntos'],

@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "053",
-    "ato": 83
+    "edicao": "054",
+    "ato": 84
   },
   "edicoes": [
     {
@@ -341,7 +341,7 @@
       ],
       "titulo": "Da Origem do Conselho e do Recomeço",
       "onde": "recomeco/",
-      "estado": "reservada"
+      "estado": "publicada"
     },
     {
       "edicao": "055",
