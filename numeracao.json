@@ -342,6 +342,15 @@
       "titulo": "Da Origem do Conselho e do Recomeço",
       "onde": "recomeco/",
       "estado": "reservada"
+    },
+    {
+      "edicao": "055",
+      "atos": [
+        85
+      ],
+      "titulo": "Da Mesa Ampliada das Tradições",
+      "onde": "tradicoes/",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
