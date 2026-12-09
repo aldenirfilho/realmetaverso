@@ -30,3 +30,9 @@ body:has(.lombada)>.rm-reading-bar{margin-left:var(--lomb,264px)}
 :root[data-pele=pergaminho] #conteudo .paper{background:var(--painel);color:var(--tinta)}
 :root[data-pele=pergaminho] #conteudo .prayer{background:var(--painel2);color:var(--tinta)}
 :root[data-pele=pergaminho] #conteudo .prayer p:first-child{color:var(--ouro2)}
+/* Códice style (shared with AldenirMed 360X): native dark skin plus small-caps headings and a gold orbital rule. */
+.rm-reading-skins{display:inline-flex;gap:.45rem}
+:root[data-pele=codice]{color-scheme:dark}
+:root[data-pele=codice] :where(main,article,#conteudo) :where(h1,h2){font-variant:small-caps;letter-spacing:.03em}
+:root[data-pele=codice] :where(main,article,#conteudo) h2{border-bottom:1px solid var(--linha,#d9b25f66);padding-bottom:.2em}
+:root[data-pele=codice][data-fonte=dys] :where(main,article,#conteudo) :where(h1,h2){font-variant:normal;letter-spacing:0}
