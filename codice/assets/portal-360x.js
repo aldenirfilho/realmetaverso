@@ -62,6 +62,7 @@
       ['../extrato/', 'Extrato de Honra', 'O Espectro do Mérito em 91 camadas'],
       ['../anjo/', 'Anjo Antítese', 'O Anjo da cor complementar e a Escada Celeste'],
       ['../cor/', 'Qual é a sua cor?', 'Calculadora da Cor de Nascimento e do seu Anjo'],
+      ['../protetores/', 'Os Protetores das Cores', 'Cão afim, animais protetores e plantas-amuleto de cada cor'],
       ['../guildas/', 'Junta das Guildas', 'Registro e simulador das guildas'],
       ['../ordens/', 'Arena e Traje', 'Casas, brasões e Olimpíadas']
     ].map(x => '<a href="' + x[0] + '"><strong>' + x[1] + '</strong><span>' + x[2] + '</span></a>').join('') + '</div>';

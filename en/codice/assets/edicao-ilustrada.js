@@ -95,7 +95,10 @@ function entrar(cx,raiz){
      d:"A person and their Guardian Angel, in complementary colours, on the same level; above, the Celestial Ladder of Act No. 66.",credito:"Vector illustration by Claude, 8 December 2026."},
     {k:'reciproca',n:'XIII',t:"The Southern Spectral Reciprocity",sec:'leis',id:'lei-anjo',
      alt:"In the night sky above Sobral, the Southern Cross shines at the centre of a wheel of eight colours linked in pairs; below, a red figure and a winged green angel exchange two arcs of light, one in each direction.",
-     d:"Training in both directions: the Angel teaches the opposite colour and learns from the person what matters, under the Southern Cross (Act No. 66, Arts. 10 and 12-A).",credito:"Vector illustration by Claude, 8 December 2026."}
+     d:"Training in both directions: the Angel teaches the opposite colour and learns from the person what matters, under the Southern Cross (Act No. 66, Arts. 10 and 12-A).",credito:"Vector illustration by Claude, 8 December 2026."},
+    {k:'protetores',n:'XIV',t:"The Wheel of Protectors",sec:'leis',id:'lei-anjo',
+     alt:"In the night sky above Sobral, a seated caramel mutt keeps watch at the centre of a wheel of eight coloured medallions; each holds a plant sprig, a paw print and a feather in the colour of that spectrum.",
+     d:"The Protectors of the Colours: for each spectrum, a kindred dog, three free animals and amulet plants (proposed annex to Act No. 66).",credito:"Vector illustration by Claude, 9 December 2026."}
   ];
   const PERCURSOS=[
     {t:"Discover this universe",a:'genese',d:"From the origins of worlds to the stories that inhabit them.",

@@ -95,7 +95,10 @@ function entrar(cx,raiz){
      d:'A pessoa e o seu Anjo da Guarda, de cores complementares, no mesmo patamar; acima, a Escada Celeste do Ato nº 66.',credito:'Ilustração vetorial de Claude, 08/12/2026.'},
     {k:'reciproca',n:'XIII',t:'A Reciprocidade Espectral Austral',sec:'leis',id:'lei-anjo',
      alt:'No céu noturno sobre Sobral, o Cruzeiro do Sul brilha no centro de uma roda de oito cores ligadas aos pares; embaixo, uma figura vermelha e um anjo verde de asas trocam dois arcos de luz, um em cada sentido.',
-     d:'O treino nos dois sentidos: o Anjo ensina a cor oposta e aprende com o protegido o que importa, sob o Cruzeiro do Sul (Ato nº 66, Arts. 10 e 12-A).',credito:'Ilustração vetorial de Claude, 08/12/2026.'}
+     d:'O treino nos dois sentidos: o Anjo ensina a cor oposta e aprende com o protegido o que importa, sob o Cruzeiro do Sul (Ato nº 66, Arts. 10 e 12-A).',credito:'Ilustração vetorial de Claude, 08/12/2026.'},
+    {k:'protetores',n:'XIV',t:'A Roda dos Protetores',sec:'leis',id:'lei-anjo',
+     alt:'No céu noturno sobre Sobral, um vira-lata caramelo sentado vigia no centro de uma roda de oito medalhões coloridos; em cada medalhão há um ramo de planta, uma pata e uma pena da cor daquele espectro.',
+     d:'Os Protetores das Cores: para cada espectro, um cão afim, três animais livres e plantas-amuleto (anexo em proposta ao Ato nº 66).',credito:'Ilustração vetorial de Claude, 09/12/2026.'}
   ];
   const PERCURSOS=[
     {t:'Conhecer este universo',a:'genese',d:'Da origem dos mundos às histórias que os habitam.',
