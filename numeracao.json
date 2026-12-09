@@ -279,6 +279,15 @@
       "titulo": "Da Guilda Intelbras",
       "onde": "guildas/#ato77",
       "estado": "publicada"
+    },
+    {
+      "edicao": "048",
+      "atos": [
+        78
+      ],
+      "titulo": "Dos Forjadores do Sinal (Positivo e Multi)",
+      "onde": "guildas/#ato78",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
