@@ -24,14 +24,14 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v27-diagramacao-20261209';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v28-diagramacao-paradoxos-20261209';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
 const ESPERA = 3500;               // ms à espera do servidor antes de abrir a cópia, quando ela existe
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
-const ESSENCIAIS = ['./', 'concordia/', 'cubo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'meio-consciente/', 'intuicao/', 'ciclo/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
+const ESSENCIAIS = ['./', 'concordia/', 'cubo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'meio-consciente/', 'intuicao/', 'ciclo/', 'paradoxos/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
   'codice/assets/aplicativo.js', 'assets/leitura.css', 'assets/leitura.js', 'manifest-en.webmanifest',
   'en/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
@@ -70,7 +70,14 @@ const EXTRAS = ['assets/brasao-oraculo.svg', 'en/codice/publicacoes/manifesto.ht
 const PDFS = ['pdf/Diario_Oficial_Realmetaverso_n019_Ato_49_Do_Oraculo_Digital_2026-11-23_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
   'pdf/Diario_Oficial_Realmetaverso_n020_Ato_50_Da_Concordia_das_Tradicoes_2026-11-25_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
   'pdf/Diario_Oficial_Realmetaverso_n021_Ato_51_Da_Cidade_Origem_2026-11-25_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
-  'codice/publicacoes/Manifesto_Amor_Fe_Humanidade_360X.pdf'];
+  'codice/publicacoes/Manifesto_Amor_Fe_Humanidade_360X.pdf',
+  'paradoxos/pdf/Trilogia-dos-Paradoxos_Codices-I-II-III_livro-unico_2026-12-05.pdf',
+  'paradoxos/pdf/Codice-I_Paradoxos-Inexoraveis_2026-11-14.pdf',
+  'paradoxos/pdf/Codice-II_Paradoxos-Brasileiros_2026-11-14.pdf',
+  'paradoxos/pdf/Codice-III_O-Preco-do-Medo_2026-11-17.pdf',
+  'paradoxos/pdf/Codice-IV_O-que-Construiriamos_2026-12-05.pdf',
+  'paradoxos/pdf/Codice-V_Os-Tres-Continentes_2026-12-05.pdf',
+  'paradoxos/pdf/O-Preco-do-Medo_versao-curta-4-paginas_2026-12-05.pdf'];
 /* As páginas que "Guardar tudo" também confere (as essenciais já entram ao instalar). */
 const PAGINAS = ['codice/publicacoes/manifesto.html', 'en/codice/publicacoes/manifesto.html'];
 
