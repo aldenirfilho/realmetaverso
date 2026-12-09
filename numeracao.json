@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "047",
-    "ato": 77
+    "edicao": "048",
+    "ato": 78
   },
   "edicoes": [
     {
@@ -287,7 +287,7 @@
       ],
       "titulo": "Dos Forjadores do Sinal (Positivo e Multi)",
       "onde": "guildas/#ato78",
-      "estado": "reservada"
+      "estado": "publicada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
