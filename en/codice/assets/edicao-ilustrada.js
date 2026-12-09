@@ -98,7 +98,7 @@ function entrar(cx,raiz){
      d:"Training in both directions: the Angel teaches the opposite colour and learns from the person what matters, under the Southern Cross (Act No. 66, Arts. 10 and 12-A).",credito:"Vector illustration by Claude, 8 December 2026."},
     {k:'protetores',n:'XIV',t:"The Wheel of Protectors",sec:'leis',id:'lei-anjo',
      alt:"In the night sky above Sobral, a seated caramel mutt keeps watch at the centre of a wheel of eight coloured medallions; each holds a plant sprig, a paw print and a feather in the colour of that spectrum.",
-     d:"The Protectors of the Colours: for each spectrum, a kindred dog, three free animals and amulet plants (proposed annex to Act No. 66).",credito:"Vector illustration by Claude, 9 December 2026."},
+     d:"The Protectors of the Colours: for each spectrum, a kindred dog, three free animals and amulet plants (official annex to Act No. 66).",credito:"Vector illustration by Claude, 9 December 2026."},
     {k:'querubins',n:'XV',t:"The Mother Building Site of Sobral",sec:'leis',id:'lei-querubins',
      alt:"Under a total solar eclipse in the night sky of Sobral, twelve four-winged cherubim of light stand in a ring around a plan drawn on the ground, each in the colour of its Caste and bearing its instrument on the chest.",
      d:"The Army of the Cherubim: four Castes and twelve Orders in a ring over the Mother Plan, under the 1919 eclipse (Act No. 73).",credito:"Vector illustration by Claude, 9 December 2026."},

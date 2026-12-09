@@ -98,7 +98,7 @@ function entrar(cx,raiz){
      d:'O treino nos dois sentidos: o Anjo ensina a cor oposta e aprende com o protegido o que importa, sob o Cruzeiro do Sul (Ato nº 66, Arts. 10 e 12-A).',credito:'Ilustração vetorial de Claude, 08/12/2026.'},
     {k:'protetores',n:'XIV',t:'A Roda dos Protetores',sec:'leis',id:'lei-anjo',
      alt:'No céu noturno sobre Sobral, um vira-lata caramelo sentado vigia no centro de uma roda de oito medalhões coloridos; em cada medalhão há um ramo de planta, uma pata e uma pena da cor daquele espectro.',
-     d:'Os Protetores das Cores: para cada espectro, um cão afim, três animais livres e plantas-amuleto (anexo em proposta ao Ato nº 66).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
+     d:'Os Protetores das Cores: para cada espectro, um cão afim, três animais livres e plantas-amuleto (anexo oficial ao Ato nº 66).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
     {k:'querubins',n:'XV',t:'O Canteiro-Mãe de Sobral',sec:'leis',id:'lei-querubins',
      alt:'Sob um eclipse total do Sol no céu noturno de Sobral, doze querubins de luz com quatro asas formam uma roda em volta de uma planta desenhada no chão, cada um na cor da sua Casta e com o seu instrumento no peito.',
      d:'O Exército dos Querubins: quatro Castas e doze Ordens em roda sobre a Planta-Mãe, sob o eclipse de 1919 (Ato nº 73).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
