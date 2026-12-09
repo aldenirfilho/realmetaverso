@@ -24,14 +24,14 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v24-querubins-20261209';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v25-ato71-ciclo-20261209';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
 const ESPERA = 3500;               // ms à espera do servidor antes de abrir a cópia, quando ela existe
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
-const ESSENCIAIS = ['./', 'concordia/', 'cubo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
+const ESSENCIAIS = ['./', 'concordia/', 'cubo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'meio-consciente/', 'ciclo/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
   'codice/assets/aplicativo.js', 'assets/leitura.css', 'assets/leitura.js', 'manifest-en.webmanifest',
   'en/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
@@ -62,7 +62,8 @@ const EXTRAS = ['assets/brasao-oraculo.svg', 'en/codice/publicacoes/manifesto.ht
   'codice/assets/reciproca-800.webp', 'codice/assets/reciproca-1672.webp', 'codice/assets/reciproca-selo.webp',
   'codice/assets/protetores-800.webp', 'codice/assets/protetores-1672.webp', 'codice/assets/protetores-selo.webp',
   'codice/assets/racas-800.webp', 'codice/assets/racas-1672.webp',
-  'codice/assets/querubins-800.webp', 'codice/assets/querubins-1672.webp', 'codice/assets/querubins-selo.webp'];
+  'codice/assets/querubins-800.webp', 'codice/assets/querubins-1672.webp', 'codice/assets/querubins-selo.webp',
+  'codice/assets/ciclo-800.webp', 'codice/assets/ciclo-1672.webp', 'codice/assets/ciclo-selo.webp'];
 
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */

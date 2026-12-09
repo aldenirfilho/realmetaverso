@@ -101,7 +101,10 @@ function entrar(cx,raiz){
      d:'Os Protetores das Cores: para cada espectro, um cão afim, três animais livres e plantas-amuleto (anexo em proposta ao Ato nº 66).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
     {k:'querubins',n:'XV',t:'O Canteiro-Mãe de Sobral',sec:'leis',id:'lei-querubins',
      alt:'Sob um eclipse total do Sol no céu noturno de Sobral, doze querubins de luz com quatro asas formam uma roda em volta de uma planta desenhada no chão, cada um na cor da sua Casta e com o seu instrumento no peito.',
-     d:'O Exército dos Querubins: quatro Castas e doze Ordens em roda sobre a Planta-Mãe, sob o eclipse de 1919 (Ato nº 73).',credito:'Ilustração vetorial de Claude, 09/12/2026.'}
+     d:'O Exército dos Querubins: quatro Castas e doze Ordens em roda sobre a Planta-Mãe, sob o eclipse de 1919 (Ato nº 73).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
+    {k:'ciclo',n:'XVI',t:'A espiral da oportunidade',sec:'leis',id:'lei-meio-consciente',
+     alt:'No céu noturno de Sobral, uma espiral dourada nasce de uma semente de luz e se abre em três voltas, com pontos verdes, azuis, dourados e laranja; embaixo, uma pessoa de luz sobe uma escada de degraus luminosos.',
+     d:'O Ciclo da Oportunidade Honrada: o que soma XP vira mais oportunidade, e o ciclo volta um degrau acima (Ato nº 71, Art. 2º-A).',credito:'Ilustração vetorial de Claude, 09/12/2026.'}
   ];
   const PERCURSOS=[
     {t:'Conhecer este universo',a:'genese',d:'Da origem dos mundos às histórias que os habitam.',

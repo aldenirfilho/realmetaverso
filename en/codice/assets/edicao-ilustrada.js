@@ -101,7 +101,10 @@ function entrar(cx,raiz){
      d:"The Protectors of the Colours: for each spectrum, a kindred dog, three free animals and amulet plants (proposed annex to Act No. 66).",credito:"Vector illustration by Claude, 9 December 2026."},
     {k:'querubins',n:'XV',t:"The Mother Building Site of Sobral",sec:'leis',id:'lei-querubins',
      alt:"Under a total solar eclipse in the night sky of Sobral, twelve four-winged cherubim of light stand in a ring around a plan drawn on the ground, each in the colour of its Caste and bearing its instrument on the chest.",
-     d:"The Army of the Cherubim: four Castes and twelve Orders in a ring over the Mother Plan, under the 1919 eclipse (Act No. 73).",credito:"Vector illustration by Claude, 9 December 2026."}
+     d:"The Army of the Cherubim: four Castes and twelve Orders in a ring over the Mother Plan, under the 1919 eclipse (Act No. 73).",credito:"Vector illustration by Claude, 9 December 2026."},
+    {k:'ciclo',n:'XVI',t:"The Spiral of Opportunity",sec:'leis',id:'lei-meio-consciente',
+     alt:"In the night sky of Sobral, a golden spiral grows from a seed of light into three turns, marked with green, blue, gold and orange points; below, a figure of light climbs a stair of glowing steps.",
+     d:"The Cycle of Honoured Opportunity: what earns XP becomes more opportunity, and the cycle returns one step higher (Act No. 71, Art. 2-A).",credito:"Vector illustration by Claude, 9 December 2026."}
   ];
   const PERCURSOS=[
     {t:"Discover this universe",a:'genese',d:"From the origins of worlds to the stories that inhabit them.",
