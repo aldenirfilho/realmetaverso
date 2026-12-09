@@ -234,6 +234,15 @@
       "titulo": "Das Guildas do Papel e do Selo Papel Impresso Reciclável",
       "onde": "guildas/#ato72",
       "estado": "reservada"
+    },
+    {
+      "edicao": "043",
+      "atos": [
+        73
+      ],
+      "titulo": "Do Exército dos Querubins Arquitetos, Construtores e Organizadores Universais",
+      "onde": "querubins/",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
