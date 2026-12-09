@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "052",
-    "ato": 82
+    "edicao": "053",
+    "ato": 83
   },
   "edicoes": [
     {
@@ -332,7 +332,7 @@
       ],
       "titulo": "Das Sete Camadas do Cubo, dos Andarilhos e das Sete Frestas",
       "onde": "camadas/",
-      "estado": "reservada"
+      "estado": "publicada"
     },
     {
       "edicao": "054",

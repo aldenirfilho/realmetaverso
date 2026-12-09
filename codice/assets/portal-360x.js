@@ -67,6 +67,7 @@
       ['../querubins/', 'O Exército dos Querubins', 'Ato nº 73: quatro Castas, doze Ordens e a Grande Restauração'],
       ['../eras-perdidas/', 'As Eras Perdidas', 'Ato nº 80: recuperar eras esquecidas, com Prova e Guardiões da Memória'],
       ['../academias/', 'As Academias do Reino', 'Ato nº 76: universidades do Ceará, Santuário do Saber e as cores'],
+      ['../camadas/', 'As Sete Camadas do Cubo', 'Ato nº 83: camadas de consciência, Andarilhos e as Sete Frestas'],
       ['../meio-consciente/', 'Meio Consciente e Dupla Proteção', 'Ato nº 71: livre-arbítrio, Leitura Serena e fé e médico juntos'],
       ['../ciclo/', 'O Ciclo da Oportunidade Honrada', 'O que soma XP vira mais oportunidade'],
       ['../biblia365/', 'Bíblia Sem Jaula 365', 'Leitura bíblica em 365 dias: continue de onde parou'],
