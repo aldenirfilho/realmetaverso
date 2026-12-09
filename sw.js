@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v20-protetores-20261209';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v21-racas-20261209';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -60,7 +60,8 @@ const EXTRAS = ['assets/brasao-oraculo.svg', 'en/codice/publicacoes/manifesto.ht
   'codice/assets/chamas-800.webp', 'codice/assets/chamas-1672.webp', 'codice/assets/chamas-selo.webp',
   'codice/assets/anjo-800.webp', 'codice/assets/anjo-1672.webp', 'codice/assets/anjo-selo.webp',
   'codice/assets/reciproca-800.webp', 'codice/assets/reciproca-1672.webp', 'codice/assets/reciproca-selo.webp',
-  'codice/assets/protetores-800.webp', 'codice/assets/protetores-1672.webp', 'codice/assets/protetores-selo.webp'];
+  'codice/assets/protetores-800.webp', 'codice/assets/protetores-1672.webp', 'codice/assets/protetores-selo.webp',
+  'codice/assets/racas-800.webp', 'codice/assets/racas-1672.webp'];
 
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
