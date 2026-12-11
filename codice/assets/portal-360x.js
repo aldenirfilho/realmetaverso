@@ -59,6 +59,7 @@
       ['../comece/', 'Comece aqui em 5 minutos', 'Primeira visita? O universo em oito ideias e cinco caminhos'],
       ['../atos/', 'Índice dos Atos nº 1 a 85', 'Todos os Atos numa página, com resumo e link'],
       ['../busca/', 'Busca única', 'Procure uma palavra no site inteiro'],
+      ['../livro/', 'Baixar o livro', 'O site inteiro em PDF e Word'],
       ['../origem/', 'Cidade-Origem', 'Sobral e a Luz que Curvou'],
       ['../orion/', 'Orion 360X', 'Ato nº 82: Sobral, a Fivela do Caçador, e o estudo de Órion'],
       ['../concordia/', 'Concórdia das Tradições', 'Muitas vozes à mesma mesa'],

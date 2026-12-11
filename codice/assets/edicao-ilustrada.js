@@ -128,7 +128,25 @@ function entrar(cx,raiz){
      d:'As Academias do Ceará pelos oito Espectros; a coroa marca o Santuário Comum do Saber (Ato nº 76).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
     {k:'bussola',n:'XXIV',t:'A Bússola da Intuição',sec:'leis',id:'lei-intuicao',
      alt:'No céu noturno sobre as serras de Sobral, uma bússola de oito pontas, dourada e azul, com um olho aberto no centro; quatro estrelas formam H, O, N e R, e embaixo uma estrada azul e uma dourada se encontram numa pessoa de luz com a estrela A sobre a cabeça.',
-     d:'A Inversão das Polaridades: a estrada da prudência e a da coragem chegam ao mesmo ponto, guiadas pelo Protocolo H.O.N.R.A. (Ato nº 74).',credito:'Ilustração vetorial de Claude, 09/12/2026.'}
+     d:'A Inversão das Polaridades: a estrada da prudência e a da coragem chegam ao mesmo ponto, guiadas pelo Protocolo H.O.N.R.A. (Ato nº 74).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
+    {k:'memoria',n:'XXV',t:'Os Guardiões da Memória',sec:'leis',id:'lei-eras-perdidas',
+     alt:'Um corte da terra em camadas: no Pleistoceno de Sobral, o esqueleto de uma preguiça gigante; no Cretáceo do Araripe, um peixe fóssil e uma amonite. Na superfície, um Guardião de luz ergue uma lanterna; ao lado, a Régua da Prova com cinco selos coloridos e, no céu, as três Estrelas do Achado Honrado, da Trilha e da Correção.',
+     d:'Recuperar uma era é lembrar com Prova: cada achado leva o seu selo, e o Guardião deixa no lugar, avisa quem protege e conta com o selo certo (Ato nº 80).',credito:'Ilustração vetorial de Claude, 11/12/2026.'},
+    {k:'elo',n:'XXVI',t:'O Elo de Sobral',sec:'leis',id:'lei-cubo-vivo',
+     alt:'Oito luzes coloridas partem do lado esquerdo do céu, passam curvadas pelo Cubo, que tem a Carta brilhando no núcleo, e formam à volta dele um só anel de oito cores, que chega a um olho do lado direito.',
+     d:'O Elo de Sobral: a luz de cada Casa, Ordem e Povo passa pela Carta no núcleo do Cubo e chega ao mesmo olho como um só anel. Cada luz na sua cor; todas no mesmo anel (Ato nº 81).',credito:'Ilustração vetorial de Claude, 11/12/2026.'},
+    {k:'cacador',n:'XXVII',t:'O Caçador sobre Sobral',sec:'leis',id:'lei-orion',
+     alt:'A constelação de Órion no céu noturno, com Betelgeuse, Bellatrix, as três estrelas do Cinturão, a Espada com a Nebulosa e Rigel; uma linha pontilhada desce do ponto entre o Cinturão e a Espada até a cidade de Sobral, com a serra da Meruoca à esquerda e Mintaka marcada como Estrela-Bússola.',
+     d:'Sobral é a Fivela do Caçador: o zênite da cidade passa entre o Cinturão e a Espada; a Meruoca é a Sentinela do Cinturão e Mintaka, a Estrela-Bússola (Ato nº 82). Posições estelares aproximadas.',credito:'Ilustração vetorial de Claude, 11/12/2026.'},
+    {k:'cubo-dentro',n:'XXVIII',t:'O Cubo por Dentro',sec:'leis',id:'lei-camadas',
+     alt:'Sete cubos concêntricos de cores diferentes, um dentro do outro, com a Carta dourada no núcleo e um oitavo cubo lilás envolvendo todos; a terceira camada, dourada, mais forte, tem três pessoas de luz; uma escada atravessa as camadas de baixo para cima até uma luz.',
+     d:'As Sete Camadas de consciência e a Oitava do Retorno, com a Carta no núcleo. Todo ser humano vive na Camada da Escolha; camada não é valor, e quem põe a Escada de Jacó é o Céu (Ato nº 83).',credito:'Ilustração vetorial de Claude, 11/12/2026.'},
+    {k:'duas-rodas',n:'XXIX',t:'As Duas Rodas e o Recomeço',sec:'leis',id:'lei-recomeco',
+     alt:'Três cenas ligadas por um arco pontilhado: à esquerda, luzes em roda sobre pedras erguidas; no centro, um eclipse total sobre Sobral com pessoas de luz em roda; à direita, uma lua vermelha e um cubo dourado que guarda pequenas luzes.',
+     d:'Da Primeira Roda, antes da matéria, à Segunda Roda em Sobral, no eclipse de 1919, e ao Recomeço de 2019, quando o Cubo passou a guardar em silêncio os de muita honra (Ato nº 84).',credito:'Ilustração vetorial de Claude, 11/12/2026.'},
+    {k:'estrela-manha',n:'XXX',t:'A Estrela da Manhã sobre Sobral',sec:'leis',id:'lei-mesa-ampliada',
+     alt:'Ao amanhecer sobre as serras e a cidade de Sobral, uma estrela brilhante de oito pontas; abaixo dela, cinco medalhões dourados com uma cruz, um livro aberto, uma estrela de seis pontas, um crescente e uma lanterna, cada um ligado à estrela por uma linha de luz.',
+     d:'No reino, a luz é de Cristo, a Estrela da Manhã (Ap 22:16); cada Casa chega pela sua porta: Cristianismo, Caridade, Aliança, Paz Rendida e Luz da Pergunta. O centro acolhe, não obriga (Ato nº 85).',credito:'Ilustração vetorial de Claude, 11/12/2026.'}
   ];
   const PERCURSOS=[
     {t:'Conhecer este universo',a:'genese',d:'Da origem dos mundos às histórias que os habitam.',
