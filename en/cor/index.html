@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html data-fonte="dys" data-language-peer="/realmetaverso/cor/" data-pele="pergaminho" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>What is your colour? · Realmetaverso Resulting Colour Calculator</title><meta content="ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X" name="author"/><meta content="Find your Birth Colour, your traits and the colour of your Guardian Angel under Act No. 66 of Realmetaverso. It runs only on your device: nothing is sent." name="description"/><meta content="article" property="og:type"/><meta content="en_US" property="og:locale"/><meta content="What is your colour? · Resulting Colour Calculator" property="og:title"/><meta content="Find your Birth Colour, your traits and the colour of your Guardian Angel under Act No. 66 of Realmetaverso. It runs only on your device: nothing is sent." property="og:description"/><meta content="https://aldenirfilho.github.io/realmetaverso/en/cor/" property="og:url"/><meta content="https://aldenirfilho.github.io/realmetaverso/codice/assets/reciproca-1672.webp" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><link href="../../assets/brasao-oraculo.svg" rel="icon" type="image/svg+xml"/><link href="https://aldenirfilho.github.io/realmetaverso/en/cor/" rel="canonical"/>
+<link data-app-escopo="/realmetaverso/" href="/realmetaverso/manifest-en.webmanifest" rel="manifest"/><meta content="#0a0d16" name="theme-color"/><link href="../../codice/assets/app/apple-touch-icon.png" rel="apple-touch-icon"/><meta content="yes" name="mobile-web-app-capable"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="Realmetaverso" name="apple-mobile-web-app-title"/><meta content="black" name="apple-mobile-web-app-status-bar-style"/><style>@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url("../../assets/fonts/cinzel-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:700;font-style:normal;font-display:swap;src:url("../../assets/fonts/cinzel-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:normal;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:normal;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:italic;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:italic;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-weight:400;font-style:normal;font-display:swap;src:url("../../assets/fonts/lexend-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-weight:600;font-style:normal;font-display:swap;src:url("../../assets/fonts/lexend-latin-600-normal.woff2") format("woff2")}
+
+:root{--fundo:#0a0d16;--painel:#111727;--painel2:#19213a;--tinta:#ece4d0;--tinta2:#aba795;
+--ouro:#d9b25f;--ouro2:#f2d38a;--ciano:#4fd8e8;--ambar:#eda63a;
+--linha:rgba(217,178,95,.30);--linha2:rgba(236,228,208,.14)}
+
+:root{--sombra:0 12px 34px rgba(0,0,0,.5);--f-display:"Cinzel","Trajan Pro",Georgia,serif;
+--f-corpo:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;color-scheme:dark}
+:root[data-pele="pergaminho"]{--fundo:#f0e6cf;--painel:#faf4e4;--painel2:#eee2c5;--tinta:#2a2316;--tinta2:#685d45;
+--ouro:#86600f;--ouro2:#5f4307;--ciano:#0a6777;--ambar:#a25a00;--linha:rgba(134,96,15,.38);--linha2:rgba(42,35,22,.16);
+--sombra:0 8px 22px rgba(90,70,25,.2);color-scheme:light}
+:root[data-fonte="dys"]{--f-corpo:"OpenDyslexic","Lexend","Atkinson Hyperlegible",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--fundo);scroll-behavior:smooth;scroll-padding-top:78px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--f-corpo);font-size:17px;line-height:1.62;-webkit-text-size-adjust:100%}
+a{color:var(--ciano);text-underline-offset:3px}
+a:hover{color:var(--ouro2)}
+:focus-visible{outline:2px solid var(--ciano);outline-offset:2px;border-radius:4px}
+b{color:var(--ouro2);font-weight:700}
+h1,h2{font-family:var(--f-display);font-weight:700;line-height:1.2;text-wrap:balance;margin:0}
+button{font:inherit;color:inherit}
+.pular{position:absolute;left:-999px;top:0}
+.pular:focus{left:12px;top:12px;z-index:50;background:var(--painel);padding:8px 12px;border-radius:8px}
+.topo{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fundo) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha2);display:flex;gap:10px;align-items:center;padding:10px clamp(16px,4vw,40px);flex-wrap:wrap}
+.marca{font-family:var(--f-display);font-weight:700;color:var(--ouro2);letter-spacing:.04em;text-decoration:none;font-size:1.08rem;margin-right:auto}
+.marca span{font-family:var(--f-corpo);font-weight:400;color:var(--tinta2);font-size:.82rem;letter-spacing:0;margin-left:10px}
+.btn{display:inline-block;background:var(--painel);border:1px solid var(--linha);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:.9rem;color:var(--tinta);text-decoration:none}
+.btn:hover{border-color:var(--ouro);color:var(--ouro2)}
+.btn[aria-pressed="true"]{background:var(--painel2);border-color:var(--ciano);color:var(--ciano)}
+.btn.forte{background:var(--ouro);border-color:var(--ouro);color:#14100a;font-weight:700}
+:root[data-pele="pergaminho"] .btn.forte{color:#fff8e6}
+.btn.forte:hover{background:var(--ouro2);border-color:var(--ouro2);color:#14100a}
+:root[data-pele="pergaminho"] .btn.forte:hover{color:#fff8e6}
+.capa{display:grid;grid-template-columns:minmax(170px,280px) minmax(0,1fr);gap:clamp(22px,5vw,64px);align-items:center;max-width:1120px;margin:0 auto;padding:clamp(28px,6vw,70px) clamp(16px,4vw,40px) clamp(22px,4vw,44px)}
+.capa .brasao svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 38px rgba(0,0,0,.5))}
+.capa .lema{font-family:var(--f-display);font-weight:500;color:var(--ciano);text-align:center;letter-spacing:.16em;font-size:.8rem;margin:12px 0 0;white-space:nowrap}
+.capa .edicao{color:var(--tinta2);margin:0 0 6px}
+.capa h1{font-size:clamp(2.3rem,6.4vw,4.4rem);color:var(--ouro2);letter-spacing:.01em}
+.capa .ato{margin:12px 0 0;font-size:1.06rem}
+.capa .ementa{margin:20px 0 0;max-width:60ch;font-style:italic;font-size:1.08rem;border-left:3px solid var(--ouro);padding-left:16px}
+.capa .autor{margin:20px 0 0;color:var(--tinta2);font-size:.95rem;max-width:64ch}
+.capa .autor strong{display:block;color:var(--ouro2);font-family:var(--f-display);letter-spacing:.05em;font-weight:700;font-size:1rem;margin-bottom:2px}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.aviso{max-width:1120px;margin:0 auto 34px;padding:0 clamp(16px,4vw,40px)}
+.aviso p{margin:0;border:1px solid color-mix(in srgb,var(--ambar) 55%,transparent);border-radius:10px;background:var(--painel);padding:12px 16px;color:var(--tinta);font-size:.95rem}
+.aviso b{color:var(--ambar)}
+.corpo{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 64px;display:grid;grid-template-columns:232px minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:start}
+.indice{position:sticky;top:74px;max-height:calc(100vh - 94px);overflow:auto;border:1px solid var(--linha2);border-radius:12px;background:var(--painel)}
+.indice summary{cursor:pointer;padding:11px 14px;font-weight:700;color:var(--ouro2);font-size:.92rem}
+.indice nav{padding:0 8px 10px;display:flex;flex-direction:column;gap:1px}
+.indice a{display:flex;gap:8px;padding:6px 8px;border-radius:8px;color:var(--tinta);text-decoration:none;font-size:.9rem;line-height:1.35}
+.indice a:hover{background:var(--painel2);color:var(--ouro2)}
+.indice .n{color:var(--ouro);font-weight:700;flex:none;width:3.9em;font-variant-numeric:tabular-nums}
+.indice hr{border:0;border-top:1px solid var(--linha2);margin:6px 8px}
+.sec{margin:0 0 40px}
+.sec>h2{font-size:clamp(1.25rem,2.5vw,1.6rem);color:var(--ouro2);margin:0 0 14px;padding-top:16px;border-top:1px solid var(--linha);display:flex;gap:10px;align-items:baseline}
+.sec>p{max-width:70ch}
+.ementa-i{font-style:italic;margin:0 0 6px;border-left:3px solid var(--ouro);padding-left:14px;max-width:68ch}
+.palavra{margin:0 0 14px;padding:16px 20px;border-left:3px solid var(--ouro);background:var(--painel);border-radius:0 12px 12px 0;max-width:76ch}
+.palavra p{margin:0;font-style:italic;font-size:1.05rem}
+.palavra cite{display:block;margin-top:8px;color:var(--tinta2);font-size:.84rem;font-style:normal}
+.arts{list-style:none;margin:0;padding:0}
+.art{display:grid;grid-template-columns:5.8rem minmax(0,1fr);gap:4px 18px;padding:16px 0;border-top:1px solid var(--linha2);scroll-margin-top:78px}
+.arts>.art:first-child{border-top:0}
+.arts.fecho>.art:first-child{border-top:1px solid var(--linha2)}
+.art .num{font-family:var(--f-display);font-weight:700;color:var(--ouro);font-size:1.15rem;line-height:1.3}
+.art .num .em{display:block;font-size:1.4rem;margin-top:4px}
+.art h3{font-family:var(--f-corpo);font-size:1.03rem;line-height:1.35;color:var(--ouro2);margin:0 0 2px}
+.art p{margin:0;max-width:68ch}
+.art .salv{margin-top:8px;font-size:.93rem;color:var(--tinta2);border-left:3px solid var(--ciano);padding-left:12px}
+.art .salv i{font-style:normal;font-weight:700;color:var(--ciano)}
+.art:target{background:var(--painel);border-radius:12px;padding-left:14px;padding-right:14px;border-top-color:transparent}
+.caixa{margin:0 0 16px;padding:14px 18px;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);max-width:82ch}
+.caixa.t-ouro{border-color:var(--linha)}
+.caixa.t-ciano{border-color:color-mix(in srgb,var(--ciano) 42%,transparent)}
+.caixa.t-ambar{border-color:color-mix(in srgb,var(--ambar) 52%,transparent)}
+.caixa h4{font-size:.98rem;margin:0 0 8px;color:var(--ouro2);line-height:1.35}
+.caixa.t-ciano h4{color:var(--ciano)}.caixa.t-ambar h4{color:var(--ambar)}
+.caixa p{margin:0;font-size:.97rem}
+dl.vig{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:6px 14px;margin:0;font-size:.97rem}
+dl.vig.larga{grid-template-columns:minmax(9rem,14rem) minmax(0,1fr)}
+dl.vig dt{font-weight:700;color:var(--ouro)}dl.vig dd{margin:0}
+ul.efe{list-style:none;margin:0;padding:0;font-size:.97rem}
+ul.efe li{display:grid;grid-template-columns:1.9rem minmax(0,1fr);padding:4px 0}
+.tw{overflow-x:auto;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);max-width:82ch}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--linha2)}
+th{font-size:.8rem;color:var(--ouro);background:var(--painel2)}
+tr:last-child td{border-bottom:0}
+.rodape{max-width:1120px;margin:0 auto;padding:18px clamp(16px,4vw,40px) 48px;color:var(--tinta2);font-size:.86rem;border-top:1px solid var(--linha)}
+.rodape strong{color:var(--ouro2);font-family:var(--f-display);letter-spacing:.05em;font-weight:700}
+.rodape p{margin:0 0 6px;max-width:84ch}
+@media (max-width:860px){
+ .corpo{grid-template-columns:minmax(0,1fr)}
+ .indice{position:static;max-height:none}
+ .capa{grid-template-columns:minmax(0,1fr)}
+ .capa .emblema{max-width:230px;margin:0 auto}
+ .marca span{display:none}
+}
+@media (max-width:520px){
+ .art{grid-template-columns:minmax(0,1fr)}
+ .art .num{display:flex;gap:10px;align-items:center}
+ .art .num .em{margin:0;font-size:1.2rem}
+ dl.vig,dl.vig.larga{grid-template-columns:minmax(0,1fr);gap:2px}
+ dl.vig dd{margin-bottom:8px}
+ .rot{display:none}
+}
+
+.vozes{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;max-width:68ch}
+.vozes li{display:grid;grid-template-columns:1.9rem minmax(0,1fr);gap:0 6px;padding:9px 12px;background:var(--painel);border:1px solid var(--linha2);border-radius:10px;font-size:.97rem}
+.vozes .q{font-style:italic}
+.vozes cite{display:block;font-style:normal;font-size:.8rem;color:var(--tinta2);margin-top:2px}
+.art .gesto{margin-top:10px;font-size:.95rem}
+.art .gesto b{color:var(--ciano)}
+.art .anc{margin-top:6px;font-family:var(--f-display);font-weight:700;color:var(--ouro2);letter-spacing:.02em}
+.art .tw{margin-top:12px;max-width:none}
+td i{color:var(--tinta2)}
+.gestos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:82ch}
+.gestos li{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:4px;padding:12px 14px;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);font-size:.97rem}
+.fontes{margin:0;padding-left:1.2rem;font-size:.9rem;color:var(--tinta2);display:grid;gap:4px}
+@media (max-width:640px){
+ .gestos{grid-template-columns:minmax(0,1fr)}
+ .tw.pilha{border:0;background:none;overflow:visible;border-radius:0}
+ .tw.pilha thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ .tw.pilha table,.tw.pilha tbody,.tw.pilha tr,.tw.pilha td{display:block}
+ .tw.pilha tr{border:1px solid var(--linha2);border-radius:12px;background:var(--painel);margin-bottom:10px;overflow:hidden}
+ .tw.pilha td{padding:8px 12px}
+ .tw.pilha td:first-child{background:var(--painel2);font-weight:700;color:var(--ouro2)}
+ .tw.pilha tr td:last-child{border-bottom:0}
+ .tw.pilha td[data-l]::before{content:attr(data-l);display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ouro);margin-bottom:2px}
+}
+</style>
+<link data-rmv-bilingual="" href="/realmetaverso/assets/leitura.css" rel="stylesheet"/>
+<script data-rmv-bilingual="" defer="" src="/realmetaverso/assets/leitura.js"></script>
+<style>
+.prancha{margin:1.2em 0;border:1px solid var(--ouro2,#d9b25f);border-radius:10px;overflow:hidden;background:#050a17}
+.prancha img{display:block;width:100%;height:auto}
+.prancha figcaption{padding:.6em .9em;font-size:.9em;color:var(--tinta2,#b9c2d6)}
+.diag{margin:1.2em 0;padding:.6em;border:1px solid rgba(217,178,95,.45);border-radius:10px;background:#0a0d16;overflow-x:auto}
+.diag svg{display:block;width:100%;height:auto;min-width:560px}
+.diag p{font-size:.85em;color:var(--tinta2,#b9c2d6);margin:.4em .3em 0}
+</style>
+<link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/realmetaverso/cor/"><link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/realmetaverso/en/cor/"><link rel="alternate" hreflang="x-default" href="https://aldenirfilho.github.io/realmetaverso/cor/">
+</head><body><a class="pular" href="#calculadora">Skip to the calculator</a>
+<div class="topo"><a class="marca" href="../">Realmetaverso<span>Official Gazette</span></a><button aria-label="Parchment skin" aria-pressed="false" class="btn" id="b-pele" type="button">📜 <span class="rot">Parchment</span></button><button aria-label="Reading font" aria-pressed="false" class="btn" id="b-fonte" type="button">🔤 <span class="rot">Reading font</span></button><a class="btn forte" href="../../anjo/">😇 <span class="rot">Act No. </span>66</a></div><header class="capa" id="inicio"><div class="emblema"><div class="brasao"><svg aria-label="Arms of the Antithesis Angel: a shield divided in half, red and green, complementary colours, with a golden wing and an upright sword in the centre, and a small ladder of light at the top." role="img" viewbox="0 0 280 324" xmlns="http://www.w3.org/2000/svg"><defs><clippath id="esc"><path d="M140 25 L249 57 V170 C249 227 202 271 140 297 C78 271 31 227 31 170 V57 Z"></path></clippath></defs><path d="M140 8 L264 44 V170 C264 238 209 288 140 316 C71 288 16 238 16 170 V44 Z" fill="#0d1224" stroke="#d9b25f" stroke-linejoin="round" stroke-width="5"></path><g clip-path="url(#esc)"><rect fill="#d94a4a" height="324" opacity=".85" width="140" x="0" y="0"></rect><rect fill="#4fae5f" height="324" opacity=".85" width="140" x="140" y="0"></rect></g><path d="M140 25 L249 57 V170 C249 227 202 271 140 297 C78 271 31 227 31 170 V57 Z" fill="none" opacity=".7" stroke="#fbe7a6" stroke-width="1.6"></path><path d="M140 120 C176 96 214 96 236 112 C214 118 200 126 192 138 C210 136 222 140 230 148 C208 150 192 156 182 166 C196 166 206 170 212 178 C186 180 162 176 140 168 Z" fill="#fbe7a6" stroke="#0a0d16" stroke-width="2"></path><path d="M140 120 C104 96 66 96 44 112 C66 118 80 126 88 138 C70 136 58 140 50 148 C72 150 88 156 98 166 C84 166 74 170 68 178 C94 180 118 176 140 168 Z" fill="#fbe7a6" stroke="#0a0d16" stroke-width="2"></path><path d="M140 78 V262" stroke="#e9edf5" stroke-linecap="round" stroke-width="7"></path><path d="M118 236 H162" stroke="#d9b25f" stroke-linecap="round" stroke-width="8"></path><circle cx="140" cy="270" fill="#d9b25f" r="7"></circle><path d="M122 66 H158 M126 54 H154 M130 42 H150" stroke="#fbe7a6" stroke-linecap="round" stroke-width="3"></path></svg></div><p class="lema">Influence, not destiny</p></div><div><p class="edicao">Realmetaverso · Act No. 66, Art. 1-A</p><h1>What is your colour?</h1><p class="ementa">Enter your name and your date, time and place of birth. Six frequencies add up to your Birth Colour and show your Personal Spectrum, your traits and the colour of your Guardian Angel.</p><div class="acoes"><a class="btn forte" href="#calculadora">🧮 Calculate now</a><a class="btn" href="../../anjo/#art-1-a">📜 The rule</a><a class="btn" href="../../anjo/#art-4">🎨 The antitheses</a></div></div></header><div class="aviso"><p><b>A work of fiction.</b> Numerology and astrology appear as symbolic language, not as science or prediction. <b>Nothing you type leaves your device</b>, and no one may charge for this calculation: whoever charges is running a scam.</p><p><b>Note on this English edition.</b> The calculator's results are still shown in Portuguese; the rest of the page is translated.</p></div>
+<div class="corpo"><details class="indice" id="indice" open=""><summary>On this page</summary><nav aria-label="On this page"><a href="#calculadora"><span class="n">🧮</span>Calculator</a><a href="#prancha"><span class="n">🖼️</span>Plate XIII</a><a href="#pontes"><span class="n">🔗</span>Read on</a></nav></details><main><section class="sec" id="calculadora"><h2><span>🧮</span>Resulting Colour Calculator</h2>
+<p>Work out Art. 1-A in seconds. <b>Everything runs on your device: nothing is sent, nothing is stored.</b> It is free, as Art. 17 requires; whoever charges for this is running a scam.</p>
+<form class="caixa" id="cc-form" onsubmit="return false" style="display:grid;grid-template-columns:minmax(0,1fr);gap:.8em;max-width:560px;box-sizing:border-box">
+<label>✍️ Full name<br/><input autocomplete="off" id="cc-nome" style="width:100%;box-sizing:border-box;font-size:1em;padding:.4em" type="text"/></label>
+<label>📅 Date of birth<br/><input id="cc-data" required="" style="font-size:1em;padding:.4em" type="date"/></label>
+<label>🕰️ Local time of birth (if known)<br/><input id="cc-hora" style="font-size:1em;padding:.4em" type="time"/></label>
+<label>📍 Place of birth (city and state)<br/><input autocomplete="off" id="cc-local" list="cc-cidades" placeholder="e.g. Sobral, CE" style="width:100%;box-sizing:border-box;font-size:1em;padding:.4em" type="text"/></label>
+<datalist id="cc-cidades"><option value="Sobral, CE"><option value="Fortaleza, CE"><option value="Juazeiro do Norte, CE"><option value="Teresina, PI"><option value="São Luís, MA"><option value="Natal, RN"><option value="Recife, PE"><option value="Salvador, BA"><option value="Belém, PA"><option value="Manaus, AM"><option value="Brasília, DF"><option value="São Paulo, SP"><option value="Rio de Janeiro, RJ"><option value="Belo Horizonte, MG"><option value="Porto Alegre, RS"><option value="Lisboa, Portugal"></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></option></datalist>
+<label>🌐 Time zone of the place of birth<br/><select id="cc-fuso" style="font-size:1em;padding:.4em;max-width:100%;width:100%"><option value="-2">UTC−2 (Fernando de Noronha)</option><option selected="" value="-3">UTC−3 (Northeast, Southeast, South, Pará, Brasília)</option><option value="-4">UTC−4 (Amazonas, Mato Grosso, Rondônia, Roraima)</option><option value="-5">UTC−5 (Acre)</option><option value="0">UTC+0 (Lisbon in winter, London)</option><option value="1">UTC+1 (Central Europe)</option><option value="-5">UTC−5 (New York in winter)</option></select></label>
+<button class="btn forte" id="cc-ir" type="button">Add up the frequencies</button>
+</form>
+<div aria-live="polite" id="cc-saida" style="margin-top:1em"></div>
+<p style="font-size:.85em;color:var(--tinta2)">The place counts through its time zone: it converts local time to universal time and sets the phase of the Moon. If daylight saving time was in force that day, add one hour to the zone. The Moon phase uses the mean synodic month (29.53 days), so the result may be off by a day at phase changes. Sign by the traditional dates of the tropical zodiac. Numerology and astrology are the symbolic language of the fiction: colour is influence, not destiny (Art. 1-A, VIII).</p>
+<script>
+(function(){
+var C=['Rubro','Âmbar','Ouro','Verde','Azul','Índigo','Violeta','Prisma'];
+var H={'Rubro':'#d94a4a','Âmbar':'#e8913a','Ouro':'#d9b23a','Verde':'#4fae5f','Azul':'#4a8fd9','Índigo':'#5a55b8','Violeta':'#a05ac8','Prisma':'#b9b3a0'};
+var E={'Rubro':'Arena','Âmbar':'Ofício','Ouro':'Partilha','Verde':'Seiva','Azul':'Repouso','Índigo':'Balança','Violeta':'Abraço','Prisma':'Luz Inteira'};
+var OP={'Rubro':'Verde','Verde':'Rubro','Âmbar':'Azul','Azul':'Âmbar','Ouro':'Violeta','Violeta':'Ouro','Índigo':'Prisma','Prisma':'Índigo'};
+var P={'Rubro':['Vencer sem pisar','Ação, superação e disputa limpa','Intenso, direto, de equipe; decide rápido e treina sempre','Superação com honra: rivalidade que vira festa','Soberba e pressa: vencer a qualquer custo'],
+'Âmbar':['A obra fala por mim','Ofício, invenção e aprendizado','Mestre e aprendiz; paciente, técnico, curioso','Ensinar o que sabe e abrir a oficina','Saber que não se partilha'],
+'Ouro':['O que cresce, se reparte','Prosperidade partilhada','Empreendedor e sócio; mede, planeja e divide','Prosperar levando gente junto','Acumular além do teto'],
+'Verde':['Tomo da terra o que devolvo','Cuidado com a vida e a natureza','Sereno, de longo prazo, atento à cadeia inteira','Proteger a vida que não fala','Purismo: cuidar da floresta e esquecer as pessoas'],
+'Azul':['Quem cuida também descansa','Repouso, tempo e salário digno','Calmo, humano, que respeita o tempo de cada um','Dar tempo de viver','Acomodação: descanso que vira desânimo'],
+'Índigo':['A regra vale para mim primeiro','Regra clara, transparência e segunda chance','Sóbrio, metódico, de processo justo','Julgamento justo e instituição digna','Frieza burocrática: a regra acima da pessoa'],
+'Violeta':['Ninguém fica de fora','Acolhimento, inclusão e doação','Caloroso, comunitário, que abre a porta','Casas abertas e doação','Paternalismo: ajudar sem ouvir'],
+'Prisma':['Ainda escolho a minha cor','Luz que ainda não se refratou','Todas as cores em potência','Liberdade de escolher','Indefinição']};
+var TROCA={'Rubro':'a pressa ganha raiz; o cuidado ganha coragem','Verde':'a pressa ganha raiz; o cuidado ganha coragem','Âmbar':'o ofício aprende a parar; o repouso aprende a fazer','Azul':'o ofício aprende a parar; o repouso aprende a fazer','Ouro':'o ganho aprende a abraçar; o abraço aprende a prosperar','Violeta':'o ganho aprende a abraçar; o abraço aprende a prosperar','Índigo':'a regra aprende a escutar; a liberdade ganha forma','Prisma':'a regra aprende a escutar; a liberdade ganha forma'};
+function esc2(c){return 'Escola '+(['Ofício','Repouso','Abraço'].indexOf(E[c])>=0?'do ':'da ')+E[c]}
+function red(n){while(n>9){n=String(n).split('').reduce(function(a,b){return a+ +b},0)}return n}
+function num(n){return C[(red(n)-1)%8]}
+function signo(m,d){var L=[[1,20,'Capricórnio','Aquário'],[2,19,'Aquário','Peixes'],[3,21,'Peixes','Áries'],[4,20,'Áries','Touro'],[5,21,'Touro','Gêmeos'],[6,21,'Gêmeos','Câncer'],[7,23,'Câncer','Leão'],[8,23,'Leão','Virgem'],[9,23,'Virgem','Libra'],[10,23,'Libra','Escorpião'],[11,22,'Escorpião','Sagitário'],[12,22,'Sagitário','Capricórnio']][m-1];return d<L[1]?L[2]:L[3]}
+var SC={'Áries':'Rubro','Escorpião':'Rubro','Capricórnio':'Âmbar','Leão':'Ouro','Touro':'Verde','Virgem':'Verde','Aquário':'Azul','Peixes':'Azul','Libra':'Índigo','Câncer':'Violeta','Gêmeos':'Prisma','Sagitário':'Prisma'};
+var FASES=['Nova','Crescente','Quarto Crescente','Gibosa Crescente','Cheia','Gibosa Minguante','Quarto Minguante','Minguante'];
+var FC=['Prisma','Rubro','Âmbar','Ouro','Verde','Azul','Índigo','Violeta'];
+function letras(s){var t=0;s=s.normalize('NFD').replace(/[̀-ͯ]/g,'').toUpperCase();for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c>=65&&c<=90)t+=((c-65)%9)+1}return t}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+document.getElementById('cc-ir').addEventListener('click',function(){
+ var out=document.getElementById('cc-saida');var dv=document.getElementById('cc-data').value;
+ if(!dv){out.innerHTML='<p>Escolha a data de nascimento.</p>';return}
+ var p=dv.split('-').map(Number),y=p[0],m=p[1],d=p[2],hv=document.getElementById('cc-hora').value,nome=document.getElementById('cc-nome').value.trim();
+ var F=[];
+ if(hv){var hh=+hv.split(':')[0];F.push(['🕰️ Hora',hv,C[Math.floor(hh/3)]])}
+ var lp=String(y)+String(m)+String(d);lp=lp.split('').reduce(function(a,b){return a+ +b},0);F.push(['📅 Data','Caminho '+red(lp),num(lp)]);
+ if(nome){var ln=letras(nome);if(ln>0)F.push(['✍️ Nome','Número '+red(ln),num(ln)])}
+ var sg=signo(m,d);F.push(['☀️ Signo',sg,SC[sg]]);
+ var hm=hv?hv.split(':').map(Number):[12,0];var fz=+document.getElementById('cc-fuso').value;var t=Date.UTC(y,m-1,d,hm[0],hm[1])-fz*36e5;var ref=Date.UTC(2000,0,6,18,14);
+ var age=(((t-ref)/864e5)%29.530588853+29.530588853)%29.530588853;var fi=Math.round(age/29.530588853*8)%8;F.push(['🌙 Lua',FASES[fi],FC[fi]]);
+ F.push(['🔁 Ano',y+' (resto '+(y%8)+')',C[y%8]]);
+ var soma={};C.forEach(function(c){soma[c]=0});F.forEach(function(f){soma[f[2]]++});
+ var max=Math.max.apply(null,C.map(function(c){return soma[c]}));var emp=C.filter(function(c){return soma[c]===max});var dom=emp[0],como='pela ordem das cores do Ato nº 65';
+ if(emp.length>1){var ordem=['🕰️ Hora','☀️ Signo','✍️ Nome'];for(var k=0;k<ordem.length;k++){var f=F.filter(function(x){return x[0]===ordem[k]})[0];if(f&&emp.indexOf(f[2])>=0){dom=f[2];como=['pela Hora','pelo Signo','pelo Nome'][k];break}}}
+ var h='<div class="tw"><table><thead><tr><th>Frequência</th><th>Leitura</th><th>Cor</th></tr></thead><tbody>'+F.map(function(f){return '<tr><td>'+f[0]+'</td><td>'+esc(f[1])+'</td><td><b style="color:'+H[f[2]]+'">'+f[2]+'</b></td></tr>'}).join('')+'</tbody></table></div>';
+ h+='<div style="display:flex;height:28px;border-radius:8px;overflow:hidden;margin:.8em 0" role="img" aria-label="Espectro Pessoal">'+C.filter(function(c){return soma[c]}).map(function(c){return '<span title="'+c+'" style="flex:'+soma[c]+';background:'+H[c]+'"></span>'}).join('')+'</div>';
+ h+='<p>'+C.filter(function(c){return soma[c]}).sort(function(a,b){return soma[b]-soma[a]}).map(function(c){return '<b style="color:'+H[c]+'">'+c+'</b> '+Math.round(100*soma[c]/F.length)+'%'}).join(' · ')+'</p>';
+ h+='<div class="caixa"><h4>Resultado</h4><p>Cor de Nascimento: <b style="color:'+H[dom]+'">'+dom+'</b> (Escola '+(['Ofício','Repouso','Abraço'].indexOf(E[dom])>=0?'do ':'da ')+E[dom]+'). Anjo da Guarda: <b style="color:'+H[OP[dom]]+'">'+OP[dom]+'</b> (Escola '+(['Ofício','Repouso','Abraço'].indexOf(E[OP[dom]])>=0?'do ':'da ')+E[OP[dom]]+').'+(emp.length>1?' Houve empate, decidido '+como+'.':'')+(hv?'':' Sem a hora, contaram cinco frequências.')+'</p></div>';
+ var seg=C.filter(function(c){return soma[c]&&c!==dom}).sort(function(a,b){return soma[b]-soma[a]||C.indexOf(a)-C.indexOf(b)})[0];var pd=P[dom],pa=P[OP[dom]],loc=document.getElementById('cc-local').value.trim();
+ h+='<div class="caixa"><h4>🎭 Características da cor '+dom+(loc?' · nascido(a) em '+esc(loc):'')+'</h4><p><b>Lema:</b> “'+pd[0]+'”. <b>Perfil:</b> '+pd[1]+'. <b>Estilo:</b> '+pd[2]+'.</p><p>☀️ <b>Polo de luz:</b> '+pd[3]+'. 🌑 <b>Polo de sombra:</b> '+pd[4]+'. A sombra não é defeito de nascença: é o excesso que o Anjo ajuda a segurar.</p>'+(seg?'<p>🎨 <b>Segundo tom:</b> <b style="color:'+H[seg]+'">'+seg+'</b> ('+esc2(seg)+'): “'+P[seg][0]+'”. Você é '+dom+' com '+seg+'.</p>':'')+'</div>';
+ h+='<div class="caixa"><h4>😇 O seu Anjo da Guarda: '+OP[dom]+'</h4><p><b>Lema:</b> “'+pa[0]+'”. <b>Estilo:</b> '+pa[2]+'.</p><p>🔁 <b>A troca entre vocês:</b> '+TROCA[dom]+'. Desde a Materialização ele te treina na luz da cor dele; com Sincronia de Honra, ele aprende com você (Arts. 10 e 12-A).</p><p style="font-size:.9em">Lembrete do Art. 1º-A, VIII: é só influência mágica e astrológica. Genes, corpo, família, cultura e, acima de tudo, as suas decisões também pesam.</p></div>';
+ h+='<p class="caixa">🐾 <b>Os seus protetores:</b> <a href="../../protetores/#cor-'+dom.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")+'">cão afim, animais e plantas-amuleto do '+dom+'</a> e <a href="../../protetores/#cor-'+OP[dom].toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")+'">os do seu Anjo ('+OP[dom]+')</a>.</p>';
+ out.innerHTML=h;});
+})();
+</script></section><section class="sec" id="prancha"><h2><span>🖼️</span>Plate XIII · The Southern Spectral Reciprocity</h2><figure class="prancha"><img alt="In the night sky over Sobral, the Southern Cross shines at the centre of a wheel of eight colours linked in pairs; below, a red figure and a green winged angel exchange two arcs of light, one in each direction." decoding="async" height="941" loading="lazy" sizes="(max-width:900px) 100vw, 860px" src="../../codice/assets/reciproca-1672.webp" srcset="../../codice/assets/reciproca-800.webp 800w, ../../codice/assets/reciproca-1672.webp 1672w" width="1672"/><figcaption>A person and their Angel, complementary colours, teaching and learning under the Southern Cross. Vector illustration by Claude, 8 Dec 2026.</figcaption></figure></section><section class="sec" id="pontes"><h2><span>🔗</span>Read on</h2><ul class="gestos"><li><span class="em">😇</span><span><b><a href="../../anjo/">Act No. 66 · Antithesis Angel and Celestial Ladder</a>.</b> The whole law, with the degrees of presence and Reciprocal Training.</span></li><li><span class="em">🌈</span><span><b><a href="../guildas/#ato65">Act No. 65 · Spectra of the Council</a>.</b> The eight schools of style and their oaths of honour.</span></li><li><span class="em">✨</span><span><b><a href="../../extrato/">Act No. 62 · Honour Statement</a>.</b> The 13 Bands of merit: colour is style, the Band is height.</span></li><li><span class="em">🌐</span><span><b><a href="https://aldenirfilho.github.io/aldenirmed89/ecossistema/">360X Ecosystem</a>.</b> The other houses of Projeto 360X.</span></li></ul></section></main></div><footer class="rodape" id="creditos"><p><strong>ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</strong></p><p>Author and strategic adviser of Realmetaverso: what he provides are suggestions. Calculator and illustrations: Claude, with the 360X Team. Sobral, Ceará, 8 December 2026.</p><p>A work of fiction, philosophy and worldbuilding. The rules apply only within Realmetaverso.</p></footer>
+<script>
+(function(){
+  var r=document.documentElement,bp=document.getElementById('b-pele'),bf=document.getElementById('b-fonte'),ix=document.getElementById('indice');
+  function pref(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){}return null;}
+  function liga(b,a,val,on){if(on)r.setAttribute(a,val);else r.removeAttribute(a);b.setAttribute('aria-pressed',on?'true':'false');}
+  liga(bp,'data-pele','pergaminho',pref('rm-pele')==='1');
+  liga(bf,'data-fonte','dys',pref('rm-fonte')==='1');
+  bp.addEventListener('click',function(){var on=bp.getAttribute('aria-pressed')!=='true';liga(bp,'data-pele','pergaminho',on);pref('rm-pele',on?'1':'0');});
+  bf.addEventListener('click',function(){var on=bf.getAttribute('aria-pressed')!=='true';liga(bf,'data-fonte','dys',on);pref('rm-fonte',on?'1':'0');});
+  if(window.matchMedia&&window.matchMedia('(max-width:860px)').matches)ix.removeAttribute('open');
+})();
+</script><script src="/realmetaverso/en/codice/assets/aplicativo.js"></script></body></html>
