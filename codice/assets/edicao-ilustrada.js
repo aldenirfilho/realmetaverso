@@ -126,7 +126,7 @@ function entrar(cx,raiz){
     {k:'academias',n:'XXIII',t:'A Roda das Academias',sec:'leis',id:'lei-academias',
      alt:'Uma roda de oito fatias coloridas, uma por Espectro do Conselho, com as Academias do Ceará: as públicas levam uma coroa dourada (UFC e IFCE no Âmbar, UVA no Ouro, URCA no Verde, UECE no Índigo, UNILAB no Violeta e UFCA no Prisma) e as privadas aparecem sem coroa; a fatia Azul mostra uma cadeira à espera.',
      d:'As Academias do Ceará pelos oito Espectros; a coroa marca o Santuário Comum do Saber (Ato nº 76).',credito:'Ilustração vetorial de Claude, 09/12/2026.'},
-    {k:'bussola',n:'XXI',t:'A Bússola da Intuição',sec:'leis',id:'lei-intuicao',
+    {k:'bussola',n:'XXIV',t:'A Bússola da Intuição',sec:'leis',id:'lei-intuicao',
      alt:'No céu noturno sobre as serras de Sobral, uma bússola de oito pontas, dourada e azul, com um olho aberto no centro; quatro estrelas formam H, O, N e R, e embaixo uma estrada azul e uma dourada se encontram numa pessoa de luz com a estrela A sobre a cabeça.',
      d:'A Inversão das Polaridades: a estrada da prudência e a da coragem chegam ao mesmo ponto, guiadas pelo Protocolo H.O.N.R.A. (Ato nº 74).',credito:'Ilustração vetorial de Claude, 09/12/2026.'}
   ];

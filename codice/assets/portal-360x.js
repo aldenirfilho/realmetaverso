@@ -56,6 +56,9 @@
     ];
     const destinos = () => '<div class="rm-worlds">' + lugares.map(a => link(a.sec, a.id, picture(a.key, a.alt) + '<span class="rm-world-caption"><small>' + a.label + '</small><strong>' + a.title + '</strong><span>' + a.desc + '</span></span>', 'rm-world')).join('') + '</div>';
     const satelites = () => '<div class="rm-satellites">' + [
+      ['../comece/', 'Comece aqui em 5 minutos', 'Primeira visita? O universo em oito ideias e cinco caminhos'],
+      ['../atos/', 'Índice dos Atos nº 1 a 85', 'Todos os Atos numa página, com resumo e link'],
+      ['../busca/', 'Busca única', 'Procure uma palavra no site inteiro'],
       ['../origem/', 'Cidade-Origem', 'Sobral e a Luz que Curvou'],
       ['../orion/', 'Orion 360X', 'Ato nº 82: Sobral, a Fivela do Caçador, e o estudo de Órion'],
       ['../concordia/', 'Concórdia das Tradições', 'Muitas vozes à mesma mesa'],
