@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "060",
-    "ato": 90
+    "edicao": "061",
+    "ato": 91
   },
   "edicoes": [
     {
@@ -402,7 +402,7 @@
       ],
       "titulo": "Do Observatório das Guildas da Terra e das Sete Sentinelas",
       "onde": "guildas/#ato91",
-      "estado": "reservada"
+      "estado": "publicada"
     },
     {
       "edicao": "062",
