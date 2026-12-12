@@ -349,6 +349,33 @@
       "titulo": "Da Mesa Ampliada das Tradições",
       "onde": "tradicoes/",
       "estado": "publicada"
+    },
+    {
+      "edicao": "056",
+      "atos": [
+        86
+      ],
+      "titulo": "Das Bombas do Reino: Guildas dos Postos de Combustível",
+      "onde": "guildas/#ato86",
+      "estado": "reservada"
+    },
+    {
+      "edicao": "057",
+      "atos": [
+        87
+      ],
+      "titulo": "Dos Senhores do Óleo: Guildas das Petroleiras",
+      "onde": "guildas/#ato87",
+      "estado": "reservada"
+    },
+    {
+      "edicao": "058",
+      "atos": [
+        88
+      ],
+      "titulo": "Dos Guardiões da Centelha: Guildas da Energia Elétrica e das Baterias",
+      "onde": "guildas/#ato88",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
