@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "061",
-    "ato": 91
+    "edicao": "062",
+    "ato": 92
   },
   "edicoes": [
     {
@@ -411,7 +411,7 @@
       ],
       "titulo": "Da Arca da Humanidade Infinita: o Realmetaverso como resolução do Mundo 360X",
       "onde": "arca/",
-      "estado": "reservada"
+      "estado": "publicada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."

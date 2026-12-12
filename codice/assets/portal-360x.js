@@ -64,6 +64,7 @@
       ['../orion/', 'Orion 360X', 'Ato nº 82: Sobral, a Fivela do Caçador, e o estudo de Órion'],
       ['../concordia/', 'Concórdia das Tradições', 'Muitas vozes à mesma mesa'],
       ['../tradicoes/', 'A Mesa Ampliada das Tradições', 'Ato nº 85: Espiritismo, Judaísmo e Islã à Mesa, e a Estrela da Manhã'],
+      ['../arca/', 'A Arca da Humanidade Infinita', 'Ato nº 92: o Mundo 360X como Mapa das Provas e o reino como resolução'],
       ['../cubo/', 'Cubo da Constância', 'O Relógio Cúbico que parte de Sobral'],
       ['../cubo-vivo/', 'O Cubo Vivo e o Elo de Sobral', 'Ato nº 81: todas as fés inteiras no mesmo organismo, Islã, Testemunhas de Jeová e o Anel de Einstein'],
       ['../extrato/', 'Extrato de Honra', 'O Espectro do Mérito em 91 camadas'],
