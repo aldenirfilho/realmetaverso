@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "055",
-    "ato": 85
+    "edicao": "058",
+    "ato": 88
   },
   "edicoes": [
     {
@@ -357,7 +357,7 @@
       ],
       "titulo": "Das Bombas do Reino: Guildas dos Postos de Combustível",
       "onde": "guildas/#ato86",
-      "estado": "reservada"
+      "estado": "publicada"
     },
     {
       "edicao": "057",
@@ -366,7 +366,7 @@
       ],
       "titulo": "Dos Senhores do Óleo: Guildas das Petroleiras",
       "onde": "guildas/#ato87",
-      "estado": "reservada"
+      "estado": "publicada"
     },
     {
       "edicao": "058",
@@ -375,7 +375,7 @@
       ],
       "titulo": "Dos Guardiões da Centelha: Guildas da Energia Elétrica e das Baterias",
       "onde": "guildas/#ato88",
-      "estado": "reservada"
+      "estado": "publicada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
