@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "058",
-    "ato": 88
+    "edicao": "060",
+    "ato": 90
   },
   "edicoes": [
     {
@@ -383,8 +383,8 @@
         89
       ],
       "titulo": "Das Bombas de Sobral: Auditoria dos Postos da Cidade-Origem",
-      "onde": "sobral-postos/",
-      "estado": "reservada"
+      "onde": "guildas/#ato89",
+      "estado": "publicada"
     },
     {
       "edicao": "060",
@@ -393,7 +393,7 @@
       ],
       "titulo": "Do Brasão das Dez Grandes: ITR-360X Completo da Energia",
       "onde": "guildas/#ato90",
-      "estado": "reservada"
+      "estado": "publicada"
     },
     {
       "edicao": "061",
