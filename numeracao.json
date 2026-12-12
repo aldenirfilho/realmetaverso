@@ -394,6 +394,15 @@
       "titulo": "Do Brasão das Dez Grandes: ITR-360X Completo da Energia",
       "onde": "guildas/#ato90",
       "estado": "reservada"
+    },
+    {
+      "edicao": "061",
+      "atos": [
+        91
+      ],
+      "titulo": "Do Observatório das Guildas da Terra e das Sete Sentinelas",
+      "onde": "guildas/#ato91",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
