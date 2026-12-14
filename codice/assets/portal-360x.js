@@ -84,7 +84,8 @@
       ['../diversamente/', 'DiversaMente', 'Revista de TDAH e neurodiversidade no Brasil: direitos, vínculos e fé sem estigma'],
       ['../paradoxos/', 'Paradoxos Inexoráveis', 'Os cinco Códices em PDF: O Preço do Medo e o mundo real'],
       ['../guildas/', 'Junta das Guildas', 'Registro e simulador das guildas'],
-      ['../ordens/', 'Arena e Traje', 'Casas, brasões e Olimpíadas']
+      ['../ordens/', 'Arena e Traje', 'Casas, brasões e Olimpíadas'],
+      ['../patrimonio-vivo/', 'Patrimônio Vivo 360X', 'Regeneração e modernização de edifícios históricos sem apagar sua memória']
     ].map(x => '<a href="' + x[0] + '"><strong>' + x[1] + '</strong><span>' + x[2] + '</span></a>').join('') + '</div>';
 
     R.panorama = () => '<section class="rm-pan-intro"><span class="rm-eyebrow">UM GUIA PARA SE ORIENTAR</span><h3>Um universo. Duas linhagens. Muitas conexões.</h3><p>O <b>Códice da Magia Branca</b> e o <b>Corpus da Chama e da Matéria</b> formam uma obra integrada. Este panorama apresenta os caminhos para o texto completo.</p></section>' +
