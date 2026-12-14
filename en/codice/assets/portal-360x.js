@@ -59,7 +59,8 @@
       ['../origem/', "City of Origin", "Sobral and the Light That Bent"],
       ['../concordia/', "Concord of Traditions", "Many voices at one table"],
       ['../guildas/', "Guild Council", "Guild register and simulator"],
-      ['../ordens/', "Arena and Attire", "Houses, coats of arms, and Olympics"]
+      ['../ordens/', "Arena and Attire", "Houses, coats of arms, and Olympics"],
+      ['../patrimonio-vivo/', "Living Heritage 360X", "Regenerating and modernizing historic buildings without erasing their memory"]
     ].map(x => '<a href="' + x[0] + '"><strong>' + x[1] + '</strong><span>' + x[2] + '</span></a>').join('') + '</div>';
 
     R.panorama = () => "<section class=\"rm-pan-intro\"><span class=\"rm-eyebrow\">A GUIDE TO FINDING YOUR WAY</span><h3>One universe. Two lineages. Many connections.</h3><p>The <b>White Magic Codex</b> and the <b>Corpus of Flame and Matter</b> form an integrated work. This overview offers routes to the complete text.</p></section>" +
