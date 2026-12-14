@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR" data-pele="escura" data-fonte="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Aldenir Rocha de Oliveira Filho · Projeto 360X">
+<meta name="description" content="Patrimônio Vivo 360X: proposta de regeneração, conservação e modernização de edifícios históricos com diagnóstico digital, engenharia compatível, eficiência energética e manutenção preditiva.">
+<title>Patrimônio Vivo 360X · Realmetaverso</title>
+<link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/patrimonio-vivo/">
+<link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/realmetaverso/patrimonio-vivo/">
+<link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/realmetaverso/en/patrimonio-vivo/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Realmetaverso">
+<meta property="og:title" content="Patrimônio Vivo 360X · Regenerar sem apagar a história">
+<meta property="og:description" content="Tecnologia a serviço da memória: edifícios históricos seguros, eficientes, acessíveis e preparados para continuar vivos.">
+<meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/patrimonio-vivo/">
+<meta name="theme-color" content="#0a0d16">
+<link rel="manifest" href="../manifest.webmanifest">
+<style>
+@font-face{font-family:Cinzel;src:url("../assets/fonts/cinzel-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Atkinson;src:url("../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Atkinson;src:url("../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url("../assets/fonts/OpenDyslexic-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+:root{--bg:#0a0d16;--panel:#111727;--panel2:#19213a;--ink:#ece4d0;--muted:#aba795;--gold:#d9b25f;--gold2:#f2d38a;--cyan:#4fd8e8;--line:rgba(217,178,95,.28);--shadow:0 16px 42px rgba(0,0,0,.32);--display:Cinzel,Georgia,serif;--body:Atkinson,system-ui,sans-serif}
+:root[data-pele="pergaminho"]{--bg:#f0e6cf;--panel:#faf4e4;--panel2:#eee2c5;--ink:#2a2316;--muted:#685d45;--gold:#86600f;--gold2:#5f4307;--cyan:#0a6777;--line:rgba(134,96,15,.3);--shadow:0 12px 28px rgba(90,70,25,.13);color-scheme:light}
+:root[data-fonte="dys"]{--body:OpenDyslexic,Atkinson,system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--bg);scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body)}a{color:var(--cyan);text-underline-offset:3px}a:hover{color:var(--gold2)}button{font:inherit;color:inherit}button:focus-visible,a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+header{border-bottom:1px solid var(--line);background:linear-gradient(115deg,var(--panel),var(--bg));padding:16px max(20px,calc((100vw - 1120px)/2));display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}.brand{font:700 1rem var(--display);letter-spacing:.06em;color:var(--gold2);text-decoration:none}.tools{display:flex;gap:8px;flex-wrap:wrap}.tools button,.pill,.back{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 12px;text-decoration:none;font-size:.88rem;cursor:pointer;color:var(--ink)}
+main{max-width:1120px;margin:auto;padding:26px 22px 70px}.crumb{font-size:.88rem;color:var(--muted);margin-bottom:18px}.crumb a{color:var(--cyan)}
+.hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:22px;background:linear-gradient(125deg,rgba(217,178,95,.13),transparent 52%),radial-gradient(ellipse at 85% 15%,rgba(79,216,232,.12),transparent 45%),var(--panel);padding:clamp(28px,6vw,68px);box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;right:-75px;bottom:-170px;width:420px;height:420px;border:1px solid var(--line);border-radius:50%;box-shadow:0 0 0 28px rgba(217,178,95,.035),0 0 0 58px rgba(217,178,95,.025),0 0 0 92px rgba(217,178,95,.02);pointer-events:none}
+.eyebrow{color:var(--cyan);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.hero h1{font:700 clamp(2.1rem,6vw,4.3rem)/1.1 var(--display);color:var(--gold2);max-width:850px;margin:12px 0}.hero .lead{font-size:clamp(1.08rem,2vw,1.3rem);max-width:760px;color:var(--ink)}.thesis{margin-top:26px;border-left:3px solid var(--gold);padding:10px 0 10px 18px;font:italic 1.12rem/1.5 var(--display);max-width:780px;color:var(--gold2)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.primary{background:var(--gold);color:#1b160c;border:0;border-radius:8px;padding:10px 16px;font-weight:700;text-decoration:none}
+h2{font:700 clamp(1.5rem,3vw,2.1rem)/1.2 var(--display);color:var(--gold2);margin:0 0 10px}h3{font:700 1.12rem/1.3 var(--display);color:var(--gold2);margin:0 0 8px}p{margin:8px 0 14px}.section{margin-top:42px}.intro{max-width:780px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:19px;min-width:0}.card p{margin-bottom:0}.tag{display:inline-block;border:1px solid currentColor;border-radius:999px;padding:2px 8px;font-size:.72rem;font-weight:700;margin:0 0 9px;color:var(--cyan)}.tag.research{color:var(--gold)}.tag.proposal{color:#e6a45e}
+.number{font:700 1.3rem var(--display);color:var(--gold);margin-bottom:7px}.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.step{counter-increment:step;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}.step:before{content:"0" counter(step);display:block;color:var(--cyan);font:700 1.3rem var(--display);margin-bottom:7px}
+.callout{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0}.callout strong{color:var(--gold2)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}th,td{text-align:left;vertical-align:top;padding:11px 13px;border-bottom:1px solid var(--line)}th{color:var(--gold2);background:var(--panel2);font-size:.88rem}tr:last-child td{border-bottom:0}
+.sources li{margin:8px 0}.small{font-size:.88rem;color:var(--muted)}footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero:after{opacity:.4;right:-220px}main{padding-inline:16px}header{padding-inline:16px}table{font-size:.9rem}th,td{padding:9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="../codice/">REALMETAVERSO · CÓDICE VIVO</a>
+<div class="tools" aria-label="Preferências de leitura">
+<button id="theme" type="button" aria-pressed="false">📜 Pergaminho</button>
+<button id="font" type="button" aria-pressed="false">🔤 OpenDyslexic</button>
+<a class="back" href="../en/patrimonio-vivo/">English</a>
+</div>
+</header>
+<main>
+<div class="crumb"><a href="../codice/">Códice Vivo</a> / Programas de regeneração</div>
+<section class="hero">
+<span class="eyebrow">PROJETO 360X · ENGENHARIA, MEMÓRIA E FUTURO</span>
+<h1>Patrimônio Vivo 360X</h1>
+<p class="lead">Regenerar sem apagar a história. Modernizar sem descaracterizar. Fazer com que edifícios históricos continuem seguros, úteis, confortáveis e eficientes para as próximas gerações.</p>
+<p class="thesis">O futuro não precisa demolir o passado para ser avançado. Pode aprender a cuidar dele melhor.</p>
+<div class="actions"><a class="primary" href="#programa">Conhecer o programa</a><a class="back" href="#tecnologias">Explorar as tecnologias</a></div>
+</section>
+
+<section class="section" id="programa">
+<h2>1. A proposta</h2>
+<p class="intro">O Patrimônio Vivo 360X é uma proposta de pesquisa, engenharia e inovação para recuperar construções históricas protegidas, mantendo seus valores culturais e elevando, tanto quanto tecnicamente possível, seu desempenho estrutural, ambiental, energético, funcional e de segurança.</p>
+<div class="callout"><strong>Princípio orientador:</strong> preservar primeiro; diagnosticar com rigor; intervir apenas com justificativa técnica; modernizar de forma compatível; monitorar continuamente. A eficiência não pode ser obtida à custa da perda dos atributos que tornam o edifício patrimônio.</div>
+<p>O programa não parte da ideia de que toda estrutura antiga pode ou deve igualar uma construção nova em todos os indicadores. Cada edifício tem limites materiais, espaciais, históricos e legais. A meta é alcançar o melhor desempenho viável, documentando ganhos, restrições e riscos.</p>
+</section>
+
+<section class="section" id="tecnologias">
+<h2>2. Dez frentes tecnológicas integradas</h2>
+<p class="intro">As frentes abaixo combinam ferramentas já disponíveis, soluções que exigem integração e linhas de pesquisa. Os rótulos indicam maturidade geral; a viabilidade deve ser confirmada em cada imóvel.</p>
+<div class="grid">
+<article class="card"><div class="number">01</div><span class="tag">Tecnologia disponível</span><h3>Arquivo Vivo e Gêmeo Digital</h3><p>Levantamento a laser, fotogrametria, documentação histórica e modelagem BIM patrimonial. Cria uma referência digital atualizável da geometria, dos materiais, das intervenções e do estado de conservação.</p></article>
+<article class="card"><div class="number">02</div><span class="tag">Tecnologia disponível</span><h3>Sentinela Estrutural</h3><p>Sensores de fissuras, vibração, inclinação, temperatura e umidade, associados a inspeções periódicas. O sistema identifica tendências e emite alertas para avaliação de profissionais habilitados.</p></article>
+<article class="card"><div class="number">03</div><span class="tag">Tecnologia disponível · aplicação específica</span><h3>Diagnóstico Não Destrutivo</h3><p>Termografia, ultrassom, georradar, endoscopia e ensaios adequados ao material. A combinação ajuda a localizar vazios, umidade, descontinuidades e alterações sem depender de demolições exploratórias.</p></article>
+<article class="card"><div class="number">04</div><span class="tag research">Pesquisa e compatibilidade</span><h3>Materiais Compatíveis</h3><p>Argamassas de cal, rejuntes, consolidação e reparos selecionados após caracterização dos materiais originais. Biocalcificação e outros materiais regenerativos entram como pesquisa, não como solução universal.</p></article>
+<article class="card"><div class="number">05</div><span class="tag">Tecnologia disponível · projeto especializado</span><h3>Reforço Estrutural Discreto</h3><p>Costuras, tirantes, reforços localizados, compósitos e soluções metálicas podem ser avaliados conforme o diagnóstico. Compatibilidade, durabilidade, comportamento higrotérmico e possibilidade de remoção orientam a escolha.</p></article>
+<article class="card"><div class="number">06</div><span class="tag research">Integração e validação</span><h3>Clima e Eficiência Energética</h3><p>Controle solar, ventilação, sombreamento, equipamentos eficientes e isolamento cuidadosamente especificado. Aerogel e sistemas internos só devem ser usados após avaliar umidade, condensação e impacto sobre materiais históricos.</p></article>
+<article class="card"><div class="number">07</div><span class="tag">Tecnologia disponível · autorização necessária</span><h3>Energia Integrada</h3><p>Gestão de cargas, iluminação eficiente, geração renovável e armazenamento podem reduzir consumo e vulnerabilidade. Painéis solares e equipamentos devem respeitar visibilidade, cobertura, estrutura e regras de proteção.</p></article>
+<article class="card"><div class="number">08</div><span class="tag">Tecnologia disponível</span><h3>Infraestrutura Atualizável</h3><p>Instalações elétricas, dados, hidráulica e climatização organizadas em percursos acessíveis para manutenção, preferencialmente com intervenções discretas e reversíveis quando possível.</p></article>
+<article class="card"><div class="number">09</div><span class="tag">Tecnologia disponível</span><h3>Água, Natureza e Resiliência</h3><p>Drenagem, captação de chuva, controle de infiltrações, paisagismo de retenção e monitoramento de microclima protegem a edificação contra água, calor e eventos extremos.</p></article>
+<article class="card"><div class="number">10</div><span class="tag research">Integração assistida por IA</span><h3>Guardião Preditivo</h3><p>Plataforma que cruza sensores, inspeções, histórico de manutenção e condições ambientais para priorizar vistorias. A IA apoia decisões; não substitui engenheiros, arquitetos, conservadores ou autoridades.</p></article>
+</div>
+</section>
+
+<section class="section" id="metodo">
+<h2>3. Como o programa funciona</h2>
+<div class="steps">
+<div class="step"><h3>Conhecer</h3><p>Pesquisar a história, registrar os atributos protegidos, digitalizar e documentar materiais e sistemas construtivos.</p></div>
+<div class="step"><h3>Diagnosticar</h3><p>Mapear danos, riscos, desempenho energético, acessibilidade, segurança contra incêndio e condições de uso.</p></div>
+<div class="step"><h3>Projetar</h3><p>Comparar alternativas, justificar intervenções, avaliar compatibilidade e submeter os projetos às autorizações exigidas.</p></div>
+<div class="step"><h3>Regenerar</h3><p>Executar conservação e reforços por equipes qualificadas, com registro de materiais, métodos e alterações.</p></div>
+<div class="step"><h3>Modernizar</h3><p>Integrar instalações, conforto, acessibilidade, eficiência energética e segurança sem apagar a leitura histórica.</p></div>
+<div class="step"><h3>Monitorar</h3><p>Manter o gêmeo digital, acompanhar indicadores e revisar o plano de conservação ao longo do tempo.</p></div>
+</div>
+</section>
+
+<section class="section" id="desempenho">
+<h2>4. Como medir o resultado</h2>
+<p class="intro">A comparação com edifícios novos deve ser feita por indicadores, não por impressão visual. O desempenho é avaliado antes e depois da intervenção e, quando possível, comparado a edifícios de uso e clima semelhantes.</p>
+<div class="grid">
+<div class="card"><h3>Segurança e integridade</h3><p>Condição estrutural, evolução de fissuras, deformações, vibrações, umidade e risco de desprendimentos.</p></div>
+<div class="card"><h3>Energia e ambiente</h3><p>Consumo em kWh/m²/ano, conforto térmico, qualidade do ar, iluminação, consumo de água e emissões no ciclo de vida.</p></div>
+<div class="card"><h3>Uso e inclusão</h3><p>Acessibilidade, segurança contra incêndio, conforto acústico, qualidade dos espaços e continuidade de uso.</p></div>
+<div class="card"><h3>Economia e conservação</h3><p>Custo total de propriedade, frequência de manutenção, tempo de indisponibilidade e preservação dos atributos culturais.</p></div>
+</div>
+</section>
+
+<section class="section" id="piloto">
+<h2>5. Projeto-piloto demonstrativo</h2>
+<p>O primeiro piloto deve ser um edifício histórico de porte controlável, com documentação acessível, responsável legal identificado e autorização dos órgãos competentes. A escolha do imóvel não deve ser presumida: será feita após avaliação de relevância, condição, uso, riscos e viabilidade.</p>
+<div class="callout"><strong>Entregáveis do piloto:</strong> diagnóstico e mapa de danos; modelo digital; plano de conservação; projeto de modernização; orçamento e análise de ciclo de vida; indicadores de referência; plano de monitoramento; relatório público antes/depois.</div>
+<p>O piloto deverá comparar resultados reais e registrar também aquilo que não pôde ser modernizado, explicando os limites patrimoniais ou técnicos encontrados.</p>
+</section>
+
+<section class="section" id="governanca">
+<h2>6. Ética, governança e proteção legal</h2>
+<ul>
+<li>Nenhuma intervenção em bem tombado deve começar sem verificar a proteção aplicável e obter as autorizações exigidas.</li>
+<li>O projeto deve respeitar os atributos que justificaram o reconhecimento patrimonial, a ambiência e a integridade dos bens integrados.</li>
+<li>Preferir soluções compatíveis, proporcionais, documentadas e reversíveis quando tecnicamente possível; reversibilidade não é promessa automática.</li>
+<li>Garantir participação dos responsáveis pelo imóvel, especialistas em conservação, profissionais legalmente habilitados e órgãos de proteção.</li>
+<li>Separar claramente fatos medidos, hipóteses de engenharia, propostas de pesquisa e elementos ficcionais do universo Realmetaverso.</li>
+</ul>
+<p>Para bens protegidos pelo IPHAN, a Portaria IPHAN nº 289, de 3 de novembro de 2025, disciplina os procedimentos de consulta e autorização para intervenções. A autorização do IPHAN não substitui outras licenças eventualmente necessárias.</p>
+</section>
+
+<section class="section" id="pesquisa">
+<h2>7. Fronteira de pesquisa do Realmetaverso</h2>
+<p>O programa propõe desenvolver e testar, em cooperação com universidades, centros de pesquisa, profissionais e comunidades, cinco capacidades integradas:</p>
+<div class="grid">
+<div class="card"><h3>Memória Estrutural Digital</h3><p>Histórico contínuo e rastreável de materiais, danos, inspeções e intervenções.</p></div>
+<div class="card"><h3>Materiais Regenerativos Compatíveis</h3><p>Pesquisa de reparos duráveis que respeitem a física e a química dos materiais históricos.</p></div>
+<div class="card"><h3>Reforço Adaptativo</h3><p>Soluções discretas, monitoráveis e com impacto mínimo sobre a matéria original.</p></div>
+<div class="card"><h3>Energia de Baixo Impacto Visual</h3><p>Integração de eficiência, geração e armazenamento sem comprometer a leitura do bem.</p></div>
+<div class="card"><h3>Conservação Preditiva Assistida</h3><p>Modelos de alerta e priorização de manutenção com supervisão humana e dados verificáveis.</p></div>
+<div class="card"><h3>Reuso com Propósito</h3><p>Novos usos culturais, educativos, comunitários e públicos que mantenham o edifício vivo.</p></div>
+</div>
+</section>
+
+<section class="section" id="fontes">
+<h2>8. Referências e marcos de consulta</h2>
+<ul class="sources">
+<li><a href="https://www.gov.br/iphan/pt-br/centrais-de-conteudo/legislacao/atos-normativos/2025/portaria-iphan-no-289-de-3-de-novembro-de-2025" target="_blank" rel="noopener">IPHAN — Portaria nº 289, de 3 de novembro de 2025</a>: procedimentos para consulta e autorização de intervenções em bens protegidos.</li>
+<li><a href="https://www.gov.br/iphan/pt-br/servicos/autorizacoes-e-fiscalizacoes/autorizacoes" target="_blank" rel="noopener">IPHAN — Autorizações</a>: orientações para intervenções em bens tombados e valorados.</li>
+<li><a href="https://www.icomos.org/charters-and-doctrinal-texts/" target="_blank" rel="noopener">ICOMOS — Cartas e textos doutrinários</a>: inclui a Carta de Veneza e princípios para conservação e restauração.</li>
+</ul>
+<p class="small">Página conceitual e programática. Não constitui projeto executivo, laudo estrutural, especificação de materiais nem autorização para obras. Toda aplicação real depende de diagnóstico local e responsabilidade técnica.</p>
+</section>
+
+<footer>
+<strong>REALMETAVERSO · PROJETO 360X</strong><br>
+Patrimônio Vivo 360X · página de pesquisa e proposição · 14/12/2026<br>
+<a href="../codice/">Voltar ao Códice Vivo</a> · <a href="../en/patrimonio-vivo/">English edition</a><br>
+<span class="small">A tecnologia deve servir à memória, à segurança e à vida humana.</span>
+</footer>
+</main>
+<script>
+const root=document.documentElement;
+const theme=document.getElementById('theme'),font=document.getElementById('font');
+theme.addEventListener('click',()=>{const on=root.dataset.pele!=='pergaminho';root.dataset.pele=on?'pergaminho':'escura';theme.setAttribute('aria-pressed',String(on));});
+font.addEventListener('click',()=>{const on=root.dataset.fonte!=='dys';root.dataset.fonte=on?'dys':'normal';font.setAttribute('aria-pressed',String(on));});
+</script>
+</body>
+</html>
