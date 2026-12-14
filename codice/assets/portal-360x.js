@@ -60,6 +60,7 @@
       ['../atos/', 'Índice dos Atos nº 1 a 85', 'Todos os Atos numa página, com resumo e link'],
       ['../busca/', 'Busca única', 'Procure uma palavra no site inteiro'],
       ['../livro/', 'Baixar o livro', 'O site inteiro em PDF e Word'],
+      ['../biblioteca/', 'Biblioteca Livre 360X', 'Todo o acervo: livros, Diários, Códices e primeiras edições'],
       ['../gratidao/', 'Gratidão do autor', 'Gratidão e agradecimentos de Aldenir Rocha de Oliveira Filho'],
       ['../origem/', 'Cidade-Origem', 'Sobral e a Luz que Curvou'],
       ['../orion/', 'Orion 360X', 'Ato nº 82: Sobral, a Fivela do Caçador, e o estudo de Órion'],
