@@ -209,3 +209,61 @@ mark{background:rgba(217,178,95,.35);color:inherit;border-radius:3px}
 .heat i.a1{background:#5b4a22}.heat i.a2{background:#8d6f2b}.heat i.a3{background:var(--ouro)}
 @media (prefers-reduced-motion:reduce){.flash{transition:none}.tile{transition:none}}
 @media print{.abas,.lateral{display:none}main{padding:0}}
+
+/* ───── Agente Códice: destaques ───── */
+:root{--hl-amarelo:rgba(255,214,64,.42);--hl-verde:rgba(105,219,124,.38);--hl-azul:rgba(77,171,247,.38);--hl-rosa:rgba(247,131,172,.40);--hl-laranja:rgba(255,146,43,.42)}
+html.claro{--hl-amarelo:#ffec99;--hl-verde:#c3fae8;--hl-azul:#d0ebff;--hl-rosa:#ffdeeb;--hl-laranja:#ffe8cc}
+mark.hl,.hl-q,b.hl{color:inherit;border-radius:3px;padding:0 1px;-webkit-box-decoration-break:clone;box-decoration-break:clone;cursor:pointer}
+.hl-amarelo{background:var(--hl-amarelo)}.hl-verde{background:var(--hl-verde)}.hl-azul{background:var(--hl-azul)}.hl-rosa{background:var(--hl-rosa)}.hl-laranja{background:var(--hl-laranja)}
+mark.hl.com-nota::after{content:"✎";font-size:.7em;vertical-align:super;margin-left:2px;color:var(--ouro2)}
+.realce mark.hl,mark.hl:target{outline:2px solid var(--ouro);outline-offset:1px}
+.hl-topo{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:.2em 0 .3em}
+.hl-paleta{display:inline-flex;gap:6px;padding:4px 6px;border:1px solid var(--linha);border-radius:999px;background:var(--cartao)}
+.hl-dot{width:26px;height:26px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}
+.hl-dot.on{border-color:var(--ouro2);box-shadow:0 0 0 2px var(--fundo)}
+.hl-dica{font-size:.82rem;color:var(--suave);margin:0 0 1em}
+.hl-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(72px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:8px;align-items:center;padding:8px 10px;background:var(--cartao);border:1px solid var(--ouro);border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+@media (min-width:900px){.hl-bar{bottom:24px}}
+.hl-bar .hl-dot{width:32px;height:32px}
+.hl-b{background:none;border:0;font-size:20px;color:var(--texto);cursor:pointer;padding:2px 6px;min-width:36px;min-height:36px}
+.hl-pop blockquote{margin:.4em 0 1em;padding:10px 12px;font-family:var(--serif);line-height:1.5}
+.hl-cores,.hl-filtros{display:flex;flex-wrap:wrap;gap:6px;margin:.4em 0 1em}
+.hl-chip{border:1px solid var(--linha);border-radius:999px;padding:6px 12px;font-size:.88rem;cursor:pointer;color:var(--texto);background:var(--cartao)}
+.hl-chip.on{outline:2px solid var(--ouro2)}
+.hl-nota{width:100%;box-sizing:border-box;min-height:80px;font:inherit;margin:.3em 0 .6em}
+.hl-ck{display:flex;gap:8px;align-items:center;font-size:.9rem;margin:.3em 0}
+.hl-item{background:var(--cartao);border:1px solid var(--linha);border-left:6px solid var(--ouro);border-radius:var(--raio);padding:10px 14px;margin:10px 0}
+.hl-item blockquote{margin:0;font-family:var(--serif);font-size:1.02rem;line-height:1.55}
+.hl-b-amarelo{border-left-color:#ffd43b}.hl-b-verde{border-left-color:#51cf66}.hl-b-azul{border-left-color:#339af0}.hl-b-rosa{border-left-color:#f06595}.hl-b-laranja{border-left-color:#ff922b}
+.hl-n{margin:.5em 0 0;color:var(--ouro2)}
+.lacuna{display:inline-block;border-bottom:2px solid var(--ouro);color:transparent;min-width:3em}
+/* ───── conquistas e celebração ───── */
+.confete{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:90}
+.festa{position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgba(5,7,12,.6);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);padding:20px}
+.festa-c{max-width:440px;width:100%;background:linear-gradient(160deg,#1d1a10,#121726 60%);border:1px solid var(--ouro);border-radius:20px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.6);color:#e9e4d6;animation:festa-in .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes festa-in{from{transform:scale(.7) translateY(20px);opacity:0}to{transform:none;opacity:1}}
+.festa-agente,.festa-mini{display:flex;gap:10px;align-items:center;color:#f2d38a;margin-bottom:12px}
+.festa-agente .selo,.festa-mini .selo{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;border:1px solid var(--ouro);background:#2a2210;color:#f2d38a;flex:none}
+.festa-mini p{margin:.2em 0 0;color:var(--texto)}
+.festa-selo{display:flex;gap:14px;align-items:center;margin:10px 0}
+.festa-selo h2{margin:.1em 0;color:#f2d38a}.festa-selo p{margin:0;color:#c8c2b2}.festa-selo small{color:#a9b0c4;text-transform:uppercase;letter-spacing:.08em;font-size:.7rem}
+.festa-e{font-size:52px;filter:drop-shadow(0 0 14px rgba(242,211,138,.55));animation:festa-brilho 1.6s ease-in-out infinite alternate}
+@keyframes festa-brilho{to{filter:drop-shadow(0 0 26px rgba(242,211,138,.95));transform:scale(1.06)}}
+.festa-fala{font-family:var(--serif);font-style:italic;color:#f2d38a;margin:14px 0}
+.selos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:14px}
+.selo-c{display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center;padding:14px 10px;border-radius:var(--raio);background:var(--cartao);border:1px solid var(--linha);opacity:.55}
+.selo-c.ganho{opacity:1;border-color:var(--ouro);box-shadow:0 0 0 1px rgba(217,178,95,.25),var(--sombra)}
+.selo-c .e{font-size:34px}.selo-c small{color:var(--suave);font-size:.78rem}
+.barra.grande{height:12px;margin:12px 0}
+/* ───── calendário ───── */
+.cal-gr{display:flex;flex-direction:column;gap:4px}
+.cal-e{font-size:30px}.cal-d{font-family:var(--serif);color:var(--ouro2);font-size:1.15rem}.cal-n{font-weight:700;color:var(--ciano)}
+.cal-gr small{color:var(--suave)}
+.cal-lista{list-style:none;padding:0;margin:0}
+.cal-lista li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--linha)}
+.cal-lista li.hoje{background:rgba(217,178,95,.12);border-radius:10px;padding-left:8px}
+.cal-dia{flex:none;width:2.2em;font-family:var(--serif);font-size:1.3rem;color:var(--ouro2);text-align:center}
+.cal-lista small{color:var(--suave)}
+@media (prefers-reduced-motion:reduce){.festa-c,.festa-e{animation:none}}
+@media print{.hl-bar,.hl-topo,.hl-dica,.festa,.confete{display:none}}
+@media (max-width:430px){.hl-bar{gap:3px;padding:6px 8px;max-width:calc(100vw - 16px);box-sizing:border-box}.hl-bar .hl-dot{width:28px;height:28px}.hl-b{min-width:32px;font-size:18px;padding:2px 3px}}

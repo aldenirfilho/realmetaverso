@@ -32,7 +32,7 @@ const CHAVE='codice360x-estudo-v1';
 let P;
 try{P=JSON.parse(localStorage.getItem(CHAVE))||{};}catch(e){P={};}
 P.cards=P.cards||{};P.quiz=P.quiz||{feitas:0,certas:0,erros:{},porTema:{}};P.lidos=P.lidos||{};P.trilhas=P.trilhas||{};P.dias=P.dias||{};P.cfg=P.cfg||{novos:20,tema:'escuro',fs:17};
-function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(P));}catch(e){aviso('Não consegui guardar o progresso neste navegador.');}}
+function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(P));}catch(e){aviso('Não consegui guardar o progresso neste navegador.');}if(window.CXH&&CXH.aposSalvar)CXH.aposSalvar();}
 function marcaDia(n){const k=HOJE();P.dias[k]=(P.dias[k]||0)+(n||1);}
 function sequencia(){let d=HOJE(),s=0;if(!P.dias[d])d--;while(P.dias[d]){s++;d--;}return s;}
 function aviso(t){const a=$('#aviso');a.textContent=t;a.classList.add('on');clearTimeout(aviso.t);aviso.t=setTimeout(()=>a.classList.remove('on'),2200);}
@@ -202,7 +202,7 @@ const MNEMO_DIAG={'m-hier':'hier','m-eras':'eras','m-tribunal':'tribunal','m-pol
 /* ───────── baralhos de flashcards (gerados do cânone) ───────── */
 const ref=(s,e)=>'#/ler/'+s+(e?'/'+e:'');
 function decks(){
-  if(decks.c)return decks.c;
+  if(decks.c)return comDest(decks.c);
   const L=[];const add=(id,e,t,x,cards)=>L.push({id,e,t,x,cards});
   add('glos','📖','Glossário','Termo → definição',D.glos.map((g,i)=>({id:'glos:'+hash(g[0]),f:'<div class="q">'+g[0]+'</div><p class="src" style="text-align:center">O que significa?</p>',b:'<p class="r">'+g[1]+'</p>',ref:ref('glossario','glos-'+i)})));
   add('inc','🏛️','Carta dos Incisos','16 incisos, grau 2',PZ.incisos.map(i=>({id:'inc:'+i.n,f:'<div class="q">Inciso '+i.n+'</div><p class="src" style="text-align:center">'+esc(i.n==='XI'?'Da Talha de Ofício':i.title)+'</p>',b:'<p class="r">'+esc(i.text)+'</p>',ref:ref('incisos','inc-'+i.n)})));
@@ -230,8 +230,9 @@ function decks(){
   add('harm','🤝','Harmonizações','17 conflitos resolvidos',D.harmon.map(h=>({id:'harm:'+h[0],f:'<div class="q" style="font-size:1.1rem">'+h[1]+'</div><p class="src" style="text-align:center">Como foi harmonizado?</p>',b:'<p class="r">'+h[2]+'</p><p class="src">'+h[3]+'</p>',ref:ref('revisao')})));
   add('mnemo','🧠','Mnemônicos',X.MNEMO.length+' mnemônicos do app',X.MNEMO.map(m=>({id:'mn:'+m.id,f:'<div class="q">'+m.e+' '+esc(m.t)+'</div><p class="src" style="text-align:center">Qual é o mnemônico?</p>',b:'<p class="r"><b>'+esc(m.chave)+'</b></p><p class="r" style="font-size:.95rem">'+esc(m.x)+'</p>',ref:ref(m.ref[0],m.ref[1])})));
   decks.c=L;decks.mapa={};L.forEach(d=>d.cards.forEach(c=>{c.deck=d;decks.mapa[c.id]=c;}));
-  return L;
+  return comDest(L);
 }
+function comDest(L){const x=window.CXH&&CXH.deckDest?CXH.deckDest():null;if(!x)return L;x.cards.forEach(c=>{c.deck=x;decks.mapa[c.id]=c;});return L.concat([x]);}
 
 /* repetição espaçada (SM-2 simplificado) */
 function estado(id){return P.cards[id];}
@@ -317,7 +318,7 @@ TELAS['']=()=>{
   s+='<div class="cartao"><small class="src">🤓 Curiosidade'+(cur.real?' (mundo real)':' (do cânone)')+'</small><h3 style="margin:.3em 0">'+cur.e+' '+esc(cur.t)+'</h3><p>'+esc(cur.x)+'</p></div>';
   s+='</div><h2>Estude por onde quiser</h2><div class="grade g2">';
   [['#/ler','📖','Ler o Códice',LER.length+' seções completas'],['#/cards','🃏','Flashcards',tot+' cards em '+L.length+' baralhos'],['#/quiz','✅','Questões','geração infinita + '+X.QUEST.length+' comentadas'],['#/mnemo','🧠','Mnemônicos',X.MNEMO.length+' ganchos de memória'],['#/galeria','🖼️','Pranchas e diagramas',C.ARTES.length+' pranchas + '+DIAGRAMAS.length+' diagramas'],['#/trilhas','🧭','Trilhas',X.TRILHAS.length+' roteiros de estudo']].forEach(t=>{s+='<a class="tile" href="'+t[0]+'"><span class="e">'+t[1]+'</span><b>'+t[2]+'</b><small>'+t[3]+'</small></a>';});
-  s+='</div>'+instalar();
+  s+='</div>'+(window.CXH&&CXH.home?CXH.home():'')+instalar();
   return s;
 };
 function instalar(){
@@ -357,7 +358,7 @@ function sessaoCards(fila){
   const box=$('#sessao');if(!box)return;let i=0,feitos=0,acertos=0;
   if(!fila.length){box.innerHTML='<p class="vazio">Nenhum card aqui ainda. 🎉</p>';return;}
   function mostra(){
-    if(i>=fila.length){box.innerHTML='<div class="cartao" style="text-align:center;max-width:560px;margin:20px auto"><h2>🎉 Sessão concluída</h2><p>'+feitos+' respostas · '+acertos+' lembradas de primeira.</p><div class="acoes" style="justify-content:center"><a class="btn pri" href="#/cards">Voltar aos baralhos</a><a class="btn" href="#/quiz">Fazer questões</a></div></div>';return;}
+    if(i>=fila.length){if(feitos&&window.CXH)setTimeout(CXH.miniFesta,100);box.innerHTML='<div class="cartao" style="text-align:center;max-width:560px;margin:20px auto"><h2>🎉 Sessão concluída</h2><p>'+feitos+' respostas · '+acertos+' lembradas de primeira.</p><div class="acoes" style="justify-content:center"><a class="btn pri" href="#/cards">Voltar aos baralhos</a><a class="btn" href="#/quiz">Fazer questões</a></div></div>';return;}
     const c=fila[i],s=estado(c.id);
     box.innerHTML='<div class="cont"><span>'+(i+1)+' de '+fila.length+'</span><span>'+(s?'revisão':'novo')+' · '+c.deck.t+'</span></div><div class="flash-palco"><div class="flash" id="flash" tabindex="0" role="button" aria-label="Virar o card"><div class="face frente"><span class="deck">'+c.deck.e+' '+c.deck.t+'</span>'+c.f+'<span class="dica">toque ou espaço para virar</span></div><div class="face verso"><span class="deck">'+c.deck.e+' resposta</span>'+c.b+'<a class="src" href="'+c.ref+'" style="text-align:center">Abrir no Códice →</a></div></div></div>'+
       '<div class="notas" id="notas" hidden>'+[[1,'Errei'],[2,'Difícil'],[3,'Bom'],[4,'Fácil']].map(n=>'<button class="n'+n[0]+'" type="button" data-nota="'+n[0]+'">'+n[1]+'<small>'+n[0]+' · '+proxTexto(s,n[0])+'</small></button>').join('')+'</div>';
@@ -389,7 +390,7 @@ function sessaoQuiz(prova,tema){
   const box=$('#sessao');if(!box)return;let i=0,certas=0;const res=[];
   if(!prova.length){box.innerHTML='<p class="vazio">Nada aqui ainda. Errou alguma questão? Ela aparece no Caderno de erros.</p>';return;}
   function mostra(){
-    if(i>=prova.length){const pct=Math.round(100*certas/prova.length);
+    if(i>=prova.length){const pct=Math.round(100*certas/prova.length);if(pct===100&&prova.length>=10){P.quiz.perf=(P.quiz.perf||0)+1;salvar();}if(pct>=80&&window.CXH)CXH.miniFesta();
       box.innerHTML='<div class="cartao" style="max-width:760px;margin:10px auto"><h2>'+(pct>=80?'🏆':pct>=60?'👏':'📚')+' '+certas+' de '+prova.length+' ('+pct+'%)</h2><p>'+(pct>=80?'Excelente: pronto para o próximo tema.':pct>=60?'Bom. Revise os comentários das erradas.':'Volte à leitura e aos flashcards do tema, depois refaça.')+'</p><div class="acoes"><a class="btn pri" href="#/quiz/'+encodeURIComponent(tema)+'" data-refaz="1">Nova rodada</a><a class="btn" href="#/quiz/erros">Caderno de erros</a><a class="btn" href="#/quiz">Temas</a></div>'+
         res.map((r,k)=>'<details class="ac"><summary><span class="s-e">'+(r.ok?'✅':'❌')+'</span><span class="s-t">'+(k+1)+'. '+strip(r.q.q).slice(0,120)+'</span></summary><div class="ac-c"><p>Resposta: <b>'+r.q.ops.find(o=>o.ok).t+'</b></p><p>'+r.q.c+'</p><a href="'+r.q.ref+'">Abrir no Códice →</a></div></details>').join('')+'</div>';return;}
     const q=prova[i];
@@ -468,7 +469,7 @@ TELAS.progresso=()=>{
   s+='<h2>Levar o progresso para outro aparelho</h2><div class="acoes"><button class="btn pri" type="button" id="exp">⬇️ Exportar progresso</button><label class="btn">⬆️ Importar<input type="file" id="imp" accept="application/json,.json" hidden></label><button class="btn" type="button" id="zera">🗑️ Zerar progresso</button></div><p class="src">No iPhone, o arquivo exportado vai para o app Arquivos; mande por AirDrop para o Mac e importe lá (ou o contrário). A importação junta os dois progressos e fica com o mais avançado de cada card.</p>';
   s+='<p class="src">Dados do Códice gerados do site em '+dBR(C.META.gerado)+' (versão '+C.META.fonte_sha+'). Conteúdo de estudo (mnemônicos, questões ⭐, trilhas e diagramas): material didático, não é cânone.</p>';
   return s;};
-TELAS.mais=()=>cab('☰ Mais')+'<div class="grade g2">'+[['#/trilhas','🧭','Trilhas'],['#/mnemo','🧠','Mnemônicos'],['#/galeria','🖼️','Pranchas e diagramas'],['#/busca','🔎','Busca'],['#/progresso','📊','Progresso e ajustes'],[SITE,'🌐','Site do Realmetaverso']].map(t=>'<a class="tile" href="'+t[0]+'"'+(t[0].startsWith('http')?' target="_blank" rel="noopener"':'')+'><span class="e">'+t[1]+'</span><b>'+t[2]+'</b></a>').join('')+'</div>'+instalar();
+TELAS.mais=()=>cab('☰ Mais')+'<div class="grade g2">'+[['#/trilhas','🧭','Trilhas'],['#/mnemo','🧠','Mnemônicos'],['#/galeria','🖼️','Pranchas e diagramas'],['#/destaques','🖍️','Meus destaques'],['#/conquistas','🏆','Conquistas'],['#/calendario','📅','Calendário do reino'],['#/busca','🔎','Busca'],['#/progresso','📊','Progresso e ajustes'],[SITE,'🌐','Site do Realmetaverso']].map(t=>'<a class="tile" href="'+t[0]+'"'+(t[0].startsWith('http')?' target="_blank" rel="noopener"':'')+'><span class="e">'+t[1]+'</span><b>'+t[2]+'</b></a>').join('')+'</div>'+instalar();
 
 /* ───────── roteador ───────── */
 function rota(){
@@ -477,6 +478,7 @@ function rota(){
   if(h&&h[0]!=='/'){if(R[h]||SEC[h]){location.replace('#/ler/'+h);return;}h='/';}
   const p=h.replace(/^\//,'').split('/');const nome=p[0]||'';const f=TELAS[nome]||TELAS[''];
   main.innerHTML=f(p[1],p[2]);
+  if(window.CXH&&CXH.pos)CXH.pos(nome,p);
   $$('[data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r===nome||(nome===''&&a.dataset.r==='')));
   if(nome==='ler'&&p[2]){const el=document.getElementById(p[2]);if(el){let d=el.closest('details');while(d){d.open=true;d=d.parentElement.closest('details');}if(el.tagName==='DETAILS')el.open=true;setTimeout(()=>{el.scrollIntoView({block:'start'});el.classList.add('realce');},30);}else window.scrollTo(0,0);}
   else window.scrollTo(0,0);
@@ -508,7 +510,7 @@ document.addEventListener('change',e=>{
     Object.assign(P.lidos,Q.lidos||{});Object.keys(Q.dias||{}).forEach(d=>{P.dias[d]=Math.max(P.dias[d]||0,Q.dias[d]);});
     Object.keys(Q.trilhas||{}).forEach(k=>{P.trilhas[k]=Object.assign(P.trilhas[k]||{},Q.trilhas[k]);});
     Object.assign(P.quiz.erros,(Q.quiz||{}).erros||{});if((Q.quiz||{}).feitas>P.quiz.feitas){P.quiz.feitas=Q.quiz.feitas;P.quiz.certas=Q.quiz.certas;P.quiz.porTema=Q.quiz.porTema;}
-    salvar();aviso('Progresso importado e juntado.');rota();}catch(err){aviso('Arquivo não reconhecido.');}};fr.readAsText(t.files[0]);}
+    if(window.CXH&&CXH.importa)CXH.importa(Q);salvar();aviso('Progresso importado e juntado.');rota();}catch(err){aviso('Arquivo não reconhecido.');}};fr.readAsText(t.files[0]);}
 });
 document.addEventListener('input',e=>{if(e.target.id==='gl-f'){const v=norm(e.target.value);$$('.glos>div').forEach(d=>{d.hidden=v&&d.dataset.q.indexOf(v)<0;});}});
 document.addEventListener('keydown',e=>{
@@ -517,6 +519,8 @@ document.addEventListener('keydown',e=>{
   else if(e.key==='/'&&!e.target.closest('input,textarea')){e.preventDefault();location.hash='#/busca';}
 });
 $('#caixa').addEventListener('click',e=>{if(e.target.id==='caixa')fechaCaixa();});
+window.CX={P,salvar,aviso,rota,esc,strip,norm,cut,dBR,HOJE,marcaDia,sequencia,decks,totalVencidos,SEC,LER,TELAS,ref,caixa,fechaCaixa,D,C};
+if(window.CXH&&CXH.telas)Object.assign(TELAS,CXH.telas());
 $('#meta-nav').textContent='Códice gerado do site em '+dBR(C.META.gerado)+' · '+C.META.atos+' Atos · sem internet ✓';
 rota();
 if('serviceWorker' in navigator&&location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}
