@@ -469,7 +469,7 @@ TELAS.progresso=()=>{
   s+='<h2>Levar o progresso para outro aparelho</h2><div class="acoes"><button class="btn pri" type="button" id="exp">⬇️ Exportar progresso</button><label class="btn">⬆️ Importar<input type="file" id="imp" accept="application/json,.json" hidden></label><button class="btn" type="button" id="zera">🗑️ Zerar progresso</button></div><p class="src">No iPhone, o arquivo exportado vai para o app Arquivos; mande por AirDrop para o Mac e importe lá (ou o contrário). A importação junta os dois progressos e fica com o mais avançado de cada card.</p>';
   s+='<p class="src">Dados do Códice gerados do site em '+dBR(C.META.gerado)+' (versão '+C.META.fonte_sha+'). Conteúdo de estudo (mnemônicos, questões ⭐, trilhas e diagramas): material didático, não é cânone.</p>';
   return s;};
-TELAS.mais=()=>cab('☰ Mais')+'<div class="grade g2">'+[['#/trilhas','🧭','Trilhas'],['#/mnemo','🧠','Mnemônicos'],['#/galeria','🖼️','Pranchas e diagramas'],['#/destaques','🖍️','Meus destaques'],['#/conquistas','🏆','Conquistas'],['#/calendario','📅','Calendário do reino'],['#/busca','🔎','Busca'],['#/progresso','📊','Progresso e ajustes'],[SITE,'🌐','Site do Realmetaverso']].map(t=>'<a class="tile" href="'+t[0]+'"'+(t[0].startsWith('http')?' target="_blank" rel="noopener"':'')+'><span class="e">'+t[1]+'</span><b>'+t[2]+'</b></a>').join('')+'</div>'+instalar();
+TELAS.mais=()=>cab('☰ Mais')+'<div class="grade g2">'+[['#/agente','🤖','Agente Códice 360X'],['#/trilhas','🧭','Trilhas'],['#/mnemo','🧠','Mnemônicos'],['#/galeria','🖼️','Pranchas e diagramas'],['#/destaques','🖍️','Meus destaques'],['#/conquistas','🏆','Conquistas'],['#/calendario','📅','Calendário do reino'],['#/busca','🔎','Busca'],['#/progresso','📊','Progresso e ajustes'],[SITE,'🌐','Site do Realmetaverso']].map(t=>'<a class="tile" href="'+t[0]+'"'+(t[0].startsWith('http')?' target="_blank" rel="noopener"':'')+'><span class="e">'+t[1]+'</span><b>'+t[2]+'</b></a>').join('')+'</div>'+instalar();
 
 /* ───────── roteador ───────── */
 function rota(){
@@ -519,7 +519,7 @@ document.addEventListener('keydown',e=>{
   else if(e.key==='/'&&!e.target.closest('input,textarea')){e.preventDefault();location.hash='#/busca';}
 });
 $('#caixa').addEventListener('click',e=>{if(e.target.id==='caixa')fechaCaixa();});
-window.CX={P,salvar,aviso,rota,esc,strip,norm,cut,dBR,HOJE,marcaDia,sequencia,decks,totalVencidos,SEC,LER,TELAS,ref,caixa,fechaCaixa,D,C};
+window.CX={indice,P,salvar,aviso,rota,esc,strip,norm,cut,dBR,HOJE,marcaDia,sequencia,decks,totalVencidos,SEC,LER,TELAS,ref,caixa,fechaCaixa,D,C};
 if(window.CXH&&CXH.telas)Object.assign(TELAS,CXH.telas());
 $('#meta-nav').textContent='Códice gerado do site em '+dBR(C.META.gerado)+' · '+C.META.atos+' Atos · sem internet ✓';
 rota();

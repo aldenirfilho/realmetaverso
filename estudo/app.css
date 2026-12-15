@@ -267,3 +267,46 @@ mark.hl.com-nota::after{content:"✎";font-size:.7em;vertical-align:super;margin
 @media (prefers-reduced-motion:reduce){.festa-c,.festa-e{animation:none}}
 @media print{.hl-bar,.hl-topo,.hl-dica,.festa,.confete{display:none}}
 @media (max-width:430px){.hl-bar{gap:3px;padding:6px 8px;max-width:calc(100vw - 16px);box-sizing:border-box}.hl-bar .hl-dot{width:28px;height:28px}.hl-b{min-width:32px;font-size:18px;padding:2px 3px}}
+/* ───── Agente ───── */
+.ag-log{display:flex;flex-direction:column;gap:10px;max-height:58vh;overflow:auto;padding:12px;background:var(--fundo2);border:1px solid var(--linha);border-radius:var(--raio)}
+.ag-m{max-width:88%;padding:10px 14px;border-radius:16px;line-height:1.5}
+.ag-u{align-self:flex-end;background:#2a2210;border:1px solid var(--ouro);color:var(--ouro2);border-bottom-right-radius:4px}
+html.claro .ag-u{background:#f3e3b5;color:#3a2a08}
+.ag-a{align-self:flex-start;background:var(--cartao);border:1px solid var(--linha);border-bottom-left-radius:4px}
+.ag-a blockquote{margin:.4em 0;padding:6px 10px}
+.ag-f{display:flex;gap:8px;margin:10px 0}.ag-f .campo{flex:1}
+.nivel-c{display:flex;gap:14px;align-items:center;margin:12px 0}.nivel-c .e{font-size:40px}
+/* ───── barra do leitor (modelo do autor) ───── */
+.rb{position:sticky;top:0;z-index:30;margin:-6px -4px 12px;padding:8px 8px 0;background:var(--fundo2);border:1px solid var(--linha);border-radius:0 0 14px 14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+html.claro .rb{background:#efe6cf}
+.rb-l1{display:flex;align-items:center;gap:6px}
+.rb-tit{flex:1;min-width:0;font-family:var(--serif);font-variant:small-caps;letter-spacing:.03em;color:var(--ouro2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:1.02rem}
+.rb-pag{font-family:var(--serif);color:var(--suave);font-size:.9rem;white-space:nowrap}
+.rb-btn{display:inline-grid;place-items:center;min-width:38px;height:38px;padding:0 8px;border:1px solid var(--linha);border-radius:10px;background:var(--cartao);color:var(--texto);font-size:17px;cursor:pointer;text-decoration:none;box-sizing:border-box}
+.rb-cont{gap:4px;display:inline-flex;align-items:center;font-size:15px}
+.rb-l2{display:flex;gap:8px;align-items:center;overflow-x:auto;padding:8px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rb-l2::-webkit-scrollbar{display:none}
+.rb-grp{display:inline-flex;gap:5px;flex:none;padding-right:8px;border-right:1px solid var(--linha)}
+.rb-grp:last-child{border-right:0}
+.rb-modos{gap:0;border:1px solid var(--linha);border-radius:10px;overflow:hidden;padding:0;margin-right:2px}
+.rb-modo{border:0;background:var(--cartao);color:var(--texto);padding:0 12px;height:38px;font:600 .9rem var(--serif);cursor:pointer;white-space:nowrap}
+.rb-modo.on{background:#8a6224;color:#fff8e6}
+.rb-cor{min-width:38px;height:38px;border-radius:10px;border:1px solid var(--linha);font:800 17px var(--serif);color:#1b1408;cursor:pointer;padding:0}
+.rb-amarelo{background:#f7df7a}.rb-verde{background:#a9dfa6}.rb-rosa{background:#f2a9cf}.rb-azul{background:#a9cdf7}
+.rb-estrela{background:#fff;color:#d2452f;border-color:#d2452f}.rb-sub{background:#fff;color:#1b1408;text-decoration:underline 3px #d2452f;text-underline-offset:3px}.rb-borracha{background:var(--cartao);font-size:18px}
+.rb-cor.on,.rb-btn.on{outline:3px solid #8a6224;outline-offset:1px}
+html:not(.claro) .rb-cor.on{outline-color:var(--ouro2)}
+.rb-busca{display:flex;gap:6px;align-items:center;padding:4px 0}.rb-busca .campo{flex:1}
+.rb-dica{margin:2px 0 6px;font-size:.84rem;color:var(--suave)}
+.rb-prog{height:3px;margin:0 -8px;background:transparent}.rb-prog i{display:block;height:3px;width:0;background:#8a6224;border-radius:0 3px 3px 0}
+html:not(.claro) .rb-prog i{background:var(--ouro)}
+.hl-estrela{background:rgba(210,69,47,.16)}
+mark.hl-estrela.hl-ini::before{content:"★ ";color:#d2452f}
+.hl-sub,mark.hl-sub{background:transparent;text-decoration:underline 2.5px #d2452f;text-underline-offset:3px}
+mark.achado{background:#ffb703;color:#000;border-radius:2px}mark.achado.atual{outline:2px solid #fb8500}
+html.modo-toque .leitor p,html.modo-toque .leitor li,html.modo-toque .leitor td,html.modo-toque .leitor dd,html.modo-toque .leitor blockquote{cursor:pointer}
+.rb-ind{display:flex;flex-direction:column;gap:2px;max-height:65vh;overflow:auto}.rb-ind a{padding:7px 4px;border-bottom:1px solid var(--linha);text-decoration:none}.rb-ind a.n2{padding-left:18px;font-size:.92em}
+html.foco .lateral,html.foco .abas{display:none!important}
+html.foco main{max-width:none}
+.hl-bar .rb-cor{min-width:32px;height:32px;font-size:15px}
+@media (max-width:430px){.hl-bar .rb-cor{min-width:28px;height:28px;font-size:13px}}
