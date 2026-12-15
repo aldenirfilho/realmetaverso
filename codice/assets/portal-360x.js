@@ -84,6 +84,7 @@
       ['../biblia365/', 'Bíblia Sem Jaula 365', 'Leitura bíblica em 365 dias: continue de onde parou'],
       ['../diversamente/', 'DiversaMente', 'Revista de TDAH e neurodiversidade no Brasil: direitos, vínculos e fé sem estigma'],
       ['../paradoxos/', 'Paradoxos Inexoráveis', 'Os cinco Códices em PDF: O Preço do Medo e o mundo real'],
+      ['../codice-360x/', 'App Códice 360X', 'Medo × Coragem: simulador, soluções, Honra, Mensagens e o Agente Códice 360X'],
       ['../guildas/', 'Junta das Guildas', 'Registro e simulador das guildas'],
       ['../ordens/', 'Arena e Traje', 'Casas, brasões e Olimpíadas'],
       ['../patrimonio-vivo/', 'Patrimônio Vivo 360X', 'Regeneração e modernização de edifícios históricos sem apagar sua memória']

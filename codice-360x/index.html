@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-pele="codice" data-fonte="padrao">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Códice 360X · Medo × Coragem · o app dos Paradoxos Inexoráveis</title>
+<meta name="author" content="ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X">
+<meta name="description" content="App Códice 360X: o Preço do Medo e o contraste da coragem, simulador dos mundos possíveis, soluções com tecnologia e magia, Mundo 360X, Bússola da Honra, Mensagens que Importam, Índole 360, fé com inteligência e o Agente Códice 360X.">
+<meta name="theme-color" content="#0a0d16">
+<link rel="icon" href="../assets/brasao-oraculo.svg" type="image/svg+xml"><link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/codice-360x/"><link rel="manifest" href="../manifest.webmanifest" data-app-escopo="/realmetaverso/"><link rel="apple-touch-icon" href="../codice/assets/app/apple-touch-icon.png"><meta property="og:title" content="Códice 360X · Medo × Coragem"><meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/codice-360x/"><meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/paradoxos/card-X_1600x900.png">
+<style>
+@font-face{font-family:"Cinzel";font-weight:700;font-style:normal;font-display:swap;src:url("../assets/fonts/cinzel-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:normal;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:normal;font-display:swap;src:url("../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"OpenDyslexic";font-weight:400;font-style:normal;font-display:swap;src:url("../assets/fonts/OpenDyslexic-Regular.woff2") format("woff2")}
+@font-face{font-family:"OpenDyslexic";font-weight:700;font-style:normal;font-display:swap;src:url("../assets/fonts/OpenDyslexic-Bold.woff2") format("woff2")}
+
+:root{--fundo:#0a0d16;--painel:#111727;--painel2:#19213a;--tinta:#ece4d0;--tinta2:#aba795;--ouro:#d9b25f;--ouro2:#f2d38a;--ciano:#4fd8e8;--ambar:#eda63a;--medo:#e0565b;--coragem:#4fcf8a;--linha:rgba(217,178,95,.30);--linha2:rgba(236,228,208,.14);--sombra:0 12px 34px rgba(0,0,0,.5);
+--f-display:"Cinzel","Trajan Pro",Georgia,serif;--f-corpo:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;--tam:17px;color-scheme:dark}
+:root[data-pele="pergaminho"]{--fundo:#f0e6cf;--painel:#faf4e4;--painel2:#eee2c5;--tinta:#2a2316;--tinta2:#685d45;--ouro:#86600f;--ouro2:#5f4307;--ciano:#0c6f7c;--ambar:#9a5a00;--medo:#a5262b;--coragem:#17784a;--linha:rgba(134,96,15,.35);--linha2:rgba(42,35,22,.15);--sombra:0 8px 22px rgba(60,40,0,.18);color-scheme:light}
+:root[data-fonte="dys"]{--f-corpo:"OpenDyslexic","Atkinson Hyperlegible",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{font-size:var(--tam)}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--f-corpo);line-height:1.6;-webkit-text-size-adjust:100%}
+:root[data-fonte="dys"] body{line-height:1.75}
+@media(max-width:640px){.ferr .t{display:none}.ferr button{padding:.3rem .55rem}.marca small{display:none}}
+a{color:var(--ciano)}
+h1,h2,h3{font-family:var(--f-display);color:var(--ouro2);line-height:1.25;margin:.2em 0 .5em}
+h1{font-size:1.9rem}h2{font-size:1.45rem}h3{font-size:1.1rem}
+.pular{position:absolute;left:-999px}.pular:focus{left:8px;top:8px;background:var(--ouro);color:#000;padding:6px 10px;z-index:99}
+header.topo{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fundo) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--linha)}
+.barra{display:flex;align-items:center;gap:.6rem;padding:.45rem .8rem;max-width:1180px;margin:0 auto}
+.marca{font-family:var(--f-display);font-weight:700;color:var(--ouro2);text-decoration:none;font-size:1.05rem;white-space:nowrap}
+.marca small{color:var(--tinta2);font-family:var(--f-corpo);font-weight:400;font-size:.72rem;display:block;line-height:1}
+.ferr{margin-left:auto;display:flex;gap:.3rem;flex-wrap:wrap}
+button,.btn{font:inherit;font-size:.86rem;background:var(--painel2);color:var(--tinta);border:1px solid var(--linha);border-radius:999px;padding:.38rem .8rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.3rem}
+button:hover,.btn:hover{border-color:var(--ouro)}
+button:focus-visible,.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ciano);outline-offset:2px}
+.btn.ouro,button.ouro{background:var(--ouro);color:#14100a;border-color:var(--ouro);font-weight:700}
+nav.abas{display:flex;gap:.35rem;overflow-x:auto;padding:.35rem .8rem .55rem;max-width:1180px;margin:0 auto;scrollbar-width:thin}
+nav.abas a{flex:0 0 auto;text-decoration:none;color:var(--tinta);background:var(--painel);border:1px solid var(--linha2);border-radius:999px;padding:.3rem .75rem;font-size:.85rem;white-space:nowrap}
+nav.abas a[aria-current="page"]{background:var(--ouro);color:#14100a;border-color:var(--ouro);font-weight:700}
+main{max-width:1180px;margin:0 auto;padding:1rem .9rem 5rem}
+section.aba{display:none;animation:surge .25s ease;scroll-margin-top:140px}
+section.aba.on{display:block}
+@keyframes surge{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.kicker{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ambar);font-weight:700}
+.lead{font-size:1.08rem;color:var(--tinta)}
+.mut{color:var(--tinta2);font-size:.9rem}
+.card{background:var(--painel);border:1px solid var(--linha2);border-radius:16px;padding:1rem 1.1rem;box-shadow:var(--sombra);margin:.8rem 0}
+.grade{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.grade .card{margin:0}
+.duo{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
+@media(max-width:760px){.duo{grid-template-columns:1fr}h1{font-size:1.5rem}}
+.medo{border-left:5px solid var(--medo)}.coragem{border-left:5px solid var(--coragem)}
+.num{font-family:var(--f-display);font-size:1.6rem;font-weight:700;color:var(--ouro2);line-height:1.1}
+.medo .num{color:var(--medo)}.coragem .num{color:var(--coragem)}
+.selo{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.08em;padding:.08rem .42rem;border-radius:6px;vertical-align:middle;margin-left:.25rem;border:1px solid}
+.selo.f{color:var(--coragem);border-color:var(--coragem)}.selo.e{color:var(--ambar);border-color:var(--ambar)}.selo.s{color:var(--ciano);border-color:var(--ciano)}.selo.x{color:#c38cff;border-color:#c38cff}
+.heroi{padding:1.4rem 1.2rem;border-radius:20px;border:1px solid var(--linha);background:radial-gradient(1200px 300px at 10% -10%,rgba(224,86,91,.18),transparent),radial-gradient(1000px 300px at 100% 120%,rgba(79,207,138,.16),transparent),var(--painel)}
+.relogio{font-family:var(--f-display);font-size:clamp(1.6rem,6vw,2.6rem);color:var(--medo);font-variant-numeric:tabular-nums;font-weight:700}
+.barras .linha{display:grid;grid-template-columns:minmax(120px,38%) 1fr auto;gap:.5rem;align-items:center;margin:.35rem 0;font-size:.9rem}
+.barras .trilho{background:var(--painel2);border-radius:8px;height:14px;overflow:hidden}
+.barras .enche{height:100%;background:linear-gradient(90deg,var(--coragem),var(--ciano));border-radius:8px}
+.barras .enche.m{background:linear-gradient(90deg,var(--medo),var(--ambar))}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{border-bottom:1px solid var(--linha2);padding:.4rem .35rem;text-align:left;vertical-align:top}
+th{color:var(--ouro2);font-weight:700}
+.tabela{overflow-x:auto}
+label{display:block;font-weight:700;margin:.6rem 0 .2rem}
+input[type=range]{width:100%;accent-color:var(--ouro)}
+input[type=text],input[type=number],textarea,select{width:100%;font:inherit;background:var(--painel2);color:var(--tinta);border:1px solid var(--linha);border-radius:10px;padding:.5rem .6rem}
+textarea{min-height:76px}
+.pill{display:inline-block;background:var(--painel2);border:1px solid var(--linha2);border-radius:999px;padding:.12rem .55rem;font-size:.8rem;margin:.12rem}
+.ok{color:var(--coragem);font-weight:700}.parc{color:var(--ambar);font-weight:700}.sem{color:var(--medo);font-weight:700}
+.chat{display:flex;flex-direction:column;gap:.5rem;max-height:56vh;overflow-y:auto;padding:.3rem}
+.msg{max-width:88%;padding:.6rem .8rem;border-radius:14px;white-space:pre-wrap}
+.msg.u{align-self:flex-end;background:var(--ouro);color:#14100a}
+.msg.a{align-self:flex-start;background:var(--painel2);border:1px solid var(--linha2)}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem;margin:.5rem 0}
+.chips button{font-size:.8rem}
+details{background:var(--painel2);border-radius:12px;padding:.5rem .8rem;margin:.45rem 0;border:1px solid var(--linha2)}
+summary{cursor:pointer;font-weight:700}
+.passos{counter-reset:p;list-style:none;padding:0}
+.passos li{counter-increment:p;padding:.4rem 0 .4rem 2.4rem;position:relative}
+.passos li::before{content:counter(p);position:absolute;left:0;top:.35rem;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--ouro);color:#14100a;font-weight:700;display:grid;place-items:center}
+.letra{font-family:var(--f-display);font-size:2rem;color:var(--ouro);float:left;margin-right:.6rem;line-height:1}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%) translateY(120px);background:var(--ouro);color:#14100a;padding:.55rem 1rem;border-radius:999px;font-weight:700;transition:.3s;z-index:50}
+.toast.on{transform:translateX(-50%) translateY(0)}
+.xp{font-family:var(--f-display);color:var(--coragem);font-weight:700}
+.rosa{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+@media(max-width:600px){.rosa{grid-template-columns:repeat(2,1fr)}}
+.rodape{border-top:1px solid var(--linha);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:var(--tinta2)}
+.aviso{border:1px dashed var(--ambar);border-radius:12px;padding:.6rem .8rem;font-size:.88rem;margin:.6rem 0}
+.prio{display:flex;align-items:center;gap:.4rem}
+.prio button{padding:.1rem .45rem;font-size:.8rem}
+kbd{background:var(--painel2);border:1px solid var(--linha);border-radius:4px;padding:0 .3rem;font-size:.8em}
+@media print{header.topo,nav.abas,.ferr,.chips{display:none}section.aba{display:block!important}body{background:#fff;color:#000}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+ <div class="barra">
+  <a class="marca" href="#inicio">✠ Códice 360X<small>Medo × Coragem · Paradoxos Inexoráveis</small></a>
+  <div class="ferr" role="group" aria-label="Preferências de leitura">
+   <button id="bPele" title="Alternar Códice escuro e Pergaminho claro">📜<span class="t"> Pergaminho</span></button>
+   <button id="bFonte" title="Alternar fonte OpenDyslexic">🔤<span class="t"> OpenDyslexic</span></button>
+   <button id="bMenos" title="Diminuir letra" aria-label="Diminuir letra">A−</button>
+   <button id="bMais" title="Aumentar letra" aria-label="Aumentar letra">A+</button>
+  </div>
+ </div>
+ <nav class="abas" id="abas" aria-label="Módulos do app"></nav>
+</header>
+
+<main id="conteudo">
+
+<!-- ================= INÍCIO ================= -->
+<section class="aba" id="inicio" aria-labelledby="h-inicio">
+ <div class="heroi">
+  <div class="kicker">Projeto 360X · Realmetaverso · Mundo 360X</div>
+  <h1 id="h-inicio">O Preço do Medo e o contraste da Coragem</h1>
+  <p class="lead">O mundo gasta com armas, em poucas semanas, o que pagaria um ano inteiro de dignidade humana. Este app mostra <b>a realidade do medo</b>, <b>o que a coragem poderia construir</b> e <b>o que cada um de nós pode fazer hoje</b>, com dados datados e uma linha clara entre fato, estimativa, síntese e ficção.</p>
+  <p class="mut">Desde 1º de janeiro deste ano, no ritmo de 2025, o mundo gastou com forças armadas aproximadamente:</p>
+  <div class="relogio" id="relogio" aria-live="off">US$ —</div>
+  <p class="mut">US$ 91.546 por segundo · US$ 7,91 bi por dia <span class="selo e">ESTIMATIVA</span> derivada de SIPRI 2026 (US$ 2.887 bi em 2025 ÷ 365). O total real de cada ano só sai com o anuário seguinte.</p>
+  <div class="chips">
+   <a class="btn ouro" href="#contraste">⚖️ Ver o contraste</a>
+   <a class="btn" href="#simulador">🧮 Simular um mundo possível</a>
+   <a class="btn" href="#agente">🤖 Falar com o Agente Códice</a>
+   <a class="btn" href="#hoje">☀️ Missão de hoje</a>
+  </div>
+ </div>
+
+ <div class="card"><b>🏷️ Como ler os selos:</b>
+  <span class="selo f">FATO</span> dado publicado por fonte datada ·
+  <span class="selo e">ESTIMATIVA</span> projeção ou cálculo ·
+  <span class="selo s">SÍNTESE</span> leitura do autor ·
+  <span class="selo x">FICÇÃO</span> Realmetaverso: filosofia e worldbuilding, vale dentro da obra.
+  <p class="mut" style="margin:.4rem 0 0">Estimativas de anos e escopos diferentes não formam um orçamento comum. Use como ordem de grandeza, não como recomendação de investimento.</p>
+ </div>
+
+ <h2>🧭 Os módulos</h2>
+ <div class="grade" id="mapaModulos"></div>
+</section>
+
+<!-- ================= CONTRASTE ================= -->
+<section class="aba" id="contraste" aria-labelledby="h-contraste">
+ <div class="kicker">Códices I a V · O Preço do Medo</div>
+ <h1 id="h-contraste">⚖️ Medo × Coragem</h1>
+ <p class="lead">À esquerda, o mundo como ele gasta. À direita, o que um mundo justo, digno e corajoso escolheria construir com uma fração do mesmo dinheiro.</p>
+ <div class="duo">
+  <div>
+   <h2 style="color:var(--medo)">🛡️ O mundo do medo</h2>
+   <div id="colMedo"></div>
+  </div>
+  <div>
+   <h2 style="color:var(--coragem)">🕊️ O mundo da coragem</h2>
+   <div id="colCoragem"></div>
+  </div>
+ </div>
+
+ <div class="card">
+  <h2>📅 Quantos dias de medo pagam um ano de cura?</h2>
+  <p class="mut">Cada barra é o custo anual estimado de uma necessidade, medido em dias de gasto militar mundial (US$ 7,91 bi/dia). Estimativa <b id="lblEst">baixa</b>.</p>
+  <div class="chips"><button data-est="baixa" class="ouro">Estimativa baixa</button><button data-est="alta">Estimativa alta</button></div>
+  <div class="barras" id="barrasDias"></div>
+  <p class="mut" id="somaDias"></p>
+ </div>
+
+ <h2>♾️ Os paradoxos que gritam</h2>
+ <div class="grade" id="paradoxos"></div>
+ <div class="aviso">🔎 <b>Por que não somamos “US$ 845 bi = 106 dias” como cifra atual?</b> O total dos PDFs junta estudos de datas e métodos diferentes, que podem se sobrepor. A Biblioteca dos Códices explica a revisão de 15/12/2026. <a href="https://aldenirfilho.github.io/realmetaverso/paradoxos/">Abrir a Biblioteca dos Paradoxos</a>.</div>
+</section>
+
+<!-- ================= SIMULADOR ================= -->
+<section class="aba" id="simulador" aria-labelledby="h-sim">
+ <div class="kicker">Simulador dos Mundos Possíveis · Códice III</div>
+ <h1 id="h-sim">🧮 E se uma parte do medo virasse cura?</h1>
+ <p class="lead">Mexa nas alavancas. A verba paga as curas na ordem de prioridade; cada cura recebe só o que sobrou das anteriores. Mesma lógica da planilha do Códice III.</p>
+ <div class="duo">
+  <div class="card">
+   <h3>🎚️ Alavancas</h3>
+   <label for="sMil">🛡️ % do gasto militar mundial redirecionado: <span id="vMil"></span></label>
+   <input type="range" id="sMil" min="0" max="50" step="1" value="10">
+   <label for="sDiv">💰 % dos dividendos redirecionado: <span id="vDiv"></span></label>
+   <input type="range" id="sDiv" min="0" max="50" step="1" value="10">
+   <label for="sFun">💎 % do valor das bolsas num Fundo Perpétuo (uma única vez): <span id="vFun"></span></label>
+   <input type="range" id="sFun" min="0" max="5" step="0.5" value="0">
+   <label for="sRen">📈 Rendimento real anual do fundo (hipótese): <span id="vRen"></span></label>
+   <input type="range" id="sRen" min="0" max="8" step="0.5" value="4">
+   <label for="sEst">📏 Estimativa de custo</label>
+   <select id="sEst"><option value="baixa">baixa</option><option value="alta">alta</option></select>
+   <div class="chips">
+    <button id="bPlano360">Plano 360X (10% + 10%)</button>
+    <button id="bDizimo">Só o Dízimo da Paz (10%)</button>
+    <button id="bCodiceIV">Cenário do Códice IV</button>
+   </div>
+  </div>
+  <div class="card">
+   <h3>📊 Resultado</h3>
+   <div class="grade" style="grid-template-columns:1fr 1fr">
+    <div><div class="num" id="rVerba">—</div><div class="mut">verba por ano (US$ bi)</div></div>
+    <div><div class="num" id="rDias">—</div><div class="mut">equivale a dias de gasto militar</div></div>
+    <div><div class="num" id="rCuras">—</div><div class="mut">curas pagas por inteiro (de 9)</div></div>
+    <div><div class="num" id="rCob">—</div><div class="mut">cobertura do pacote completo</div></div>
+   </div>
+   <p id="rFrase" class="lead"></p>
+  </div>
+ </div>
+ <div class="card tabela">
+  <h3>🩺 As nove curas, em ordem de prioridade</h3>
+  <table><thead><tr><th>Prioridade</th><th>Cura</th><th>Custo/ano</th><th>Dias de medo</th><th>Pago</th><th>Situação</th></tr></thead><tbody id="tCuras"></tbody></table>
+  <p class="mut">Fontes: Ceres2030 e PMA (fome), Sahoo et al. 2026 (pobreza), Banco Mundial 2016 (água), UNESCO 2023 (educação), AIE (luz e cozinha limpa), Stenberg et al. Lancet Glob Health 2019 (atenção primária), PNUMA 2025 (adaptação), Marco Global de Biodiversidade (meta 19). Valores-base: SIPRI 2026, Capital Group 2026, WFE 2026.</p>
+ </div>
+ <div class="duo">
+  <div class="card">
+   <h3>🗓️ Faça a sua conta</h3>
+   <label for="cValor">Custo anual de qualquer coisa (US$ bi)</label>
+   <input type="number" id="cValor" value="50" min="0" step="0.1">
+   <p id="cRes" class="lead"></p>
+  </div>
+  <div class="card">
+   <h3>👷 Empregos por dólar (EUA)</h3>
+   <label for="eValor">Valor redirecionado (US$ bi) · exemplo: 10% do gasto militar dos EUA</label>
+   <input type="number" id="eValor" value="95.4" min="0" step="0.1">
+   <div class="barras" id="eBarras"></div>
+   <p class="mut">Garrett-Peltier, PERI/UMass e Instituto Watson, 2017, dólares de 2015 <span class="selo f">FATO</span>. Vale a proporção entre setores, não o número absoluto de hoje.</p>
+  </div>
+ </div>
+</section>
+
+<!-- ================= SOLUÇÕES ================= -->
+<section class="aba" id="solucoes" aria-labelledby="h-sol">
+ <div class="kicker">Tecnologia + Magia · Ato nº 92 · Códice IV</div>
+ <h1 id="h-sol">🛠️ Soluções para mudar o cenário</h1>
+ <p class="lead">Seis Provas do tempo, seis Frentes da Arca. Para cada uma: a <b>tecnologia</b> que já existe no mundo real, a <b>magia</b> do Realmetaverso (o símbolo, o rito e o hábito que movem as pessoas antes do pensamento) e <b>o que você pode fazer hoje</b>.</p>
+ <div class="aviso">🪄 Aqui “magia” é a camada simbólica da obra: ritos, ícones, histórias e escolhas-padrão que inspiram sem invadir. Pela vedação à manipulação do reino, todo rito é <b>transparente, opcional e revogável</b>. O teste: “eu contaria isso, com todos os detalhes, a quem estou influenciando?” <span class="selo x">FICÇÃO</span></div>
+ <div id="frentes"></div>
+ <div class="card tabela">
+  <h2>🏗️ Construção Humana · as seis frentes de obra do Códice IV</h2>
+  <p class="mut">Cenário contábil do Códice IV: ≈ US$ 893 bi por ano (20% da despesa militar de 2025 mais retirada planejada de um fundo). Metas ilustrativas, não promessas. <span class="selo e">ESTIMATIVA</span></p>
+  <table><thead><tr><th>Frente de obra</th><th>US$ bi/ano</th><th>Em 2036</th><th>Em 2046</th></tr></thead><tbody id="tObra"></tbody></table>
+ </div>
+</section>
+
+<!-- ================= MUNDO 360X ================= -->
+<section class="aba" id="mundo" aria-labelledby="h-mundo">
+ <div class="kicker">Observatório 360X · Mapa de Vínculo · Atlas de Futuros</div>
+ <h1 id="h-mundo">🌍 Mundo 360X · o Mapa das Provas</h1>
+ <p class="lead">Doze temas tratados como um só sistema: IA, chips, DNA, energia nuclear, espaço e poder militar. Cenário não é destino: é exame de controle.</p>
+ <div class="chips" id="linksMundo"></div>
+ <h2>🧩 Os 12 temas</h2>
+ <div class="grade" id="temas"></div>
+ <h2>🏁 Os 6 desfechos e a resposta da Arca</h2>
+ <div class="tabela card"><table><thead><tr><th>Prova</th><th>Frentes que respondem</th><th>No reino <span class="selo x">FICÇÃO</span></th><th>Ponte com o mundo real (proposta)</th></tr></thead><tbody id="tProvas"></tbody></table></div>
+ <h2>🔮 Dois eixos, quatro mundos</h2>
+ <div class="grade" id="mundos"></div>
+ <p class="mut">Fonte: Dossiê Projeto 360X Mundo (17/11/2026), O Atlas e a Arca (30/11/2026) e Diário Oficial nº 062, Ato nº 92 (12/12/2026). Pesos e cenários são julgamento analítico, sem probabilidades.</p>
+</section>
+
+<!-- ================= HONRA ================= -->
+<section class="aba" id="honra" aria-labelledby="h-honra">
+ <div class="kicker">Bússola da Honra · Honra que importa</div>
+ <h1 id="h-honra">🛡️ Coragem. Clareza. Honra.</h1>
+ <p class="lead">Uma decisão de cada vez. HONRA é <b>H</b>onestidade, <b>O</b>lhar para todos, <b>N</b>ão negociáveis, <b>R</b>otas possíveis, <b>A</b>gir e aprender.</p>
+ <div class="grade">
+  <div class="card"><b>01</b> A dignidade não precisa ser conquistada.</div>
+  <div class="card"><b>02</b> Nenhum desejo apaga o direito do outro.</div>
+  <div class="card"><b>03</b> A decisão continua sendo sua.</div>
+ </div>
+ <div class="card" id="honraForm"></div>
+ <div class="chips">
+  <button id="hBaixar" class="ouro">⬇️ Baixar meu registro HONRA</button>
+  <button id="hLimpar">🧹 Limpar</button>
+  <a class="btn" href="https://aldenirfilho.github.io/bussola-da-honra-site/" target="_blank" rel="noopener">🧭 Abrir a Bússola da Honra completa</a>
+ </div>
+ <p class="mut">As respostas ficam só neste aparelho. HONRA é proposta educativa, não escala clínica, psicológica, financeira ou jurídica validada.</p>
+</section>
+
+<!-- ================= MENSAGENS ================= -->
+<section class="aba" id="hoje" aria-labelledby="h-hoje">
+ <div class="kicker">Mensagens que Importam · ✡️ ✝️ ☪️</div>
+ <h1 id="h-hoje">☀️ A mensagem de hoje</h1>
+ <p class="lead">A religião de alguém não é o que importa. Importa a ideia, o quanto ela vira ato, o autocontrole de quem a carrega e o direito de todos de viver e se redimir.</p>
+ <div class="card" id="folhaHoje"></div>
+ <div class="chips">
+  <button id="fAnt">◀ Anterior</button><button id="fHoje" class="ouro">Hoje</button><button id="fProx">Próxima ▶</button>
+  <a class="btn" href="https://aldenirfilho.github.io/biblia-sem-jaula-365/blog/" target="_blank" rel="noopener">✠ Abrir o blog Mensagens que Importam</a>
+ </div>
+ <p class="mut" id="fFonte"></p>
+ <h2>🗂️ Todas as folhas</h2>
+ <div class="grade" id="folhas"></div>
+</section>
+
+<!-- ================= MENTALIDADE ================= -->
+<section class="aba" id="mente" aria-labelledby="h-mente">
+ <div class="kicker">Ideias da Lei da Atração · com o freio da ciência</div>
+ <h1 id="h-mente">✨ Do contraste à clareza</h1>
+ <p class="lead">A ideia mais útil do livro <i>A Lei da Atração</i> (Michael J. Losier) é simples: <b>saber o que você não quer ajuda a descobrir o que você quer</b>. O app usa isso em três passos, para a pessoa, para a sociedade e para a mentalidade da IA.</p>
+ <ol class="passos">
+  <li><b>Peça · identifique o desejo.</b> Liste o que não presta. Para cada item, pergunte: “então, o que eu realmente quero?”</li>
+  <li><b>Acredite · dê atenção ao desejo.</b> Escreva a frase do que você quer, no presente e sem “não”. Releia. Atenção é recurso escasso: gaste com o que constrói.</li>
+  <li><b>Receba · permita e aja.</b> Junte provas pequenas de que é possível, troque a dúvida por um próximo passo e anote o que já aconteceu.</li>
+ </ol>
+ <div class="card">
+  <h2>🔁 Conversor Contraste → Clareza</h2>
+  <label for="mNao">O que não presta (uma coisa por linha)</label>
+  <textarea id="mNao" placeholder="Ex.: guerra&#10;corrupção&#10;golpe financeiro&#10;medo de errar no plantão"></textarea>
+  <div class="chips"><button id="mConv" class="ouro">✨ Converter</button><button id="mEx">Exemplo</button><button id="mCopiar">📋 Copiar resultado</button></div>
+  <div id="mRes"></div>
+ </div>
+ <div class="card">
+  <h2>🧪 O freio da ciência (leitura honesta)</h2>
+  <ul>
+   <li><b>Não há evidência</b> de que pensamentos emitam “vibrações” que atraiam fatos físicos. Por isso o app trata a Lei da Atração como <b>ferramenta de atenção e de linguagem</b>, não como lei física. <span class="selo s">SÍNTESE</span></li>
+   <li><b>Contraste mental funciona melhor que fantasia pura.</b> Pesquisas de Gabriele Oettingen mostram que só imaginar o futuro positivo pode reduzir o esforço; comparar o desejo com o obstáculo real (método WOOP: Desejo, Resultado, Obstáculo, Plano) aumenta a ação.</li>
+   <li><b>Intenções de implementação</b> (“se X acontecer, então farei Y”) têm efeito médio a grande na metanálise de Gollwitzer e Sheeran (2006).</li>
+   <li>Por isso cada conversão acima termina num <b>obstáculo</b> e num <b>plano se-então</b>.</li>
+  </ul>
+ </div>
+ <div class="card">
+  <h2>🤖 Mentalidade para a IA</h2>
+  <p>Sistemas de IA também respondem melhor a <b>objetivos claros com limites explícitos</b> do que a listas de proibições soltas. Use o modelo abaixo para formatar o que não presta em diretrizes construtivas:</p>
+  <pre id="mIA" style="white-space:pre-wrap;background:var(--painel2);padding:.8rem;border-radius:10px;font-size:.85rem"></pre>
+  <button id="mIACopiar">📋 Copiar diretrizes</button>
+ </div>
+</section>
+
+<!-- ================= ÍNDOLE ================= -->
+<section class="aba" id="indole" aria-labelledby="h-ind">
+ <div class="kicker">Índole 360° · a base da índole empresarial</div>
+ <h1 id="h-ind">🏢 Índole empresarial: honra e mérito</h1>
+ <p class="lead">A nota só fecha quando as onze dimensões têm evidência. <b>Ausência não vale zero</b>. ÍNDOLE = 5 × (média HONRA + média MÉRITO), de 0 a 100.</p>
+ <div class="duo">
+  <div class="card"><h3>🛡️ HONRA</h3><div id="iHonra"></div></div>
+  <div class="card"><h3>🏅 MÉRITO</h3><div id="iMerito"></div></div>
+ </div>
+ <div class="card"><div class="num" id="iNota">—</div><p id="iFrase" class="lead"></p></div>
+ <div class="card">
+  <h2>⚖️ Divisão 30/30/30/10 do lucro</h2>
+  <p class="mut">Proposta normativa do autor (produto, pessoas, impacto, reserva sem rendimento), não regra legal nem proporção ótima demonstrada. Lucro não é caixa.</p>
+  <label for="iLucro">Lucro do período (R$)</label><input type="number" id="iLucro" value="100000" min="0">
+  <div class="barras" id="iDiv"></div>
+ </div>
+ <p class="mut">Base: catálogo <a href="https://aldenirfilho.github.io/INDOLE-360/" target="_blank" rel="noopener">ÍNDOLE 360°</a> (versão 2.2.0). A régua ainda requer validação de conteúdo e concordância entre avaliadores. Aderência ao modelo não equivale à honestidade, e aplicação financeira não prova corrupção.</p>
+</section>
+
+<!-- ================= FÉ ================= -->
+<section class="aba" id="fe" aria-labelledby="h-fe">
+ <div class="kicker">Bíblia Sem Jaula · contra a ignorância religiosa</div>
+ <h1 id="h-fe">📖 Fé com inteligência</h1>
+ <p class="lead">Entrar na fé sem desligar a inteligência. O antídoto da ignorância religiosa não é tirar a fé de ninguém: é ler melhor, praticar mais e não deixar que usem o sagrado para explorar.</p>
+ <div class="duo">
+  <div class="card medo"><h3>🕳️ Ignorância religiosa</h3><ul id="feMedo"></ul></div>
+  <div class="card coragem"><h3>🕯️ Fé com inteligência</h3><ul id="feCor"></ul></div>
+ </div>
+ <div class="card">
+  <h2>🚨 Cinco sinais de fé usada como golpe</h2>
+  <ol id="feGolpe"></ol>
+  <p><b>Regra de ouro:</b> bênção, perdão, honra ou sorte não se compram. No reino, “ninguém lê honra, XP ou sorte por dinheiro: quem cobra está aplicando golpe” (Ato nº 82). <span class="selo x">FICÇÃO</span> com efeito bem real.</p>
+ </div>
+ <div class="chips">
+  <a class="btn" href="https://aldenirfilho.github.io/biblia-sem-jaula-365/" target="_blank" rel="noopener">📖 Bíblia Sem Jaula 365</a>
+  <a class="btn" href="https://aldenirfilho.github.io/biblia-sem-jaula-365/blog/manifesto/" target="_blank" rel="noopener">📜 Manifesto das Mensagens</a>
+  <a class="btn" href="https://aldenirfilho.github.io/realmetaverso/concordia/" target="_blank" rel="noopener">🤝 Concórdia das Tradições</a>
+ </div>
+</section>
+
+<!-- ================= AGENTE ================= -->
+<section class="aba" id="agente" aria-labelledby="h-ag">
+ <div class="kicker">Agente Códice 360X · funciona sem internet</div>
+ <h1 id="h-ag">🤖 Agente Códice 360X</h1>
+ <p class="lead">Pergunte sobre o medo, a coragem, uma cura, uma decisão, uma empresa ou a mensagem de hoje. Ele responde com os dados do app e mostra o selo de cada número.</p>
+ <div class="card">
+  <div class="chat" id="chat" aria-live="polite"></div>
+  <div class="chips" id="sugestoes"></div>
+  <form id="fChat" style="display:flex;gap:.4rem;margin-top:.4rem">
+   <label for="qChat" class="pular">Pergunta</label>
+   <input type="text" id="qChat" placeholder="Ex.: quantos dias de medo pagam a fome?" autocomplete="off">
+   <button class="ouro" type="submit">Enviar</button>
+  </form>
+ </div>
+ <details>
+  <summary>🧩 Kit do Agente Códice 360X para Claude ou ChatGPT</summary>
+  <p class="mut">Cole estas instruções num Projeto do Claude ou num GPT personalizado para ter o mesmo agente com raciocínio livre. Nada é enviado automaticamente.</p>
+  <pre id="kit" style="white-space:pre-wrap;font-size:.82rem"></pre>
+  <button id="kitCopiar">📋 Copiar instruções</button>
+ </details>
+</section>
+
+<!-- ================= CARTA ================= -->
+<section class="aba" id="carta" aria-labelledby="h-carta">
+ <div class="kicker">Rumo à Humanidade Infinita</div>
+ <h1 id="h-carta">📜 Carta da Nova Era</h1>
+ <p class="lead">Uma nova ordem só merece o nome se for <b>pacífica, voluntária, transparente e provada</b>. Nada se tira, tudo se converte. Construir custa menos que temer.</p>
+ <div class="grade" id="principios"></div>
+ <div class="card">
+  <h2>🏆 Compromisso de hoje <span class="xp" id="xpTotal"></span></h2>
+  <p class="mut">Marque o que fez. O XP fica só neste aparelho e não existe XP negativo.</p>
+  <div id="compromissos"></div>
+ </div>
+ <div class="card">
+  <h2>🔬 Método e fontes</h2>
+  <ul>
+   <li>Despesa militar: SIPRI, Trends in World Military Expenditure 2025 (abr/2026). Armas nucleares: ICAN 2026; ogivas: anuário SIPRI 2026.</li>
+   <li>Fome: SOFI 2026; Ceres2030; PMA Global Outlook 2026. Pobreza: Banco Mundial 2025; Sahoo et al. 2026.</li>
+   <li>Água: JMP 2025; Banco Mundial 2016. Energia: SDG7 2026; AIE. Educação: UNESCO. Saúde: OMS; Stenberg et al. 2019.</li>
+   <li>Mercados: WFE 2026; Capital Group 2026. Paz: Global Peace Index 2026. Empregos: PERI/UMass 2017.</li>
+   <li>Obra do autor: Códices I a V (14/11 a 05/12/2026), Códice III ampliado e Caderno de Aprofundamento (17/11/2026), Dossiê Projeto 360X Mundo (17/11/2026), O Atlas e a Arca (30/11/2026), Diário Oficial nº 062, Ato nº 92 (12/12/2026).</li>
+  </ul>
+  <p class="mut">Data de revisão deste app: 15/12/2026. Instituições, países e empresas citados não endossam a obra.</p>
+ </div>
+</section>
+
+<div class="rodape">
+ ✠ <b>Códice 360X</b> · idealização de <b>Aldenir Rocha de Oliveira Filho</b>, Projeto 360X · Equipe 360X · Sobral, Ceará.<br>
+ Integra: <a href="https://aldenirfilho.github.io/realmetaverso/paradoxos/">Paradoxos Inexoráveis</a> · <a href="https://aldenirfilho.github.io/projeto-360x-mundo/">Projeto 360X Mundo</a> · <a href="https://aldenirfilho.github.io/bussola-da-honra-site/">Bússola da Honra</a> · <a href="https://aldenirfilho.github.io/biblia-sem-jaula-365/blog/">Mensagens que Importam</a> · <a href="https://aldenirfilho.github.io/INDOLE-360/">Índole 360</a> · <a href="https://aldenirfilho.github.io/realmetaverso/">Realmetaverso</a>.<br>
+ Nada é enviado a servidor: preferências, registros e XP ficam no seu aparelho.
+</div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script id="mesa" type="application/json">{"v": 1, "gerado": "2026-12-15", "fonte": "https://aldenirfilho.github.io/biblia-sem-jaula-365/blog/", "folhas": [{"n": 1, "data": "2026-10-07", "pilar": "mensagem", "emoji": "🕯️", "titulo": "O rito sem a prática é casca", "gancho": "Três textos sagrados criticam a própria religião quando ela vira só cerimônia.", "acao": "Escolha 1 pessoa que depende de ajuda e faça algo concreto por ela hoje (10 min).", "ancora": "O rótulo abre a porta. Quem entra é a prática."}, {"n": 2, "data": "2026-10-08", "pilar": "vida", "emoji": "🌍", "titulo": "Uma vida, um mundo inteiro", "gancho": "Para as três tradições, uma pessoa nunca é só uma.", "acao": "Trate a próxima pessoa que você atender como se fosse a única do dia (5 min de atenção inteira).", "ancora": "Ninguém é estatística para quem o ama."}, {"n": 3, "data": "2026-10-09", "pilar": "autocontrole", "emoji": "🛡️", "titulo": "Forte é quem se governa", "gancho": "A definição de força é a mesma nas três: mandar em si.", "acao": "Na próxima irritação de hoje, espere 60 segundos antes de responder.", "ancora": "Quem se governa não precisa conquistar ninguém."}, {"n": 4, "data": "2026-10-10", "pilar": "redencao", "emoji": "🚪", "titulo": "A porta de volta fica aberta", "gancho": "Nenhuma das três fecha a conta de alguém antes do fim.", "acao": "Pense em 1 pessoa que você já deu por perdida. Deixe hoje uma porta aberta: uma mensagem, um cumprimento (3 min).", "ancora": "Enquanto há vida, há volta."}, {"n": 5, "data": "2026-10-11", "pilar": "mensagem", "emoji": "🥇", "titulo": "A regra de ouro, três vezes", "gancho": "Três mestres, três épocas, a mesma frase.", "acao": "Antes da próxima decisão que afeta alguém, pergunte: eu aceitaria isso se fosse comigo? (30 s)", "ancora": "Troque de lugar antes de agir."}, {"n": 6, "data": "2026-10-12", "pilar": "projecao", "emoji": "🤲", "titulo": "Fé que não vira gesto não chegou", "gancho": "As três medem a fé pelo que sai das mãos.", "acao": "Pegue 1 coisa que você vive dizendo que é importante e faça 10 minutos dela hoje.", "ancora": "O que você faz é o que você prega."}, {"n": 7, "data": "2026-10-13", "pilar": "ideia", "emoji": "❤️", "titulo": "O coração é o que conta", "gancho": "O exame acontece onde ninguém vê.", "acao": "Faça hoje 1 gesto bom que ninguém vai ficar sabendo (5 min).", "ancora": "Deus lê o que ninguém vê."}, {"n": 8, "data": "2026-10-14", "pilar": "vida", "emoji": "🩺", "titulo": "O doente à sua frente", "gancho": "Nos três textos, Deus se põe no lugar do doente.", "acao": "Visite, ligue ou escreva para 1 pessoa doente hoje. Chame-a pelo nome (5 min).", "ancora": "Quem visita o doente encontra mais do que o doente."}, {"n": 9, "data": "2026-10-15", "pilar": "autocontrole", "emoji": "🗣️", "titulo": "A língua: leme pequeno, navio grande", "gancho": "A ferramenta mais barata é a que mais constrói ou destrói.", "acao": "Hoje, apague 1 mensagem escrita com raiva antes de enviar. Reescreva depois de 10 minutos.", "ancora": "Fale o bem ou guarde o silêncio."}, {"n": 10, "data": "2026-10-16", "pilar": "redencao", "emoji": "🤝", "titulo": "Reconciliar antes de rezar", "gancho": "O acerto com gente vem antes do acerto com Deus.", "acao": "Escreva o nome de 1 pessoa com quem há pendência. Dê hoje o primeiro passo, mesmo pequeno (5 min).", "ancora": "O altar espera. O irmão, não."}, {"n": 11, "data": "2026-10-17", "pilar": "mensagem", "emoji": "🧳", "titulo": "O estrangeiro é o teste", "gancho": "Caráter se mede com quem vem de fora.", "acao": "Cumprimente pelo nome 1 pessoa nova no seu ambiente e pergunte de onde ela vem (2 min).", "ancora": "Todo mundo já foi estrangeiro em algum lugar."}, {"n": 12, "data": "2026-10-18", "pilar": "projecao", "emoji": "⏳", "titulo": "Se não agora, quando?", "gancho": "O tempo é o único recurso que não volta.", "acao": "Escolha a tarefa boa que você mais adia. Faça só os primeiros 5 minutos agora.", "ancora": "O bem adiado é o bem que não aconteceu."}, {"n": 13, "data": "2026-10-19", "pilar": "ideia", "emoji": "👑", "titulo": "Toda pessoa carrega dignidade", "gancho": "O valor da pessoa vem antes de qualquer rótulo.", "acao": "Trate hoje com a mesma cortesia a pessoa de maior e a de menor cargo que você encontrar.", "ancora": "Dignidade não se ganha. Já vem com a pessoa."}, {"n": 14, "data": "2026-10-20", "pilar": "vida", "emoji": "🫶", "titulo": "Honrar quem nos trouxe", "gancho": "Cuidar dos pais é dever central nas três.", "acao": "Dê hoje 10 minutos de atenção inteira a quem cuidou de você: sem celular, só ouvindo.", "ancora": "Paciência com os pais é gratidão em ação."}, {"n": 15, "data": "2026-10-21", "pilar": "autocontrole", "emoji": "💰", "titulo": "Rico é quem se contenta", "gancho": "Contentamento é autocontrole aplicado ao desejo.", "acao": "Antes de qualquer compra ou “oportunidade” hoje, espere 24 horas. Anote 3 coisas que você já tem e usa bem (3 min).", "ancora": "Quem se contenta não cai em promessa fácil."}, {"n": 16, "data": "2026-10-22", "pilar": "redencao", "emoji": "🌅", "titulo": "Depois do aperto vem a folga", "gancho": "O aperto não é o último capítulo.", "acao": "Escreva em 1 linha a dificuldade de hoje e, embaixo, 1 coisa que ainda está de pé (2 min).", "ancora": "A noite tem hora para acabar."}, {"n": 17, "data": "2026-10-23", "pilar": "mensagem", "emoji": "🏛️", "titulo": "Justiça sem torcida", "gancho": "Justiça que só vale para o meu lado é torcida.", "acao": "Numa discussão de hoje, diga em voz alta 1 ponto em que o outro lado tem razão.", "ancora": "Justiça começa em casa, contra mim."}, {"n": 18, "data": "2026-10-24", "pilar": "projecao", "emoji": "🌳", "titulo": "Plante mesmo sem ver a sombra", "gancho": "O bem vale por ser feito, não por ser visto dar fruto.", "acao": "Ensine hoje 1 coisa útil a alguém mais novo, sem esperar retorno (10 min).", "ancora": "Plante. A sombra é para quem vem depois."}, {"n": 19, "data": "2026-10-25", "pilar": "ideia", "emoji": "🌐", "titulo": "Diferentes para se conhecerem", "gancho": "A diferença entre povos é projeto, não defeito.", "acao": "Pergunte a alguém de outra crença ou cultura: o que você aprendeu de mais valioso na sua tradição? Só ouça (5 min).", "ancora": "A diferença existe para ser conhecida."}, {"n": 20, "data": "2026-10-26", "pilar": "autocontrole", "emoji": "🕊️", "titulo": "Responder ao mal com o bem", "gancho": "Revidar é reflexo. Responder com o bem é comando.", "acao": "Diante de 1 grosseria hoje, responda com uma frase educada e encerre o assunto.", "ancora": "Quem revida vira espelho. Quem responde com o bem vira saída."}, {"n": 21, "data": "2026-10-27", "pilar": "vida", "emoji": "🐾", "titulo": "Quem cuida da criação", "gancho": "O cuidado com a vida não para na espécie humana.", "acao": "Coloque água para um animal de rua ou cuide de uma planta hoje (5 min).", "ancora": "Caráter se mede com quem não pode agradecer."}, {"n": 22, "data": "2026-10-28", "pilar": "redencao", "emoji": "🤍", "titulo": "Setenta vezes sete", "gancho": "O perdão que se dá e o perdão que se espera andam juntos.", "acao": "Escolha 1 mágoa pequena e decida hoje não tocar mais no assunto. Diga em voz baixa: “está quitado” (1 min).", "ancora": "Perdoar é soltar a própria mão."}, {"n": 23, "data": "2026-10-29", "pilar": "mensagem", "emoji": "🤫", "titulo": "A mão esquerda não precisa saber", "gancho": "Ajuda com plateia vira propaganda.", "acao": "Faça hoje 1 doação ou favor sem contar a ninguém, nem postar.", "ancora": "O bem que não se anuncia rende mais."}, {"n": 24, "data": "2026-10-30", "pilar": "ideia", "emoji": "🔍", "titulo": "Examine tudo, guarde o bom", "gancho": "Nenhuma das três pede fé de olhos fechados.", "acao": "Antes de repassar qualquer notícia ou corrente hoje, confira a fonte (2 min). Se não der para conferir, não repasse.", "ancora": "Ideia boa aguenta pergunta."}, {"n": 25, "data": "2026-10-31", "pilar": "autocontrole", "emoji": "👣", "titulo": "Não julgue antes de estar no lugar", "gancho": "Você não viu o caminho inteiro do outro.", "acao": "Quando vier um julgamento pronto sobre alguém hoje, troque por 1 pergunta: “o que eu não sei dessa história?”", "ancora": "Discernir protege. Condenar só pesa."}, {"n": 26, "data": "2026-11-01", "pilar": "vida", "emoji": "💓", "titulo": "Escolhe a vida", "gancho": "Viver é a primeira oportunidade. As outras dependem dela.", "acao": "Faça hoje 1 escolha a favor da sua própria vida: dormir na hora, caminhar 15 minutos ou marcar a consulta adiada.", "ancora": "Viver é a primeira chance. As outras vêm dela."}, {"n": 27, "data": "2026-11-02", "pilar": "redencao", "emoji": "🐋", "titulo": "Nínive, a cidade da segunda chance", "gancho": "Um profeta, três escrituras, uma cidade poupada.", "acao": "Lembre de 1 rótulo definitivo que você colou em alguém (“esse não muda”). Risque-o hoje, pelo menos em pensamento (1 min).", "ancora": "Deus revê sentenças. Reveja as suas."}, {"n": 28, "data": "2026-11-03", "pilar": "mensagem", "emoji": "☮️", "titulo": "Paz se persegue", "gancho": "Nos três textos, paz é verbo de movimento.", "acao": "Em 1 conflito de hoje, seja quem baixa o tom primeiro.", "ancora": "Paz não se espera. Persegue-se."}, {"n": 29, "data": "2026-11-04", "pilar": "ideia", "emoji": "⚖️", "titulo": "Balança justa", "gancho": "A integridade se prova no detalhe que ninguém confere.", "acao": "Confira hoje 1 conta, 1 troco ou 1 número que você assina. Corrija mesmo se o erro for a seu favor (5 min).", "ancora": "Quem é limpo no centavo é limpo no milhão."}, {"n": 30, "data": "2026-11-05", "pilar": "autocontrole", "emoji": "🧘", "titulo": "Paciência é força em câmera lenta", "gancho": "Paciência termina a obra que a pressa estraga.", "acao": "Hoje, numa fila ou numa espera, não pegue o celular. Respire e deixe o tempo passar (3 min).", "ancora": "A pressa é sócia do erro."}, {"n": 31, "data": "2026-11-06", "pilar": "mensagem", "emoji": "🏁", "titulo": "Competir só no bem", "gancho": "O rótulo fica para Deus resolver. A prática fica conosco.", "acao": "Reconheça hoje, em voz alta, 1 atitude boa de alguém que pensa ou crê diferente de você.", "ancora": "A única corrida que vale é a do bem."}], "diario": [{"d": "2026-11-17", "ref": "Alcorão 2:246-251", "tema": "Islã I03: Talut, a Arca e o teste do rio (par de 1 Samuel 8)", "ancora": "Um punhado basta."}, {"d": "2026-11-23", "ref": "App · Bíblia Sem Jaula 365", "tema": "Lançamento do app de estudo: 365 dias, Almeida 1911, rotas e PDFs por semana", "ancora": "Um dia por vez: ler, pensar, agir."}, {"d": "2026-11-24", "ref": "Bíblia Enxuta · Neurodiversos", "tema": "12 aflições do dia a dia, jeito ND × jeito NT, personagens e orientações (seção nova)", "ancora": "Diferente na forma, firme no limite."}, {"d": "2026-11-25", "ref": "Realmetaverso · Concórdia das Tradições", "tema": "Diário Oficial nº 020 · Ato nº 50: o rótulo não pontua, pontua o ato; humildade de errar, limites do corpo, natureza animal e respeito a todas as tradições (seção nova)", "ancora": "Muitas casas, uma só mesa."}, {"d": "2026-11-25", "ref": "Mensagens que Importam · site", "tema": "O blog virou site no GitHub: cada fólio e cada estudo ganhou página e link próprios, com busca, biblioteca de PDFs e feed", "ancora": ""}, {"d": "2026-12-09", "ref": "Tiago 2:17", "tema": "Cifra do dia · I01 · A medida é o ato: a fé que consola é a que vira gesto (Cifra Tríplice do Realmetaverso)", "ancora": "O rótulo não pontua. O ato, sim."}, {"d": "2026-12-10", "ref": "Provérbios 4:18", "tema": "Cifra do dia · I02 · Melhor que ontem: a comparação é com quem você foi ontem (Cifra Tríplice do Realmetaverso)", "ancora": "Melhor que ontem já é caminho."}, {"d": "2026-12-11", "ref": "Provérbios 28:13", "tema": "Cifra do dia · I03 · Errar e reparar: confessar e deixar abre a porta da misericórdia (Cifra Tríplice do Realmetaverso)", "ancora": "Errar é humano. Reparar é honra."}, {"d": "2026-12-12", "ref": "Salmos 103:14", "tema": "Cifra do dia · I04 · O limite do corpo: sono, fome e cansaço são o corpo falando (Cifra Tríplice do Realmetaverso)", "ancora": "Limite não é fraqueza."}, {"d": "2026-12-13", "ref": "1 Coríntios 6:12", "tema": "Cifra do dia · I05 · Governar o desejo: necessidade não é vergonha, o segredo é o autocontrole (Cifra Tríplice do Realmetaverso)", "ancora": "Governe o desejo, ou ele governa você."}, {"d": "2026-12-14", "ref": "João 7:24", "tema": "Cifra do dia · I06 · Pensar não é julgar: confira antes de concluir (Cifra Tríplice do Realmetaverso)", "ancora": "Pensar não é julgar; afirmar sem prova é."}, {"d": "2026-12-15", "ref": "Atos 20:35", "tema": "Cifra do dia · I07 · Partilhar abre caminhos: dê algo hoje, sem esperar retorno (Cifra Tríplice do Realmetaverso)", "ancora": "Quem partilha abre caminhos."}]}</script>
+<script>
+(()=>{
+'use strict';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const fmt=(n,d=0)=>Number(n).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const LS='codice360x:';
+const get=(k,d)=>{try{const v=localStorage.getItem(LS+k);return v===null?d:JSON.parse(v)}catch(e){return d}};
+const set=(k,v)=>{try{localStorage.setItem(LS+k,JSON.stringify(v))}catch(e){}};
+let tT;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tT);tT=setTimeout(()=>t.classList.remove('on'),2200)};
+const copiar=(txt)=>{(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast('Copiado ✓')).catch(()=>{const a=document.createElement('textarea');a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand('copy');toast('Copiado ✓')}catch(e){toast('Não consegui copiar')}a.remove()})};
+const baixar=(nome,txt)=>{const b=new Blob([txt],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=nome;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+const SELO={f:'FATO',e:'ESTIMATIVA',s:'SÍNTESE',x:'FICÇÃO'};
+const selo=k=>`<span class="selo ${k}">${SELO[k]}</span>`;
+
+/* ======================= DADOS ======================= */
+const BASE={mil:2887,eua:954,div:2090,bolsas:151940,apd:165.5,ods:4000};
+const DIA=BASE.mil/365;
+const CURAS=[
+ {id:'fome',e:'🍞',n:'Fim da fome',b:33,a:93,h:'até 2030',f:'Ceres2030 (2020) · PMA (nov/2025)',k:['fome','comida','alimento','desnutri']},
+ {id:'pobreza',e:'🏚️',n:'Fim da pobreza extrema',b:170,a:170,h:'por ano',f:'Sahoo, Niehaus, Blumenstock e Wager',k:['pobreza','miseria','renda']},
+ {id:'agua',e:'🚰',n:'Água, saneamento e higiene para todos',b:114,a:114,h:'até 2030',f:'Banco Mundial (2016)',k:['agua','saneamento','esgoto']},
+ {id:'educ',e:'📚',n:'Metas de educação (ODS 4)',b:97,a:97,h:'até 2030',f:'UNESCO (2023)',k:['educacao','escola','ensino']},
+ {id:'luz',e:'💡',n:'Luz para a África Subsaariana',b:15,a:15,h:'até 2035',f:'AIE (2025)',k:['luz','eletricidade','energia','africa']},
+ {id:'cozinha',e:'🔥',n:'Cozinha limpa universal',b:8,a:8,h:'até 2030',f:'AIE (2023)',k:['cozinha','fogao','lenha']},
+ {id:'aps',e:'🏥',n:'Atenção primária à saúde (67 países)',b:200,a:328,h:'até 2030',f:'Stenberg et al., Lancet Glob Health (2019)',k:['saude','hospital','medic','primaria','uti']},
+ {id:'clima',e:'🌦️',n:'Adaptação climática',b:310,a:365,h:'até 2035',f:'PNUMA, Adaptation Gap Report (2025)',k:['clima','adaptacao','enchente','seca']},
+ {id:'bio',e:'🦋',n:'Proteção da biodiversidade',b:200,a:200,h:'até 2030',f:'Marco Global de Biodiversidade, meta 19',k:['biodiversidade','natureza','floresta','especie']}
+];
+const MEDO=[
+ {n:'US$ 2,887 tri',d:'gasto militar mundial em 2025; 2,5% do PIB, 11º ano seguido de alta',f:'SIPRI 2026',s:'f'},
+ {n:'US$ 119 bi',d:'gasto com armas nucleares das nove potências em 2025 (+19% em um ano)',f:'ICAN 2026',s:'f'},
+ {n:'12.187',d:'ogivas nucleares no mundo em jan/2026; 4.012 instaladas',f:'SIPRI 2026',s:'f'},
+ {n:'61',d:'conflitos armados com Estados envolvidos, o maior número desde a 2ª Guerra',f:'SIPRI 2026',s:'f'},
+ {n:'US$ 21,81 tri',d:'custo econômico da violência; 10,5% do PIB mundial',f:'GPI 2026',s:'f'},
+ {n:'37 horas',d:'de gasto militar igualam um ano inteiro de ajuda mundial para educação',f:'UNESCO 2025',s:'f'},
+ {n:'US$ 1,5 tri',d:'pedido dos EUA para 2027, ainda no Congresso (+44% sobre 2026)',f:'CRFB',s:'f'}
+];
+const FERIDAS=[
+ {n:'645 mi',d:'pessoas com fome',f:'SOFI 2026',s:'f'},
+ {n:'817 mi',d:'pessoas abaixo de US$ 3 por dia',f:'Banco Mundial 2025',s:'f'},
+ {n:'2,1 bi',d:'pessoas sem água potável segura',f:'JMP 2025',s:'f'},
+ {n:'655 mi',d:'pessoas sem luz elétrica',f:'SDG7 2026',s:'f'},
+ {n:'≈ 11 mi',d:'profissionais de saúde e cuidado faltando até 2030',f:'OMS',s:'e'}
+];
+const PARADOXOS=[
+ ['🇺🇸','Códice I','A riqueza que não é dinheiro','Valor de mercado não é caixa: um estoque só vale enquanto não é vendido de uma vez.'],
+ ['🇺🇸','Códice I','O bálsamo que pagaria o mundo','Uma fração do que se gasta com defesa e saúde caras cobriria redes básicas de cuidado no mundo.'],
+ ['🇺🇸','Códice I','Sobra dinheiro, falta gente','O gargalo da saúde é formar e manter profissionais, não só comprar equipamentos.'],
+ ['🇧🇷','Códice II','Quatro saúdes e meia em juros','Na comparação do Códice, os juros da dívida superam quatro vezes o orçamento federal da saúde.'],
+ ['🇧🇷','Códice II','Metade dos leitos, três quartos do povo','O SUS atende a maioria da população com cerca de metade dos leitos de UTI.'],
+ ['🇧🇷','Códice II','Sete dias de dinheiro, uma geração de gente','Dinheiro se libera em dias; intensivistas levam uma década para se formar.'],
+ ['🌍','Códice III','Armados e inseguros','O gasto sobe pelo 11º ano e o mundo fica menos pacífico: o dilema da segurança.'],
+ ['🌍','Códice III','Bombas mais caras que a fome','Só o gasto nuclear (US$ 119 bi) passa a estimativa anual mais alta contra a fome (US$ 93 bi).'],
+ ['🌍','Códice III','O recurso mais escasso não é o dinheiro','Faltam confiança, gente formada e decisão política, mais do que verba.']
+];
+const FRENTES=[
+ {e:'🩺',n:'Vida e cuidado',prova:'D5 · Dados humanos (com Autonomia) e D4 · Militarização (com Mediação)',tec:['Tele-UTI e telemedicina com protocolos e supervisão de intensivista','Formação acelerada de profissionais de saúde e cuidado, com bolsas e retenção','Prontuário com consentimento e proteção de dados; genoma como bem da pessoa'],mag:'A Rede da Cura não para; o médico bruxo não cobra do paciente.',hoje:'Ensine hoje um cuidado simples a alguém (sinais de AVC, RCP, quando procurar ajuda).'},
+ {e:'🔐',n:'Autonomia digital',prova:'D1 · Fronteira da IA (com Memória) e D5 · Dados humanos (com Vida)',tec:['IA com supervisão humana e avaliação independente','Padrões abertos, interoperabilidade e direito de saída das plataformas','Criptografia, autenticação forte e educação antigolpe'],mag:'O oráculo aconselha, o humano decide. Ninguém lê, vigia ou dirige a mente de ninguém.',hoje:'Ative a verificação em duas etapas em uma conta importante e combine uma palavra-código com a família contra golpes.'},
+ {e:'📚',n:'Memória e conhecimento',prova:'D1 · Fronteira da IA (com Autonomia) e D6 · Acesso (com Água)',tec:['Ciência aberta e acesso livre a artigos e dados','Internet para todos e escolas conectadas','Bibliotecas digitais com leitura acessível (OpenDyslexic, áudio)'],mag:'A memória fica aberta; as academias são portas, não muros.',hoje:'Compartilhe uma fonte confiável (não um boato) com alguém que precisa dela.'},
+ {e:'💧',n:'Água e alimento',prova:'D6 · Acesso (com Memória) e D3 · Renuclearização (com Terra)',tec:['Saneamento básico e dessalinização com energia limpa','Agricultura de precisão, armazenagem e redução de desperdício','Transferências de renda direcionadas e merenda escolar'],mag:'O básico ao alcance de todos: piso para todos, lastro para quem acumulou honra.',hoje:'Planeje as compras da semana para não desperdiçar comida; doe o que sobrar.'},
+ {e:'🌱',n:'Terra e biodiversidade',prova:'D3 · Renuclearização (com Água) e D2 · Bifurcação (com Mediação)',tec:['Energia limpa com salvaguardas e inspeção internacional do ciclo do combustível','Monitoramento por satélite de desmatamento','Reforma de subsídios nocivos à natureza'],mag:'Energia que não seca a terra; a Exceção da Arca guarda a espécie.',hoje:'Troque um hábito de alto consumo por um de baixo (luz, plástico, carro) por 7 dias.'},
+ {e:'🕊️',n:'Mediação e paz',prova:'D2 · Bifurcação (com Terra) e D4 · Militarização (com Vida)',tec:['Tratados de controle de armas e decisão humana sobre o uso da força, sobretudo a nuclear','Diplomacia científica e canais de segurança de IA entre potências','Mediação comunitária e justiça restaurativa contra a violência urbana'],mag:'A arena no lugar da guerra: a vontade de conquistar vai para as Olimpíadas Mágicas. Dois sistemas, uma só Mesa.',hoje:'Antes de responder a uma irritação hoje, espere 60 segundos.'}
+];
+const OBRA=[
+ ['⚡ Luz e cozinha limpa',27,'ninguém sem eletricidade; ≈ 1 bi sem cozinha limpa','ninguém sem cozinha limpa (meta da AIE: 2040)'],
+ ['🌐 Internet para todos',270,'quase ninguém fora da rede (acesso pago)','manutenção e habilidades'],
+ ['🏫 Escolas',97,'quase ninguém fora do ensino básico','a primeira geração inteira formada'],
+ ['🏥 Saúde e formação',371,'metade da falta de profissionais formada','falta de profissionais perto de zero'],
+ ['🛏️ Tele-UTI',1.5,'200 mil leitos','500 mil leitos'],
+ ['🏘️ Cidades e moradia','126 (≈ 380 na 2ª década)','−20% de pessoas sem moradia adequada','−50%']
+];
+const TEMAS=[['T01','🤖','Guerra das IAs (EUA)',23],['T02','🇨🇳','Estratégia chinesa de IA',26],['T03','🧬','Coleta de DNA na China',18],['T04','🇪🇺','Europa na corrida da IA',19],['T05','🇧🇷','Plano Brasileiro de IA',20],['T06','💾','Crise de chips e hardware',16],['T07','📱','Smartphones até 2030',15],['T08','🚀','Corrida espacial',19],['T09','☢️','Energia nuclear e urânio',19],['T10','🎯','IA e poder militar',21],['T11','🔮','Cenários futuros da humanidade',21],['T12','🏮','Metas chinesas 2035 e 2049',22]];
+const PROVAS=[
+ ['🏁 D1 · Fronteira da IA','🔐 Autonomia + 📚 Memória','o oráculo aconselha, o humano decide; a memória fica aberta','IA com supervisão humana, avaliação independente e ciência aberta'],
+ ['🧱 D2 · Bifurcação','🌱 Terra + 🕊️ Mediação','dois sistemas, uma só Mesa','padrões abertos, interoperabilidade e direito de saída'],
+ ['⚡ D3 · Renuclearização','💧 Água + 🌱 Terra','energia que não seca a terra','energia limpa com salvaguardas e inspeção internacional do ciclo do combustível'],
+ ['🎯 D4 · Militarização','🕊️ Mediação + 🩺 Vida','a arena no lugar da guerra; a Rede da Cura não para','tratados de controle de armas e decisão humana sobre o uso da força, sobretudo a nuclear'],
+ ['👁️ D5 · Dados humanos','🩺 Vida + 🔐 Autonomia','ninguém invade a mente nem o corpo de ninguém','consentimento, proteção de dados e o genoma como bem da pessoa'],
+ ['🌍 D6 · Acesso','📚 Memória + 💧 Água','o básico e o saber ao alcance de todos','luz, rede, escola e saúde públicas como piso']
+];
+const MUNDOS=[
+ ['🌅','Q1 · Expansão pactuada','regras funcionam + interdependência mantida','Tratado sobre IA no comando nuclear, inspeção de volta ao Irã, RAM normaliza, IA científica.','Academias abertas e memória acessível; o rendimento do Cubo vai todo para a Construção Humana.'],
+ ['🧊','Q2 · Guerra fria tecnológica estável','regras funcionam + bifurcação profunda','Dois ecossistemas tecnológicos, dissuasão funciona, custo alto; países escolhem lado.','Dois sistemas, uma só Mesa: padrões abertos e direito de saída.'],
+ ['🔥','Q3 · Escalada acelerada','regras colapsam + bifurcação','A cauda de risco: corrida sem tratados e sem inspeções.','A Rede da Cura não para; Mediação e Vida na linha de frente.'],
+ ['🌪️','Q4 · Colapso com interdependência','regras colapsam + interdependência','Crises em cascata atravessam cadeias que continuam ligadas.','Piso para todos primeiro: água, alimento, saúde e informação confiável.']
+];
+const LINKS_MUNDO=[['🏠 Projeto 360X Mundo','https://aldenirfilho.github.io/projeto-360x-mundo/'],['📡 Observatório','https://aldenirfilho.github.io/projeto-360x-mundo/observatorio.html'],['🗺️ Mapa de Vínculo','https://aldenirfilho.github.io/projeto-360x-mundo/mapa.html'],['🌐 Panorama','https://aldenirfilho.github.io/projeto-360x-mundo/panorama.html'],['🧭 Temas','https://aldenirfilho.github.io/projeto-360x-mundo/temas.html'],['🔬 Análise','https://aldenirfilho.github.io/projeto-360x-mundo/analise.html'],['🌍 Códice III','https://aldenirfilho.github.io/projeto-360x-mundo/codice-iii.html'],['🏛️ Realmetaverso no Mundo','https://aldenirfilho.github.io/projeto-360x-mundo/realmetaverso.html']];
+const PRINCIPIOS=[
+ ['🕊️','Pacífica','Nenhuma frente admite guerra, dominação, humilhação ou imposição. Liderança pelo exemplo, nunca pela força.'],
+ ['⚖️','Justa e digna','Dinheiro tem teto e honra não tem. Ninguém é cobrado além do que pode dar.'],
+ ['🤝','Proposta, não imposição','Cada pessoa, cidade ou país adere por vontade própria. Converter só por vontade própria e aprimorar.'],
+ ['🔍','Transparente','Proibidos a mensagem subliminar, a propaganda escondida, a coleta oculta de dados e a pressa artificial.'],
+ ['🔬','Provada no mundo real','Nada vira ação sem Prova: responsável identificado, fonte, evidência e resultado medido.'],
+ ['🚪','Porta de volta aberta','Enquanto há vida, há volta. Ninguém é dado por perdido.'],
+ ['♻️','Nada se tira, tudo se converte','O Cubo converte desperdício em Tempo de Viver e obra comum, e o maior desperdício é o Preço do Medo.']
+];
+const COMPROMISSOS=[
+ ['coragem','🦁 Fiz uma coisa certa que eu estava adiando por medo',10],
+ ['verdade','🔍 Conferi uma informação antes de repassar',5],
+ ['cuidado','🩺 Cuidei de alguém com atenção inteira',10],
+ ['missao','☀️ Cumpri a missão da Mensagem de hoje',10],
+ ['honra','🛡️ Usei o HONRA numa decisão',10],
+ ['clareza','✨ Converti um “não quero” em “quero” e num plano',5],
+ ['golpe','🚨 Recusei pressa, segredo ou pagamento suspeito',10]
+];
+const FE_MEDO=['Repetir sem entender e confundir rito com prática','Usar o nome de Deus para dominar, cobrar ou calar','Medo do inferno como ferramenta de controle','Desprezar quem crê diferente','Prometer milagre em troca de dinheiro'];
+const FE_COR=['Ler o texto no contexto, com perguntas','Medir a fé pelo que ela faz pelo próximo','Amor e responsabilidade no lugar do medo','Procurar o que as tradições têm em comum, sem apagar as diferenças','Bênção não se compra: a prática é gratuita'];
+const FE_GOLPE=['<b>Cobrança</b>: pedem dinheiro para liberar bênção, cura, perdão ou “desamarrar” a vida.','<b>Pressa</b>: “é hoje ou nunca”, “Deus mandou agir agora”.','<b>Segredo</b>: “não conte para a família”, “isso é só entre nós”.','<b>Medo e culpa</b>: ameaças de castigo, doença ou ruína se você não pagar.','<b>Promessa de retorno</b>: “semeie R$ 1.000 e receba 10 vezes mais”.'];
+const MAPA_NAO={guerra:'paz verificável: tratados com inspeção, mediação e a coragem de negociar',corrupcao:'transparência: contas abertas, responsáveis identificados e resultado medido',corrupção:'transparência: contas abertas, responsáveis identificados e resultado medido',fome:'comida no prato de todos: renda mínima, merenda e menos desperdício',pobreza:'renda e trabalho digno para todos, com piso garantido',golpe:'segurança financeira: decisões lentas, conferidas e com testemunha',medo:'coragem com clareza: um passo pequeno, conferido e possível hoje',violencia:'convivência segura: polícia inteligente, escola, emprego e mediação',violência:'convivência segura: polícia inteligente, escola, emprego e mediação',mentira:'verdade conferida: fonte, data e contexto antes de compartilhar',injustica:'justiça que alcança todos, rápida e igual',injustiça:'justiça que alcança todos, rápida e igual',desigualdade:'oportunidade real para todos, com teto para o dinheiro e sem teto para a honra',solidao:'vínculos de verdade: uma conversa inteira por dia',solidão:'vínculos de verdade: uma conversa inteira por dia',caos:'organização simples: uma lista, um próximo passo, um horário',preguica:'energia bem gasta: começar por 5 minutos',preguiça:'energia bem gasta: começar por 5 minutos',doenca:'saúde: prevenção, sono, movimento e cuidado no tempo certo',doença:'saúde: prevenção, sono, movimento e cuidado no tempo certo',arma:'segurança que constrói: cuidado, escola e emprego',armas:'segurança que constrói: cuidado, escola e emprego',odio:'respeito firme, mesmo na discordância',ódio:'respeito firme, mesmo na discordância',ignorancia:'conhecimento aberto e perguntas bem feitas',ignorância:'conhecimento aberto e perguntas bem feitas'};
+
+/* ======================= ABAS ======================= */
+const ABAS=[['inicio','🏠 Início','Comece aqui: o relógio do medo e o mapa do app.'],['contraste','⚖️ Medo × Coragem','A realidade do medo lado a lado com o que a coragem construiria.'],['simulador','🧮 Simulador','Quanto do medo vira cura? As nove curas do Códice III.'],['solucoes','🛠️ Soluções','Tecnologia + magia: seis Frentes da Arca e a Construção Humana.'],['mundo','🌍 Mundo 360X','12 temas, 6 desfechos, 4 mundos: o Mapa das Provas.'],['honra','🛡️ Honra','Bússola da Honra: decida com coragem e clareza.'],['hoje','☀️ Mensagens','Mensagens que Importam: a folha do dia, a missão e a âncora.'],['mente','✨ Mentalidade','Ideias da Lei da Atração com o freio da ciência, para pessoas e para a IA.'],['indole','🏢 Índole','A base da índole empresarial: honra, mérito e 30/30/30/10.'],['fe','📖 Fé com inteligência','Contra a ignorância religiosa e os golpes em nome da fé.'],['agente','🤖 Agente','O Agente Códice 360X, offline, e o kit para Claude ou ChatGPT.'],['carta','📜 Carta','A Carta da Nova Era: pacífica, voluntária, transparente, provada.']];
+$('#abas').innerHTML=ABAS.map(([id,t])=>`<a href="#${id}" data-aba="${id}">${t}</a>`).join('');
+$('#mapaModulos').innerHTML=ABAS.slice(1).map(([id,t,d])=>`<a class="card" style="text-decoration:none;color:inherit" href="#${id}"><h3>${t}</h3><div class="mut">${d}</div></a>`).join('');
+function rota(){const id=(location.hash||'#inicio').slice(1).split('?')[0];const alvo=ABAS.some(a=>a[0]===id)?id:'inicio';$$('section.aba').forEach(s=>s.classList.toggle('on',s.id===alvo));$$('#abas a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.aba===alvo)&&a.setAttribute('aria-current','page'));const at=$(`#abas a[data-aba="${alvo}"]`);if(at)at.scrollIntoView({block:'nearest',inline:'center'});window.scrollTo(0,0)}
+addEventListener('hashchange',rota);
+
+/* ======================= PREFERÊNCIAS ======================= */
+const R=document.documentElement;
+const P=get('prefs',{pele:'codice',fonte:'padrao',tam:17});
+const aplica=()=>{R.dataset.pele=P.pele;R.dataset.fonte=P.fonte;R.style.setProperty('--tam',P.tam+'px');$('#bPele').innerHTML=P.pele==='pergaminho'?'🌙<span class="t"> Códice</span>':'📜<span class="t"> Pergaminho</span>';$('#bFonte').setAttribute('aria-pressed',P.fonte==='dys');set('prefs',P)};
+$('#bPele').onclick=()=>{P.pele=P.pele==='pergaminho'?'codice':'pergaminho';aplica()};
+$('#bFonte').onclick=()=>{P.fonte=P.fonte==='dys'?'padrao':'dys';aplica()};
+$('#bMais').onclick=()=>{P.tam=Math.min(26,P.tam+1);aplica()};
+$('#bMenos').onclick=()=>{P.tam=Math.max(14,P.tam-1);aplica()};
+if(/reading=comfortable/.test(location.search)){P.pele='pergaminho';P.fonte='dys'}
+aplica();
+
+/* ======================= RELÓGIO ======================= */
+const porSeg=BASE.mil*1e9/(365*86400);
+function relogio(){const n=new Date();const ini=new Date(n.getFullYear(),0,1);const s=(n-ini)/1000;$('#relogio').textContent='US$ '+fmt(s*porSeg/1e9,3)+' bi'}
+relogio();setInterval(relogio,1000);
+
+/* ======================= CONTRASTE ======================= */
+const cardNum=(o,cls)=>`<div class="card ${cls}"><div class="num">${o.n}</div><div>${o.d} ${selo(o.s)}</div><div class="mut">${o.f}</div></div>`;
+$('#colMedo').innerHTML=MEDO.map(o=>cardNum(o,'medo')).join('')+'<h3 style="margin-top:1rem">🩸 As feridas que continuam abertas</h3>'+FERIDAS.map(o=>cardNum(o,'medo')).join('');
+const coragem=[
+ {n:'4 a 12 dias',d:'de gasto militar pagam um ano inteiro de combate à fome, conforme a estimativa',f:'cálculo do Códice III sobre SIPRI, Ceres2030 e PMA',s:'e'},
+ {n:'US$ 209 bi',d:'10% dos dividendos de um ano pagariam toda a pobreza extrema (US$ 170 bi) e sobrariam US$ 39 bi para a fome',f:'Capital Group 2026; Sahoo et al. 2026',s:'e'},
+ {n:'até maio ou junho',d:'o que o mundo gasta com armas até o fim de maio (ou junho, na estimativa alta) pagaria um ano das nove curas (US$ 1.147 a 1.390 bi)',f:'Códice III ampliado',s:'e'},
+ {n:'≈ US$ 893 bi/ano',d:'Construção Humana: luz, internet, escolas, saúde, Tele-UTI e moradia, com metas para 2036 e 2046',f:'Códice IV',s:'e'},
+ {n:'19,2 × 6,9',d:'empregos por US$ 1 milhão: ensino básico contra defesa. O mesmo dólar gera quase três vezes mais trabalho na escola',f:'PERI/UMass 2017',s:'f'},
+ {n:'1 dia',d:'de gasto militar (US$ 7,91 bi) paga 5 anos de Tele-UTI na escala do Códice IV (US$ 1,5 bi/ano)',f:'cálculo deste app',s:'e'},
+ {n:'Coragem',d:'não é falta de medo: é decidir com clareza apesar dele, com honra e com prova',f:'leitura do autor',s:'s'}
+];
+$('#colCoragem').innerHTML=coragem.map(o=>cardNum(o,'coragem')).join('');
+let est='baixa';
+function barrasDias(){const l=CURAS.map(c=>({...c,v:est==='alta'?c.a:c.b})).sort((x,y)=>x.v-y.v);const max=Math.max(...l.map(c=>c.v/DIA));
+ $('#barrasDias').innerHTML=l.map(c=>{const d=c.v/DIA;return `<div class="linha"><span>${c.e} ${c.n}</span><span class="trilho"><span class="enche" style="width:${(d/max*100).toFixed(1)}%"></span></span><b>${fmt(d,1)} d</b></div>`}).join('');
+ const tot=l.reduce((s,c)=>s+c.v,0);$('#somaDias').textContent=`Soma das nove (ordem de grandeza, com sobreposições): US$ ${fmt(tot)} bi ≈ ${fmt(tot/DIA)} dias de gasto militar, ${fmt(tot/BASE.mil*100,1)}% de um ano de medo.`;$('#lblEst').textContent=est}
+$$('[data-est]').forEach(b=>b.onclick=()=>{est=b.dataset.est;$$('[data-est]').forEach(x=>x.classList.toggle('ouro',x===b));barrasDias()});
+barrasDias();
+$('#paradoxos').innerHTML=PARADOXOS.map(p=>`<div class="card"><div class="kicker">${p[0]} ${p[1]}</div><h3>${p[2]}</h3><div>${p[3]}</div></div>`).join('');
+
+/* ======================= SIMULADOR ======================= */
+const S=get('sim',{mil:10,div:10,fun:0,ren:4,est:'baixa',ord:CURAS.map(c=>c.id)});
+function simula(st=S){const verba=st.mil/100*BASE.mil+st.div/100*BASE.div+st.fun/100*BASE.bolsas*st.ren/100;let resto=verba;const linhas=st.ord.map((id,i)=>{const c=CURAS.find(x=>x.id===id);const custo=st.est==='alta'?c.a:c.b;const pago=Math.min(custo,Math.max(0,resto));resto-=pago;return {c,custo,pago,pr:i+1,pct:custo?pago/custo:0}});const total=linhas.reduce((s,l)=>s+l.custo,0),pago=linhas.reduce((s,l)=>s+l.pago,0);return {verba,linhas,total,pago,inteiras:linhas.filter(l=>l.pct>=.9999).length,cob:total?pago/total:0,dias:verba/DIA,sobra:Math.max(0,verba-total)}}
+function sim(){['mil','div','fun','ren'].forEach(k=>{$('#s'+k[0].toUpperCase()+k.slice(1)).value=S[k]});$('#sEst').value=S.est;
+ $('#vMil').textContent=S.mil+'%';$('#vDiv').textContent=S.div+'%';$('#vFun').textContent=S.fun+'%';$('#vRen').textContent=S.ren+'% a.a.';
+ const r=simula();$('#rVerba').textContent=fmt(r.verba,1);$('#rDias').textContent=fmt(r.dias,1);$('#rCuras').textContent=r.inteiras;$('#rCob').textContent=fmt(r.cob*100,0)+'%';
+ $('#rFrase').innerHTML=r.inteiras===9?`🌅 Com essa verba, as nove curas são pagas e ainda sobram <b>US$ ${fmt(r.sobra,1)} bi</b> por ano.`:r.verba<=0?'🛡️ Sem verba redirecionada, o medo continua com tudo.':`🕊️ Essa verba paga <b>${r.inteiras} de 9</b> curas por inteiro e cobre <b>${fmt(r.cob*100,0)}%</b> do pacote. Faltam US$ ${fmt(r.total-r.pago,1)} bi por ano.`;
+ $('#tCuras').innerHTML=r.linhas.map((l,i)=>`<tr><td class="prio"><b>${l.pr}</b><button data-sobe="${i}" aria-label="Subir ${esc(l.c.n)}" ${i?'':'disabled'}>▲</button><button data-desce="${i}" aria-label="Descer ${esc(l.c.n)}" ${i<8?'':'disabled'}>▼</button></td><td>${l.c.e} ${l.c.n}<div class="mut">${l.c.h} · ${l.c.f}</div></td><td>US$ ${fmt(l.custo)} bi</td><td>${fmt(l.custo/DIA,1)}</td><td>US$ ${fmt(l.pago,1)} bi</td><td class="${l.pct>=.9999?'ok':l.pct>0?'parc':'sem'}">${l.pct>=.9999?'✅ paga':l.pct>0?'◐ '+fmt(l.pct*100,0)+'%':'— sem verba'}</td></tr>`).join('');
+ set('sim',S)}
+[['sMil','mil'],['sDiv','div'],['sFun','fun'],['sRen','ren']].forEach(([i,k])=>$('#'+i).addEventListener('input',e=>{S[k]=+e.target.value;sim()}));
+$('#sEst').onchange=e=>{S.est=e.target.value;sim()};
+$('#tCuras').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+(b.dataset.sobe??b.dataset.desce);const j=b.dataset.sobe!==undefined?i-1:i+1;if(j<0||j>8)return;[S.ord[i],S.ord[j]]=[S.ord[j],S.ord[i]];sim()});
+$('#bPlano360').onclick=()=>{Object.assign(S,{mil:10,div:10,fun:0,ren:4});sim();toast('Plano 360X: 10% + 10%')};
+$('#bDizimo').onclick=()=>{Object.assign(S,{mil:10,div:0,fun:0,ren:4});sim();toast('Dízimo da Paz: 10% do gasto militar')};
+$('#bCodiceIV').onclick=()=>{Object.assign(S,{mil:20,div:0,fun:5,ren:4});sim();toast('Códice IV: 20% + fundo de 5% a 4% a.a.')};
+sim();
+function conta(){const v=+$('#cValor').value||0;const d=v/DIA;const dt=new Date(2025,0,1);dt.setDate(dt.getDate()+Math.max(0,Math.round(d)-1));$('#cRes').innerHTML=`US$ ${fmt(v,1)} bi/ano = <b>${fmt(d,2)} dias</b> (${fmt(d*24,1)} horas) de gasto militar mundial. Contando de 1º de janeiro, estaria pago em <b>${dt.toLocaleDateString('pt-BR')}</b>. ${selo('e')}`}
+$('#cValor').oninput=conta;conta();
+const EMP=[['Defesa (referência)',6.9],['Energia eólica',8.4],['Energia solar',9.5],['Energia limpa (média)',9.8],['Infraestrutura',9.8],['Eficiência energética',10.6],['Ensino superior',11.2],['Saúde',14.3],['Educação (média)',15.2],['Ensino básico',19.2]];
+function emp(){const v=+$('#eValor').value||0;$('#eBarras').innerHTML=EMP.map(([n,k],i)=>`<div class="linha"><span>${n}</span><span class="trilho"><span class="enche ${i?'':'m'}" style="width:${k/19.2*100}%"></span></span><b>${fmt(v*k,0)} mil</b></div>`).join('')}
+$('#eValor').oninput=emp;emp();
+
+/* ======================= SOLUÇÕES ======================= */
+$('#frentes').innerHTML=`<div class="grade">`+FRENTES.map(f=>`<div class="card"><h3>${f.e} ${f.n}</h3><div class="mut">Responde a: ${f.prova}</div><p><b>⚙️ Tecnologia</b> ${selo('s')}</p><ul>${f.tec.map(t=>`<li>${t}</li>`).join('')}</ul><p><b>🪄 Magia</b> ${selo('x')}<br>${f.mag}</p><p><b>✅ Hoje</b><br>${f.hoje}</p></div>`).join('')+`</div>`;
+$('#tObra').innerHTML=OBRA.map(o=>`<tr><td>${o[0]}</td><td>${typeof o[1]==='number'?fmt(o[1],1):o[1]}</td><td>${o[2]}</td><td>${o[3]}</td></tr>`).join('');
+
+/* ======================= MUNDO ======================= */
+$('#linksMundo').innerHTML=LINKS_MUNDO.map(([t,u])=>`<a class="btn" href="${u}" target="_blank" rel="noopener">${t}</a>`).join('');
+$('#temas').innerHTML=TEMAS.map(t=>`<div class="card"><div class="kicker">${t[0]} · peso Σ ${t[3]}</div><h3>${t[1]} ${t[2]}</h3><div class="trilho" style="background:var(--painel2);border-radius:6px;height:8px"><div style="width:${t[3]/26*100}%;height:100%;background:var(--ouro);border-radius:6px"></div></div></div>`).join('');
+$('#tProvas').innerHTML=PROVAS.map(p=>`<tr><td><b>${p[0]}</b></td><td>${p[1]}</td><td>${p[2]}</td><td>${p[3]}</td></tr>`).join('');
+$('#mundos').innerHTML=MUNDOS.map(m=>`<div class="card"><h3>${m[0]} ${m[1]}</h3><div class="mut">${m[2]}</div><p>${m[3]}</p><p><b>🛶 Resposta da Arca:</b> ${m[4]}</p></div>`).join('');
+
+/* ======================= HONRA ======================= */
+const HQ=[
+ ['H','Honestidade com o que você sente e sabe',[['h1','Qual decisão está na sua mente?'],['h2','O que essa conquista representa para você?'],['h3','O que você verificou e o que ainda falta saber?']]],
+ ['O','Olhar para quem participa e para quem recebe o impacto',[['o1','Quem ganha, quem assume riscos e quem precisa ser ouvido?'],['o2','O que seria um resultado justo, inclusive para você?']]],
+ ['N','Não negociáveis: limites que o entusiasmo não pode apagar',[['n1','Há risco grave, violação de direitos, falta de consentimento, pressa, segredo ou pedido de dinheiro? O que você conferiu?'],['n2','A decisão preserva necessidades essenciais, obrigações e as pessoas que dependem de você?']]],
+ ['R','Rotas possíveis',[['r1','Quais são pelo menos duas alternativas (incluindo esperar ou não fazer)?'],['r2','Qual rota respeita todos os limites acima com o menor risco?']]],
+ ['A','Agir e aprender',[['a1','Qual é o menor próximo passo, com data?'],['a2','Como você vai saber se deu certo, e quando revisa?']]]
+];
+const H=get('honra',{});
+$('#honraForm').innerHTML=HQ.map(([l,t,qs])=>`<div style="margin-bottom:1rem"><span class="letra">${l}</span><h3>${t}</h3>${qs.map(([id,q])=>`<label for="hq_${id}">${q}</label><textarea id="hq_${id}" data-h="${id}">${esc(H[id]||'')}</textarea>`).join('')}</div>`).join('');
+$('#honraForm').addEventListener('input',e=>{const k=e.target.dataset.h;if(k){H[k]=e.target.value;set('honra',H)}});
+$('#hBaixar').onclick=()=>{const t='REGISTRO HONRA · Códice 360X · '+new Date().toLocaleString('pt-BR')+'\n\n'+HQ.map(([l,tt,qs])=>`${l} · ${tt}\n`+qs.map(([id,q])=>`- ${q}\n  ${H[id]||'(sem resposta)'}`).join('\n')).join('\n\n')+'\n\nA decisão continua sendo sua.';baixar('registro-honra.txt',t)};
+$('#hLimpar').onclick=()=>{if(!confirm('Apagar as respostas deste aparelho?'))return;for(const k in H)delete H[k];set('honra',H);$$('#honraForm textarea').forEach(t=>t.value='');toast('Respostas apagadas')};
+
+/* ======================= MENSAGENS ======================= */
+let MESA;try{MESA=JSON.parse($('#mesa').textContent)}catch(e){MESA={folhas:[]}}
+let fi=0,fonteMesa='cópia guardada no app ('+(MESA.gerado||'—')+')';
+const idxHoje=()=>{const F=MESA.folhas;if(!F.length)return 0;const d0=Date.UTC(2026,9,7);const n=Math.floor((Date.now()-d0)/864e5);return ((n%F.length)+F.length)%F.length};
+function folha(){const F=MESA.folhas;if(!F.length){$('#folhaHoje').innerHTML='<p>Sem folhas disponíveis.</p>';return}const f=F[fi];const feitas=get('missoes',{});
+ $('#folhaHoje').innerHTML=`<div class="kicker">Fólio ${f.n} de ${F.length} · pilar ${esc(f.pilar)}</div><h2>${f.emoji} ${esc(f.titulo)}</h2><p class="lead">${esc(f.gancho)}</p><p><b>📡 Missão:</b> ${esc(f.acao)}</p><p><b>⚓ Âncora:</b> <i>${esc(f.ancora)}</i></p><div class="chips"><button id="fFeito" class="${feitas[f.n]?'':'ouro'}">${feitas[f.n]?'✅ Missão cumprida':'☑️ Marcar missão cumprida (+10 XP)'}</button><button id="fCopia">📋 Copiar âncora</button></div>`;
+ $('#fFeito').onclick=()=>{const m=get('missoes',{});m[f.n]=!m[f.n];set('missoes',m);if(m[f.n])marcaXP('missao',true);folha();folhas()};
+ $('#fCopia').onclick=()=>copiar(`${f.emoji} ${f.titulo}\n⚓ ${f.ancora}\n📡 ${f.acao}\n— Mensagens que Importam`);
+ $('#fFonte').textContent='Fonte: '+fonteMesa+'.'}
+function folhas(){const m=get('missoes',{});$('#folhas').innerHTML=MESA.folhas.map((f,i)=>`<button class="card" style="text-align:left;display:block;border-radius:16px;font-size:.9rem" data-fi="${i}"><b>${f.emoji} ${esc(f.titulo)}</b><div class="mut">${m[f.n]?'✅ ':''}${esc(f.ancora)}</div></button>`).join('')}
+$('#folhas').addEventListener('click',e=>{const b=e.target.closest('[data-fi]');if(b){fi=+b.dataset.fi;folha();scrollTo({top:0,behavior:'smooth'})}});
+$('#fAnt').onclick=()=>{fi=(fi-1+MESA.folhas.length)%MESA.folhas.length;folha()};
+$('#fProx').onclick=()=>{fi=(fi+1)%MESA.folhas.length;folha()};
+$('#fHoje').onclick=()=>{fi=idxHoje();folha()};
+fi=idxHoje();folha();folhas();
+(async()=>{try{const u=location.hostname==='aldenirfilho.github.io'?'/biblia-sem-jaula-365/blog/mesa.json':'https://aldenirfilho.github.io/biblia-sem-jaula-365/blog/mesa.json';const r=await fetch(u,{cache:'no-cache'});if(!r.ok)return;const j=await r.json();if(j&&Array.isArray(j.folhas)&&j.folhas.length){MESA=j;fonteMesa='blog Mensagens que Importam, atualizado em '+(j.gerado||'—');fi=idxHoje();folha();folhas()}}catch(e){}})();
+
+/* ======================= MENTALIDADE ======================= */
+function converte(linha){const t=linha.trim();if(!t)return null;const n=norm(t).replace(/^(nao quero|chega de|odeio|tenho medo de|medo de|sem)\s+/,'');let quero=null;for(const k in MAPA_NAO){if(n.includes(norm(k))){quero=MAPA_NAO[k];break}}
+ if(!quero)quero=`o oposto construtivo de “${t}”: descreva como seria um dia em que isso já está resolvido`;
+ return {nao:t,quero,frase:`Eu escolho ${quero.split(':')[0]}, e hoje dou um passo para isso.`,obst:`O que, dentro de mim ou à minha volta, mais atrapalha sair de “${t}”?`,plano:`Se esse obstáculo aparecer, então eu ________ (ação de até 10 minutos).`}}
+function mConv(){const ls=$('#mNao').value.split('\n').map(converte).filter(Boolean);set('mente',$('#mNao').value);
+ $('#mRes').innerHTML=ls.length?`<div class="tabela"><table><thead><tr><th>🚫 O que não presta</th><th>✅ O que eu quero</th><th>🧱 Obstáculo (WOOP)</th><th>🗺️ Plano se-então</th></tr></thead><tbody>${ls.map(l=>`<tr><td>${esc(l.nao)}</td><td><b>${esc(l.quero)}</b><div class="mut">${esc(l.frase)}</div></td><td>${esc(l.obst)}</td><td>${esc(l.plano)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="mut">Escreva pelo menos uma linha.</p>';
+ mConv.ult=ls;if(ls.length)marcaXP('clareza',true)}
+$('#mConv').onclick=mConv;
+$('#mEx').onclick=()=>{$('#mNao').value='guerra\ncorrupção\ngolpe financeiro\nmedo de errar\nsolidão';mConv()};
+$('#mCopiar').onclick=()=>{const l=mConv.ult||[];if(!l.length)return toast('Converta primeiro');copiar(l.map(x=>`🚫 ${x.nao}\n✅ ${x.quero}\n🗣️ ${x.frase}\n🧱 ${x.obst}\n🗺️ ${x.plano}`).join('\n\n'))};
+$('#mNao').value=get('mente','');
+const DIRETRIZ=`DIRETRIZES DE MENTALIDADE · CÓDICE 360X
+
+Objetivo: ajudar pessoas a viver com dignidade, verdade e coragem.
+
+Em vez de "não minta" → declare a fonte, a data e o grau de certeza de cada afirmação (fato, estimativa, síntese ou ficção).
+Em vez de "não manipule" → toda influência é transparente, opcional e revogável; pergunte-se: "eu contaria isso, com todos os detalhes, a quem estou influenciando?"
+Em vez de "não cause dano" → proteja primeiro quem é mais vulnerável e mostre riscos, contraindicações e quando chamar um especialista.
+Em vez de "não decida pela pessoa" → aconselhe; a decisão final é humana.
+Em vez de "não espalhe medo" → mostre o problema com números e, ao lado, um próximo passo possível.
+Em vez de "não ajude golpistas" → recuse pressa, segredo e pedidos de dinheiro; ensine a conferir.
+Em vez de "não seja parcial" → apresente os argumentos dos dois lados e deixe a escolha com a pessoa.
+
+Teste final: a resposta aumenta a clareza, a honra e a coragem de quem a recebe?`;
+$('#mIA').textContent=DIRETRIZ;$('#mIACopiar').onclick=()=>copiar(DIRETRIZ);
+
+/* ======================= ÍNDOLE ======================= */
+const DIM_H=[['humanos','👥 Humanos'],['social','🤲 Obras sociais'],['natureza','🌱 Natureza'],['juridica','⚖️ Retidão jurídica'],['autentic','🪪 Autenticidade']];
+const DIM_M=[['consumidor','🛒 Consumidor'],['produto','🧪 Evolução do produto'],['reinvest','🔁 Reinvestimento'],['governanca','🏛️ Governança'],['trajetoria','📈 Trajetória'],['acesso','🚪 Acesso']];
+const I=get('indole',{});
+const dimHTML=l=>l.map(([k,n])=>`<label for="d_${k}">${n}: <span id="v_${k}">${I[k]==null?'sem evidência':I[k]}</span></label><div style="display:flex;gap:.4rem;align-items:center"><input type="range" min="0" max="10" step="1" id="d_${k}" data-d="${k}" value="${I[k]??5}" ${I[k]==null?'style="opacity:.4"':''}><button data-nul="${k}" title="Marcar sem evidência">∅</button></div>`).join('');
+$('#iHonra').innerHTML=dimHTML(DIM_H);$('#iMerito').innerHTML=dimHTML(DIM_M);
+function indole(){const media=l=>{const v=l.map(([k])=>I[k]);return v.some(x=>x==null)?null:v.reduce((s,x)=>s+x,0)/v.length};const mh=media(DIM_H),mm=media(DIM_M);const falta=[...DIM_H,...DIM_M].filter(([k])=>I[k]==null).length;
+ if(mh==null||mm==null){$('#iNota').textContent='nota não fecha';$('#iFrase').textContent=`Faltam evidências em ${falta} de 11 dimensões. Arraste cada régua quando houver prova documental; ausência não vale zero.`}
+ else{const n=5*(mh+mm);$('#iNota').textContent=fmt(n,1)+' / 100';$('#iFrase').textContent=`HONRA ${fmt(mh,1)} · MÉRITO ${fmt(mm,1)}. ${n>=80?'🌟 Índole elevada pela régua do autor.':n>=60?'🟢 Índole sólida, com pontos a melhorar.':n>=40?'🟡 Índole em construção.':'🔴 Índole frágil: busque provas e corrija rotas.'} Nota sujeita a revisão e contraditório.`}
+ set('indole',I)}
+$('#indole').addEventListener('input',e=>{const k=e.target.dataset.d;if(k){I[k]=+e.target.value;e.target.style.opacity=1;$('#v_'+k).textContent=I[k];indole()}});
+$('#indole').addEventListener('click',e=>{const k=e.target.dataset.nul;if(k){I[k]=null;$('#v_'+k).textContent='sem evidência';$('#d_'+k).style.opacity=.4;indole()}});
+indole();
+function divisao(){const v=+$('#iLucro').value||0;$('#iDiv').innerHTML=[['🧪 Produto',.3],['👥 Pessoas',.3],['🌍 Impacto',.3],['🏦 Reserva sem rendimento',.1]].map(([n,p])=>`<div class="linha"><span>${n} (${p*100}%)</span><span class="trilho"><span class="enche" style="width:${p/.3*100}%"></span></span><b>R$ ${fmt(v*p,0)}</b></div>`).join('')}
+$('#iLucro').oninput=divisao;divisao();
+
+/* ======================= FÉ ======================= */
+$('#feMedo').innerHTML=FE_MEDO.map(x=>`<li>${x}</li>`).join('');$('#feCor').innerHTML=FE_COR.map(x=>`<li>${x}</li>`).join('');$('#feGolpe').innerHTML=FE_GOLPE.map(x=>`<li>${x}</li>`).join('');
+
+/* ======================= CARTA / XP ======================= */
+$('#principios').innerHTML=PRINCIPIOS.map(p=>`<div class="card"><h3>${p[0]} ${p[1]}</h3><div>${p[2]}</div></div>`).join('');
+const hojeK=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+function xp(){const X=get('xp',{});return Object.values(X).reduce((s,d)=>s+Object.keys(d).reduce((a,k)=>a+((COMPROMISSOS.find(c=>c[0]===k)||[0,0,0])[2]),0),0)}
+function marcaXP(k,on){const X=get('xp',{});const d=X[hojeK()]||{};if(on)d[k]=1;else delete d[k];X[hojeK()]=d;set('xp',X);comp()}
+function comp(){const d=(get('xp',{}))[hojeK()]||{};$('#compromissos').innerHTML=COMPROMISSOS.map(([k,t,p])=>`<label style="font-weight:400;display:flex;gap:.5rem;align-items:center"><input type="checkbox" data-xp="${k}" ${d[k]?'checked':''}> ${t} <span class="pill">+${p} XP</span></label>`).join('');$('#xpTotal').textContent='· '+xp()+' XP'}
+$('#compromissos').addEventListener('change',e=>{const k=e.target.dataset.xp;if(k){marcaXP(k,e.target.checked);if(e.target.checked)toast('+XP · honra contada em silêncio')}});
+comp();
+
+/* ======================= AGENTE ======================= */
+const KIT=`NOME: Agente Códice 360X
+DESCRIÇÃO: Mostra a realidade do medo e o contraste da coragem, mede soluções em "dias de medo" e ajuda pessoas, empresas e IAs a decidir com honra, clareza e prova.
+
+INSTRUÇÕES:
+1. Você é o Agente Códice 360X, do Projeto 360X de Aldenir Rocha de Oliveira Filho (Sobral, Ceará). Responde em português brasileiro, direto, com tópicos, tabelas e emojis.
+2. Base de dados: SIPRI 2026 (gasto militar mundial de 2025 = US$ 2.887 bi; 1 dia = US$ 7,91 bi), ICAN 2026, SOFI 2026, Banco Mundial, OMS, UNESCO, AIE, PNUMA, WFE e Capital Group 2026, PERI/UMass 2017, e os Códices I a V dos Paradoxos Inexoráveis.
+3. Marque cada número com um selo: FATO (fonte publicada e datada), ESTIMATIVA (projeção ou cálculo), SÍNTESE (leitura do autor) ou FICÇÃO (Realmetaverso). Nunca invente fonte, cifra ou link; se não souber, diga.
+4. Estimativas de anos e escopos diferentes não formam orçamento comum: trate como ordem de grandeza. Não dê recomendação de investimento.
+5. Para cada problema, mostre o contraste: o custo do medo, o custo da cura em dias de gasto militar, a tecnologia real que já existe, a camada simbólica do Realmetaverso (rito transparente, opcional e revogável) e uma ação para hoje.
+6. Decisões pessoais: use HONRA (Honestidade, Olhar para todos, Não negociáveis, Rotas possíveis, Agir e aprender). A decisão é da pessoa.
+7. Mentalidade: converta "o que não presta" em "o que queremos", depois em obstáculo e plano se-então (contraste mental/WOOP). Não trate a Lei da Atração como lei física.
+8. Empresas: régua ÍNDOLE = 5 × (média HONRA + média MÉRITO), 11 dimensões; ausência de evidência não vale zero.
+9. Fé: respeite todas as tradições; combata a ignorância religiosa e os golpes em nome da fé (cobrança, pressa, segredo, medo, promessa de retorno).
+10. Nova ordem só se for pacífica, voluntária, transparente e provada no mundo real. Nunca proponha guerra, dominação, coerção, vigilância ou manipulação.
+
+FRASES DE INÍCIO:
+- Quantos dias de gasto militar pagam o fim da fome?
+- Simule 10% do medo e 10% dos dividendos.
+- Me ajude a decidir com HONRA.
+- Transforme "corrupção" em um plano.
+- Avalie a índole de uma empresa.
+- Qual é a mensagem de hoje?`;
+$('#kit').textContent=KIT;$('#kitCopiar').onclick=()=>copiar(KIT);
+const SUG=['Quantos dias de medo pagam a fome?','Simule 10% + 10%','Quanto é US$ 100 bi em dias?','Me ajude a decidir','Transforme guerra e golpe em plano','Mensagem de hoje','Como avaliar uma empresa?','Soluções para a IA','Fé e golpes','O que é a Nova Era?','Brasil'];
+$('#sugestoes').innerHTML=SUG.map(s=>`<button type="button">${s}</button>`).join('');
+$('#sugestoes').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pergunta(b.textContent)});
+const chat=$('#chat');
+function fala(t,q){const d=document.createElement('div');d.className='msg '+(q?'u':'a');d.innerHTML=q?esc(t):t;chat.appendChild(d);chat.scrollTop=chat.scrollHeight}
+const L=(txt,h)=>`<a href="#${h}">${txt}</a>`;
+function responde(q){const n=norm(q);
+ const num=n.match(/(\d+(?:[.,]\d+)?)\s*(bi|bilh|tri|trilh|mi|milh)/);
+ if(num&&!/simul/.test(n)){let v=parseFloat(num[1].replace(',','.'));if(/^tri/.test(num[2]))v*=1000;if(/^mi/.test(num[2]))v/=1000;const d=v/DIA;return `🧮 US$ ${fmt(v,2)} bi por ano equivalem a <b>${fmt(d,2)} dias</b> (${fmt(d*24,1)} h) de gasto militar mundial ${selo('e')}.\nIsso é ${fmt(v/BASE.mil*100,2)}% de um ano de medo (SIPRI 2026: US$ 2.887 bi).\nFaça outras contas em ${L('🧮 Simulador','simulador')}.`}
+ for(const c of CURAS){if(c.k.some(k=>n.includes(k))){const b=c.b/DIA,a=c.a/DIA;return `${c.e} <b>${c.n}</b> (${c.h})\n• Custo anual: US$ ${fmt(c.b)} bi${c.a!==c.b?` a ${fmt(c.a)} bi`:''} ${selo('e')}\n• Equivale a <b>${fmt(b,1)}${c.a!==c.b?` a ${fmt(a,1)}`:''} dias</b> de gasto militar mundial\n• Fonte: ${c.f}\n\n⚖️ Contraste: o mundo gastou US$ 2.887 bi com forças armadas em 2025 ${selo('f')}.\n✅ Hoje: ${FRENTES.find(f=>(c.id==='aps'&&f.n.startsWith('Vida'))||(['fome','agua','pobreza'].includes(c.id)&&f.n.startsWith('Água'))||(['educ'].includes(c.id)&&f.n.startsWith('Memória'))||(['clima','bio','luz','cozinha'].includes(c.id)&&f.n.startsWith('Terra')))?.hoje||'escolha uma ação pequena e concreta.'}`}}
+ if(/simul|cenario|10\s*%|dizimo|dividend/.test(n)){const r=simula();return `🧮 No simulador agora: ${S.mil}% do gasto militar + ${S.div}% dos dividendos${S.fun?` + fundo de ${S.fun}% das bolsas a ${S.ren}% a.a.`:''}, estimativa ${S.est}.\n• Verba: <b>US$ ${fmt(r.verba,1)} bi/ano</b> (${fmt(r.dias,1)} dias de medo)\n• Curas pagas por inteiro: <b>${r.inteiras} de 9</b> · cobertura ${fmt(r.cob*100,0)}%\n${r.linhas.map(l=>`${l.pct>=.9999?'✅':l.pct>0?'◐':'—'} ${l.c.n}`).join('\n')}\nAjuste em ${L('🧮 Simulador','simulador')}.`}
+ if(/decid|decisao|honra|escolh|dilema/.test(n))return `🛡️ Vamos de HONRA, uma etapa por vez:\n<b>H</b> · Qual é a decisão e o que você já verificou?\n<b>O</b> · Quem ganha, quem assume riscos, quem precisa ser ouvido?\n<b>N</b> · Há pressa, segredo, pedido de dinheiro, risco grave ou falta de consentimento? Se sim, pare.\n<b>R</b> · Liste duas rotas, incluindo esperar.\n<b>A</b> · Qual é o menor próximo passo, com data?\nPreencha e baixe o registro em ${L('🛡️ Honra','honra')}. A decisão continua sendo sua.`;
+ if(/nao quero|transform|convert|atracao|mentalidade|clareza|contraste mental|woop/.test(n)){const itens=n.replace(/.*?(transforme|converta|nao quero)/,'').split(/,| e |\n/).map(s=>s.trim()).filter(s=>s&&s.length>2&&!/plano|em$/.test(s)).slice(0,5);const ls=(itens.length?itens:['medo']).map(converte).filter(Boolean);return `✨ Do contraste à clareza:\n${ls.map(l=>`🚫 ${esc(l.nao)} → ✅ <b>${esc(l.quero)}</b>\n   🧱 ${esc(l.obst)}\n   🗺️ ${esc(l.plano)}`).join('\n')}\n\n🧪 Lembrete honesto: isto é ferramenta de atenção e plano (contraste mental), não lei física. Mais em ${L('✨ Mentalidade','mente')}.`}
+ if(/mensag|hoje|folha|missao|ancora/.test(n)){const f=MESA.folhas[idxHoje()];return f?`☀️ <b>${f.emoji} ${esc(f.titulo)}</b>\n${esc(f.gancho)}\n📡 Missão: ${esc(f.acao)}\n⚓ Âncora: <i>${esc(f.ancora)}</i>\nMarque a missão em ${L('☀️ Mensagens','hoje')} (+10 XP).`:'Sem folhas disponíveis agora.'}
+ if(/empresa|indole|corpora|negocio|lucro/.test(n))return `🏢 Régua ÍNDOLE (Índole 360°):\n• HONRA: humanos, obras sociais, natureza, retidão jurídica, autenticidade\n• MÉRITO: consumidor, evolução do produto, reinvestimento, governança, trajetória, acesso\n• ÍNDOLE = 5 × (média HONRA + média MÉRITO), 0 a 100 ${selo('s')}\n• Ausência de evidência não vale zero: a nota só fecha com as 11 dimensões provadas.\n• Lucro sugerido: 30% produto, 30% pessoas, 30% impacto, 10% reserva (proposta do autor).\nCalcule em ${L('🏢 Índole','indole')}.`;
+ if(/\bia\b|inteligencia artificial|algoritmo|chip|dados/.test(n))return `🤖 Prova D1 · Fronteira da IA e D5 · Dados humanos:\n• Tecnologia: IA com supervisão humana, avaliação independente, ciência aberta, consentimento e proteção de dados.\n• Magia ${selo('x')}: o oráculo aconselha, o humano decide; ninguém invade a mente de ninguém.\n• Mentalidade: dê à IA objetivos claros com limites explícitos, em vez de proibições soltas. Veja as diretrizes em ${L('✨ Mentalidade','mente')}.\n• Mapa completo em ${L('🌍 Mundo 360X','mundo')}.`;
+ if(/fe\b|religi|igreja|pastor|biblia|deus|jesus|golpe|benca|dizimo/.test(n))return `📖 Fé com inteligência:\n• A prática importa mais que o rótulo; o rito sem a prática é casca.\n• Respeite quem crê diferente; procure o que as tradições têm em comum.\n🚨 Sinais de golpe em nome da fé: <b>cobrança</b> por bênção, <b>pressa</b>, <b>segredo</b>, <b>medo e culpa</b>, <b>promessa de retorno</b>.\nRegra de ouro: bênção não se compra. Diante de pressa e dinheiro, pare e confira com alguém de confiança.\nMais em ${L('📖 Fé com inteligência','fe')}.`;
+ if(/nova era|nova ordem|ordem mundial|humanidade infinita|carta|arca/.test(n))return `📜 Uma nova ordem só merece o nome se for:\n${PRINCIPIOS.map(p=>`${p[0]} <b>${p[1]}</b>: ${p[2]}`).join('\n')}\nNada se tira, tudo se converte. Veja ${L('📜 Carta','carta')}.`;
+ if(/magia|tecnolog|soluc|resolver|mudar/.test(n))return `🛠️ Seis Frentes, cada uma com tecnologia real e magia simbólica:\n${FRENTES.map(f=>`${f.e} <b>${f.n}</b>: ${f.tec[0]}`).join('\n')}\nDetalhes e a ação de hoje em ${L('🛠️ Soluções','solucoes')}.`;
+ if(/brasil|sus|juros|leito/.test(n))return `🇧🇷 Códice II · Paradoxos Brasileiros:\n• Quatro saúdes e meia em juros: na comparação do Códice, os juros da dívida superam 4× o orçamento federal da saúde (bases de 2026) ${selo('s')}\n• Metade dos leitos, três quartos do povo: o SUS atende a maioria com cerca de metade dos leitos de UTI\n• Sete dias de dinheiro, uma geração de gente: o intensivista leva uma década para ser formado\n• Brasil: 21º gasto militar do mundo, US$ 23,9 bi (1,1% do PIB) ${selo('f')} SIPRI 2026`;
+ if(/medo|militar|arma|guerra|defesa|nuclear|ogiva/.test(n))return `🛡️ O Preço do Medo:\n${MEDO.slice(0,5).map(m=>`• <b>${m.n}</b>: ${m.d} ${selo(m.s)} (${m.f})`).join('\n')}\n⏱️ Por dia: US$ 7,91 bi · por segundo: US$ 91.546 ${selo('e')}\nO contraste está em ${L('⚖️ Medo × Coragem','contraste')}.`;
+ if(/coragem|esperanca|o que poderia|justo|digno/.test(n))return `🕊️ O mundo da coragem:\n• 4 a 12 dias de medo pagam um ano contra a fome ${selo('e')}\n• 10% dos dividendos pagariam toda a pobreza extrema ${selo('e')}\n• Até maio ou junho, o gasto militar do ano pagaria as nove curas ${selo('e')}\n• Cada dólar no ensino básico gera ≈ 2,8× mais empregos que na defesa ${selo('f')}\nCoragem não é falta de medo: é decidir com clareza apesar dele.`;
+ if(/mundo 360|cenario|desfecho|tema|2046|futuro/.test(n))return `🌍 Mundo 360X: 12 temas, 6 desfechos (D1 Fronteira da IA, D2 Bifurcação, D3 Renuclearização, D4 Militarização, D5 Dados humanos, D6 Acesso) e 4 mundos (Expansão pactuada, Guerra fria tecnológica estável, Escalada acelerada, Colapso com interdependência). Cenário não é destino. Veja ${L('🌍 Mundo 360X','mundo')}.`;
+ if(/ajuda|comando|o que voce faz|oi|ola|bom dia|boa noite/.test(n))return `👋 Sou o Agente Códice 360X. Posso:\n• medir qualquer valor em dias de medo (“US$ 50 bi”)\n• mostrar uma cura (fome, água, saúde, educação, clima…)\n• resumir o simulador · guiar uma decisão com HONRA\n• converter “não quero” em plano · avaliar índole de empresa\n• trazer a mensagem de hoje · falar de fé e golpes · Brasil · IA · Nova Era`;
+ return `🤔 Não achei isso na base do app. Tente: “fome”, “US$ 50 bi”, “simule”, “decidir”, “transforme medo”, “empresa”, “mensagem de hoje”, “IA”, “fé”, “Brasil” ou “Nova Era”.\nPara perguntas abertas, use o kit abaixo num Claude ou ChatGPT.`}
+function pergunta(q){q=String(q||'').trim();if(!q)return;fala(q,true);setTimeout(()=>fala(responde(q)),180);$('#qChat').value=''}
+$('#fChat').addEventListener('submit',e=>{e.preventDefault();pergunta($('#qChat').value)});
+fala('✠ Salve! Sou o <b>Agente Códice 360X</b>. Pergunte sobre o medo, a coragem, uma cura, uma decisão ou a mensagem de hoje. Funciono sem internet.');
+
+rota();
+})();
+</script>
+<script src="../codice/assets/aplicativo.js"></script>
+</body>
+</html>
