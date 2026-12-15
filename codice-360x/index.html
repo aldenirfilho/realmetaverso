@@ -223,7 +223,7 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
 
 <!-- ================= CONTRASTE ================= -->
 <section class="aba" id="contraste" aria-labelledby="h-contraste">
- <div class="kicker">Códices I a V · O Preço do Medo</div>
+ <div class="kicker">Códices I a VIII · O Preço do Medo</div>
  <h1 id="h-contraste">⚖️ Medo × Coragem</h1>
  <p class="lead">À esquerda, o mundo como ele gasta. À direita, o que um mundo justo, digno e corajoso escolheria construir com uma fração do mesmo dinheiro.</p>
  <div class="duo">
@@ -248,6 +248,26 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
  <h2>♾️ Os paradoxos que gritam</h2>
  <div class="grade" id="paradoxos"></div>
  <div class="aviso">🔎 <b>Por que não somamos “US$ 845 bi = 106 dias” como cifra atual?</b> O total dos PDFs junta estudos de datas e métodos diferentes, que podem se sobrepor. A Biblioteca dos Códices explica a revisão de 15/12/2026. <a href="https://aldenirfilho.github.io/realmetaverso/paradoxos/">Abrir a Biblioteca dos Paradoxos</a>.</div>
+</section>
+
+<!-- ================= PRONTUÁRIO ================= -->
+<section class="aba" id="prontuario" aria-labelledby="h-pront">
+ <div class="kicker">Códices VI a VIII · Sátira clínica com dados públicos</div>
+ <h1 id="h-pront">🩺 Prontuário 360X</h1>
+ <p class="lead">Cada governo no seu leito, com o diagnóstico satírico e o sinal clínico que os números mostram. O diagnóstico é sempre do governo ou do comando armado, <b>nunca do povo</b>: povos, crianças e vítimas não são pacientes.</p>
+ <div class="chips" id="dxFiltro"><button type="button" class="ouro" data-c="">Todos</button><button type="button" data-c="VI">Códice VI · Medo cruzado</button><button type="button" data-c="VII">Códice VII · Rússia × Ucrânia</button><button type="button" data-c="VIII">Códice VIII · Partição e Sudão</button></div>
+ <div class="grade" id="dxLeitos"></div>
+ <div class="aviso">🤓 <b>Glossário de plantão.</b> <b>Diarreia paradoxal</b>: escapa ao redor de um fecaloma; parece solto, está entupido. <b>Broncoaspiração</b>: o conteúdo vai ao pulmão. <b>Mutismo acinético</b>: acordado, mas não fala nem se move. <b>Anúria</b>: nada sai. <b>Acromegalia</b>: continua crescendo depois da idade adulta. <b>Glasgow 15</b>: grave, mas acordado e orientado. <b>CIVD</b>: o corpo sangra e coagula ao mesmo tempo, consumindo a si mesmo.</div>
+ <h2>📋 A Tábua dos Paradoxos nº 34 a 70</h2>
+ <div id="dxTabua"></div>
+ <h2>📚 Ler os códices</h2>
+ <div class="chips">
+  <a class="btn ouro" href="https://aldenirfilho.github.io/realmetaverso/paradoxos/pdf/Paradoxos-Inexoraveis_Colecao-Completa_Codices-I-a-VIII_2026-12-15.pdf">📚 Coleção I a VIII (110 págs)</a>
+  <a class="btn" href="https://aldenirfilho.github.io/realmetaverso/paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf">🐉 Códice VI</a>
+  <a class="btn" href="https://aldenirfilho.github.io/realmetaverso/paradoxos/pdf/Codice-VII_O-Gigante-e-o-Irmao_2026-12-15.pdf">🐻 Códice VII</a>
+  <a class="btn" href="https://aldenirfilho.github.io/realmetaverso/paradoxos/pdf/Codice-VIII_Irmaos-de-Particao_2026-12-15.pdf">🌊 Códice VIII</a>
+  <a class="btn" href="https://aldenirfilho.github.io/realmetaverso/paradoxos/#charges">🎨 As charges</a>
+ </div>
 </section>
 
 <!-- ================= SIMULADOR ================= -->
@@ -586,7 +606,40 @@ const PARADOXOS=[
  ['🇧🇷','Códice II','Sete dias de dinheiro, uma geração de gente','Dinheiro se libera em dias; intensivistas levam uma década para se formar.'],
  ['🌍','Códice III','Armados e inseguros','O gasto sobe pelo 11º ano e o mundo fica menos pacífico: o dilema da segurança.'],
  ['🌍','Códice III','Bombas mais caras que a fome','Só o gasto nuclear (US$ 119 bi) passa a estimativa anual mais alta contra a fome (US$ 93 bi).'],
- ['🌍','Códice III','O recurso mais escasso não é o dinheiro','Faltam confiança, gente formada e decisão política, mais do que verba.']
+ ['🌍','Códice III','O recurso mais escasso não é o dinheiro','Faltam confiança, gente formada e decisão política, mais do que verba.'],
+ ['🐉','Códice VI','Socialismo de menos de 1 dólar por dia','Na China, a aposentadoria mínima é de 163 yuans por mês; o Exército recebe ≈ 5,2 bi de yuans por dia.'],
+ ['🇺🇸','Códice VI','Bombas que custam a fome do mundo','Só as forças nucleares dos EUA custam US$ 94,6 bi por ano, o preço estimado de acabar com a fome.'],
+ ['🌍','Códice VI','Quem menos se arma mais morre','A África tem 2% das armas do mundo e 61% das mortes por aids.'],
+ ['🐻','Códice VII','O maior país do mundo quer mais terra','Com 17,1 mi km², a Rússia guerreia por menos de 1% de um vizinho 28 vezes menor.'],
+ ['💊','Códice VII','O quimioterápico virou míssil','O programa russo contra o câncer cai 91% enquanto defesa e segurança chegam a 44% do orçamento.'],
+ ['☢️','Códice VII','Quem entregou a bomba foi invadido','A Ucrânia entregou 1.900 ogivas em 1994 com garantias, inclusive da Rússia, que a invadiu.'],
+ ['🌊','Códice VIII','A Índia leva o nome do rio que ameaça secar','"Índia" vem de Sindhu, o Indo; em 2025 a Índia suspendeu o tratado que divide essas águas.'],
+ ['👶','Códice VIII','A bomba cresce, a criança não','Índia e Paquistão: ≈ 360 ogivas e 35% a 40% das crianças pequenas com nanismo por desnutrição.'],
+ ['🆘','Códice VIII','A maior crise do mundo cabe em 13 horas de armas','O apelo humanitário do Sudão (US$ 4,2 bi) custa ≈ 13 horas do gasto militar mundial; só 40% chegou.']
+];
+const DX=[
+ ['VI','🇺🇸','EUA','Diarreia Paradoxal','US$ 954 bi em armas; ajuda externa cortada pela metade.'],
+ ['VI','🇨🇳','China','Broncoaspiração + Diarreia','31 anos seguidos de alta militar; 109 jornalistas presos.'],
+ ['VI','🇰🇵','Coreia do Norte','Broncoaspiração Fecaloide','≈ 60 ogivas e 4 em cada 10 pessoas com fome.'],
+ ['VI','🇨🇺','Cuba','Diarreia Hoteleira','Hotéis vazios recebem 12× o que vai para saúde e escola.'],
+ ['VI','🇪🇺','União Europeia','Paralisia Catatônica e Mutismo Acinético','Fala, mas não age.'],
+ ['VI','🇧🇷','Brasil','Bipolaridade Geopolítica','Sem lado, apoia todos e não resolve. (Sentido figurado de oscilar entre polos.)'],
+ ['VI','🇺🇳','ONU','Omissa e Anúrica','Seis vetos sobre Gaza; orçamento cortado em 15%.'],
+ ['VI','🕍','Israel · Irã · Iraque','Fé Fecaloide e Encefalopatia Diarreica','US$ 218 bi em armas na região em 2025.'],
+ ['VI','⚠️','Hamas','Alucinação Religiosa Diarreica','7/10/2023; Gaza com ≈ 74.800 mortos. Sunita, armado pelo Irã xiita.'],
+ ['VI','🌍','África (vítima)','Choque Hemorrágico','2% das armas e 61% das mortes por aids. Não causou a doença.'],
+ ['VI','🦘','Austrália','Remissão com Sequela','8º IDH do mundo, mas com a ferida dos povos aborígenes.'],
+ ['VII','🐻','Rússia (Kremlin)','Acromegalia Imperial com Delírio Persecutório','17,1 mi km² e ainda cresce nas extremidades; câncer −91%, defesa 44% do orçamento.'],
+ ['VII','🇺🇦','Ucrânia (vítima)','Politrauma com Glasgow 15','Atingida por todos os lados, mas acordada, orientada e lutando.'],
+ ['VIII','🇮🇳','Índia (governo)','Hipertensão Nacionalista com Retenção Hídrica','A pressão sobe a cada crise e segura a água que devia correr ao vizinho.'],
+ ['VIII','🇵🇰','Paquistão (governo e militares)','Dependência Transfusional com Marca-passo Nuclear','24º programa do FMI; ≈ 170 ogivas.'],
+ ['VIII','🇸🇩','Sudão (Exército × RSF)','Coagulação Intravascular Disseminada','Sangra e coagula em 13 dos 18 estados; ≈ 14 mi deslocados.'],
+ ['VIII','🪙','Quem arma o Sudão de fora','Vetor Assintomático','Não adoece, nega a infecção e transmite a doença: o ouro sai, a arma entra.']
+];
+const TABUA=[
+ ['VI','O Cruzamento do Medo · China, EUA, Oriente Médio, África, Austrália',['Quem mais venceu a pobreza mais aumenta as armas','Socialismo de menos de 1 dólar por dia','O povo sem voz no país do povo','O Nobel morre preso, o arsenal cresce','Bombas que custam a fome do mundo','A corrida em que os dois perdem','Quem mais teme menos ajuda','Broncoaspiração fecaloide','Guerra de Deus entre irmãos de Abraão','Petróleo sobrando, confiança faltando','Líderes do medo, líderes presos','O arsenal teme a caneta','A paz é a defesa que soma','O medo se paga com a vida de quem não teme ninguém','Nenhum paciente aceita o tratamento','Quem menos se arma mais morre','Os piratas fizeram melhor que os nobres','O mártir é sempre o filho dos outros','Inimigos na teologia, aliados no ódio'],34],
+ ['VII','O Gigante e o Irmão · Rússia × Ucrânia',['O maior país do mundo quer mais terra','Os herdeiros do mesmo batismo matam uns aos outros','O quimioterápico virou míssil','Um por cento de terra, centenas de milhares de vidas','A guerra que diz proteger os filhos e mata os filhos','Quem entregou a bomba foi invadido; quem a guardou passa fome em paz','O palhaço governa melhor que os generais','Cristãos param de se matar só no Natal','Três anos de armas reconstruiriam o irmão inteiro'],53],
+ ['VIII','Irmãos de Partição · Índia × Paquistão e Sudão',['A Índia leva o nome do rio que ameaça secar','Falam a mesma língua, mas não se entendem','A bomba cresce, a criança não','Quem pede socorro ao FMI paga a própria bomba','Rios sobrevivem à guerra, não à paz armada','A bomba “regional” mata de fome o planeta','Sócios no golpe, inimigos na guerra','A maior crise do mundo cabe em 13 horas de armas','O ouro que sai do chão volta como bala'],62]
 ];
 const FRENTES=[
  {e:'🩺',n:'Vida e cuidado',prova:'D5 · Dados humanos (com Autonomia) e D4 · Militarização (com Mediação)',tec:['Tele-UTI e telemedicina com protocolos e supervisão de intensivista','Formação acelerada de profissionais de saúde e cuidado, com bolsas e retenção','Prontuário com consentimento e proteção de dados; genoma como bem da pessoa'],mag:'A Rede da Cura não para; o médico bruxo não cobra do paciente.',hoje:'Ensine hoje um cuidado simples a alguém (sinais de AVC, RCP, quando procurar ajuda).'},
@@ -644,7 +697,7 @@ const FE_GOLPE=['<b>Cobrança</b>: pedem dinheiro para liberar bênção, cura, 
 const MAPA_NAO={guerra:'paz verificável: tratados com inspeção, mediação e a coragem de negociar',corrupcao:'transparência: contas abertas, responsáveis identificados e resultado medido',corrupção:'transparência: contas abertas, responsáveis identificados e resultado medido',fome:'comida no prato de todos: renda mínima, merenda e menos desperdício',pobreza:'renda e trabalho digno para todos, com piso garantido',golpe:'segurança financeira: decisões lentas, conferidas e com testemunha',medo:'coragem com clareza: um passo pequeno, conferido e possível hoje',violencia:'convivência segura: polícia inteligente, escola, emprego e mediação',violência:'convivência segura: polícia inteligente, escola, emprego e mediação',mentira:'verdade conferida: fonte, data e contexto antes de compartilhar',injustica:'justiça que alcança todos, rápida e igual',injustiça:'justiça que alcança todos, rápida e igual',desigualdade:'oportunidade real para todos, com teto para o dinheiro e sem teto para a honra',solidao:'vínculos de verdade: uma conversa inteira por dia',solidão:'vínculos de verdade: uma conversa inteira por dia',caos:'organização simples: uma lista, um próximo passo, um horário',preguica:'energia bem gasta: começar por 5 minutos',preguiça:'energia bem gasta: começar por 5 minutos',doenca:'saúde: prevenção, sono, movimento e cuidado no tempo certo',doença:'saúde: prevenção, sono, movimento e cuidado no tempo certo',arma:'segurança que constrói: cuidado, escola e emprego',armas:'segurança que constrói: cuidado, escola e emprego',odio:'respeito firme, mesmo na discordância',ódio:'respeito firme, mesmo na discordância',ignorancia:'conhecimento aberto e perguntas bem feitas',ignorância:'conhecimento aberto e perguntas bem feitas'};
 
 /* ======================= ABAS ======================= */
-const ABAS=[['inicio','🏠 Início','Comece aqui: o relógio do medo e o mapa do app.'],['contraste','⚖️ Medo × Coragem','A realidade do medo lado a lado com o que a coragem construiria.'],['simulador','🧮 Simulador','Quanto do medo vira cura? As nove curas do Códice III.'],['solucoes','🛠️ Soluções','Tecnologia + magia: seis Frentes da Arca e a Construção Humana.'],['mundo','🌍 Mundo 360X','12 temas, 6 desfechos, 4 mundos: o Mapa das Provas.'],['honra','🛡️ Honra','Bússola da Honra: decida com coragem e clareza.'],['hoje','☀️ Mensagens','Mensagens que Importam: a folha do dia, a missão e a âncora.'],['mente','✨ Mentalidade','Ideias da Lei da Atração com o freio da ciência, para pessoas e para a IA.'],['indole','🏢 Índole','A base da índole empresarial: honra, mérito e 30/30/30/10.'],['fe','📖 Fé com inteligência','Contra a ignorância religiosa e os golpes em nome da fé.'],['agente','🤖 Agente','O Agente Códice 360X, offline, e o kit para Claude ou ChatGPT.'],['carta','📜 Carta','A Carta da Nova Era: pacífica, voluntária, transparente, provada.'],['caderno','🖍️ Caderno','Seus destaques, notas, nível e conquistas.']];
+const ABAS=[['inicio','🏠 Início','Comece aqui: o relógio do medo e o mapa do app.'],['contraste','⚖️ Medo × Coragem','A realidade do medo lado a lado com o que a coragem construiria.'],['prontuario','🩺 Prontuário','O diagnóstico de cada governo e os paradoxos nº 34 a 70 (Códices VI a VIII).'],['simulador','🧮 Simulador','Quanto do medo vira cura? As nove curas do Códice III.'],['solucoes','🛠️ Soluções','Tecnologia + magia: seis Frentes da Arca e a Construção Humana.'],['mundo','🌍 Mundo 360X','12 temas, 6 desfechos, 4 mundos: o Mapa das Provas.'],['honra','🛡️ Honra','Bússola da Honra: decida com coragem e clareza.'],['hoje','☀️ Mensagens','Mensagens que Importam: a folha do dia, a missão e a âncora.'],['mente','✨ Mentalidade','Ideias da Lei da Atração com o freio da ciência, para pessoas e para a IA.'],['indole','🏢 Índole','A base da índole empresarial: honra, mérito e 30/30/30/10.'],['fe','📖 Fé com inteligência','Contra a ignorância religiosa e os golpes em nome da fé.'],['agente','🤖 Agente','O Agente Códice 360X, offline, e o kit para Claude ou ChatGPT.'],['carta','📜 Carta','A Carta da Nova Era: pacífica, voluntária, transparente, provada.'],['caderno','🖍️ Caderno','Seus destaques, notas, nível e conquistas.']];
 $('#abas').innerHTML=ABAS.map(([id,t])=>`<a href="#${id}" data-aba="${id}">${t}</a>`).join('');
 $('#mapaModulos').innerHTML=ABAS.slice(1).map(([id,t,d])=>`<a class="card" style="text-decoration:none;color:inherit" href="#${id}"><h3>${t}</h3><div class="mut">${d}</div></a>`).join('');
 function rota(){const id=(location.hash||'#inicio').slice(1).split('?')[0];const alvo=ABAS.some(a=>a[0]===id)?id:'inicio';$$('section.aba').forEach(s=>s.classList.toggle('on',s.id===alvo));$$('#abas a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.aba===alvo)&&a.setAttribute('aria-current','page'));const at=$(`#abas a[data-aba="${alvo}"]`);if(at)at.scrollIntoView({block:'nearest',inline:'center'});window.scrollTo(0,0);if(typeof visita==='function'&&$('#medalhas'))try{visita(alvo)}catch(e){}}
@@ -685,6 +738,9 @@ function barrasDias(){const l=CURAS.map(c=>({...c,v:est==='alta'?c.a:c.b})).sort
  const tot=l.reduce((s,c)=>s+c.v,0);$('#somaDias').textContent=`Soma das nove (ordem de grandeza, com sobreposições): US$ ${fmt(tot)} bi ≈ ${fmt(tot/DIA)} dias de gasto militar, ${fmt(tot/BASE.mil*100,1)}% de um ano de medo.`;$('#lblEst').textContent=est}
 $$('[data-est]').forEach(b=>b.onclick=()=>{est=b.dataset.est;$$('[data-est]').forEach(x=>x.classList.toggle('ouro',x===b));barrasDias()});
 barrasDias();
+function dxRender(c){$('#dxLeitos').innerHTML=DX.filter(d=>!c||d[0]===c).map(d=>`<div class="card"><div class="kicker">Códice ${d[0]} · ${d[1]} ${d[2]}</div><h3>${d[3]}</h3><div>${d[4]}</div></div>`).join('');$$('#dxFiltro button').forEach(b=>b.classList.toggle('ouro',b.dataset.c===c))}
+dxRender('');$('#dxFiltro').addEventListener('click',e=>{const b=e.target.closest('button');if(b)dxRender(b.dataset.c)});
+$('#dxTabua').innerHTML=TABUA.map(([c,t,l,n0])=>`<details class="card"><summary><b>Códice ${c}</b> · ${t} · nº ${n0} a ${n0+l.length-1}</summary><ol start="${n0}">${l.map(x=>`<li>${x}</li>`).join('')}</ol></details>`).join('');
 $('#paradoxos').innerHTML=PARADOXOS.map(p=>`<div class="card"><div class="kicker">${p[0]} ${p[1]}</div><h3>${p[2]}</h3><div>${p[3]}</div></div>`).join('');
 
 /* ======================= SIMULADOR ======================= */
@@ -828,7 +884,7 @@ FRASES DE INÍCIO:
 - Avalie a índole de uma empresa.
 - Qual é a mensagem de hoje?`;
 $('#kit').textContent=KIT;$('#kitCopiar').onclick=()=>copiar(KIT);
-const SUG=['Quantos dias de medo pagam a fome?','Simule 10% + 10%','Quanto é US$ 100 bi em dias?','Me ajude a decidir','Transforme guerra e golpe em plano','Mensagem de hoje','Como avaliar uma empresa?','Soluções para a IA','Fé e golpes','O que é a Nova Era?','Brasil','Minhas conquistas','Meus destaques'];
+const SUG=['Quantos dias de medo pagam a fome?','Diagnóstico da Rússia','Prontuário 360X','Simule 10% + 10%','Quanto é US$ 100 bi em dias?','Me ajude a decidir','Transforme guerra e golpe em plano','Mensagem de hoje','Como avaliar uma empresa?','Soluções para a IA','Fé e golpes','O que é a Nova Era?','Brasil','Minhas conquistas','Meus destaques'];
 $('#sugestoes').innerHTML=SUG.map(s=>`<button type="button">${s}</button>`).join('');
 $('#sugestoes').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pergunta(b.textContent)});
 const chat=$('#chat');
@@ -849,6 +905,8 @@ function responde(q){const n=norm(q);
  if(/fe\b|religi|igreja|pastor|biblia|deus|jesus|golpe|benca|dizimo/.test(n))return `📖 Fé com inteligência:\n• A prática importa mais que o rótulo; o rito sem a prática é casca.\n• Respeite quem crê diferente; procure o que as tradições têm em comum.\n🚨 Sinais de golpe em nome da fé: <b>cobrança</b> por bênção, <b>pressa</b>, <b>segredo</b>, <b>medo e culpa</b>, <b>promessa de retorno</b>.\nRegra de ouro: bênção não se compra. Diante de pressa e dinheiro, pare e confira com alguém de confiança.\nMais em ${L('📖 Fé com inteligência','fe')}.`;
  if(/nova era|nova ordem|ordem mundial|humanidade infinita|carta|arca/.test(n))return `📜 Uma nova ordem só merece o nome se for:\n${PRINCIPIOS.map(p=>`${p[0]} <b>${p[1]}</b>: ${p[2]}`).join('\n')}\nNada se tira, tudo se converte. Veja ${L('📜 Carta','carta')}.`;
  if(/magia|tecnolog|soluc|resolver|mudar/.test(n))return `🛠️ Seis Frentes, cada uma com tecnologia real e magia simbólica:\n${FRENTES.map(f=>`${f.e} <b>${f.n}</b>: ${f.tec[0]}`).join('\n')}\nDetalhes e a ação de hoje em ${L('🛠️ Soluções','solucoes')}.`;
+ {const nd=n.replace(/[^a-z0-9 ]/g,' ');const AL=[['eua',/\b(eua|estados unidos|america|trump)\b/],['china',/\bchin/],['coreia do norte',/coreia/],['cuba',/\bcuba/],['uniao europeia',/(uniao europeia|europa|\bue\b)/],['onu',/\bonu\b/],['israel',/(israel|\bira\b|\biraque|\biran)/],['hamas',/(hamas|gaza)/],['africa',/africa/],['australia',/australia/],['russia',/(russia|putin|kremlin)/],['ucrania',/(ucrania|zelensk|budapeste)/],['india',/\bindia\b/],['paquistao',/paquistao/],['sudao',/(sudao|rsf\b|darfur)/]];
+  const hit=AL.find(a=>a[1].test(nd));if(hit||/prontuario|diagnostic|paciente/.test(n)){const lst=hit?DX.filter(d=>norm(d[2]).includes(hit[0].split(' ')[0])||(hit[0]==='israel'&&/israel/.test(norm(d[2])))||(hit[0]==='sudao'&&/sudao/.test(norm(d[2])))):DX;const sh=(lst.length?lst:DX).slice(0,hit?3:17);return `🩺 Prontuário 360X:\n${sh.map(d=>`${d[1]} <b>${d[2]}</b>: ${d[3]} · ${d[4]} (Códice ${d[0]})`).join('\n')}\nO diagnóstico é do governo, nunca do povo ${selo('s')}. Veja ${L('🩺 Prontuário','prontuario')}.`}}
  if(/brasil|sus|juros|leito/.test(n))return `🇧🇷 Códice II · Paradoxos Brasileiros:\n• Quatro saúdes e meia em juros: na comparação do Códice, os juros da dívida superam 4× o orçamento federal da saúde (bases de 2026) ${selo('s')}\n• Metade dos leitos, três quartos do povo: o SUS atende a maioria com cerca de metade dos leitos de UTI\n• Sete dias de dinheiro, uma geração de gente: o intensivista leva uma década para ser formado\n• Brasil: 21º gasto militar do mundo, US$ 23,9 bi (1,1% do PIB) ${selo('f')} SIPRI 2026`;
  if(/medo|militar|arma|guerra|defesa|nuclear|ogiva/.test(n))return `🛡️ O Preço do Medo:\n${MEDO.slice(0,5).map(m=>`• <b>${m.n}</b>: ${m.d} ${selo(m.s)} (${m.f})`).join('\n')}\n⏱️ Por dia: US$ 7,91 bi · por segundo: US$ 91.546 ${selo('e')}\nO contraste está em ${L('⚖️ Medo × Coragem','contraste')}.`;
  if(/coragem|esperanca|o que poderia|justo|digno/.test(n))return `🕊️ O mundo da coragem:\n• 4 a 12 dias de medo pagam um ano contra a fome ${selo('e')}\n• 10% dos dividendos pagariam toda a pobreza extrema ${selo('e')}\n• Até maio ou junho, o gasto militar do ano pagaria as nove curas ${selo('e')}\n• Cada dólar no ensino básico gera ≈ 2,8× mais empregos que na defesa ${selo('f')}\nCoragem não é falta de medo: é decidir com clareza apesar dele.`;
@@ -923,7 +981,7 @@ const CONQ=[
  ['dez','✨','Marcador dourado','10 destaques no caderno.',()=>HL.length>=10],
  ['escriba','📜','Escriba do Códice','50 destaques no caderno.',()=>HL.length>=50],
  ['nota','📝','Comentarista','Escreveu a primeira nota num destaque.',()=>HL.some(h=>h.nota)],
- ['explorador','🧭','Explorador dos 13 módulos','Abriu todas as abas do app.',()=>ABAS.every(a=>ST.abas.includes(a[0]))],
+ ['explorador','🧭','Explorador dos 14 módulos','Abriu todas as abas do app.',()=>ABAS.every(a=>ST.abas.includes(a[0]))],
  ['missao','☀️','Primeira missão','Cumpriu uma missão das Mensagens que Importam.',()=>MISSOES()>=1],
  ['missao7','🕯️','Sete missões','Cumpriu 7 missões.',()=>MISSOES()>=7],
  ['seq3','🔥','Coragem em sequência','3 dias seguidos no Códice.',()=>seq()>=3],
