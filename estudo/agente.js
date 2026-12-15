@@ -53,34 +53,38 @@ function contaSec(){return Object.values(D_()).filter(h=>h.sec===secAtual()).len
 
 /* barra do leitor, no modelo do autor: modos, marca-textos, estrela, sublinhado, borracha, desfazer, busca, zoom, noite, página, índice, contador, tela cheia */
 function barraLeitor(){
-  const X=cx(),sec=secAtual(),S=X.SEC[sec]||{t:''};
-  const fer=ferramenta(),m=modo();
+  const X=cx(),sec=secAtual(),S=X.SEC[sec]||{t:'📖 Leitor do Códice'};
+  const fer=ferramenta(),m=modo(),off=sec?'':' disabled';
   const b=document.createElement('div');b.className='rb';b.id='rb';
   b.innerHTML='<div class="rb-l1"><a class="rb-btn" href="#/ler" aria-label="Voltar ao índice do Códice">◀</a><b class="rb-tit">'+X.esc(S.t)+'</b><span class="rb-pag" id="rb-pag">p. 1/1</span>'+
-    '<button class="rb-btn" type="button" data-rb="indice" aria-label="Índice da seção" title="Índice">≡</button>'+
+    '<button class="rb-btn" type="button"'+off+' data-rb="indice" aria-label="Índice da seção" title="Índice">≡</button>'+
     '<a class="rb-btn rb-cont" href="#/destaques/'+sec+'" title="Marcações nesta seção" aria-label="Marcações nesta seção">🗒️ <span id="rb-n">'+contaSec()+'</span></a>'+
     '<button class="rb-btn" type="button" data-rb="cheia" aria-label="Tela cheia" title="Tela cheia">⛶</button></div>'+
-    '<div class="rb-l2" role="toolbar" aria-label="Ferramentas de leitura"><span class="rb-grp rb-modos">'+MODOS.map(x=>'<button type="button" class="rb-modo'+(x[0]===m?' on':'')+'" data-rbmodo="'+x[0]+'" aria-pressed="'+(x[0]===m)+'">'+x[1]+' '+x[2]+'</button>').join('')+'</span>'+
-    '<span class="rb-grp">'+NA_BARRA.map(k=>{const c=COR(k);return '<button type="button" class="rb-cor rb-'+k+(k===fer?' on':'')+'" data-rbcor="'+k+'" title="'+(k==='estrela'?'Estrela':k==='sub'?'Sublinhado':'Marca-texto '+k+' · '+c[2])+'" aria-label="'+(k==='estrela'?'Estrela':k==='sub'?'Sublinhado':'Marca-texto '+k)+'">'+c[3]+'</button>';}).join('')+
-    '<button type="button" class="rb-cor rb-borracha'+(fer==='borracha'?' on':'')+'" data-rbcor="borracha" title="Borracha: toque num destaque para apagar" aria-label="Borracha">🧽</button></span>'+
-    '<span class="rb-grp"><button type="button" class="rb-btn" data-rb="desfaz" title="Desfazer" aria-label="Desfazer">↶</button><button type="button" class="rb-btn" data-rb="busca" title="Procurar nesta seção" aria-label="Procurar nesta seção">🔍</button>'+
+    '<div class="rb-l2" role="toolbar" aria-label="Ferramentas de leitura"><span class="rb-grp rb-modos">'+MODOS.map(x=>'<button type="button"'+off+' class="rb-modo'+(x[0]===m?' on':'')+'" data-rbmodo="'+x[0]+'" aria-pressed="'+(x[0]===m)+'">'+x[1]+' '+x[2]+'</button>').join('')+'</span>'+
+    '<span class="rb-grp">'+NA_BARRA.map(k=>{const c=COR(k);return '<button type="button"'+off+' class="rb-cor rb-'+k+(k===fer?' on':'')+'" data-rbcor="'+k+'" title="'+(k==='estrela'?'Estrela':k==='sub'?'Sublinhado':'Marca-texto '+k+' · '+c[2])+'" aria-label="'+(k==='estrela'?'Estrela':k==='sub'?'Sublinhado':'Marca-texto '+k)+'">'+c[3]+'</button>';}).join('')+
+    '<button type="button"'+off+' class="rb-cor rb-borracha'+(fer==='borracha'?' on':'')+'" data-rbcor="borracha" title="Borracha: toque num destaque para apagar" aria-label="Borracha">🧽</button></span>'+
+    '<span class="rb-grp"><button type="button"'+off+' class="rb-btn" data-rb="desfaz" title="Desfazer" aria-label="Desfazer">↶</button><button type="button"'+off+' class="rb-btn" data-rb="busca" title="Procurar nesta seção" aria-label="Procurar nesta seção">🔍</button>'+
     '<button type="button" class="rb-btn" data-rb="menos" title="Letra menor" aria-label="Letra menor">−</button><button type="button" class="rb-btn" data-rb="mais" title="Letra maior" aria-label="Letra maior">+</button>'+
     '<button type="button" class="rb-btn" data-rb="noite" title="Modo noturno / pergaminho" aria-label="Alternar modo noturno">🌗</button></span></div>'+
     '<div class="rb-busca" id="rb-busca" hidden><input class="campo" id="rb-q" type="search" placeholder="Procurar nesta seção…" aria-label="Procurar nesta seção"><button class="rb-btn" type="button" data-rb="ant" aria-label="Anterior">↑</button><button class="rb-btn" type="button" data-rb="prox" aria-label="Próximo">↓</button><span class="src" id="rb-qn"></span></div>'+
-    '<p class="rb-dica" id="rb-dica">'+dica()+'</p><div class="rb-prog"><i id="rb-prog"></i></div>';
+    '<p class="rb-dica" id="rb-dica">'+(sec?dica():'👇 Escolha uma seção: modos, cores e borracha ficam ativos ao abrir o texto.')+'</p><div class="rb-prog"><i id="rb-prog"></i></div>';
   return b;
 }
 function dica(){const f=ferramenta();if(f==='borracha')return '🧽 Borracha: toque num destaque para apagar. ↶ desfaz.';const md=MODOS.find(x=>x[0]===modo());return md[1]+' '+md[3]+(f==='estrela'?' (⭐ estrela)':f==='sub'?' (sublinhado)':'');}
 function atualizaBarra(){const r=document.getElementById('rb');if(!r)return;
   r.querySelectorAll('[data-rbmodo]').forEach(x=>{x.classList.toggle('on',x.dataset.rbmodo===modo());x.setAttribute('aria-pressed',x.dataset.rbmodo===modo());});
   r.querySelectorAll('[data-rbcor]').forEach(x=>x.classList.toggle('on',x.dataset.rbcor===ferramenta()));
-  const d=document.getElementById('rb-dica');if(d)d.textContent=dica();const n=document.getElementById('rb-n');if(n)n.textContent=contaSec();
+  const d=document.getElementById('rb-dica');if(d&&secAtual())d.textContent=dica();const n=document.getElementById('rb-n');if(n)n.textContent=contaSec();
   document.documentElement.classList.toggle('modo-toque',modo()!=='sel'||ferramenta()==='borracha');}
 function pagina(){const L=leitor(),p=document.getElementById('rb-pag');if(!L||!p)return;
   const r=L.getBoundingClientRect(),vh=innerHeight*.85,tot=Math.max(1,Math.ceil(r.height/vh)),at=Math.min(tot,Math.max(1,Math.floor((-r.top+innerHeight*.3)/vh)+1));
   p.textContent='p. '+at+'/'+tot;const g=document.getElementById('rb-prog');if(g)g.style.width=Math.min(100,Math.max(0,100*(-r.top+innerHeight)/r.height))+'%';}
 addEventListener('scroll',()=>{if(!pagina.t)pagina.t=requestAnimationFrame(()=>{pagina.t=0;pagina();});},{passive:true});
 
+function pintaIndice(){
+  if(document.getElementById('rb'))return;const m=document.querySelector('#principal');if(!m)return;
+  const bar=barraLeitor();const alvo=m.querySelector('.miga')||m.firstElementChild;if(alvo)alvo.before(bar);else m.prepend(bar);atualizaBarra();
+}
 function pinta(){
   const L=leitor(),sec=secAtual();if(!L||!sec)return;
   const lista=blocos(L);
@@ -102,7 +106,7 @@ let pend=null,escondeT=null;
 function barra(){
   let b=document.getElementById('hl-bar');if(b)return b;
   b=document.createElement('div');b.id='hl-bar';b.className='hl-bar';b.hidden=true;b.setAttribute('role','toolbar');b.setAttribute('aria-label','Marcar o trecho');
-  b.innerHTML=NA_BARRA.map(k=>{const c=COR(k);return '<button type="button" class="rb-cor rb-'+k+'" data-marca="'+k+'" aria-label="'+c[2]+'" title="'+c[2]+'">'+c[3]+'</button>';}).join('')+
+  b.innerHTML=NA_BARRA.map(k=>{const c=COR(k);return '<button type="button"'+off+' class="rb-cor rb-'+k+'" data-marca="'+k+'" aria-label="'+c[2]+'" title="'+c[2]+'">'+c[3]+'</button>';}).join('')+
     '<button type="button" class="hl-b" data-marca="par" title="Marcar o parágrafo inteiro">¶</button><button type="button" class="hl-b" data-marca="nota" title="Marcar com nota">📝</button><button type="button" class="hl-b" data-marca="copia" title="Copiar">📋</button><button type="button" class="hl-b" data-marca="sai" aria-label="Fechar">✕</button>';
   b.addEventListener('pointerdown',e=>{e.preventDefault();clearTimeout(escondeT);});
   b.addEventListener('click',e=>{const k=e.target.closest('[data-marca]');if(!k||!pend)return;const a=k.dataset.marca;
@@ -421,7 +425,7 @@ document.addEventListener('submit',e=>{if(e.target.id==='ag-f'){e.preventDefault
 document.addEventListener('click',e=>{const q=e.target.closest('[data-agq]');if(q){pergunta(q.dataset.agq);return;}if(e.target.closest('#ag-limpa')){cx().P.cfg.chat=[];cx().salvar();cx().rota();}});
 
 /* ═════════════ ganchos para o app.js ═════════════ */
-H.pos=(nome,p)=>{if(nome==='ler'&&p[1])pinta();};
+H.pos=(nome,p)=>{if(nome==='ler'){if(p[1])pinta();else pintaIndice();}};
 H.telas=()=>({agente:telaAgente,destaques:telaDestaques,conquistas:telaConquistas,calendario:telaCalendario});
 H.home=()=>{
   const X=cx(),esc=X.esc,P=X.P;let s='';

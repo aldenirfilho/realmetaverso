@@ -523,5 +523,12 @@ window.CX={indice,P,salvar,aviso,rota,esc,strip,norm,cut,dBR,HOJE,marcaDia,seque
 if(window.CXH&&CXH.telas)Object.assign(TELAS,CXH.telas());
 $('#meta-nav').textContent='Códice gerado do site em '+dBR(C.META.gerado)+' · '+C.META.atos+' Atos · sem internet ✓';
 rota();
-if('serviceWorker' in navigator&&location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}
+if('serviceWorker' in navigator&&location.protocol!=='file:'){
+  const tinha=!!navigator.serviceWorker.controller;let recarregou=false;
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(tinha&&!recarregou){recarregou=true;location.reload();}});
+  window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(reg=>{
+    const ve=()=>reg.update().catch(()=>{});ve();
+    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')ve();});
+  }).catch(()=>{}));
+}
 })();
