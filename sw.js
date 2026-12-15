@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v79-barra-360x-paradoxos-20261215';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v80-paradoxos-codice-vi-20261215';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -78,7 +78,11 @@ const PDFS = ['pdf/Diario_Oficial_Realmetaverso_n019_Ato_49_Do_Oraculo_Digital_2
   'paradoxos/pdf/Codice-III_O-Preco-do-Medo_2026-11-17.pdf',
   'paradoxos/pdf/Codice-IV_O-que-Construiriamos_2026-12-05.pdf',
   'paradoxos/pdf/Codice-V_Os-Tres-Continentes_2026-12-05.pdf',
-  'paradoxos/pdf/O-Preco-do-Medo_versao-curta-4-paginas_2026-12-05.pdf'];
+  'paradoxos/pdf/O-Preco-do-Medo_versao-curta-4-paginas_2026-12-05.pdf',
+  'paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf',
+  'paradoxos/pdf/Jornal-360_Edicao-Especial-2_O-Cruzamento-do-Medo_2026-12-15.pdf',
+  'paradoxos/pdf/Jornal-360_Edicao-Especial-2_O-Cruzamento-do-Medo_OpenDyslexic_2026-12-15.pdf',
+  'paradoxos/pdf/Paradoxos-Inexoraveis_Colecao-Completa_Codices-I-a-VI_2026-12-15.pdf'];
 /* As páginas que "Guardar tudo" também confere (as essenciais já entram ao instalar). */
 const PAGINAS = ['codice/publicacoes/manifesto.html', 'en/codice/publicacoes/manifesto.html'];
 
