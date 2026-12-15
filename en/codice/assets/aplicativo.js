@@ -265,7 +265,7 @@ async function guardarTudo() {
   aviso('app-guardar', "<span>📥 Saving everything for offline reading… <span class=\"app-guardar-n\"></span></span>");
   try {
     const reg = await Promise.race([sw.ready, new Promise((ok, erro) => setTimeout(() => erro(new Error('demorou')), 15000))]);
-    if (!reg || !reg.active) throw new Error('sem cópia ativa');
+    if (!reg || !reg.active) throw new Error("no active copy");
     reg.active.postMessage({ tipo: 'guardar-tudo', pdfs: pdfsDaPagina() });
   } catch (e) {
     guardando = false;

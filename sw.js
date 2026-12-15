@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v72-biblioteca-livre-20261214';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v73-en-completo-20261215';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -34,13 +34,14 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 const ESSENCIAIS = ['./', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
   'codice/assets/aplicativo.js', 'assets/leitura.css', 'assets/leitura.js', 'manifest-en.webmanifest',
-  'en/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
+  'en/', 'en/comece/', 'en/atos/', 'en/busca/', 'en/busca/indice.json', 'en/livro/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
   'en/codice/assets/portal-360x.js', 'en/codice/assets/edicao-ilustrada.js', 'en/codice/assets/aplicativo.js', 'en/codice/assets/mesa.json',
   'assets/fonts/OpenDyslexic-Regular.woff2', 'assets/fonts/OpenDyslexic-Bold.woff2', 'manifest.webmanifest', 'codice/assets/app/icone-192.png'];
 
 /* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As três artes novas também
    ficam disponíveis ampliadas. As demais pranchas ampliadas e os PDFs são guardados ao abrir. */
 const EXTRAS = ['assets/brasao-oraculo.svg', 'codice/assets/memoria-800.webp', 'codice/assets/elo-800.webp', 'codice/assets/cacador-800.webp', 'codice/assets/cubo-dentro-800.webp', 'codice/assets/duas-rodas-800.webp', 'codice/assets/estrela-manha-800.webp', 'codice/assets/academias-800.webp', 'codice/assets/academias-1672.webp', 'codice/assets/linhagens-800.webp', 'codice/assets/insignias-800.webp', 'codice/assets/querubins-fases-800.webp', 'codice/assets/querubins-escada-800.webp', 'codice/assets/querubins-restauracao-800.webp', 'codice/assets/querubins-samurai-800.webp', 'codice/assets/polaridade-v-800.webp', 'en/codice/publicacoes/manifesto.html',
+  'codice/assets/academias-en-800.webp', 'codice/assets/bussola-en-800.webp', 'codice/assets/cacador-en-800.webp', 'codice/assets/chamas-en-800.webp', 'codice/assets/cubo-dentro-en-800.webp', 'codice/assets/duas-rodas-en-800.webp', 'codice/assets/elo-en-800.webp', 'codice/assets/estrela-manha-en-800.webp', 'codice/assets/insignias-en-800.webp', 'codice/assets/linhagens-en-800.webp', 'codice/assets/memoria-en-800.webp', 'codice/assets/polaridade-v-en-800.webp', 'codice/assets/querubins-escada-en-800.webp', 'codice/assets/querubins-fases-en-800.webp', 'codice/assets/querubins-restauracao-en-800.webp', 'codice/assets/querubins-samurai-en-800.webp', 'codice/assets/racas-en-800.webp',
   'assets/fonts/OpenDyslexic-Italic.woff2', 'assets/fonts/OpenDyslexic-BoldItalic.woff2',
   'assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2', 'assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2',
   'assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2', 'assets/fonts/atkinson-hyperlegible-latin-700-italic.woff2',

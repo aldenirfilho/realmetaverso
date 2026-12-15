@@ -70,6 +70,15 @@ def load_data(source_script):
     node=os.environ.get('CODEX_PRIMARY_RUNTIME_NODE','node')
     run="const vm=require('vm'),fs=require('fs');let s=fs.readFileSync(0,'utf8'),c=vm.createContext({});vm.runInContext(s+';this.result={D,PZ,CT};',c);process.stdout.write(JSON.stringify(c.result));"
     original=json.loads(subprocess.run([node,'-e',run],input=source_script,text=True,check=True,capture_output=True).stdout)
+    full=I18N/'codice-data.json'
+    if full.exists():
+        # Full reviewed English data for the current Portuguese canon (rebuilt 15 Dec 2026).
+        merged=json.loads(full.read_text())
+        structure(original,merged)
+        sha=hashlib.sha256(source_script.encode()).hexdigest()
+        info=json.loads((I18N/'source.json').read_text())
+        assert info.get('codice_data_sha256')==sha,'Portuguese canonical data changed; update i18n/en/codice-data.json before rebuilding.'
+        return normalize(merged),original
     merged={}
     for path in sorted(I18N.glob('part-*.json'))+[I18N/'stories.json']:
         data=json.loads(path.read_text())
@@ -111,7 +120,7 @@ def common_controls(path,original,english):
 
 def build():
     pt_path=ROOT/'codice/index.html'; html=pt_path.read_text()
-    matches=[m for m in re.finditer(r'<script(?:\s[^>]*)?>([\s\S]*?)</script>',html) if m[1].strip()]
+    matches=[m for m in re.finditer(r'<script(?:\s[^>]*)?>([\s\S]*?)</script>',html) if m[1].strip() and 'ld+json' not in m[0][:60]]
     data,original_data=load_data(matches[0][1])
     runtime=javascript(matches[-1][1])
     runtime=runtime.replace("const dBR=d=>{const p=d.split('-');return p[2]+'/'+p[1]+'/'+p[0];};","const dBR=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});")
@@ -154,6 +163,7 @@ def build():
         for english in [False,True]:
             path=ROOT/('en/'+original if english else original)
             if path.exists():common_controls(path,original,english)
+    subprocess.run(['python3',str(ROOT/'scripts/en_images.py')],check=True)
     print('Built English Codex; applied language and reading controls to available pages.')
 
 if __name__=='__main__':build()

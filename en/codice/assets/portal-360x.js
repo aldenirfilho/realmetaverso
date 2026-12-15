@@ -56,8 +56,34 @@
     ];
     const destinos = () => '<div class="rm-worlds">' + lugares.map(a => link(a.sec, a.id, picture(a.key, a.alt) + '<span class="rm-world-caption"><small>' + a.label + '</small><strong>' + a.title + '</strong><span>' + a.desc + '</span></span>', 'rm-world')).join('') + '</div>';
     const satelites = () => '<div class="rm-satellites">' + [
+      ['../comece/', "Start here in 5 minutes", "First visit? The universe in eight ideas and five paths"],
+      ['../atos/', "Index of Acts No. 1 to 85", "Every Act on one page, with a summary and link"],
+      ['../busca/', "Single search", "Search for a word across the whole site"],
+      ['../livro/', "Download the book", "The whole site in PDF and Word (in Portuguese)"],
+      ['../biblioteca/', 'Biblioteca Livre 360X', "The whole collection: books, Gazettes, Codices and first editions"],
+      ['../gratidao/', "The author's gratitude", "Gratitude and acknowledgements from Aldenir Rocha de Oliveira Filho"],
       ['../origem/', "City of Origin", "Sobral and the Light That Bent"],
+      ['../orion/', 'Orion 360X', "Act No. 82: Sobral, the Hunter's Buckle, and the study of Orion"],
       ['../concordia/', "Concord of Traditions", "Many voices at one table"],
+      ['../tradicoes/', "The Enlarged Table of the Traditions", "Act No. 85: Spiritism, Judaism and Islam at the Table, and the Morning Star"],
+      ['../arca/', "The Ark of Infinite Humanity", "Act No. 92: the 360X World as the Map of the Trials and the realm as its resolution"],
+      ['../gratuidade/', 'A Porta Aberta', "Act No. 93: free access as a Work of Donation and the Guardian of the Open Door"],
+      ['../cubo/', "Cube of Constancy", "The Cubic Clock that starts from Sobral"],
+      ['../cubo-vivo/', "The Living Cube and the Link of Sobral", "Act No. 81: every faith whole in the same organism, Islam, Jehovah's Witnesses and the Einstein Ring"],
+      ['../extrato/', "Honour Statement", "The Spectrum of Merit in 91 layers"],
+      ['../anjo/', "Antithesis Angel", "The Angel of the complementary colour and the Celestial Ladder"],
+      ['../cor/', "What is your colour?", "Calculator of your Birth Colour and your Angel"],
+      ['../protetores/', "The Protectors of the Colours", "Kindred dog, protector animals and amulet plants for each colour"],
+      ['../querubins/', "The Army of the Cherubim", "Act No. 73: four Castes, twelve Orders and the Great Restoration"],
+      ['../eras-perdidas/', "The Lost Eras", "Act No. 80: recovering forgotten eras, with Proof and Guardians of Memory"],
+      ['../recomeco/', "The Origin and the New Beginning", "Act No. 84: the First Dome, Sobral 1919, the New Beginning of 2019 and the Catalogue of the Guarded"],
+      ['../academias/', "The Academies of the Realm", "Act No. 76: universities of Ceará, Sanctuary of Knowledge and the colours"],
+      ['../camadas/', "The Seven Layers of the Cube", "Act No. 83: layers of consciousness, Wanderers and the Seven Rifts"],
+      ['../meio-consciente/', "Conscious Medium and Double Protection", "Act No. 71: free will, Serene Reading, and faith and doctor together"],
+      ['../ciclo/', "The Cycle of Honoured Opportunity", "What earns XP becomes more opportunity"],
+      ['../biblia365/', "Bible Without a Cage 365", "Bible reading in 365 days: continue where you left off"],
+      ['../diversamente/', 'DiversaMente', "Magazine on ADHD and neurodiversity in Brazil: rights, bonds and faith without stigma"],
+      ['../paradoxos/', "Inexorable Paradoxes", "The five Codices in PDF: The Price of Fear and the real world"],
       ['../guildas/', "Guild Council", "Guild register and simulator"],
       ['../ordens/', "Arena and Attire", "Houses, coats of arms, and Olympics"],
       ['../patrimonio-vivo/', "Living Heritage 360X", "Regenerating and modernizing historic buildings without erasing their memory"]
@@ -96,9 +122,9 @@
     eixos.forEach(e => IDX.push({sec: 'panorama', el: null, t: e.t, x: e.d, qt: norm(e.t), q: norm(e.t + ' ' + e.d)}));
 
     const grupos = [
-      ["DISCOVER", ['inicio', 'panorama', 'genese', 'saga']],
+      ["DISCOVER", ['inicio', 'panorama', 'genese', 'livro1', 'saga']],
       ["THE CODEX", ['fundamentos', 'incisos', 'codice', 'leis', 'axiomas', 'diario']],
-      ["LIFE IN THE REALM", ['sociedade', 'caderno', 'paradoxos', 'empresas', 'polemicas']],
+      ["LIFE IN THE REALM", ['sociedade', 'caderno', 'paradoxos', 'empresas', 'conexoes', 'polemicas']],
       ["YOUR READING", ['estante', 'glossario', 'revisao', 'ponte', 'acervo', 'manifesto', 'mesa']]
     ];
     const nav = document.getElementById('nav');
