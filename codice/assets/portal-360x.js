@@ -61,6 +61,7 @@
       ['../busca/', 'Busca única', 'Procure uma palavra no site inteiro'],
       ['../livro/', 'Baixar o livro', 'O site inteiro em PDF e Word'],
       ['../biblioteca/', 'Biblioteca Livre 360X', 'Todo o acervo: livros, Diários, Códices e primeiras edições'],
+      ['../estudo/', 'Códice 360X · Estudo', 'App para iPhone e Mac: flashcards, questões comentadas, mnemônicos e pranchas'],
       ['../gratidao/', 'Gratidão do autor', 'Gratidão e agradecimentos de Aldenir Rocha de Oliveira Filho'],
       ['../origem/', 'Cidade-Origem', 'Sobral e a Luz que Curvou'],
       ['../orion/', 'Orion 360X', 'Ato nº 82: Sobral, a Fivela do Caçador, e o estudo de Órion'],

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Códice 360X · Estudo</title>
+<meta name="claude:search" content="Aplicativo de estudo do Códice Vivo do Realmetaverso, um universo ficcional de magia branca. Lê o códice completo, treina flashcards com repetição espaçada, responde questões de múltipla escolha comentadas e revê mnemônicos, pranchas ilustradas e diagramas. Visual escuro em obsidiana e ouro, como um app de estudo tipo Anki.">
+<meta name="description" content="Aplicativo de estudo do Códice Vivo do Realmetaverso: leitura completa, flashcards com repetição espaçada, mnemônicos, questões comentadas, pranchas e diagramas. Funciona sem internet.">
+<meta name="theme-color" content="#0b0e17">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Códice 360X">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="pular" href="#principal">Pular para o conteúdo</a>
+<div class="casca">
+  <nav class="lateral" id="nav" aria-label="Seções do app">
+    <div class="marca"><span class="selo">✦</span><div><b>Códice 360X</b><small>Estudo · Realmetaverso</small></div></div>
+    <a href="#/" data-r="">🏠 <span>Início</span></a>
+    <a href="#/ler" data-r="ler">📖 <span>Ler o Códice</span></a>
+    <a href="#/trilhas" data-r="trilhas">🧭 <span>Trilhas</span></a>
+    <a href="#/cards" data-r="cards">🃏 <span>Flashcards</span></a>
+    <a href="#/quiz" data-r="quiz">✅ <span>Questões</span></a>
+    <a href="#/mnemo" data-r="mnemo">🧠 <span>Mnemônicos</span></a>
+    <a href="#/galeria" data-r="galeria">🖼️ <span>Pranchas e diagramas</span></a>
+    <a href="#/busca" data-r="busca">🔎 <span>Busca</span></a>
+    <a href="#/progresso" data-r="progresso">📊 <span>Progresso</span></a>
+    <p class="rodape-nav" id="meta-nav"></p>
+  </nav>
+  <main id="principal" tabindex="-1"></main>
+</div>
+<nav class="abas" aria-label="Atalhos">
+  <a href="#/" data-r="">🏠<span>Início</span></a>
+  <a href="#/ler" data-r="ler">📖<span>Ler</span></a>
+  <a href="#/cards" data-r="cards">🃏<span>Cards</span></a>
+  <a href="#/quiz" data-r="quiz">✅<span>Questões</span></a>
+  <a href="#/mais" data-r="mais">☰<span>Mais</span></a>
+</nav>
+<div class="caixa" id="caixa" hidden role="dialog" aria-modal="true"><button class="fechar" type="button" aria-label="Fechar">✕</button><div class="caixa-c"></div></div>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<script src="dados/codice.js"></script>
+<script src="dados/extra.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
