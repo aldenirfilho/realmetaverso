@@ -1,4 +1,4 @@
-/* Local-only reading preferences and matching Portuguese / English editions. */
+/* Reading preferences (kept on this device) and matching Portuguese / English editions. */
 (function(){
   'use strict';
   const root=document.documentElement;
@@ -48,4 +48,28 @@
     new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:['data-pele','data-fonte']});
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
+}());
+
+/* Contador de visitas anônimo (GoatCounter, a mesma conta do AldenirMed 360X).
+   Sem código de terceiros e sem cookies: só um aviso com o endereço da página, o título, a origem da visita
+   (sem parâmetros) e a largura da tela. Nada do que a pessoa escreve, marca ou calcula é enviado.
+   As páginas que prometem "nada é enviado" (Anjo, Cor, Intuição, Cifra) ficam de fora.
+   Para não contar as próprias visitas: abra qualquer página com #toggle-goatcounter no fim do endereço. */
+(function(){
+  'use strict';
+  if(location.hostname!=='aldenirfilho.github.io'||window.top!==window.self||navigator.webdriver)return;
+  try{
+    if(location.hash==='#toggle-goatcounter'){
+      const fora=localStorage.getItem('skipgc')==='t';
+      if(fora)localStorage.removeItem('skipgc');else localStorage.setItem('skipgc','t');
+      alert(fora?'Contador ligado: suas visitas voltam a ser contadas.':'Contador desligado neste navegador: suas visitas não são contadas.');
+      return;
+    }
+    if(localStorage.getItem('skipgc')==='t')return;
+  }catch(_){}
+  if(/\/(anjo|cor|intuicao|cifra)\//.test(location.pathname))return;
+  const q=new URLSearchParams({p:location.pathname.replace(/index\.html$/,''),t:document.title,r:document.referrer.split(/[?#]/)[0],s:String(screen.width),rnd:Math.random().toString(36).slice(2,8)});
+  const img=new Image();
+  img.referrerPolicy='no-referrer';
+  img.src='https://aldenirrochadeoliveirafilho1989.goatcounter.com/count?'+q;
 }());
