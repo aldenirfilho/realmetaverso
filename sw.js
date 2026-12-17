@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v87-paradoxos-codice-ix-20261217';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v88-paradoxos-pauta-tema-1-20261217';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -87,7 +87,8 @@ const PDFS = ['pdf/Diario_Oficial_Realmetaverso_n019_Ato_49_Do_Oraculo_Digital_2
   'paradoxos/pdf/Paradoxos-Inexoraveis_Colecao-Completa_Codices-I-a-VIII_2026-12-15.pdf',
   'paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf',
   'paradoxos/pdf/Jornal-360_Edicao-Especial-3_Empresas-x-Governos_2026-12-17.pdf',
-  'paradoxos/pdf/Paradoxos-Inexoraveis_Colecao-Completa_Codices-I-a-IX_2026-12-17.pdf'];
+  'paradoxos/pdf/Paradoxos-Inexoraveis_Colecao-Completa_Codices-I-a-IX_2026-12-17.pdf',
+  'paradoxos/pdf/01_Genoma-x-IA_modelos-de-fundacao_2026-12-17.pdf'];
 /* As páginas que "Guardar tudo" também confere (as essenciais já entram ao instalar). */
 const PAGINAS = ['codice/publicacoes/manifesto.html', 'en/codice/publicacoes/manifesto.html'];
 
