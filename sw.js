@@ -24,14 +24,14 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v81-paradoxos-vii-viii-20261215';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v82-justica-20261217';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
 const ESPERA = 3500;               // ms à espera do servidor antes de abrir a cópia, quando ela existe
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
-const ESSENCIAIS = ['./', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
+const ESSENCIAIS = ['./', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'justica/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
   'codice/assets/aplicativo.js', 'assets/leitura.css', 'assets/leitura.js', 'assets/barra-360x/barra-360x.js', 'manifest-en.webmanifest',
   'en/', 'en/comece/', 'en/atos/', 'en/busca/', 'en/busca/indice.json', 'en/livro/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
