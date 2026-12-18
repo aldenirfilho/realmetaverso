@@ -68,6 +68,7 @@
       ['../concordia/', 'Concórdia das Tradições', 'Muitas vozes à mesma mesa'],
       ['../tradicoes/', 'A Mesa Ampliada das Tradições', 'Ato nº 85: Espiritismo, Judaísmo e Islã à Mesa, e a Estrela da Manhã'],
       ['../arca/', 'A Arca da Humanidade Infinita', 'Ato nº 92: o Mundo 360X como Mapa das Provas e o reino como resolução'],
+      ['../constituicao/', 'A Constituição dos Guardiões', 'Ato nº 95: Sete Pilares, Código de Honra, Sete Escolas e o Juramento do Guardião'],
       ['../justica/', 'A Justiça Justa', 'Ato nº 94: a Pílula da Consciência, a Lei do Caçador e o julgamento pelo V da Honra'],
       ['../gratuidade/', 'A Porta Aberta', 'Ato nº 93: a gratuidade como Obra de Doação e o Guardião da Porta Aberta'],
       ['../cubo/', 'Cubo da Constância', 'O Relógio Cúbico que parte de Sobral'],
