@@ -448,6 +448,15 @@
       "titulo": "Da Constituição Arcana: Assembleia, Direitos e Governança dos Guardiões",
       "onde": "constituicao-arcana/",
       "estado": "publicada"
+    },
+    {
+      "edicao": "067",
+      "atos": [
+        97
+      ],
+      "titulo": "Dos Sete Livros dos Guardiões: Código de Honra, Estatuto, Universidade e Carteiras Arcanas",
+      "onde": "sete-livros/",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
