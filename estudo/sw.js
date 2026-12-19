@@ -1,5 +1,5 @@
 /* Códice 360X · Estudo · cópia sem internet. Gerado por build.py. */
-const VERSAO='estudo-97-galeria-50';
+const VERSAO='estudo-97-galeria-70';
 const ARQUIVOS=["../assets/pranchas.js",
   "../codice/assets/brasao-pontes.svg",
   "../codice/assets/rmv-sete-livros-800.webp",
@@ -22,6 +22,26 @@ const ARQUIVOS=["../assets/pranchas.js",
   "../codice/assets/rmv-diversamente-800.webp",
   "../codice/assets/rmv-biblia-365-800.webp",
   "../codice/assets/rmv-pocus-800.webp",
+  "../codice/assets/rmv-uv-01-constelacao-800.webp",
+  "../codice/assets/rmv-uv-02-grande-espiral-800.webp",
+  "../codice/assets/rmv-uv-03-portao-800.webp",
+  "../codice/assets/rmv-uv-04-duelo-aurora-800.webp",
+  "../codice/assets/rmv-uv-05-trofeu-800.webp",
+  "../codice/assets/rmv-uv-06-orbita-800.webp",
+  "../codice/assets/rmv-uv-07-ponte-800.webp",
+  "../codice/assets/rmv-uv-08-cartografa-800.webp",
+  "../codice/assets/rmv-uv-09-frota-800.webp",
+  "../codice/assets/rmv-uv-10-eclipse-800.webp",
+  "../codice/assets/rmv-uv-11-arvore-800.webp",
+  "../codice/assets/rmv-uv-12-biblioteca-800.webp",
+  "../codice/assets/rmv-uv-13-sertao-800.webp",
+  "../codice/assets/rmv-uv-14-jardins-800.webp",
+  "../codice/assets/rmv-uv-15-farol-800.webp",
+  "../codice/assets/rmv-uv-16-curadora-800.webp",
+  "../codice/assets/rmv-uv-17-penhasco-800.webp",
+  "../codice/assets/rmv-uv-18-conselho-800.webp",
+  "../codice/assets/rmv-uv-19-forja-800.webp",
+  "../codice/assets/rmv-uv-20-uniao-800.webp",
   "./", "agente.js", "app.css", "app.js", "dados/codice.js", "dados/extra.js", "icones/apple-touch-icon.png", "icones/icone-192.png", "icones/icone-512.png", "icones/icone-mascara-512.png", "img/academias.webp", "img/anjo.webp", "img/aurora-sobral.webp", "img/biblioteca.webp", "img/bussola.webp", "img/cacador.webp", "img/carta.webp", "img/chamas.webp", "img/ciclo.webp", "img/conselho.webp", "img/cubo-dentro.webp", "img/duas-rodas.webp", "img/elo.webp", "img/espectro.webp", "img/estrela-manha.webp", "img/genese.webp", "img/hero.webp", "img/insignias.webp", "img/linhagens.webp", "img/luz.webp", "img/memoria.webp", "img/polaridade-v.webp", "img/ponte.webp", "img/protetores.webp", "img/querubins-escada.webp", "img/querubins-fases.webp", "img/querubins-restauracao.webp", "img/querubins-samurai.webp", "img/querubins.webp", "img/racas.webp", "img/reciproca.webp", "img/universidade.webp", "index.html", "manifest.webmanifest"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSAO).then(c=>c.addAll(ARQUIVOS)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('estudo-')&&k!==VERSAO).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});

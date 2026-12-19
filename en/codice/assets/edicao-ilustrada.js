@@ -241,9 +241,9 @@ function entrar(cx,raiz){
   }
   function galeria(){
     return "<section class=\"rv-gallery\" id=\"rv-galeria\" aria-labelledby=\"rv-galeria-t\"><h2 id=\"rv-galeria-t\">Realmetaverso gallery · "+ARTES.length+" artworks</h2>"+
-      "<p class=\"rv-lede\">Select an image to enlarge it or follow the link to read its chapter.</p><div class=\"rv-gallery-grid\">"+
+      "<p class=\"rv-lede\">Select an image to enlarge it. <a href=\"/realmetaverso/en/#uni-verso-360\">Compare the 20 UNI-VERSO 360° scenes with the fantasy artwork</a>.</p><div class=\"rv-gallery-grid\">"+
       ARTES.map(a=>'<figure><button type="button" data-rv-art="'+a.k+"\" aria-label=\"Enlarge artwork "+a.n+': '+esc(a.t)+'">'+imagem(a.k,'800',a.alt,800,450,a.href?' loading="lazy" srcset="'+arq(a.k,'480')+' 480w, '+arq(a.k,'800')+' 800w" sizes="(max-width: 760px) 90vw, 430px"':'')+'</button>'+
-        '<figcaption><h3><span class="rv-num">'+a.n+'</span>'+a.t+'</h3><p>'+a.d+'</p>'+(a.href?'<a href="'+esc(a.href)+'"'+(a.ptOnly?' hreflang="pt-BR"':'')+'>'+(a.ptOnly?'Read in Portuguese':'Read the chapter')+'</a>':lk(a.sec,a.id,"Read "+SEC[a.sec].t))+'</figcaption></figure>').join('')+
+        '<figcaption><h3><span class="rv-num">'+a.n+'</span>'+a.t+'</h3><p>'+a.d+'</p>'+(a.href?'<a href="'+esc(a.href)+'"'+(a.ptOnly?' hreflang="pt-BR"':'')+'>'+(a.origem?'Compare scenes':a.ptOnly?'Read in Portuguese':'Read the chapter')+'</a>':lk(a.sec,a.id,"Read "+SEC[a.sec].t))+'</figcaption></figure>').join('')+
       '</div></section>';
   }
   function publicacoes(onde){

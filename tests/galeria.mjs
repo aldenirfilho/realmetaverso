@@ -51,3 +51,48 @@ test('As pranchas têm três resoluções em WebP e uma cópia para leitura offl
     assert.ok(text(path + 'index.html').includes('assets/pranchas.js'), path);
   }
 });
+
+test('UNI-VERSO 360° mantém 20 prévias offline e só busca o 4K e a arte original sob demanda', async () => {
+  const handlers = {}, cache = new Map(), requests = [];
+  const self = {location: new URL('sw.js', base), addEventListener(type, handler) { handlers[type] = handler; }};
+  const context = {
+    self, URL, Response,
+    caches: {open: async () => ({match: key => cache.get(key), keys: () => [...cache.keys()]})},
+    fetch: async request => { requests.push(request.url || request); throw Error('Modo offline'); }
+  };
+  const {ESSENCIAIS, EXTRAS} = runInNewContext(text('sw.js') + '\n;({ESSENCIAIS, EXTRAS})', context);
+  const study = runInNewContext(text('estudo/sw.js') + '\n;ARQUIVOS', {self: {addEventListener() {}}});
+  for (const path of ['assets/uni-verso.css', 'assets/uni-verso.js']) assert.ok(ESSENCIAIS.includes(path), path);
+  const previews = [...EXTRAS].filter(path => path.includes('/rmv-uv-'));
+  assert.equal(new Set(previews).size, 20);
+  assert.ok(previews.every(path => path.endsWith('-800.webp')));
+  assert.ok(!ESSENCIAIS.some(path => path.includes('/rmv-uv-')));
+  assert.deepEqual([...study].filter(path => path.includes('/rmv-uv-')).sort(), previews.map(path => '../' + path).sort());
+
+  const asset = variant => new URL(previews[0].replace('-800.webp', '-' + variant + '.webp'), base).href;
+  const requested = [asset('3840'), asset('origem')];
+  let warming;
+  handlers.message({data: {tipo: 'aquecer', urls: requested}, waitUntil(promise) { warming = promise; }});
+  await warming;
+  assert.deepEqual(requests, []);
+
+  function get(url, mode = 'no-cors') {
+    let result;
+    handlers.fetch({
+      request: {url, mode, method: 'GET', headers: new Headers()},
+      respondWith(promise) { result = promise; },
+      waitUntil() {}
+    });
+    return result;
+  }
+  const preview = new Response('800');
+  cache.set(asset('800'), preview);
+  for (const size of [480, 800, 1672]) assert.equal(await get(asset(size)), preview);
+  assert.equal(await get(asset('1672') + '?v=3'), preview);
+  for (const url of requested) {
+    for (const mode of ['no-cors', 'navigate']) assert.equal((await get(url, mode)).type, 'error');
+    const exact = new Response(url);
+    cache.set(url, exact);
+    assert.equal(await get(url), exact);
+  }
+});

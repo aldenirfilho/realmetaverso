@@ -15,6 +15,7 @@
 | Legislação e acervo fundador / Legislation and founding archive | [Legislação da Magia 360X](https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/) | [Editorial guide · Portuguese](https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/) |
 | Entender a organização / Explore the organization | [Panorama](https://aldenirfilho.github.io/realmetaverso/codice/#panorama) | [Overview](https://aldenirfilho.github.io/realmetaverso/en/codice/#panorama) |
 | Ver as artes / Explore the artwork | [Galeria](https://aldenirfilho.github.io/realmetaverso/codice/#inicio--rv-galeria) | [Gallery](https://aldenirfilho.github.io/realmetaverso/en/codice/#inicio--rv-galeria) |
+| UNI-VERSO 360° | [Da fantasia ao cotidiano](https://aldenirfilho.github.io/realmetaverso/#uni-verso-360) | [From fantasy to everyday life](https://aldenirfilho.github.io/realmetaverso/en/#uni-verso-360) |
 | Documentação completa / Full documentation | [README.pt-BR.md](README.pt-BR.md) | [README.en.md](README.en.md) |
 
 ## 🧭 Conselho dos Paradoxos
@@ -38,7 +39,7 @@ The new [Astrolabe of Essences](https://aldenirfilho.github.io/realmetaverso/ess
 | 📰 Diários Oficiais / Official Gazettes | **67 + Edição Extra / Extra Edition** |
 | 📜 Atos / Acts | **97** |
 | 🛠️ Guildas / Guilds | **52** |
-| 🎨 Ilustrações / Illustrations | **50** |
+| 🎨 Ilustrações / Illustrations | **70** |
 
 ### 🇧🇷 Leia no seu ritmo
 
@@ -66,6 +67,6 @@ Besides the static website, the repository includes a **Python**, **TypeScript**
 
 ## ⚜️ Autoria e créditos / Authorship and credits
 
-**Universo / Universe:** Aldenir Rocha de Oliveira Filho · Projeto 360X. **Redação e organização / Writing and organization:** Claude com / with Equipe 360X. **Portal, tradução inglesa e revisão técnica / Portal, English translation, and technical revision:** ChatGPT, a pedido do autor / at the author's request. As 20 novas pranchas foram geradas com IA pelo ChatGPT e integram a galeria de 50 obras. / The gallery includes 20 new AI illustrations generated with ChatGPT, bringing the collection to 50 works. [Fontes e histórico / Sources and history](README.en.md#credits-and-sources).
+**Universo / Universe:** Aldenir Rocha de Oliveira Filho · Projeto 360X. **Redação e organização / Writing and organization:** Claude com / with Equipe 360X. **Portal, tradução inglesa e revisão técnica / Portal, English translation, and technical revision:** ChatGPT, a pedido do autor / at the author's request. As pranchas LI a LXX são cenas fictícias geradas com IA a partir das artes do UNI-VERSO 360°. / Plates LI to LXX are fictional, AI-generated interpretations of the UNI-VERSO 360° artwork. [Fontes e histórico / Sources and history](README.en.md#credits-and-sources).
 
 > Obra de ficção, filosofia e worldbuilding. As normas valem apenas dentro do Realmetaverso. / A work of fiction, philosophy, and worldbuilding. Its rules apply only within Realmetaverso.

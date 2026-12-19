@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v106-conselho-desfechos';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v107-uni-verso-360';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -48,6 +48,7 @@ const ESSENCIAIS = [
   'agentes/dados/paradoxos.json',
   'agentes/dados/secoes.json',
   'assets/ilustracoes.css', 'assets/ampliar.js', 'assets/pranchas.js', 'busca/busca.js',
+  'assets/uni-verso.css', 'assets/uni-verso.js',
   'en/biblioteca/', 'patrimonio-vivo/', 'brasil-2040/', 'pocus/',
   './', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'justica/', 'constituicao/', 'constituicao-arcana/', 'sete-livros/', 'legislacao-da-magia/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
@@ -126,6 +127,26 @@ const EXTRAS = [
   'codice/assets/rmv-diversamente-800.webp',
   'codice/assets/rmv-biblia-365-800.webp',
   'codice/assets/rmv-pocus-800.webp',
+  'codice/assets/rmv-uv-01-constelacao-800.webp',
+  'codice/assets/rmv-uv-02-grande-espiral-800.webp',
+  'codice/assets/rmv-uv-03-portao-800.webp',
+  'codice/assets/rmv-uv-04-duelo-aurora-800.webp',
+  'codice/assets/rmv-uv-05-trofeu-800.webp',
+  'codice/assets/rmv-uv-06-orbita-800.webp',
+  'codice/assets/rmv-uv-07-ponte-800.webp',
+  'codice/assets/rmv-uv-08-cartografa-800.webp',
+  'codice/assets/rmv-uv-09-frota-800.webp',
+  'codice/assets/rmv-uv-10-eclipse-800.webp',
+  'codice/assets/rmv-uv-11-arvore-800.webp',
+  'codice/assets/rmv-uv-12-biblioteca-800.webp',
+  'codice/assets/rmv-uv-13-sertao-800.webp',
+  'codice/assets/rmv-uv-14-jardins-800.webp',
+  'codice/assets/rmv-uv-15-farol-800.webp',
+  'codice/assets/rmv-uv-16-curadora-800.webp',
+  'codice/assets/rmv-uv-17-penhasco-800.webp',
+  'codice/assets/rmv-uv-18-conselho-800.webp',
+  'codice/assets/rmv-uv-19-forja-800.webp',
+  'codice/assets/rmv-uv-20-uniao-800.webp',
   'en/arca/', 'en/biblia365/', 'en/brasil-2040/', 'en/cubo/', 'en/diversamente/', 'en/gratuidade/', 'en/paradoxos/', 'en/patrimonio-vivo/', 'en/pocus/',
   'assets/brasao-oraculo.svg', 'codice/assets/memoria-800.webp', 'codice/assets/elo-800.webp', 'codice/assets/cacador-800.webp', 'codice/assets/cubo-dentro-800.webp', 'codice/assets/duas-rodas-800.webp', 'codice/assets/estrela-manha-800.webp', 'codice/assets/academias-800.webp', 'codice/assets/academias-1672.webp', 'codice/assets/linhagens-800.webp', 'codice/assets/insignias-800.webp', 'codice/assets/querubins-fases-800.webp', 'codice/assets/querubins-escada-800.webp', 'codice/assets/querubins-restauracao-800.webp', 'codice/assets/querubins-samurai-800.webp', 'codice/assets/polaridade-v-800.webp', 'en/codice/publicacoes/manifesto.html',
   'codice/assets/academias-en-800.webp', 'codice/assets/bussola-en-800.webp', 'codice/assets/cacador-en-800.webp', 'codice/assets/chamas-en-800.webp', 'codice/assets/cubo-dentro-en-800.webp', 'codice/assets/duas-rodas-en-800.webp', 'codice/assets/elo-en-800.webp', 'codice/assets/estrela-manha-en-800.webp', 'codice/assets/insignias-en-800.webp', 'codice/assets/linhagens-en-800.webp', 'codice/assets/memoria-en-800.webp', 'codice/assets/polaridade-v-en-800.webp', 'codice/assets/querubins-escada-en-800.webp', 'codice/assets/querubins-fases-en-800.webp', 'codice/assets/querubins-restauracao-en-800.webp', 'codice/assets/querubins-samurai-en-800.webp', 'codice/assets/racas-en-800.webp',
@@ -268,6 +289,7 @@ const noSite = url => url.origin === self.location.origin && url.href.startsWith
 const ePagina = url => /\/$|\.html$/.test(url.pathname);
 const ePdf = url => /\.pdf$/i.test(url.pathname);
 const eArte = url => /\.(?:webp|png|jpe?g|gif|avif|svg|ico|woff2?)$/i.test(url.pathname);
+const sobDemanda = url => /\/codice\/assets\/rmv-uv-[a-z0-9-]+-(?:3840|origem)\.webp$/.test(url.pathname);
 const guardavel = r => !!r && r.status === 200 && (r.type === 'basic' || r.type === 'cors');
 
 /* O endereço sob o qual uma resposta fica guardada. Uma página vale pela pasta: "codice/index.html",
@@ -383,6 +405,11 @@ self.addEventListener('fetch', e => {
     return;
   }
   if (!noSite(url)) return;        // outro site, do mesmo domínio ou não: passa direto
+  // O download 4K e a arte de origem só podem receber o arquivo solicitado, inclusive na navegação direta.
+  if (sobDemanda(url)) {
+    e.respondWith(copiaPrimeiro(e, p, chave(p.url, false), false).catch(() => Response.error()));
+    return;
+  }
   if (p.mode === 'navigate') {
     e.respondWith(redePrimeiro(e, p, chave(p.url, true)).then(r => r || semConexao()));
     return;
@@ -390,7 +417,7 @@ self.addEventListener('fetch', e => {
   const k = chave(p.url, false);
   if (/\/codice\/assets\/rmv-[a-z0-9-]+-(480|1672)\.webp$/.test(url.pathname)) {
     e.respondWith(copiaPrimeiro(e, p, k, true).catch(async () =>
-      (await daCopia(k.replace(/-(480|1672)\.webp$/, '-800.webp'))) || Response.error()));
+      (await daCopia(new URL(url.pathname.replace(/-(480|1672)\.webp$/, '-800.webp'), RAIZ).href)) || Response.error()));
     return;
   }
   e.respondWith(eArte(url) ? copiaPrimeiro(e, p, k, true) : redePrimeiro(e, p, k).then(r => r || Response.error()));
@@ -405,7 +432,7 @@ async function guardarLista(c, lista, avisar) {
     feitos++;
     try {
       const url = new URL(endereco);
-      if (!noSite(url)) continue;
+      if (!noSite(url) || sobDemanda(url)) continue;
       const k = chave(url.href, ePagina(url) || ePdf(url));
       if (vistos.has(k)) continue;
       vistos.add(k);

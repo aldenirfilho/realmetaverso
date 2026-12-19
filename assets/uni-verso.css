@@ -1,0 +1,96 @@
+/* Ensaio fotográfico. Herda as duas paletas e as fontes do portal. */
+.uv {
+  border-block:1px solid var(--linha);
+  padding:clamp(22px,3vw,40px) 0;
+  margin-bottom:2.5rem;
+  scroll-margin-top:1rem;
+  --uv-gap:clamp(20px,3vw,40px);
+}
+.uv [hidden],.uv-dialog [hidden]{display:none!important}
+.uv-header,.uv-controls,.uv-dialog header,.uv-dialog footer {
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap
+}
+.uv-header h2 {display:block;margin:.3em 0 0;font-size:clamp(1.35rem,2.6vw,2.1rem);color:var(--ouro2)}
+.uv-header h2:after {display:none}
+.uv-header p {font-size:.94rem;line-height:1.55;max-width:34ch;margin:0;color:var(--tinta2)}
+.uv-series {display:flex;flex-wrap:wrap;gap:.15rem 1.5rem;margin:1.15rem 0}
+.uv-series a {
+  text-decoration:none;color:var(--tinta2);font-size:.95rem;
+  padding:.45rem 0;border-bottom:2px solid transparent
+}
+.uv-series a:hover,.uv-series a[aria-current] {border-color:var(--ouro);color:var(--ouro2)}
+.uv-scene {
+  display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);
+  align-items:center;gap:var(--uv-gap);max-width:none;outline-offset:6px;
+  margin:0;scroll-margin-top:1.25rem
+}
+.uv-scene+.uv-scene {margin-top:2.5rem}
+.uv[data-enhanced] .uv-scene {margin-top:0}
+.uv-scene > a img {aspect-ratio:16/9;object-fit:cover;outline:0;border-radius:3px}
+.uv-scene > a:hover img {outline:1px solid var(--ouro)}
+.uv-scene figcaption {margin:0;display:block;font-size:1rem}
+.uv-count {font-size:.8rem;letter-spacing:.05em;color:var(--tinta2)}
+.uv-scene strong {display:block;margin-top:.5rem;font:700 clamp(1.18rem,2.1vw,1.65rem)/1.27 var(--f-display);text-wrap:balance}
+.uv-scene p {margin:.62rem 0 1rem;line-height:1.6}
+.uv-actions {display:flex;flex-wrap:wrap;gap:.35rem 1rem;align-items:center;font-size:.92rem}
+.uv-actions a {display:inline-block;padding:.52rem 0}
+.uv-actions .uv-compare {color:var(--tinta);border-bottom:1px solid var(--ouro);text-decoration:none}
+.uv-actions .uv-compare:hover {color:var(--ouro2)}
+.uv-scene small {display:block;font-size:.76rem;margin-top:.75rem}
+.uv-controls {margin-top:1.15rem;gap:.85rem;flex-wrap:nowrap}
+.uv-thumbs {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,1vw,12px);flex:1;min-width:0}
+.uv-thumbs button {
+  display:block;padding:0;cursor:pointer;background:transparent;border:0;
+  border-radius:3px;outline-offset:3px
+}
+.uv-thumbs button[aria-pressed=true]{outline:2px solid var(--ouro)}
+.uv-thumbs button:focus-visible {outline:3px solid var(--ciano)}
+.uv-thumbs img {width:100%;aspect-ratio:16/9;border-radius:2px;outline:0}
+.uv-step {min-width:44px;min-height:44px;border-radius:100%;font:1.3rem/1 var(--f-corpo);cursor:pointer;background:none;border:1px solid var(--linha)}
+.uv-step:hover {background:var(--painel);color:var(--ouro2);border-color:var(--ouro)}
+.uv-dialog {
+  background:var(--fundo);color:var(--tinta);padding:clamp(16px,2vw,34px);
+  width:min(1480px,96vw);max-width:96vw;max-height:94dvh;border:1px solid var(--linha);
+  border-radius:6px;overscroll-behavior:contain
+}
+.uv-dialog::backdrop {background:#020613e8}
+.uv-dialog h2 {color:var(--ouro2);font-size:clamp(1.1rem,2.5vw,1.7rem);flex:1;min-width:0;overflow-wrap:anywhere}
+.uv-dialog .uv-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.35rem 0}
+.uv-dialog figure {margin:0}
+.uv-dialog img {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#080e16}
+.uv-dialog figcaption {margin-bottom:.5rem;color:var(--tinta2);font-size:.9rem}
+.uv-dialog footer {font-size:.9rem;border-top:1px solid var(--linha);padding-top:1rem}
+.uv-dialog footer p {margin:0;max-width:64ch}
+.uv-dialog .uv-error {border:1px solid var(--linha);padding:1rem}
+body:has(.uv-dialog[open]) {overflow:hidden}
+@media(max-width:940px){
+  .uv-header{gap:.5rem}
+  .uv-header p {max-width:60ch}
+  .uv-scene {grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+  .uv-series {gap:.1rem 1.1rem}
+}
+@media(max-width:800px){
+  .uv-scene,.uv-dialog .uv-pair {grid-template-columns:minmax(0,1fr)}
+  .uv[data-enhanced]{display:grid;grid-template-columns:minmax(0,1fr)}
+  .uv[data-enhanced] .uv-stage,.uv[data-enhanced] .uv-scene:not([hidden]){display:contents}
+  .uv[data-enhanced] .uv-scene figcaption{grid-row:5;margin-top:1rem}
+  .uv-series {margin:.75rem 0 1rem}
+  .uv-controls{gap:.65rem}
+  .uv-scene strong{margin-top:.25rem}
+  .uv-scene p{margin:.45rem 0}
+  .uv-scene small{margin-top:.3rem}
+  .uv-dialog .uv-pair {margin:.75rem 0 1rem}
+  .uv-dialog footer {gap:.55rem}
+}
+@media(max-width:520px){
+  .uv-controls{margin-top:.8rem;gap:.55rem}
+  .uv-thumbs img{height:44px;object-fit:cover}
+  .uv-step {border-radius:4px;min-width:36px}
+  .uv-series{display:grid;grid-template-columns:1fr 1fr;gap:.25rem 1rem}
+  .uv-series a{font-size:.87rem}
+  .uv-header p,.uv-scene p{font-size:.94rem}
+  .uv-dialog .btn{padding:.45rem}
+}
+@media print{.uv-dialog,.uv-controls{display:none}}
+
+.uv-live {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
