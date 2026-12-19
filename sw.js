@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v101-portal-acarau';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v102-legislacao-magia-20261218';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -33,7 +33,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = ['essencias/', 'essencias/essencias.css', 'essencias/essencias.js', 'assets/ilustracoes.css', 'assets/ampliar.js', 'assets/pranchas.js', 'busca/busca.js',
   'en/biblioteca/', 'patrimonio-vivo/', 'brasil-2040/', 'pocus/',
-  './', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'justica/', 'constituicao/', 'constituicao-arcana/', 'sete-livros/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
+  './', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'justica/', 'constituicao/', 'constituicao-arcana/', 'sete-livros/', 'legislacao-da-magia/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
   'codice/assets/aplicativo.js', 'assets/leitura.css', 'assets/leitura.js', 'assets/barra-360x/barra-360x.js', 'manifest-en.webmanifest',
   'en/', 'en/comece/', 'en/atos/', 'en/busca/', 'en/busca/indice.json', 'en/livro/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
@@ -126,6 +126,7 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'biblioteca/acervo/primeiras-edicoes/COMPENDIO_INTEGRAL_REAMETAVERSO_360X_2026.pdf',
   'biblioteca/acervo/diarios/001_Diario_Oficial_Realmetaverso_N001_2026-11-14.pdf',
   'biblioteca/acervo/diarios/002_Diario_Oficial_Realmetaverso_N002_2026-11-14.pdf',
   'biblioteca/acervo/diarios/002b_Diario_Oficial_Realmetaverso_EDICAO_ANUAL_2026_ECONOMICO_A4.pdf',

@@ -12,6 +12,7 @@
 |---|---|---|
 | **Ler o site / Read the website** | [Códice Vivo completo](https://aldenirfilho.github.io/realmetaverso/codice/) | [Living Codex](https://aldenirfilho.github.io/realmetaverso/en/codice/) |
 | Edição ilustrada / Illustrated edition | [Os Sete Livros dos Guardiões](https://aldenirfilho.github.io/realmetaverso/sete-livros/) | [Act 97 · Portuguese](https://aldenirfilho.github.io/realmetaverso/sete-livros/) |
+| Legislação e acervo fundador / Legislation and founding archive | [Legislação da Magia 360X](https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/) | [Editorial guide · Portuguese](https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/) |
 | Entender a organização / Explore the organization | [Panorama](https://aldenirfilho.github.io/realmetaverso/codice/#panorama) | [Overview](https://aldenirfilho.github.io/realmetaverso/en/codice/#panorama) |
 | Ver as artes / Explore the artwork | [Galeria](https://aldenirfilho.github.io/realmetaverso/codice/#inicio--rv-galeria) | [Gallery](https://aldenirfilho.github.io/realmetaverso/en/codice/#inicio--rv-galeria) |
 | Documentação completa / Full documentation | [README.pt-BR.md](README.pt-BR.md) | [README.en.md](README.en.md) |

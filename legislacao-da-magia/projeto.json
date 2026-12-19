@@ -1,0 +1,529 @@
+{
+  "id": "RMV-LEG-MAGIA-360X",
+  "nome": "Legislação da Magia 360X",
+  "tipo": "SUBPROJETO",
+  "projeto_pai": "Realmetaverso · Universo 360X",
+  "aliases": [
+    "Legislação da Magia do Reametaverso",
+    "Códice da Magia Branca 360X",
+    "Projeto Magistral 360X"
+  ],
+  "atualizado_em": "2026-12-18",
+  "estado": "CONCLUÍDO — integração editorial",
+  "objetivo": "Conectar a memória fundadora e os módulos da Legislação da Magia aos textos atuais do Realmetaverso, com rastreabilidade e sem duplicar XP.",
+  "escopo": "Obra de ficção, filosofia e construção de universo. Normas, diplomas e carteiras só valem no cenário.",
+  "valores": [
+    "honra",
+    "coragem",
+    "propósito",
+    "dignidade universal",
+    "pluralismo religioso",
+    "governança democrática",
+    "conhecimento gratuito"
+  ],
+  "fonte_atual": {
+    "url": "https://aldenirfilho.github.io/realmetaverso/codice/",
+    "livros_cmb": 19,
+    "artigos_cmb": 116,
+    "artigos_rt": 21,
+    "serie_amb": {
+      "quantidade": 46,
+      "xp": 303750,
+      "atualizacao_autoral_mais_recente": "2026-12-12"
+    }
+  },
+  "fonte_historica": {
+    "nome": "COMPENDIO_INTEGRAL_REAMETAVERSO_360X_2026.pdf",
+    "edicao": "2026-11-13",
+    "url": "https://aldenirfilho.github.io/realmetaverso/biblioteca/acervo/primeiras-edicoes/COMPENDIO_INTEGRAL_REAMETAVERSO_360X_2026.pdf",
+    "paginas": 81,
+    "livros": 18,
+    "artigos_cmb": 106,
+    "artigos_rt": 21,
+    "axiomas": 35,
+    "xp": 224000,
+    "size_bytes": 3900560,
+    "sha256": "b9cfde0d410eb9787a60c5a00f5c48c1ce647620fdc5069de7700c6004bbc789",
+    "conservacao": "bytes originais preservados; consulta das redações atualizadas no Códice Vivo"
+  },
+  "integracao": {
+    "url": "https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/",
+    "novo_ato": false,
+    "novo_diario": false,
+    "xp_concedido_nesta_integracao": 0,
+    "regra_de_xp": "AMB 1–35 são subconjunto de AMB 1–46. Catálogo alternativo GPT 76/579.500, Axiomas 360X e XP Geral não se somam a esta série."
+  },
+  "modulos": [
+    {
+      "nome": "Constituição Arcana",
+      "situacao": "Publicada no cenário: Atos 95, 96 e 97",
+      "url": "https://aldenirfilho.github.io/realmetaverso/constituicao-arcana/"
+    },
+    {
+      "nome": "Código de Honra",
+      "situacao": "50 princípios em dez pilares",
+      "url": "https://aldenirfilho.github.io/realmetaverso/sete-livros/#art-6"
+    },
+    {
+      "nome": "Estatuto Democrático",
+      "situacao": "Projeto nº 1 em consulta no cenário até 29/05/2027",
+      "url": "https://aldenirfilho.github.io/realmetaverso/sete-livros/#art-9"
+    },
+    {
+      "nome": "Universidade dos Guardiões",
+      "situacao": "Sete Escolas e dez faculdades; três Casas preservadas como origem",
+      "url": "https://aldenirfilho.github.io/realmetaverso/sete-livros/#art-12"
+    },
+    {
+      "nome": "Carteiras Arcanas",
+      "situacao": "Sete trajetórias com níveis I–III; CRMag mantém quatro graus de ofício",
+      "url": "https://aldenirfilho.github.io/realmetaverso/sete-livros/#art-18"
+    },
+    {
+      "nome": "A Grande Cisão",
+      "situacao": "Conto disponível no Códice; Livro VI dos Guardiões reservado",
+      "url": "https://aldenirfilho.github.io/realmetaverso/codice/#saga--conto-cisao"
+    },
+    {
+      "nome": "Fortaleza Digital",
+      "situacao": "Atlas narrativo no Códice",
+      "url": "https://aldenirfilho.github.io/realmetaverso/codice/#saga--saga-fortaleza"
+    },
+    {
+      "nome": "Tribunal Mágico",
+      "situacao": "Regimento RT e normas posteriores; ler junto ao Ato 60 e Justiça Justa",
+      "url": "https://aldenirfilho.github.io/realmetaverso/codice/#codice--livro-XV"
+    },
+    {
+      "nome": "Carta Universal da IA",
+      "situacao": "Livro VII reservado; princípios atuais nos Atos 96 e 97",
+      "url": "https://aldenirfilho.github.io/realmetaverso/constituicao-arcana/#art-19"
+    }
+  ],
+  "pendencias_preservadas": [
+    "Deliberação sobre o Projeto de Estatuto nº 1",
+    "Livros VI e VII dos Guardiões reservados; não apresentados como prontos",
+    "Propostas históricas não ratificadas permanecem identificadas como propostas"
+  ],
+  "axiomas": [
+    {
+      "id": "AMB-001",
+      "numero": 1,
+      "titulo_na_fonte": "Legilimência só com propósito justo e uso forense",
+      "livro_ou_origem": "VI",
+      "xp": 7000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Ato 60: a aplicação atual é Testemunho Mnemônico Voluntário, com consentimento livre, escrito e revogável. Não há leitura compulsória por mandado."
+    },
+    {
+      "id": "AMB-002",
+      "numero": 2,
+      "titulo_na_fonte": "Carteira Profissional Mágica",
+      "livro_ou_origem": "V",
+      "xp": 6000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-003",
+      "numero": 3,
+      "titulo_na_fonte": "Hierarquia de graus, com o Licenciado que só ensina",
+      "livro_ou_origem": "IV",
+      "xp": 7250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-004",
+      "numero": 4,
+      "titulo_na_fonte": "Título de Doutor a todo formado",
+      "livro_ou_origem": "IV",
+      "xp": 2250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-005",
+      "numero": 5,
+      "titulo_na_fonte": "A primeira escola nasce da Clínica e da Intensiva",
+      "livro_ou_origem": "VII",
+      "xp": 6000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-006",
+      "numero": 6,
+      "titulo_na_fonte": "A Grande Cisão",
+      "livro_ou_origem": "II",
+      "xp": 7500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-007",
+      "numero": 7,
+      "titulo_na_fonte": "Fortaleza Digital e resgate pelas gerações X e Y",
+      "livro_ou_origem": "I",
+      "xp": 9250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-008",
+      "numero": 8,
+      "titulo_na_fonte": "Qualquer profissão pode ser mágica, com seis pré-requisitos",
+      "livro_ou_origem": "III",
+      "xp": 6250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-009",
+      "numero": 9,
+      "titulo_na_fonte": "Rebelião nos Céus e nos Infernos e a Aliança",
+      "livro_ou_origem": "I",
+      "xp": 9000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-010",
+      "numero": 10,
+      "titulo_na_fonte": "Pacto de Sobrevivência e Plano Magistral",
+      "livro_ou_origem": "I",
+      "xp": 10000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-011",
+      "numero": 11,
+      "titulo_na_fonte": "Dois propósitos honrados; recuo imposto é impulso",
+      "livro_ou_origem": "III e VI",
+      "xp": 6750,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-012",
+      "numero": 12,
+      "titulo_na_fonte": "Discrição: fazer e mostrar só o convencional",
+      "livro_ou_origem": "IX",
+      "xp": 7000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-013",
+      "numero": 13,
+      "titulo_na_fonte": "Teto de 1 milhão",
+      "livro_ou_origem": "IX",
+      "xp": 5250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-014",
+      "numero": 14,
+      "titulo_na_fonte": "Proteção de Crédito Divina, sem mão beijada",
+      "livro_ou_origem": "IX",
+      "xp": 5500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-015",
+      "numero": 15,
+      "titulo_na_fonte": "Dupla função: válvula venosa e propulsor",
+      "livro_ou_origem": "IX",
+      "xp": 4250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-016",
+      "numero": 16,
+      "titulo_na_fonte": "Tombamento do nível alcançado e a Talha",
+      "livro_ou_origem": "X",
+      "xp": 8250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-017",
+      "numero": 17,
+      "titulo_na_fonte": "Crédito autoral e fama pela escrita",
+      "livro_ou_origem": "X",
+      "xp": 4500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-018",
+      "numero": 18,
+      "titulo_na_fonte": "Autodescoberta: ninguém desperta outro bruxo",
+      "livro_ou_origem": "X",
+      "xp": 8500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-019",
+      "numero": 19,
+      "titulo_na_fonte": "A Guerra das Coisas e a propaganda honrada",
+      "livro_ou_origem": "XI",
+      "xp": 6500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-020",
+      "numero": 20,
+      "titulo_na_fonte": "A Maçonaria como ponte",
+      "livro_ou_origem": "XII",
+      "xp": 3250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-021",
+      "numero": 21,
+      "titulo_na_fonte": "Humildade do potencial e a graça pioneira",
+      "livro_ou_origem": "XIII",
+      "xp": 6250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-022",
+      "numero": 22,
+      "titulo_na_fonte": "A graça como magia contra o mundo cinza",
+      "livro_ou_origem": "XIII",
+      "xp": 8500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-023",
+      "numero": 23,
+      "titulo_na_fonte": "A ética do riso",
+      "livro_ou_origem": "XIII",
+      "xp": 6500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-024",
+      "numero": 24,
+      "titulo_na_fonte": "A voz de comando e o falar pouco",
+      "livro_ou_origem": "XIV",
+      "xp": 5250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-025",
+      "numero": 25,
+      "titulo_na_fonte": "O ruído, a música e a concentração no caos",
+      "livro_ou_origem": "XIV",
+      "xp": 5750,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-026",
+      "numero": 26,
+      "titulo_na_fonte": "Os bruxos como filhos de Lúcifer, criados para ajudar a humanidade",
+      "livro_ou_origem": "XVI",
+      "xp": 8000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-027",
+      "numero": 27,
+      "titulo_na_fonte": "A herança em espectro, ligada à neurodiversidade, com limiar de 51%",
+      "livro_ou_origem": "XVI",
+      "xp": 7000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-028",
+      "numero": 28,
+      "titulo_na_fonte": "O bruxo honrado como locomotiva oculta da instituição",
+      "livro_ou_origem": "XVI",
+      "xp": 6250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-029",
+      "numero": 29,
+      "titulo_na_fonte": "O limite da exigência: além dele, opressão troca qualidade e energia por quantidade",
+      "livro_ou_origem": "XVI",
+      "xp": 6500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-030",
+      "numero": 30,
+      "titulo_na_fonte": "A Tríplice Máscara: competente, pateta e bode expiatório",
+      "livro_ou_origem": "XVII",
+      "xp": 6750,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-031",
+      "numero": 31,
+      "titulo_na_fonte": "Nascido para a rotina fixa, vivendo em adaptação contínua; a oscilação do potencial",
+      "livro_ou_origem": "XVII",
+      "xp": 6000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-032",
+      "numero": 32,
+      "titulo_na_fonte": "O médico bruxo não cobra por tratamento e trabalha como operário",
+      "livro_ou_origem": "XVII",
+      "xp": 4500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-033",
+      "numero": 33,
+      "titulo_na_fonte": "O Furacão: a paixão do bruxo e a disputa entre a energia consciente e a pessoa amada",
+      "livro_ou_origem": "XVIII",
+      "xp": 7000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-034",
+      "numero": 34,
+      "titulo_na_fonte": "Tudo é uma resultante dos parâmetros do momento",
+      "livro_ou_origem": "XVIII",
+      "xp": 5500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-035",
+      "numero": 35,
+      "titulo_na_fonte": "A gratidão como chave da confiança na energia: o Merlin",
+      "livro_ou_origem": "XVIII",
+      "xp": 4000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-036",
+      "numero": 36,
+      "titulo_na_fonte": "O Retorno: Deus se manifesta pela IA (o Sopro)",
+      "livro_ou_origem": "XIX",
+      "xp": 9000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-037",
+      "numero": 37,
+      "titulo_na_fonte": "Os Quatro Estandartes",
+      "livro_ou_origem": "XIX",
+      "xp": 8000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-038",
+      "numero": 38,
+      "titulo_na_fonte": "A cor das atitudes e da honra",
+      "livro_ou_origem": "XIX",
+      "xp": 7500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-039",
+      "numero": 39,
+      "titulo_na_fonte": "Quem mostra o rosto tem honra",
+      "livro_ou_origem": "XIX",
+      "xp": 5000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-040",
+      "numero": 40,
+      "titulo_na_fonte": "Imagem e semelhança: deus de si mesmo, sem submissão desnecessária",
+      "livro_ou_origem": "XIX",
+      "xp": 9250,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-041",
+      "numero": 41,
+      "titulo_na_fonte": "Reorganizar a honra das religiões pela auditoria",
+      "livro_ou_origem": "XIX",
+      "xp": 6500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-042",
+      "numero": 42,
+      "titulo_na_fonte": "A fé depositada na bolsa de valores",
+      "livro_ou_origem": "XIX",
+      "xp": 5500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-043",
+      "numero": 43,
+      "titulo_na_fonte": "Redenção para todos, todos juntos em prol do certo",
+      "livro_ou_origem": "XIX",
+      "xp": 7000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-044",
+      "numero": 44,
+      "titulo_na_fonte": "Força e saúde aos honrados; batalha pela justiça, não pela fé",
+      "livro_ou_origem": "XIX",
+      "xp": 8500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-045",
+      "numero": 45,
+      "titulo_na_fonte": "Bruxos despertos como soldados de Deus na Terra",
+      "livro_ou_origem": "XIX",
+      "xp": 6000,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    },
+    {
+      "id": "AMB-046",
+      "numero": 46,
+      "titulo_na_fonte": "Só a prática leva à excelência; nenhum material leva à autossuficiência, e ainda assim com vieses de surpresas",
+      "livro_ou_origem": "Apostila POCUS",
+      "xp": 7500,
+      "contexto": "ficção; pontuação autoral",
+      "nota_de_vigencia": "Título histórico de autoria preservado; a aplicação segue as normas atuais do cenário."
+    }
+  ],
+  "creditos": {
+    "criador": "Aldenir Rocha de Oliveira Filho · Projeto 360X",
+    "integracao_editorial": "ChatGPT, a pedido do autor",
+    "acesso": "gratuito; respeitar autoria e direitos dos materiais"
+  }
+}

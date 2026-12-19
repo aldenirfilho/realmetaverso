@@ -379,7 +379,7 @@ details.ac .ac-c{padding:2px 16px 16px;border-top:1px solid var(--linha2)}
 </head>
 <body>
 <aside class="lombada" id="lombada" aria-label="Índice do códice">
-  <div class="lomb-topo"><a class="marca" href="#inicio" data-go="inicio">Realmetaverso</a><small>Códice Vivo · atualizado em 25/11/2026</small></div>
+  <div class="lomb-topo"><a class="marca" href="#inicio" data-go="inicio">Realmetaverso</a><small>Códice Vivo · integração editorial em 18/12/2026</small></div>
   <nav class="lomb-nav" id="nav"></nav>
   <div class="lomb-pe">Aldenir Rocha de Oliveira Filho · Projeto 360X<br>Obra de ficção: as normas valem só dentro do Realmetaverso.</div>
 </aside>
@@ -409,7 +409,7 @@ D.sec=[
  ['codice','📕','Códice da Magia Branca','Dezenove Livros, 116 artigos e o Regimento do Tribunal Mágico.'],
  ['leis','⚖️','Leis e doutrinas','Leis de origem, riqueza finita, doutrina do XP, honra, animais, plantas e regras do Placar.'],
  ['axiomas','✨','Axiomas','84 Axiomas 360X em dez eixos, 46 axiomas de autoria e os 7 do Juízo.'],
- ['diario','📰','Diário Oficial','Edições nº 001 a 029, a Edição Extra e os Atos Normativos nº 1 a 59.'],
+ ['diario','📰','Diário Oficial','Edições do Diário Oficial, Edição Extra e Atos Normativos; veja o registro de cada publicação.'],
  ['sociedade','🏛️','Política e sociedade','Instituições, Tribunal, Casas, Academias, graus, ritos, família e economia.'],
  ['saga','📖','Livro Segundo e contos','O Retorno, os Quatro Estandartes, personagens, doze capítulos e os contos.'],
  ['caderno','🧙','Caderno do Bruxo','Mandamentos, Conselho Maior, Carta da Vida, caricaturas e jurisprudência.'],
@@ -1803,7 +1803,7 @@ D.acervo=[
  ['2026-11-12','🪪','Carteira Profissional Mágica 360X','Design de frente e verso; versão clara para impressão em 14/11','Claude','Artefato Claude',AR+'4ksRuZ24hqumsS1Z8xaZaQ'],
  ['2026-11-12','🧙','Caderno do Bruxo 360X','10 Mandamentos, galeria de caricaturas e o conto O bruxo que não sabia','Claude','Artefato Claude',AR+'PPaRRLnRYz8Yf6sfmETmch'],
  ['2026-11-12','⚖️','Parecer crítico Claude × GPT e Auditoria Lote 1','Comparação editorial e clínica; 146 microaxiomas provisórios','ChatGPT','Notion',N+'4164e3810a82813388a1c16a429853a2'],
- ['2026-11-13','📚','Compêndio Integral “Reametaverso” (edição GPT)','81 páginas, 18 livros, 127 artigos','ChatGPT','Acervo de origem',''],
+ ['2026-11-13','📚','Compêndio Integral “Reametaverso” (edição GPT)','Edição histórica: 81 páginas, 18 livros, 106 artigos CMB + 21 RT; 35 AMB / 224.000 XP já incluídos no placar atual','ChatGPT','PDF histórico público','../biblioteca/acervo/primeiras-edicoes/COMPENDIO_INTEGRAL_REAMETAVERSO_360X_2026.pdf'],
  ['2026-11-13','📚','Compêndio do Reametaverso v1','61 páginas; 35 axiomas de autoria','Claude','PDF entregue no chat',''],
  ['2026-11-14','🔮','Códice da Profecia do Bruxo-Mestre e da Lei do Julgamento Justo','Capítulo v1.1, mosaicos 11 a 13','Claude','Notion',N+'4184e3810a828113b083e1b7c9c42f2c'],
  ['2026-11-14','📚','Volume Único do Realmetaverso','Tela (110 p.), impressão (71 p.) e econômico (27 p.)','Claude','Notion, na ficha da Profecia',N+'4184e3810a828113b083e1b7c9c42f2c'],
@@ -2409,7 +2409,7 @@ R.polemicas=()=>blocks(D.polIntro)+D.pol.map(p=>
   '<article class="pol" id="'+p.id+'"><h3><span>'+p.e+'<\/span><span class="t">'+p.t+'<\/span><span class="chip '+PST[p.st][1]+'">'+PST[p.st][0]+'<\/span>'+dataChip(p.d)+'<\/h3><dl><dt>O atrito<\/dt><dd>'+p.a+'<\/dd><dt>Como ficou<\/dt><dd>'+p.f+'<\/dd><dt>Onde ler<\/dt><dd><a href="#'+p.o[0]+'" data-go="'+p.o[0]+'" data-el="'+p.o[1]+'">'+p.o[2]+'<\/a><\/dd><\/dl><\/article>').join('');
 R.glossario=()=>'<p><input class="campo" id="gl-f" type="search" placeholder="Filtrar termos…" aria-label="Filtrar o glossário"> <span class="src">'+D.glos.length+' termos<\/span><\/p><dl class="glos">'+
   D.glos.map(g=>'<div data-q="'+esc(norm(g[0]+' '+g[1]))+'"><dt>'+g[0]+'<\/dt><dd>'+g[1]+'<\/dd><\/div>').join('')+'<\/dl>';
-R.acervo=()=>'<p class="bp">Os documentos de origem, em ordem de data. Nenhum texto de origem foi apagado: os originais seguem no Google Drive e no Notion. Os links com 🔒 abrem fichas do autor, que são privadas; os demais são públicos.<\/p>'+
+R.acervo=()=>'<div class="bc t-ciano"><h4>📚 Legislação da Magia 360X<\/h4><p>Consulte a <a href="../legislacao-da-magia/">central editorial<\/a>: módulos, textos atuais dos Guardiões, compêndio fundador e pontuação AMB sem duplicação.<\/p><\/div><p class="bp">Os documentos de origem, em ordem de data. Nenhum texto de origem foi apagado: os originais seguem no Google Drive e no Notion. Os links com 🔒 abrem fichas do autor, que são privadas; os demais são públicos.<\/p>'+
   tbl(['Data','Obra','O que é','Redação','Onde está'],D.acervo.map(a=>[dBR(a[0]),a[1]+' <b>'+a[2]+'<\/b>',a[3],a[4],a[6]?'<a href="'+a[6]+'" target="_blank" rel="noopener">'+a[5].trim()+'<\/a>':a[5].trim()]))+
   '<div class="bc t-ciano"><h4>Linhagens<\/h4><p><b>Linhagem A · Magia Branca:<\/b> Códice v0.1 (12/11), Compêndio GPT (13/11), Compêndio v2 (16/11). <b>Linhagem B · Corpus da Chama:<\/b> Edição GPT v15, Profecia e Edição Claude (14 e 15/11), Diário Oficial. As duas se uniram na Edição Integrada v3.0 (17/11) e no Ato nº 20/2026.<\/p><\/div>';
 
@@ -2496,7 +2496,7 @@ R.inicio=()=>{
     '<details class="arvore"><summary>🌳 Ver o mapa em lista<\/summary>'+HUBS.map(hb=>'<details><summary>'+hb.e+' '+hb.t+' <span class="src">'+(hb.kids.length||'')+'<\/span><\/summary><ul>'+(hb.kids.length?hb.kids.map(k=>'<li><a href="#'+k.sec+'" data-go="'+k.sec+'" data-el="'+k.id+'">'+k.e+' '+k.t+'<\/a><\/li>').join(''):'<li><a href="#'+hb.id+'" data-go="'+hb.id+'">Abrir '+hb.t+'<\/a><\/li>')+'<\/ul><\/details>').join('')+'<\/details><\/section>';
   h+='<h3 class="bh" id="ini-ler"><span>🧭<\/span><span class="bh-t">Como ler este códice<\/span><\/h3><p class="bp">O Realmetaverso tem duas linhagens: a do <b>Códice da Magia Branca<\/b> (Projeto Magistral) e a do <b>Corpus da Chama<\/b> (Axiomas 360X, Incisos e Diário Oficial). Desde 17/11/2026 elas formam uma obra única. Cada texto carrega um selo.<\/p>'+
     '<div class="selos"><div class="selo"><h4>📜 Cânone do autor<\/h4><p>Texto, lei ou axioma do autor, preservado. Vigente.<\/p><\/div><div class="selo"><h4>🔗 Ratificado<\/h4><p>Proposta do redator que o autor aprovou e o Diário Oficial publicou.<\/p><\/div><div class="selo"><h4>⏳ Pendente<\/h4><p>Proposta editorial ou ponto em aberto. Aguarda decisão.<\/p><\/div><div class="selo"><h4>✒️ Narrativa<\/h4><p>Contos, cenas e expansões. Ilustram; não legislam.<\/p><\/div><div class="selo"><h4>🧭 Nota<\/h4><p>Revisão, salvaguarda ou ponte com o mundo real.<\/p><\/div><\/div>'+
-    tbl(['Sigla','Obra','Numeração'],[['CMB','Códice da Magia Branca','Livros I a XIX · Arts. 1 a 116'],['RT','Regimento do Tribunal Mágico (Livro XV)','Arts. 1 a 21, numeração própria'],['AMB','Axiomas de autoria da Magia Branca','1 a 46 · 303.750 XP'],['PR','Profecia do Bruxo-Mestre e Lei do Julgamento Justo','Versículos I a XII · 7 axiomas do Juízo'],['CCM','Corpus da Chama e da Matéria (Edição Claude v1.1)','Livros I a VIII'],['Inc.','Carta dos Incisos','I a XVI'],['Ax.','Axiomas 360X (Livro II do Corpus)','1 a 84, em dez eixos'],['DO · Ato','Diário Oficial · Atos Normativos','nº 001 a 028 e Edição Extra · Atos nº 1 a 58'],['CA','Constituição Arcana (proposta da edição GPT)','C01 a C24']])+
+    tbl(['Sigla','Obra','Numeração'],[['CMB','Códice da Magia Branca','Livros I a XIX · Arts. 1 a 116'],['RT','Regimento do Tribunal Mágico (Livro XV)','Arts. 1 a 21, numeração própria'],['AMB','Axiomas de autoria da Magia Branca','1 a 46 · 303.750 XP'],['PR','Profecia do Bruxo-Mestre e Lei do Julgamento Justo','Versículos I a XII · 7 axiomas do Juízo'],['CCM','Corpus da Chama e da Matéria (Edição Claude v1.1)','Livros I a VIII'],['Inc.','Carta dos Incisos','I a XVI'],['Ax.','Axiomas 360X (Livro II do Corpus)','1 a 84, em dez eixos'],['DO · Ato','Diário Oficial · Atos Normativos','nº 001 a '+String(Math.max(...D.dos.map(o=>Number(o.n)||0))).padStart(3,'0')+' e Edição Extra · Atos nº 1 a '+nAtos],['CA histórica','Constituição Arcana proposta na edição GPT','C01 a C24 · proposta histórica'],['Guardiões','Constituição e Sete Livros','Atos 95, 96 e 97 · Estatuto em consulta']])+
     '<div class="bc t-ambar"><h4>Obra de ficção, filosofia e worldbuilding<\/h4><p>Leis, magia, profecias, tribunais e placares valem apenas dentro do Realmetaverso. Fora dele, nada aqui é diagnóstico, conselho financeiro, norma profissional ou lei. Veja a <a href="#ponte" data-go="ponte">Ponte com o mundo real<\/a>.<\/p><\/div>'+
     '<h3 class="bh"><span>📖<\/span><span class="bh-t">As seções<\/span><\/h3><div class="secoes">'+D.sec.slice(1).map(s=>'<a href="#'+s[0]+'" data-go="'+s[0]+'"><span class="t">'+s[1]+' '+s[2]+'<\/span><span class="x">'+s[3]+'<\/span><\/a>').join('')+'<\/div>';
   return h;
