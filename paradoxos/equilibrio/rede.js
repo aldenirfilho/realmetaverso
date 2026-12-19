@@ -17,6 +17,14 @@
     $(id).append(a);
   };
   const volume = $('volume'), eixo = $('eixo'), termo = $('termo'), lista = $('lista');
+  const desfechos = [
+    ['D1', 'Liderança em IA', [20, 24, 82]],
+    ['D2', 'Dependência digital', [5, 26, 83]],
+    ['D3', 'Energia e aulas', [24, 33, 84]],
+    ['D4', 'Acordos de paz', [39, 58, 60]],
+    ['D5', 'Dados humanos', [36, 50, 73]],
+    ['D6', 'Acesso ao estudo', [5, 24, 82]]
+  ];
   const estudos = new Map([
     [14, ['oxigenio','Oxigênio no leito']], [21,['antibioticos','Revisão de antibióticos']],
     [26,['conexao','Acesso à consulta']], [30,['alimentos','A refeição chegou?']],
@@ -138,6 +146,13 @@
     }
     texto('ponte','Ler em conjunto');
     link('ponte','../../agentes/#p-'+c.id,'Testar a hipótese com o Conselho');
+    for (const [sigla, titulo, fichasLigadas] of desfechos) {
+      if (fichasLigadas.includes(c.id)) {
+        link('ponte','../desfechos/#'+sigla.toLowerCase(),'Mapa 360X · '+sigla+' · '+titulo);
+      }
+    }
+    if (c.id === 82) link('ponte','../desfechos/#balanco','Simular acesso por turno');
+    if (c.id === 24) link('fontes','../desfechos/#d6','Atualização · 655 milhões sem eletricidade em 2024');
     const par = fichas.get(c.conexao);
     link('ponte','#p'+par.id,par.id+' · '+par.titulo);
     $('anterior').disabled = c === visiveis[0];

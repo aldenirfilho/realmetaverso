@@ -1,0 +1,236 @@
+[
+  {
+    "id": "D1",
+    "titulo": "Quem consegue oferecer IA em escala?",
+    "hipotese": "O Mapa de setembro de 2026 pergunta quem liderará em 2030. Para 2031, projeta vantagem americana nos modelos fechados e empate chinês nos de pesos abertos.",
+    "sinal": "Na classificação Arena de março de 2026, Stanford registrou 39 pontos de vantagem do melhor modelo americano sobre o melhor chinês. Para setembro de 2026, a Agência Internacional de Energia estimou 17 GW de capacidade elétrica potencial em 93 centros de IA, dez vezes o valor de dois anos antes.",
+    "juizo": "Há competição próxima nessa classificação. Expressar a distância em percentual de inteligência seria enganoso. Os 39 pontos medem preferências naquela comparação. A potência elétrica deixa em aberto quantos usuários cada país atenderá com qualidade e preço acessível.",
+    "contraprova": "A projeção perderia força se modelos fechados chineses superassem os americanos em avaliações independentes sucessivas, atendendo volume semelhante a custo comparável.",
+    "casos": [
+      {
+        "id": 20,
+        "ponte": "O benefício aparece quando a tecnologia resolve uma necessidade cotidiana."
+      },
+      {
+        "id": 24,
+        "ponte": "A falta de energia pode excluir uma turma inteira."
+      },
+      {
+        "id": 82,
+        "ponte": "Uma média melhor pode esconder piora em cada turno."
+      }
+    ],
+    "acao": "Por 21 dias, a biblioteca e estudantes voluntários escolhem dúvidas sobre bolsas. Comparam respostas da IA e do balcão com o edital, em papel e na tela, sem dados pessoais.",
+    "medida": "Por turno, conte perguntas que receberam resposta correta entre todas as recebidas, incluindo as sem retorno. Registre instruções que levariam à perda do prazo.",
+    "parada": "Se houver data errada, suspenda a orientação, publique a correção e ofereça ajuda presencial para concluir o pedido.",
+    "fontes": [
+      {
+        "nome": "Stanford HAI · AI Index 2026, figura 2.1.3",
+        "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+      },
+      {
+        "nome": "AIE · World Energy Outlook 2026, figura 1.36",
+        "url": "https://www.iea.org/reports/world-energy-outlook-2026"
+      }
+    ]
+  },
+  {
+    "id": "D2",
+    "titulo": "Duas nuvens incompatíveis?",
+    "hipotese": "Em setembro de 2026, o Mapa projetou para 2031 dois sistemas incompatíveis de computação em nuvem, um americano e outro chinês, com o Brasil operando em ambos.",
+    "sinal": "Em janeiro de 2026, os EUA anunciaram análise caso a caso para exportar certos chips à China. Em setembro, a Amazon anunciou a oferta do modelo chinês Kimi K3 com processamento nos EUA. Em 16 de dezembro, a UFRN mencionou implantação do supercomputador até 2028.",
+    "juizo": "Há barreiras nos chips e intercâmbio nos modelos. A nota da universidade deixa em aberto o fornecedor e a operação em 2027 prevista no Mapa. Uma compra isolada tampouco define o rumo do Brasil.",
+    "contraprova": "A separação perderia força se instituições brasileiras conseguissem transferir aplicações entre fornecedores dos dois países sem perder registros ou refazer o serviço.",
+    "casos": [
+      {
+        "id": 5,
+        "ponte": "Uma restrição na oferta de componentes pode encarecer o aparelho necessário para estudar."
+      },
+      {
+        "id": 26,
+        "ponte": "O serviço precisa continuar quando uma conexão cai."
+      },
+      {
+        "id": 83,
+        "ponte": "Recuperar a fila exige prática fora do sistema habitual."
+      }
+    ],
+    "acao": "Em 15 dias, a secretaria escolar e famílias voluntárias simulam inscrições fictícias em dois programas. Tentam transferir a fila por arquivo aberto, com opção de inscrição em papel e conferência presencial.",
+    "medida": "Conte inscrições recuperadas entre todas as simuladas, por canal. Registre duplicações e inversões de prioridade.",
+    "parada": "Se faltar uma inscrição ou mudar a prioridade, interrompa a troca, recomponha a fila original e repita a conferência com as famílias.",
+    "fontes": [
+      {
+        "nome": "Departamento de Comércio dos EUA · Licenças de chips, 2026",
+        "url": "https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china"
+      },
+      {
+        "nome": "AWS · Disponibilidade do Kimi K3, 2026",
+        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-kimi-k3-on-amazon-bedrock/"
+      },
+      {
+        "nome": "UFRN · Perspectivas do PAX, 2026",
+        "url": "https://www.ufrn.br/imprensa/noticias/109109/ufrn-e-pax-avaliam-acoes"
+      }
+    ]
+  },
+  {
+    "id": "D3",
+    "titulo": "A demanda da IA muda a oferta de energia?",
+    "hipotese": "Em setembro de 2026, o mapa propôs que a demanda da IA estimularia a retomada nuclear e tornaria o enriquecimento de urânio mais comum. Previu a volta de Three Mile Island 1 em 2027.",
+    "sinal": "Em abril de 2026, a Agência Internacional de Energia projetou que o consumo elétrico mundial dos centros de dados passaria de 485 TWh em 2025 para 950 TWh em 2030. Em novembro de 2025, os EUA fecharam um empréstimo de US$ 1 bilhão para reativar a usina, hoje chamada Crane.",
+    "juizo": "Há financiamento concreto. O consumo inclui outros usos além da IA. A retomada depende de licença, e o empréstimo pouco diz sobre políticas de outros países.",
+    "contraprova": "Se a usina terminar 2027 sem fornecer eletricidade à rede, falha o prazo previsto. A hipótese mais ampla exigirá observar outros projetos.",
+    "casos": [
+      {
+        "id": 24,
+        "ponte": "Uma escola ligada à rede ainda pode perder aulas."
+      },
+      {
+        "id": 33,
+        "ponte": "O valor investido não revela quais famílias terão acesso à energia."
+      },
+      {
+        "id": 84,
+        "ponte": "Consumir menos por hora pode permitir mais horas de estudo."
+      }
+    ],
+    "acao": "Por 20 dias, a direção e estudantes do noturno preparam uma atividade impressa e acessível para retomar aulas interrompidas. Usem a verba já disponível e dispensem internet. Preservem a reposição da aula.",
+    "medida": "De todos os alunos afetados, quantos receberam a atividade? Se não houver interrupções, registrem que faltou ocasião para avaliar. Somem gastos familiares e horas de aula perdidas.",
+    "parada": "Se alguém precisar pagar, a direção suspende a exigência, fornece cópias gratuitas e reabre o prazo.",
+    "fontes": [
+      {
+        "nome": "Agência Internacional de Energia · Energia e IA, 2026",
+        "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+      },
+      {
+        "nome": "Departamento de Energia dos EUA · Financiamento de Crane, 2025",
+        "url": "https://www.energy.gov/edf/crane-restart"
+      },
+      {
+        "nome": "Comissão Reguladora Nuclear dos EUA · Revisão da retomada, 2025",
+        "url": "https://www.nrc.gov/facilities-safety/facility-finder/reactors/ccec"
+      }
+    ]
+  },
+  {
+    "id": "D4",
+    "titulo": "Quem responde quando a decisão se acelera?",
+    "hipotese": "Em setembro de 2026, o mapa sugeriu que a IA aceleraria decisões em conflitos e que o uso militar da órbita avançaria com menos controles. Projetou uma década sem sucessor do Novo START até 2036.",
+    "sinal": "Em 5 de fevereiro de 2026, o fim do Novo START retirou limites obrigatórios sobre os arsenais nucleares estratégicos dos EUA e da Rússia. Em dezembro de 2025, a Assembleia Geral da ONU já havia pedido supervisão humana das decisões nucleares envolvendo IA.",
+    "juizo": "A perda desses limites é documentada. A resolução não equivale a um tratado. O Tratado do Espaço exige supervisão estatal de atividades privadas. Esses documentos deixam em aberto a velocidade das decisões.",
+    "contraprova": "Um sucessor do Novo START em vigor antes de fevereiro de 2036, com limites verificáveis, contrariaria a projeção de dez anos.",
+    "casos": [
+      {
+        "id": 39,
+        "ponte": "Cada lado tenta se proteger, mas uma corrida armamentista pode aumentar o risco para ambos."
+      },
+      {
+        "id": 58,
+        "ponte": "Assinar e cumprir são eventos distintos."
+      },
+      {
+        "id": 60,
+        "ponte": "Uma trégua anunciada ainda requer confirmação civil."
+      }
+    ],
+    "acao": "Em 15 dias, a biblioteca e moradores voluntários preparam um mural e uma leitura em voz alta. A comunidade escolhe notícias sobre paz e confere os documentos citados.",
+    "medida": "Entre os presentes, quantos conseguiram consultar a fonte no formato escolhido? Contem recusas de acesso e exposições de identidade.",
+    "parada": "Se alguém for identificado sem consentimento, retirem o material e ofereçam revisão reservada antes de republicar.",
+    "fontes": [
+      {
+        "nome": "ONU Brasil · Término do Novo START, 2026",
+        "url": "https://brasil.un.org/pt-br/309785-t%C3%A9rmino-do-tratado-novo-start"
+      },
+      {
+        "nome": "Assembleia Geral da ONU · Resolução 80/23, 2025",
+        "url": "https://mandates.un.org/mandate/A/RES/80/23"
+      },
+      {
+        "nome": "Presidência da República · Tratado do Espaço, artigo VI, Decreto 64.362 de 1969",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d64362.htm"
+      }
+    ]
+  },
+  {
+    "id": "D5",
+    "titulo": "Quem decide sobre os dados humanos?",
+    "hipotese": "Em setembro de 2026, o mapa projetou maior controle nacional dos dados genéticos até 2031 e regras regionais para imagens e vozes sintéticas até 2036.",
+    "sinal": "Em 5 de novembro de 2026, a China publicou a norma ainda listada como minuta. Ela prevê depósito de dados no centro nacional de bioinformação em casos de divulgação acadêmica ao exterior e admite exceções. Em setembro, o TSE esclareceu que a proibição eleitoral de deepfakes exige caracterização como propaganda eleitoral.",
+    "juizo": "Há controles específicos. O volume dos arquivos não revela quantas pessoas representam. A projeção de armazenar o genoma de um terço da humanidade até 2046 continua incerta.",
+    "contraprova": "Mais projetos internacionais com acesso autorizado e auditoria independente enfraqueceriam a hipótese de isolamento.",
+    "casos": [
+      {
+        "id": 36,
+        "ponte": "Preservar o anonimato pode proteger quem contesta decisões."
+      },
+      {
+        "id": 50,
+        "ponte": "Quem participa de uma decisão coletiva pode contestar as regras de uso dos dados."
+      },
+      {
+        "id": 73,
+        "ponte": "Quem financia a pesquisa pode não controlar os dados."
+      }
+    ],
+    "acao": "Durante 30 dias, ouvidoria e moradores simulam pedidos de correção de registros fictícios presencialmente, por telefone e pela internet. Moradores escolhem situações e avaliam respostas.",
+    "medida": "Por canal, divida pedidos resolvidos pelo total iniciado, incluindo abandonos. Conte exigências de informação pessoal desnecessária.",
+    "parada": "Se surgirem dados reais, interrompa a simulação, restrinja o acesso e acione o encarregado de proteção de dados. Retome após revisar os exemplos.",
+    "fontes": [
+      {
+        "nome": "China · Ordem nº 16, arts. 39 a 41, 2026",
+        "url": "https://www.nhc.gov.cn/fzs/c100048/202611/7a5740916ee54e689fd76e83363bab9e/files/%E3%80%8A%E4%BA%BA%E7%B1%BB%E9%81%97%E4%BC%A0%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99%E3%80%8B%EF%BC%88%E5%9B%BD%E5%AE%B6%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E5%A7%94%E5%91%98%E4%BC%9A%E4%BB%A4%E7%AC%AC16%E5%8F%B7%EF%BC%89.pdf#page=14"
+      },
+      {
+        "nome": "Comissão Nacional de Saúde da China, 2026",
+        "url": "https://en.nhc.gov.cn/2026-11/12/c_86654.htm"
+      },
+      {
+        "nome": "TSE · Deepfakes na propaganda eleitoral, 2026",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Setembro/tse-fixa-tese-sobre-deepfake-e-delimita-regra-para-as-eleicoes-2026"
+      }
+    ]
+  },
+  {
+    "id": "D6",
+    "titulo": "Quem consegue usar a tecnologia?",
+    "hipotese": "Em setembro de 2026, o mapa projetou aparelhos mais caros em 2026 e 2027 pela disputa por memória. Até 2031, a eletricidade passaria a pesar mais na exclusão digital.",
+    "sinal": "As remessas mundiais de smartphones caíram 21,2% no terceiro trimestre de 2026 frente ao mesmo trimestre de 2025. Em 2 de dezembro, a IDC projetou queda anual de 14% em 2026, ante 12,9% no mapa. O relatório Tracking SDG 7 de 2026 estima 655 milhões de pessoas sem eletricidade em 2024.",
+    "juizo": "A queda nas remessas confirma a retração do mercado, mas não mede os preços pagos pelas famílias. A primazia da energia continua incerta.",
+    "contraprova": "A previsão perde força se a memória baratear e famílias com energia instável ainda apontarem o preço do aparelho como principal barreira.",
+    "casos": [
+      {
+        "id": 5,
+        "ponte": "Estoque e câmbio alteram o preço do aparelho."
+      },
+      {
+        "id": 24,
+        "ponte": "Aulas podem parar por falta de energia."
+      },
+      {
+        "id": 82,
+        "ponte": "A média pode esconder piora nos bairros."
+      }
+    ],
+    "acao": "Durante 30 dias, a biblioteca e os estudantes escolhem uma tarefa escolar. Oferecem equipamentos acessíveis, ajuda presencial e material impresso. Registram os obstáculos por turno, sem guardar nomes.",
+    "medida": "Em cada turno, conte as tarefas concluídas entre todos os pedidos, incluindo recusas e abandonos no total. Registre gastos familiares e interrupções elétricas.",
+    "parada": "Se alguém precisar pagar, retire a exigência, garanta alternativa gratuita e reabra o prazo.",
+    "fontes": [
+      {
+        "nome": "IDC · Terceiro trimestre de 2026",
+        "url": "https://www.idc.com/promo/smartphone-market-share/"
+      },
+      {
+        "nome": "IDC · Projeção de dezembro de 2026",
+        "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/"
+      },
+      {
+        "nome": "Tracking SDG 7 · Figura ES.1, 2026",
+        "url": "https://www.iea.org/files/5e20ffbb-fdb0-4bc4-98ea-41add3575f2f/TrackingSDG7TheEnergyProgressReport%2C2026.pdf#page=12"
+      },
+      {
+        "nome": "Banco Mundial · Acesso à energia, junho de 2026",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/16/accelerating-universal-energy-access"
+      }
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+/* Balanço de acesso da biblioteca */
+#balanco {font-variant-numeric:tabular-nums;scroll-margin-top:1rem}
+#balanco .bl-guia,#balanco #bl-guia,#balanco details,#balanco .bl-comandos,#balanco #bl-danos {
+  font-size:.95rem;line-height:1.65;color:var(--tinta2)
+}
+#balanco #bl-origem {font-size:.93rem;color:var(--ciano);font-weight:700;margin:1rem 0 .2rem}
+#balanco #bl-guia {margin:.2rem 0 .6rem}
+#balanco .bl-grade {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem;
+  margin-block:.5rem 1.15rem
+}
+#balanco table {
+  width:100%;table-layout:fixed;border-collapse:collapse;font-size:.95rem;
+  text-align:center;line-height:1.45;color:var(--tinta)
+}
+#balanco caption {color:var(--ouro2);font:700 1.23rem/1.55 var(--serifa);text-align:left;padding-block:.35rem}
+#balanco th,#balanco td {padding:.18rem;text-align:center}
+#balanco th:first-child {width:40%;text-align:left;padding-left:0}
+#balanco thead th {padding-block:.3rem .4rem;color:var(--tinta2);font-size:.88rem}
+#balanco thead {border-block:1px solid var(--linha)}
+#balanco tbody tr:first-child>* {padding-top:.5rem}
+#balanco tbody th {font-weight:400}
+#balanco tfoot {color:var(--ciano);font-weight:700}
+#balanco tfoot>* >* {padding-block:.35rem}
+#balanco input {
+  font:inherit;font-size:1rem;line-height:1.3;text-align:center;font-variant-numeric:tabular-nums;
+  width:100%;min-width:0;min-height:44px;padding:.3rem .12rem;
+  background:var(--painel);color:var(--tinta);border:1px solid var(--tinta2);border-radius:.35rem
+}
+#balanco input:read-only {min-height:0;background:none;border-color:transparent}
+#balanco input:focus-visible {outline-offset:1px}
+#balanco input[aria-invalid=true] {border:3px double var(--ouro2);background:var(--painel2)}
+#balanco .bl-comandos {display:flex;flex-wrap:wrap;align-items:center;gap:.65rem 1rem;margin-top:1rem}
+#balanco .bl-comandos span {flex:1 1 14rem}
+#balanco button {
+  cursor:pointer;background:var(--painel);color:var(--tinta);border:1px solid var(--tinta2);
+  font:inherit;font-weight:700;border-radius:.35rem;padding:.48rem .9rem;min-height:44px
+}
+#balanco #bl-baixar {background:var(--ciano);color:var(--fundo);border-color:var(--ciano)}
+#balanco button:disabled {opacity:.55;cursor:default}
+#balanco .bl-painel {
+  background:var(--painel);border-block-start:3px solid var(--ouro);
+  padding:.95rem;display:flex;flex-direction:column;gap:.5rem;break-inside:avoid
+}
+#balanco .bl-painel:last-child {border-color:var(--ciano)}
+#balanco .bl-painel h3 {font:700 1.23rem/1.5 var(--serifa);color:var(--ouro2);margin:0}
+#balanco .bl-painel:last-child h3 {color:var(--ciano)}
+#balanco .bl-painel p {font-size:.93rem;line-height:1.6;margin:0 0 auto;color:var(--tinta2)}
+#balanco .bl-painel .bl-delta {margin:.1rem 0 0;font-weight:700;color:var(--tinta)}
+#balanco .bl-regua {
+  display:grid;grid-template-columns:4.6em minmax(0,1fr) 5em;align-items:center;gap:.4rem;
+  font-size:.93rem
+}
+#balanco .bl-regua strong {grid-column:3;text-align:right}
+#balanco meter {
+  width:100%;height:.7rem;appearance:none;border:0;background:var(--painel2);
+  border-radius:1rem;overflow:hidden;--bl-cor:var(--ouro)
+}
+#balanco .bl-regua+.bl-regua meter {--bl-cor:var(--ciano)}
+#balanco meter::-webkit-meter-bar {background:var(--painel2);border:none}
+#balanco meter::-webkit-meter-optimum-value {background:var(--bl-cor)}
+#balanco meter::-moz-meter-bar {background:var(--bl-cor)}
+#balanco #bl-interpretacao {margin-bottom:.4rem}
+#balanco #bl-erro {color:var(--ouro2);font-weight:700}
+#balanco #bl-danos {margin:.6rem 0}
+#balanco #bl-decisao {padding:.7rem 1rem;border-left:3px solid var(--ciano);background:var(--painel)}
+#balanco #bl-decisao[data-dano] {border-color:var(--ouro);font-weight:700}
+#balanco summary {font-weight:700;color:var(--ciano);cursor:pointer;padding:.4rem 0}
+@media print {
+  #balanco .bl-comandos,#balanco #bl-guia {display:none}
+  #balanco .bl-grade {grid-template-columns:repeat(2,minmax(0,1fr));break-inside:avoid}
+  #balanco input {border:0;min-height:0}
+  #balanco input,#balanco table,#balanco .bl-regua,#balanco .bl-painel p {font-size:10pt}
+}

@@ -1,0 +1,39 @@
+/* Atlas de desfechos · caderno de campo */
+.abertura figcaption{font-size:.8rem;color:var(--tinta2);margin-top:.8rem}
+.abertura .rubrica{margin-bottom:.9rem}
+.abertura .atalhos a:first-child,.escolhas a[aria-current]{background:var(--ciano);color:var(--fundo);border-color:var(--ciano)}
+.atlas{max-width:var(--largura);padding:2rem var(--margem) 3.5rem;margin:auto;border-top:1px solid var(--linha)}
+.atlas h2,.desfecho h3,.mundos h3{font:700 clamp(1.55rem,3.4vw,2.5rem)/1.2 var(--serifa);color:var(--ouro2);margin:.4em 0;text-wrap:balance}
+:root[data-fonte=dys] .atlas h2,:root[data-fonte=dys] .desfecho h3{font-size:clamp(1.3rem,2.55vw,2rem);line-height:1.45}
+.atlas .orienta{max-width:70ch;font-size:1rem;color:var(--tinta2)}
+.escolhas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;padding:1rem 0 1.8rem}
+.escolhas a{display:flex;align-items:center;gap:.75rem;border:1px solid var(--linha);border-radius:4px;background:var(--painel);text-decoration:none;padding:.8rem;font-size:.95rem}
+.escolhas a:hover,.faixa a:hover{text-decoration:underline}
+.desfecho{padding-top:1.45rem;border-top:3px solid var(--ouro);font-size:1.03rem;scroll-margin-top:1rem}
+.desfecho h3{margin:.3em 0}
+.desfecho .sentido{margin:.6rem 0 0;color:var(--ciano);max-width:74ch;font-size:1.1rem}
+.desfecho p{margin:.35rem 0 1.15rem}
+.estantes,.piloto{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(1rem,4vw,4rem);margin:1.7rem 0}
+.estantes aside{border-left:1px solid var(--linha);padding-left:clamp(1rem,3.6vw,3rem)}
+.desfecho h4{color:var(--ouro2);margin:0;font-size:1.06rem}
+.desfecho .voltar{display:inline-block;font-size:.9rem}
+.desfecho .pares-d{list-style:none;margin:1em 0;padding:0}
+.pares-d li{padding:0 0 1rem;margin:0 0 1rem;border-bottom:1px solid var(--linha2)}
+.pares-d a{font-weight:700}.pares-d span{display:block;font-size:.94rem;margin-top:.3rem}
+.desfecho .nota{font-size:.86rem}
+.desfecho .experimento{padding:1rem 1.2rem;background:var(--painel);border-left:3px solid var(--ciano)}
+.desfecho .piloto{background:var(--painel);padding:clamp(1rem,2.5vw,2rem);border-top:1px solid var(--ouro);margin-bottom:1rem}
+.desfecho .piloto p:last-child{margin-bottom:0}
+.piloto .rubrica{margin-bottom:.6rem}.piloto>div:first-child h4{font-size:1.34rem}
+.desfecho .retorno{justify-content:space-between;font-weight:700}
+.desfecho .retorno a{padding:.5rem 0}
+.atlas .roteiro ul{font-size:.91rem;padding-left:1.2rem}
+.atlas .roteiro li{margin-bottom:.6rem}
+.texto{max-width:calc(840px + 2 * var(--margem))}
+.mundos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.65rem 0}
+.mundos article{background:var(--painel);padding:1.2rem;font-size:.98rem;border-top:3px solid var(--ouro)}
+.mundos h3{font-size:1.23rem;line-height:1.5}.mundos article:nth-child(n+3){border-color:var(--ciano)}
+.passos{padding-left:1.4rem}.passos li{padding-left:.3rem;margin:1rem 0}.passos li::marker{color:var(--ouro2);font-weight:700}
+@media(max-width:900px){.escolhas{grid-template-columns:repeat(2,minmax(0,1fr))}.estantes,.piloto{grid-template-columns:1fr}.estantes aside{border:0;padding:0}.atlas{max-width:840px}}
+@media(max-width:620px){.mundos{grid-template-columns:1fr}.escolhas a{font-size:.83rem;padding:.65rem;gap:.45rem;display:grid;align-content:start}.desfecho .retorno{display:grid;gap:.1rem}.faixa{gap:.5rem 1rem}.desfecho .piloto{gap:1.2rem}}
+@media print{.escolhas,.retorno,.abertura .atalhos{display:none}.desfecho[hidden]{display:block!important}.desfecho{break-before:page;font-size:10pt}.piloto,.mundos article{break-inside:avoid}.atlas{padding:0}.estantes,.piloto{grid-template-columns:1fr 1fr;gap:1.2rem}.desfecho .roteiro>ul{display:block}.abertura img{max-width:100%}}

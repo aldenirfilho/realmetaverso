@@ -1,0 +1,56 @@
+PARADOXOS INEXORÁVEIS  ·  D2  ·  Fila de inscrições
+Revisão de 18/12/2026   |   Proposta para escuta, sem execução registrada
+https://aldenirfilho.github.io/realmetaverso/paradoxos/desfechos/#d2
+https://aldenirfilho.github.io/projeto-360x-mundo/mapa.html#d2
+
+PERGUNTA
+Duas nuvens incompatíveis?
+
+PREVISÃO
+Em setembro de 2026, o Mapa projetou para 2031 dois sistemas incompatíveis de computação em nuvem, um americano e outro chinês, com o Brasil operando em ambos.
+
+EVIDÊNCIA E LIMITES
+Em janeiro de 2026, os EUA anunciaram análise caso a caso para exportar certos chips à China. Em setembro, a Amazon anunciou a oferta do modelo chinês Kimi K3 com processamento nos EUA. Em 16 de dezembro, a UFRN mencionou implantação do supercomputador até 2028.
+Há barreiras nos chips e intercâmbio nos modelos. A nota da universidade deixa em aberto o fornecedor e a operação em 2027 prevista no Mapa. Uma compra isolada tampouco define o rumo do Brasil.
+A separação perderia força se instituições brasileiras conseguissem transferir aplicações entre fornecedores dos dois países sem perder registros ou refazer o serviço.
+
+ENSAIO PROPOSTO
+Em 15 dias, a secretaria escolar e famílias voluntárias simulam inscrições fictícias em dois programas. Tentam transferir a fila por arquivo aberto, com opção de inscrição em papel e conferência presencial.
+
+MEDIDA
+Conte inscrições recuperadas entre todas as simuladas, por canal. Registre duplicações e inversões de prioridade.
+
+PARADA E REPARO
+Se faltar uma inscrição ou mudar a prioridade, interrompa a troca, recomponha a fila original e repita a conferência com as famílias.
+
+PARA PREENCHER COM A COMUNIDADE
+Registre só contagens e decisões coletivas. Evite nomes, contatos e grupos identificáveis.
+Serviço e equipe responsável  __________________________
+O que as pessoas desejam preservar? ____________________
+Quem não foi ouvido? Como oferecer outra forma de participação? __________
+Limite de tempo e de recursos aprovado  _________________
+Alternativa gratuita em caso de falha  __________________
+Período e ponto de comparação  __________________________
+Pedidos concluídos / recebidos por grupo, antes e depois  ______________
+Pedidos recusados e desistências incluídos no total  ___________________
+Custos, danos e barreiras de acesso  ____________________
+O que nos faria interromper o ensaio hoje? _____________
+Decisão humana e discordâncias  _________________________
+Reparação, responsável pela devolutiva e data  __________
+Data para rever o efeito e decidir se cabe ampliar  _____
+
+FICHAS
+5 · A abundância que fabrica escassez
+https://aldenirfilho.github.io/realmetaverso/paradoxos/equilibrio/#p5
+26 · A UTI que cabe num cabo
+https://aldenirfilho.github.io/realmetaverso/paradoxos/equilibrio/#p26
+83 · A máquina acerta tanto que a equipe perde a prática
+https://aldenirfilho.github.io/realmetaverso/paradoxos/equilibrio/#p83
+
+FONTES
+Departamento de Comércio dos EUA · Licenças de chips, 2026
+https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china
+AWS · Disponibilidade do Kimi K3, 2026
+https://aws.amazon.com/blogs/machine-learning/introducing-kimi-k3-on-amazon-bedrock/
+UFRN · Perspectivas do PAX, 2026
+https://www.ufrn.br/imprensa/noticias/109109/ufrn-e-pax-avaliam-acoes
