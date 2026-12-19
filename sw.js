@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v109-legado-360';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v110-diarreia';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -82,6 +82,38 @@ const ESSENCIAIS = [
 
 /* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As pranchas de 800 px ficam disponíveis offline. As ampliações são guardadas ao abrir. */
 const EXTRAS = [
+  'paradoxos/diarreia/',
+  'paradoxos/diarreia/jornal.css',
+  'paradoxos/diarreia/jornal.js',
+  'paradoxos/diarreia/decisoes.json',
+  'paradoxos/diarreia/pautas/bolsonaro-absorventes.txt',
+  'paradoxos/diarreia/pautas/kim-jong-un.txt',
+  'paradoxos/diarreia/pautas/modi-indo.txt',
+  'paradoxos/diarreia/pautas/starmer-ajuda-internacional.txt',
+  'paradoxos/diarreia/pautas/trump-oms.txt',
+  'paradoxos/diarreia/pautas/trump-paris.txt',
+  'paradoxos/diarreia/pautas/vladimir-putin.txt',
+  'paradoxos/diarreia/pautas/xi-jinping.txt',
+  'paradoxos/diarreia/imagens/medo-480.webp',
+  'paradoxos/diarreia/imagens/medo-960.webp',
+  'paradoxos/diarreia/imagens/armas-480.webp',
+  'paradoxos/diarreia/imagens/armas-960.webp',
+  'paradoxos/diarreia/imagens/cimeira-480.webp',
+  'paradoxos/diarreia/imagens/cimeira-960.webp',
+  'paradoxos/diarreia/imagens/paz-480.webp',
+  'paradoxos/diarreia/imagens/paz-960.webp',
+  'paradoxos/diarreia/imagens/silencio-480.webp',
+  'paradoxos/diarreia/imagens/silencio-960.webp',
+  'paradoxos/diarreia/imagens/clima-480.webp',
+  'paradoxos/diarreia/imagens/clima-960.webp',
+  'paradoxos/diarreia/imagens/veto-480.webp',
+  'paradoxos/diarreia/imagens/veto-960.webp',
+  'paradoxos/diarreia/imagens/agua-480.webp',
+  'paradoxos/diarreia/imagens/agua-960.webp',
+  'paradoxos/diarreia/imagens/luz-480.webp',
+  'paradoxos/diarreia/imagens/luz-960.webp',
+  'paradoxos/diarreia/imagens/fome-480.webp',
+  'paradoxos/diarreia/imagens/fome-960.webp',
   'paradoxos/desfechos/',
   'paradoxos/desfechos/oficina.pdf',
   'paradoxos/desfechos/atlas.css',
@@ -250,6 +282,7 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'paradoxos/diarreia/duas-charges.pdf', 'paradoxos/diarreia/album.pdf',
   'legado-360/espiral/downloads/livro-360x.pdf',
   'biblioteca/acervo/primeiras-edicoes/COMPENDIO_INTEGRAL_REAMETAVERSO_360X_2026.pdf',
   'biblioteca/acervo/diarios/001_Diario_Oficial_Realmetaverso_N001_2026-11-14.pdf',

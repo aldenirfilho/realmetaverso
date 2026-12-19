@@ -814,5 +814,22 @@
       4,
       9
     ]
+  },
+  {
+    "id": "sec-paradoxos-diarreia",
+    "nome": "Revisora das decisões e das charges",
+    "fonte": "paradoxos/diarreia/#catalogo",
+    "missao": "Separar a sátira dos atos públicos e conferir quem tinha autoridade para tomar cada decisão.",
+    "pergunta": "Quem aprovou a emenda e o que a estimativa anterior de subalimentação permite concluir?",
+    "acao": "Abra a ficha de Kim Jong Un. Confira a data do ato, a participação da Assembleia e o período da estimativa da ONU. Registre uma correção e uma forma de acompanhar a entrega de alimentos.",
+    "indicador": "Decisões com responsável, período, documento e ressalva confirmados entre as oito examinadas.",
+    "limite": "Reabra a ficha se uma intenção vier apenas da charge ou se um dado anterior à decisão for apresentado como seu efeito.",
+    "volumes": [
+      3,
+      6,
+      7,
+      8,
+      9
+    ]
   }
 ]

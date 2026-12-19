@@ -16,7 +16,7 @@ O site calcula proporções, com diferença em pontos percentuais. Ele não esti
 
 ## O que está disponível
 
-Com o [revisor de previsões e acesso à biblioteca](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-paradoxos-desfechos), o Conselho reúne 1.044 perfis em 30 famílias. [Cruze a ficha 82 com o novo revisor](https://aldenirfilho.github.io/realmetaverso/agentes/#p-82+sec-paradoxos-desfechos) para estudar a composição dos turnos. O relatório da rodada indica os totais da versão gerada. As versões em português e inglês de uma mesma página compartilham o perfil de seção.
+Com o [revisor de previsões e acesso à biblioteca](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-paradoxos-desfechos), o Conselho reúne 1.045 perfis em 30 famílias. [Cruze a ficha 82 com esse revisor](https://aldenirfilho.github.io/realmetaverso/agentes/#p-82+sec-paradoxos-desfechos) para estudar a composição dos turnos. [Cruze a ficha 41 com a revisora das decisões e das charges](https://aldenirfilho.github.io/realmetaverso/agentes/#p-41+sec-paradoxos-diarreia) para verificar autoria, datas e limites de uma estimativa. O relatório da rodada indica os totais da versão gerada. As versões em português e inglês de uma mesma página compartilham o perfil de seção.
 
 O Legado 360° permite revisar [a reserva familiar](../legado-360/#simulador), [o que uma venda pode render](../legado-360/espiral/#liquidez) e [a duração do financiamento](../legado-360/espiral/livro.html#cap-9). No Conselho, abra a [revisão da reserva](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-legado-360) para começar.
 
@@ -26,7 +26,7 @@ O Legado 360° permite revisar [a reserva familiar](../legado-360/#simulador), [
 | Casos suplementares da Rede | 3 | Testar composição de grupos, interrupção digital e consumo de energia |
 | Oficinas | 9 | Organizar um exercício de cada volume com responsável e etapas |
 | Arca | 6 | Conferir o problema do ponto de vista de uma frente de trabalho |
-| Seções em português | 56 | Traduzir a pergunta de cada página em tarefa de revisão |
+| Seções em português | 57 | Traduzir a pergunta de cada página em tarefa de revisão |
 | Rede de Restauração | 12 | Reutilizar os revisores existentes, seis por caso |
 | Leituras | 877 | Consultar Atos, artigos, conceitos, Legislação, Essências, guildas e outras ideias individualmente |
 

@@ -1,0 +1,366 @@
+{
+  "edicao": "2026-12-18",
+  "criterio": "Atos ou apoios públicos com registro nominal e data, fontes consultáveis e um paradoxo relacionado. Amostra editorial sem classificação de pessoas. Os cargos referem-se à época dos atos.",
+  "decisoes": [
+    {
+      "id": "kim-jong-un",
+      "nome": "Kim Jong Un",
+      "cargo": "Presidente da Comissão de Assuntos de Estado",
+      "pais": "Coreia do Norte",
+      "data": "2023-09-27",
+      "tema": "Armamentos e alimentação",
+      "titulo": "Excelência, a fome já foi informada de que deve recuar?",
+      "ato": "A Assembleia Popular Suprema incluiu na Constituição o fortalecimento do arsenal nuclear. Kim participou do debate como observador e agradeceu aos deputados pela aprovação da emenda.",
+      "efeito": "A política ganhou proteção constitucional. Em fevereiro de 2026, a relatora da ONU registrou que agências da organização ainda não haviam conseguido voltar ao país. Citou uma estimativa de 45,5% da população subalimentada em 2020–2022.",
+      "limite": "A estimativa antecede a emenda. Não mede a fome atual nem permite converter gastos com armas em refeições perdidas.",
+      "defesa": "Kim apresentou o reforço do arsenal como forma de impedir guerras diante das ameaças que atribuiu aos Estados Unidos e seus aliados.",
+      "critica": "O medo conseguiu emendar a Constituição. Quem confere se o arroz chegou?",
+      "alternativa": "O governo pode propor à Assembleia uma verba protegida para alimentação e permitir que as famílias relatem faltas sem represálias.",
+      "medida": "Das famílias com entrega prevista, quantas confirmaram recebimento integral? Separar atrasos, recusas e locais sem verificação.",
+      "revisao": "A cada mês, repor entregas perdidas. Diante de intimidação, suspender entrevistas e manter a distribuição.",
+      "fontes": [
+        {
+          "nome": "KCNA · Registro da sessão e discurso de Kim, reproduzidos pelo Nautilus Institute, setembro de 2023",
+          "url": "https://nautilus.org/publications/books/dprk-annual-chronologies/dprk-north-korea-chronology-for-2023/"
+        },
+        {
+          "nome": "Constituição de 27 de setembro de 2023 · Tradução não oficial, artigo 58",
+          "url": "https://dprknotes.home.blog/2024/02/24/socialist-constitution-of-the-democratic-peoples-republic-of-korea-2023/"
+        },
+        {
+          "nome": "Yonhap · Emenda e justificativa oficial, 28 de setembro de 2023",
+          "url": "https://en.yna.co.kr/view/AEN20230928000551315"
+        },
+        {
+          "nome": "ONU · Relatora especial, relatório A/HRC/61/55, parágrafos 38 a 43, fevereiro de 2026",
+          "url": "https://digitallibrary.un.org/record/4107642/files/A_HRC_61_55-EN.pdf#page=12"
+        }
+      ],
+      "fichas": [
+        41,
+        38,
+        40
+      ],
+      "estado": "Apoio à emenda",
+      "decisao": "A prioridade constitucional dada ao arsenal",
+      "cobranca": "A liderança norte-coreana deveria permitir a verificação independente das entregas de alimentos e submeter as despesas militares e sociais à prestação de contas.",
+      "numero": 1
+    },
+    {
+      "id": "starmer-ajuda-internacional",
+      "nome": "Keir Starmer",
+      "cargo": "Primeiro-ministro",
+      "pais": "Reino Unido",
+      "data": "2025-02-25",
+      "tema": "Ajuda internacional",
+      "titulo": "O guarda-chuva britânico encolheu do lado de fora",
+      "ato": "Starmer anunciou a redução da ajuda oficial ao desenvolvimento de 0,5% para 0,3% da renda nacional bruta britânica até 2027 para financiar o aumento dos gastos com defesa.",
+      "efeito": "A parcela caiu de 0,50% em 2024 para 0,44% em 2025. O Ministério das Relações Exteriores e do Desenvolvimento informou ter economizado cerca de 500 milhões de libras no exercício 2025/26, sobretudo reduzindo ou adiando despesas. Em dezembro de 2026, a meta de 0,3% seguia nos planos do governo.",
+      "limite": "A economia do ministério e a queda anual da ajuda total cobrem períodos e despesas diferentes. Esses valores não identificam quais famílias perderam apoio.",
+      "defesa": "O governo apontou a invasão russa da Ucrânia e a necessidade de reforçar a segurança britânica e europeia.",
+      "critica": "Uma verba adiada pode caber no calendário do Tesouro. A próxima refeição dificilmente aceita remarcação.",
+      "alternativa": "O ministério e entidades locais podem consultar famílias e reservar recursos de transição para manter refeições durante atrasos de repasses.",
+      "medida": "Compare refeições entregues com as previstas e conte famílias que ficaram sem atendimento.",
+      "revisao": "A cada repasse, a equipe local confere atrasos com as famílias e recompõe a oferta interrompida.",
+      "fontes": [
+        {
+          "nome": "Governo britânico · Anúncio de 25 de fevereiro de 2025",
+          "url": "https://www.gov.uk/government/news/prime-minister-sets-out-biggest-sustained-increase-in-defence-spending-since-the-cold-war-protecting-british-people-in-new-era-for-national-security"
+        },
+        {
+          "nome": "FCDO · Estatísticas finais da ajuda britânica em 2025, tabela 1",
+          "url": "https://assets.publishing.service.gov.uk/media/6ae1bd30e4367e5c8b0467e9/Statistics_on_International_Development_Final_UK_ODA_Spend_2025.pdf#page=10"
+        },
+        {
+          "nome": "FCDO · Relatório anual 2025/26, página 56",
+          "url": "https://assets.publishing.service.gov.uk/media/6a61d75447af652afa0c8a73/FCDO_Annual_Report_2025_to_2026.pdf#page=56"
+        },
+        {
+          "nome": "Parlamento britânico · Inquérito sobre ajuda multilateral, 4 de dezembro de 2026",
+          "url": "https://committees.parliament.uk/committee/98/international-development-committee/news/219588/international-development-committee-launches-multilateral-aid-inquiry/"
+        }
+      ],
+      "fichas": [
+        22,
+        40,
+        69
+      ],
+      "estado": "Meta anunciada",
+      "decisao": "A troca entre defesa e ajuda internacional",
+      "cobranca": "O gabinete britânico deveria publicar quais programas assumem o custo da expansão da defesa. Ao rever a meta de 2027, deveria preservar contratos vitais até garantir uma alternativa.",
+      "numero": 2
+    },
+    {
+      "id": "vladimir-putin",
+      "nome": "Vladimir Putin",
+      "cargo": "Presidente da Federação Russa",
+      "pais": "Rússia",
+      "data": "2022-02-24",
+      "tema": "Deslocamento infantil",
+      "titulo": "Em que parte do comunicado uma família pode se abrigar?",
+      "ato": "Putin anunciou que decidira iniciar o que chamou de “operação militar especial”. Naquele dia começou a invasão russa em grande escala da Ucrânia.",
+      "efeito": "Em 24 de março de 2022, o UNICEF estimou que 4,3 milhões de crianças haviam deixado suas casas no primeiro mês da guerra. Cerca de 2,5 milhões continuavam na Ucrânia.",
+      "limite": "A estimativa inclui deslocamentos internos e travessias de fronteira. Ela não informa quantas crianças seguem longe de casa ou perderam aulas.",
+      "defesa": "Putin invocou a legítima defesa e a proteção da população do Donbas. Em 2 de março, a Assembleia Geral da ONU condenou a agressão russa.",
+      "critica": "Se bastasse escrever “proteção” no cabeçalho, o comunicado presidencial já serviria de abrigo.",
+      "alternativa": "Por 30 dias, a secretaria de educação de uma cidade de acolhida poderia oferecer atendimento presencial com intérprete e ouvir famílias deslocadas sobre barreiras à matrícula.",
+      "medida": "Entre as crianças que solicitaram vaga, quantas frequentaram a primeira aula? Contar também recusas e gastos familiares com transporte.",
+      "revisao": "No fim do mês, rever cada recusa com a família. Se o transporte impedir a frequência, oferecer passe gratuito e preservar a vaga.",
+      "fontes": [
+        {
+          "nome": "Presidência russa · Discurso enviado à ONU, 24 de fevereiro de 2022, p. 6",
+          "url": "https://digitallibrary.un.org/record/3959647/files/S_2022_154-EN.pdf#page=6"
+        },
+        {
+          "nome": "Assembleia Geral da ONU · Resolução ES-11/1, 2 de março de 2022",
+          "url": "https://digitallibrary.un.org/record/3965290/files/A_RES_ES-11_1-EN.pdf"
+        },
+        {
+          "nome": "UNICEF · Deslocamento de crianças no primeiro mês, 24 de março de 2022",
+          "url": "https://www.unicef.org/press-releases/more-half-ukraines-children-displaced-after-one-month-war"
+        }
+      ],
+      "fichas": [
+        53,
+        57,
+        46
+      ],
+      "estado": "Decisão anunciada",
+      "decisao": "A invasão em grande escala da Ucrânia",
+      "cobranca": "A Presidência russa deveria cessar a agressão, retirar suas forças nos termos da resolução ES-11/1 da Assembleia Geral da ONU e garantir acesso humanitário independente.",
+      "numero": 3
+    },
+    {
+      "id": "xi-jinping",
+      "nome": "Xi Jinping",
+      "cargo": "Presidente da República Popular da China",
+      "pais": "China",
+      "data": "2020-06-30",
+      "tema": "Participação política",
+      "titulo": "O microfone estava ligado?",
+      "ato": "Xi assinou a Ordem Presidencial nº 49, que promulgou a Lei de Segurança Nacional de Hong Kong, aprovada pelo Comitê Permanente da Assembleia Popular Nacional.",
+      "efeito": "Em 19 de novembro de 2024, um tribunal de Hong Kong impôs penas de prisão a 45 pessoas por conspiração para subversão no caso das prévias eleitorais. Em fevereiro de 2026, a corte de apelação rejeitou recursos de 12 réus.",
+      "limite": "A assinatura documenta a promulgação. As sentenças foram decisões judiciais locais.",
+      "defesa": "A lei invoca a segurança nacional. Segundo o governo local, o plano usaria a votação do orçamento para paralisar o Executivo.",
+      "critica": "O escritório de direitos humanos da ONU alertou para o efeito intimidatório sobre jornalistas e estudantes. Contar os discursos restantes é uma péssima maneira de medir a liberdade de falar.",
+      "alternativa": "Por 30 dias, uma associação de advogados poderia oferecer orientação gratuita e reservada a familiares, presencialmente ou por telefone, dispensando declarações políticas.",
+      "medida": "Dos pedidos recebidos, quantos tiveram atendimento no prazo combinado? Contar recusas e quebras de sigilo.",
+      "revisao": "Rever ao fim do mês. Diante de exposição, interromper o canal afetado, avisar a pessoa em segurança e oferecer atendimento alternativo.",
+      "fontes": [
+        {
+          "nome": "Presidência chinesa · Ordem nº 49, 30 de junho de 2020, em chinês",
+          "url": "https://www.locpg.gov.cn/jsdt/2020-06/30/c_1210683797.htm"
+        },
+        {
+          "nome": "Governo de Hong Kong · Sentenças e justificativa oficial, 19 de novembro de 2024",
+          "url": "https://www.info.gov.hk/gia/general/202411/19/P2024111900609.htm"
+        },
+        {
+          "nome": "ONU em Genebra · Liberdades civis e sentenças, 19 de novembro de 2024",
+          "url": "https://www.ungeneva.org/en/news-media/press-briefing/2024/11/un-geneva-press-briefing-4"
+        },
+        {
+          "nome": "Governo de Hong Kong · Julgamento dos recursos, 23 de fevereiro de 2026",
+          "url": "https://www.info.gov.hk/gia/general/202602/23/P2026022300780.htm"
+        }
+      ],
+      "fichas": [
+        36,
+        45,
+        37
+      ],
+      "estado": "Lei promulgada",
+      "decisao": "A lei de segurança de Hong Kong",
+      "cobranca": "Xi deveria defender perante o Legislativo uma revisão que proteja a participação política pacífica. As autoridades de Hong Kong deveriam garantir defesa e revisão judicial independente.",
+      "numero": 4
+    },
+    {
+      "id": "trump-paris",
+      "nome": "Donald Trump",
+      "cargo": "Presidente dos Estados Unidos",
+      "pais": "Estados Unidos",
+      "data": "2025-01-20",
+      "tema": "Clima",
+      "titulo": "Quem assume o custo quando um parceiro deixa o Acordo de Paris?",
+      "ato": "Trump ordenou comunicar à ONU a retirada dos EUA do Acordo de Paris e cancelar compromissos financeiros assumidos sob a Convenção do Clima.",
+      "efeito": "A Casa Branca considerava a saída imediata após a notificação. A ONU recebeu o aviso em 27 de janeiro de 2025 e registrou a saída em 27 de janeiro de 2026, conforme o artigo 28.",
+      "limite": "A retirada, por si só, não quantifica mudanças nas emissões nem identifica obras que perderam recursos.",
+      "defesa": "A Casa Branca argumentou que os compromissos oneravam injustamente os contribuintes e que a economia e os empregos precisavam de proteção.",
+      "critica": "Uma economia no orçamento federal pode transferir custos a famílias que esperam eletricidade. Quem verifica a conta final?",
+      "alternativa": "Gestores de fundos climáticos e associações locais poderiam conferir os repasses de cada projeto de eletrificação e buscar financiamento temporário para obras interrompidas.",
+      "medida": "Comparar repasses recebidos e previstos. Entre as famílias que aguardavam ligação, quantas têm energia após três meses e quanto pagam?",
+      "revisao": "Em 31 de março de 2027, conferir contratos e cronogramas para distinguir atrasos nos repasses de problemas locais.",
+      "fontes": [
+        {
+          "nome": "Casa Branca · ordem de 20 de janeiro de 2025",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/putting-america-first-in-international-environmental-agreements/"
+        },
+        {
+          "nome": "ONU · notificação e prazo do artigo 28",
+          "url": "https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf"
+        },
+        {
+          "nome": "ONU · registro da retirada dos EUA",
+          "url": "https://treaties.un.org/pages/showDetails.aspx?objid=0800000280458f37"
+        },
+        {
+          "nome": "Convenção do Clima · financiamento e transparência",
+          "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+        }
+      ],
+      "fichas": [
+        33,
+        40,
+        77
+      ],
+      "estado": "Retirada efetivada",
+      "decisao": "A saída dos EUA do Acordo de Paris",
+      "cobranca": "A Presidência americana deveria propor a retomada da participação no acordo e apresentar ao Congresso um plano público para os compromissos financeiros interrompidos.",
+      "numero": 5
+    },
+    {
+      "id": "trump-oms",
+      "nome": "Donald Trump",
+      "cargo": "Presidente dos Estados Unidos",
+      "pais": "Estados Unidos",
+      "data": "2025-01-20",
+      "tema": "Saúde global",
+      "titulo": "Quem mantém o atendimento enquanto os EUA buscam parceiros fora da OMS?",
+      "ato": "Trump ordenou notificar a Organização Mundial da Saúde sobre a retirada dos EUA, suspender novos repasses e buscar parceiros para assumir atividades.",
+      "efeito": "Em 22 de janeiro de 2026, um ano após notificar a ONU, Washington declarou concluída a saída. Informou ter interrompido o financiamento, retirado seu pessoal e iniciado a transição para parcerias bilaterais.",
+      "limite": "A OMS questionou se a quitação das contribuições era condição para sair. Em maio, a Assembleia Mundial da Saúde ainda incluiu os EUA entre os membros em atraso.",
+      "defesa": "O governo americano alegou falhas na resposta à covid-19 e contribuições desproporcionais. A OMS defendeu sua atuação na pandemia.",
+      "critica": "Anunciar novos parceiros não garante continuidade. É preciso verificar se algum serviço ficou descoberto antes de atribuir danos à retirada.",
+      "alternativa": "Secretarias de saúde e entidades parceiras poderiam ouvir usuários, remarcar consultas canceladas sem custo e restituir imediatamente cobranças indevidas.",
+      "medida": "Onde um serviço documentar interrupção, dividir consultas remarcadas e realizadas em 30 dias pelo total cancelado. Registrar taxas cobradas. Sem interrupção documentada, deixar o resultado em aberto.",
+      "revisao": "Na abertura da Assembleia de 2027, rever a situação das contribuições e conferir quais serviços continuam sem cobertura.",
+      "fontes": [
+        {
+          "nome": "Casa Branca · ordem de 20 de janeiro de 2025",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/withdrawing-the-united-states-from-the-worldhealth-organization/"
+        },
+        {
+          "nome": "Governo dos EUA · anúncio de 22 de janeiro de 2026",
+          "url": "https://www.cdc.gov/media/releases/2026/united-states-completes-who-withdrawal.html"
+        },
+        {
+          "nome": "OMS · notificação e condições de retirada, documento EB158/45",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/EB158/B158_45-en.pdf"
+        },
+        {
+          "nome": "OMS · resposta de 24 de janeiro de 2026",
+          "url": "https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states"
+        },
+        {
+          "nome": "Assembleia Mundial da Saúde · resolução WHA79.2 de maio de 2026",
+          "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA79/A79_R2-en.pdf"
+        }
+      ],
+      "fichas": [
+        40,
+        79,
+        82
+      ],
+      "estado": "Obrigações em disputa",
+      "decisao": "A retirada americana da OMS",
+      "cobranca": "O governo americano deveria esclarecer as obrigações financeiras com a OMS, rever a retirada e identificar os serviços que precisam de continuidade antes de substituir cada parceiro.",
+      "numero": 6
+    },
+    {
+      "id": "bolsonaro-absorventes",
+      "nome": "Jair Bolsonaro",
+      "cargo": "Presidente da República",
+      "pais": "Brasil",
+      "data": "2021-10-06",
+      "tema": "Dignidade menstrual",
+      "titulo": "O ciclo menstrual não entrou em recesso",
+      "ato": "Ao sancionar a Lei 14.214, Bolsonaro vetou os dispositivos que garantiam a oferta gratuita de absorventes e definiam as beneficiárias, entre elas estudantes de baixa renda da rede pública.",
+      "efeito": "A garantia ficou fora do texto inicial. Em 8 de março de 2022, Bolsonaro regulamentou o programa por decreto. No dia 10, o Congresso derrubou o veto. Os trechos voltaram à lei em 17 de março. Em 2023, outro decreto substituiu o anterior.",
+      "limite": "Esses atos não revelam quantas estudantes faltaram à aula ou tiveram de pagar pelo produto.",
+      "defesa": "A Presidência alegou falta de fonte de custeio ou compensação adequada e conflito com a autonomia das redes de ensino.",
+      "critica": "A burocracia podia esperar a próxima sessão. Quem precisava do absorvente tinha de resolver a conta naquele dia.",
+      "alternativa": "Escolas e unidades básicas de saúde podem oferecer orientação reservada, ajudar a obter a autorização e localizar farmácias com estoque.",
+      "medida": "Entre os pedidos de apoio, meça a proporção com retirada confirmada. Conte tentativas frustradas e deslocamentos inúteis sem identificar estudantes.",
+      "revisao": "Após 30 dias, a coordenação escolar ouve as estudantes e corrige os encaminhamentos que falharam.",
+      "fontes": [
+        {
+          "nome": "Presidência da República · Mensagem 503/2021",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/msg/vep/vep-503.htm"
+        },
+        {
+          "nome": "Congresso Nacional · Veto 59/2021",
+          "url": "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/14728"
+        },
+        {
+          "nome": "Lei 14.214/2021 · Promulgação das partes vetadas",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14214.htm"
+        },
+        {
+          "nome": "Decreto 10.989/2022 · Regulamentação inicial",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/2022/decreto-10989-8-marco-2022-792351-publicacaooriginal-164729-pe.html"
+        },
+        {
+          "nome": "Decreto 11.432/2023 · Nova regulamentação",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11432.htm"
+        },
+        {
+          "nome": "Ministério da Saúde · Dignidade Menstrual",
+          "url": "https://www.gov.br/saude/pt-br/composicao/saps/dignidade-menstrual/dignidade-menstrual/"
+        }
+      ],
+      "fichas": [
+        13,
+        79,
+        82
+      ],
+      "estado": "Veto derrubado",
+      "decisao": "O veto à distribuição de absorventes",
+      "cobranca": "Na sanção, o Executivo deveria ter proposto uma fonte de custeio e acertado a execução com as redes de ensino. Depois da derrubada do veto, cabe aos gestores atuais conferir se o produto chega a quem precisa.",
+      "numero": 7
+    },
+    {
+      "id": "modi-indo",
+      "nome": "Narendra Modi",
+      "cargo": "Primeiro-ministro",
+      "pais": "Índia",
+      "data": "2025-04-23",
+      "tema": "Água compartilhada",
+      "titulo": "O rio não recebeu o memorando",
+      "ato": "Modi presidiu o comitê de segurança que, após o atentado de Pahalgam, anunciou que a Índia deixaria em suspenso o Tratado das Águas do Indo, firmado com o Paquistão em 1960.",
+      "efeito": "Em 31 de agosto de 2026, o tribunal arbitral concluiu que o tratado continuava em vigor. A Índia rejeitou a competência do tribunal e manteve sua posição.",
+      "limite": "A decisão foi colegiada. A divergência sobre o tratado não permite calcular a vazão de um rio ou atribuir a perda de uma safra a uma pessoa.",
+      "defesa": "O governo indiano vinculou a medida ao combate ao terrorismo transfronteiriço e argumentou que o tribunal foi constituído em desacordo com o tratado.",
+      "critica": "Uma comunidade que precisa de um alerta de cheia não deveria ter de esperar pelo desfecho de uma disputa diplomática.",
+      "alternativa": "As autoridades locais podem testar, com associações ribeirinhas, se um aviso de exercício chega também a quem não dispõe de internet.",
+      "medida": "Dividir localidades que confirmaram o aviso no prazo pelo total previsto nas duas margens. Registrar atrasos e falsos alarmes.",
+      "revisao": "Antes da próxima estação de chuvas, repetir o exercício nas comunidades ainda sem cobertura e publicar as lacunas.",
+      "fontes": [
+        {
+          "nome": "Gabinete do primeiro-ministro · Reunião de 23/04/2025",
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-chairs-a-meeting-of-the-ccs/"
+        },
+        {
+          "nome": "Corte Permanente de Arbitragem · Processo 2023-01 e decisão de agosto",
+          "url": "https://pca-cpa.org/en/cases/284/"
+        },
+        {
+          "nome": "Tribunal arbitral · Comunicado de 31/08/2026",
+          "url": "https://docs.pca-cpa.org/2026/08/3c1dbc21-2023-01-20260831-pca-press-release.pdf?hl=en-IN#page=1"
+        },
+        {
+          "nome": "Akashvani · Resposta da Índia em 01/09/2026",
+          "url": "https://newsonair.gov.in/new-delhi-rejects-court-of-arbitration-award-on-indus-water-treaty/"
+        }
+      ],
+      "fichas": [
+        62,
+        66,
+        67
+      ],
+      "estado": "Decisão contestada",
+      "decisao": "A suspensão anunciada do tratado do Indo",
+      "cobranca": "O gabinete de Modi deveria retomar a cooperação técnica com o Paquistão e preservar os avisos de cheias durante a disputa. Os dois governos poderiam divulgar juntos as falhas de cobertura.",
+      "numero": 8
+    }
+  ]
+}

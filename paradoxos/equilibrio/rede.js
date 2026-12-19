@@ -17,6 +17,28 @@
     $(id).append(a);
   };
   const volume = $('volume'), eixo = $('eixo'), termo = $('termo'), lista = $('lista');
+  const ilustracoes = [
+    [39, "medo", "Charge · A Diarreia do Medo"],
+    [41, "armas", "Charge · O Investimento Broncoaspirativo em Armas"],
+    [78, "cimeira", "Charge · A Cúpula da Descarga"],
+    [46, "paz", "Charge · A paz pediu a palavra"],
+    [36, "silencio", "Charge · O último rolo da imprensa"],
+    [77, "clima", "Charge · A descarga a carvão"],
+    [13, "veto", "Charge · Papel para quem?"],
+    [66, "agua", "Cena · O lado seco da cerca"],
+    [24, "luz", "Cena · A cidade acesa e o caderno no escuro"],
+    [32, "fome", "Cena · O quilo que falta"]
+  ];
+  const decisoes = [
+    [[41, 38, 40], "kim-jong-un", "Kim Jong Un · A prioridade constitucional dada ao arsenal"],
+    [[22, 40, 69], "starmer-ajuda-internacional", "Keir Starmer · A troca entre defesa e ajuda internacional"],
+    [[53, 57, 46], "vladimir-putin", "Vladimir Putin · A invasão em grande escala da Ucrânia"],
+    [[36, 45, 37], "xi-jinping", "Xi Jinping · A lei de segurança de Hong Kong"],
+    [[33, 40, 77], "trump-paris", "Donald Trump · A saída dos EUA do Acordo de Paris"],
+    [[40, 79, 82], "trump-oms", "Donald Trump · A retirada americana da OMS"],
+    [[13, 79, 82], "bolsonaro-absorventes", "Jair Bolsonaro · O veto à distribuição de absorventes"],
+    [[62, 66, 67], "modi-indo", "Narendra Modi · A suspensão anunciada do tratado do Indo"]
+  ];
   const desfechos = [
     ['D1', 'Liderança em IA', [20, 24, 82]],
     ['D2', 'Dependência digital', [5, 26, 83]],
@@ -146,6 +168,12 @@
     }
     texto('ponte','Ler em conjunto');
     link('ponte','../../agentes/#p-'+c.id,'Testar a hipótese com o Conselho');
+    for (const [numero, destino, titulo] of ilustracoes) {
+      if (c.id === numero) link('ponte','../diarreia/#'+destino,titulo);
+    }
+    for (const [numeros, destino, titulo] of decisoes) {
+      if (numeros.includes(c.id)) link('ponte','../diarreia/#'+destino,titulo);
+    }
     for (const [sigla, titulo, fichasLigadas] of desfechos) {
       if (fichasLigadas.includes(c.id)) {
         link('ponte','../desfechos/#'+sigla.toLowerCase(),'Mapa 360X · '+sigla+' · '+titulo);
