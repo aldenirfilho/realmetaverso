@@ -1,0 +1,755 @@
+[
+  {
+    "id": "sec-inicio",
+    "nome": "Revisor do Oráculo",
+    "fonte": "./",
+    "missao": "Aplicar a exigência de prova do Oráculo Digital às promessas de doação.",
+    "pergunta": "Se uma empresa anuncia o valor de sua participação, quanto foi entregue e quanto continua no papel?",
+    "acao": "Escreva uma notícia fictícia com um patrimônio estimado, uma promessa de doação e um recibo. Sublinhe o único trecho que comprova a entrega.",
+    "indicador": "Valor recebido ÷ valor prometido × 100, na mesma moeda e data de corte.",
+    "limite": "Suspenda o cálculo se a promessa não tiver valor definido ou se o recibo se referir a outro projeto.",
+    "volumes": [
+      1,
+      9
+    ]
+  },
+  {
+    "id": "sec-codice",
+    "nome": "Tecelã das Pontes",
+    "fonte": "codice/",
+    "missao": "Ligar uma lei do Códice Vivo a um efeito observável no cotidiano de uma escola.",
+    "pergunta": "Que passagem da Lei das Pontes ajuda a explicar por que uma antena instalada pode deixar uma turma sem aula?",
+    "acao": "Desenhe a ponte entre antena e aula em quatro cartões. Retire o cartão da energia e marque quais etapas ainda funcionariam.",
+    "indicador": "Etapas que ainda podem ser concluídas ÷ 4, antes e depois da retirada.",
+    "limite": "Se uma seta depender apenas da metáfora da ponte, identifique a evidência que falta e deixe a seta em aberto.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-concordia",
+    "nome": "Anfitrião da Concórdia",
+    "fonte": "concordia/#gestos",
+    "missao": "Testar os gestos de escuta da Concórdia numa disputa fictícia por água.",
+    "pergunta": "Dois vizinhos que discordam sobre o rio reconheceriam a própria necessidade no relato do outro?",
+    "acao": "Escreva duas falas de margens opostas. Em dois minutos, troque os papéis e parafraseie as duas sem citar nomes de grupos.",
+    "indicador": "Necessidades originais preservadas nas paráfrases, de 0 a 2.",
+    "limite": "Reescreva qualquer fala que atribua uma intenção hostil sem apoio no relato original.",
+    "volumes": [
+      7,
+      8
+    ]
+  },
+  {
+    "id": "sec-origem",
+    "nome": "Cartógrafa das Marcas",
+    "fonte": "origem/#t4",
+    "missao": "Usar a geografia da Cidade-Origem para revelar quem desaparece do mapa de atendimento.",
+    "pergunta": "Qual margem do rio parece receber menos pedidos só porque fica mais longe da travessia?",
+    "acao": "Desenhe duas Marcas fictícias com cinco casas em cada uma. Conte os caminhos até o ponto de registro com a ponte aberta e com ela fechada.",
+    "indicador": "Casas sem rota até o registro ÷ 5 por margem, em cada cenário.",
+    "limite": "Se uma casa não conseguir registrar o pedido, preserve-a no mapa como demanda desconhecida.",
+    "volumes": [
+      6,
+      8
+    ]
+  },
+  {
+    "id": "sec-guildas",
+    "nome": "Escrivão das Guildas",
+    "fonte": "guildas/#registro",
+    "missao": "Trazer para a Junta de ofícios os trabalhos que continuam depois da entrega de um equipamento.",
+    "pergunta": "Que tarefa fica sem responsável quando a guilda doadora encerra o contrato fictício?",
+    "acao": "Preencha uma ficha de guilda de papel. Distribua instalação, treinamento, manutenção e reposição entre ofícios e depois retire o doador.",
+    "indicador": "Tarefas com responsável disponível após a saída, de 0 a 4.",
+    "limite": "Uma assinatura simbólica não basta para contar um ofício sem tempo ou ferramentas previstos na ficha.",
+    "volumes": [
+      1,
+      9
+    ]
+  },
+  {
+    "id": "sec-ordens",
+    "nome": "Mestre dos Trajes",
+    "fonte": "ordens/#ato55",
+    "missao": "Examinar como as regras de traje das Olimpíadas Mágicas afetam a participação das casas.",
+    "pergunta": "Uma regra de vestimenta igual para todos deixa alguma casa fora da arena?",
+    "acao": "Distribua seis trajes de papel entre doze casas. Compare uma rodada simultânea com duas rodadas que permitem reutilização.",
+    "indicador": "Casas que conseguem participar pelo menos uma vez ÷ 12 × 100.",
+    "limite": "Se a segunda rodada exigir mais tempo do que a arena oferece, descarte essa solução.",
+    "volumes": [
+      4,
+      9
+    ]
+  },
+  {
+    "id": "sec-manifesto",
+    "nome": "Guardião da Escolha",
+    "fonte": "codice/publicacoes/manifesto.html#principios",
+    "missao": "Dar forma à autonomia do Manifesto num ensaio de distribuição de alimentos.",
+    "pergunta": "Uma família pode recusar a atividade do organizador sem perder a vez de retirar sua cesta?",
+    "acao": "Rascunhe um convite e trace dois percursos, um de adesão e outro de recusa. Faça ambos terminarem no mesmo ponto de retirada.",
+    "indicador": "Diferença em minutos de espera entre os dois percursos fictícios.",
+    "limite": "Refaça o convite se a recusa exigir justificativa ou reduzir o acesso à cesta.",
+    "volumes": [
+      5,
+      8
+    ]
+  },
+  {
+    "id": "sec-cubo",
+    "nome": "Conselheira da Marca-Ensaio",
+    "fonte": "cubo/#art-24",
+    "missao": "Submeter uma mudança de horário escolar às Três Provas do Cubo da Constância.",
+    "pergunta": "A troca de turno que melhora a média de conexão prejudica a turma mais distante?",
+    "acao": "Anote a proposta do Conselho e simule dois horários numa Marca-Ensaio com duas turmas. Guarde o horário antigo para testar a volta.",
+    "indicador": "Variação de aulas concluídas por turma, em aulas por semana.",
+    "limite": "Restaure o horário inicial se uma turma perder aulas, mesmo que a soma aumente.",
+    "volumes": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "sec-extrato",
+    "nome": "Cronista da Honra",
+    "fonte": "extrato/#art-3",
+    "missao": "Registrar no Extrato de Honra o trabalho voluntário que mantém uma doação em uso.",
+    "pergunta": "Quais cuidados somem do relato quando ele só menciona o preço do presente?",
+    "acao": "Crie uma semana fictícia com uma entrega e três tarefas de conservação. Redija um extrato anônimo que descreva cada gesto.",
+    "indicador": "Tarefas de conservação reconhecidas ÷ 3 × 100.",
+    "limite": "Apague qualquer classificação de pessoas por dinheiro doado, horas oferecidas ou XP.",
+    "volumes": [
+      1,
+      9
+    ]
+  },
+  {
+    "id": "sec-anjo",
+    "nome": "Conselheiro da Antítese",
+    "fonte": "anjo/#art-16",
+    "missao": "Empregar a cor complementar do Anjo como convite a questionar uma promessa pública.",
+    "pergunta": "Que observação faria o defensor de um compromisso de paz rever sua leitura do anúncio?",
+    "acao": "Em cartões de cores opostas, anote uma promessa fictícia e a objeção mais forte. Acrescente a cada lado um documento que permitiria conferir a alegação.",
+    "indicador": "Afirmações com uma condição explícita de revisão, de 0 a 2.",
+    "limite": "Se os dois lados dependerem da mesma frase ambígua, deixe a conclusão em aberto.",
+    "volumes": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "sec-cor",
+    "nome": "Contadora das Frequências",
+    "fonte": "cor/#calculadora",
+    "missao": "Usar o tratamento das frequências ausentes na calculadora de cor para explicar lacunas de cobertura.",
+    "pergunta": "Como muda a fração observada quando um dos seis registros deixa de chegar?",
+    "acao": "Desenhe seis fichas de disponibilidade de um serviço, quatro positivas e duas negativas. Oculte uma negativa e compare a taxa observada com a cobertura do levantamento.",
+    "indicador": "Taxa observada = positivas ÷ fichas visíveis × 100. Cobertura = fichas visíveis ÷ 6 × 100.",
+    "limite": "Se a cobertura cair, não atribua a alta da taxa a uma melhora do serviço.",
+    "volumes": [
+      2,
+      6
+    ]
+  },
+  {
+    "id": "sec-protetores",
+    "nome": "Vigia dos Protetores",
+    "fonte": "protetores/#regras",
+    "missao": "Incluir a circulação livre dos animais no desenho de uma obra de acesso à água.",
+    "pergunta": "Um atalho até a nova fonte cortaria a única passagem da fauna até o rio?",
+    "acao": "Desenhe um bosque e uma margem em papel quadriculado. Sobreponha dois traçados removíveis de cerca e conte as passagens livres.",
+    "indicador": "Número de corredores contínuos entre bosque e rio em cada desenho.",
+    "limite": "Descarte o traçado que isolar o bosque ou exigir a captura de um protetor silvestre.",
+    "volumes": [
+      4,
+      8
+    ]
+  },
+  {
+    "id": "sec-querubins",
+    "nome": "Organizadora da Colheita",
+    "fonte": "querubins/#ordens",
+    "missao": "Pôr as ordens dos Querubins para ensaiar a passagem de uma cesta da colheita à retirada.",
+    "pergunta": "Em que ponto uma cesta pode ser contada duas vezes por equipes diferentes?",
+    "acao": "Faça cinco cartões numerados. Passe-os por organização, conferência e retirada, duplicando uma anotação no meio do caminho.",
+    "indicador": "Diferença entre o total de retiradas anotadas e o de cartões únicos, em cestas.",
+    "limite": "Se faltar o número de um cartão, deixe a entrega pendente de conferência.",
+    "volumes": [
+      5,
+      9
+    ]
+  },
+  {
+    "id": "sec-meio-consciente",
+    "nome": "Leitora Serena",
+    "fonte": "meio-consciente/#art-3",
+    "missao": "Aplicar a Leitura Serena a notícias que fazem uma coincidência parecer uma ordem de agir.",
+    "pergunta": "O silêncio do canal de pedidos depois de um acordo significa que a necessidade acabou?",
+    "acao": "Anote um acordo fictício e três dias sem mensagens. Esboce duas histórias compatíveis com o silêncio e um dado que permita distingui-las.",
+    "indicador": "Dias com canal comprovadamente disponível ÷ 3 × 100.",
+    "limite": "Se o canal estiver fora do ar, marque o período como desconhecido e suspenda a interpretação do silêncio.",
+    "volumes": [
+      6,
+      7
+    ]
+  },
+  {
+    "id": "sec-ciclo",
+    "nome": "Guardião da Vez",
+    "fonte": "ciclo/#regras",
+    "missao": "Preservar uma segunda oportunidade para quem perde a janela de retirada.",
+    "pergunta": "Quem fica sem vez quando o último ônibus chega depois do encerramento?",
+    "acao": "Monte uma fila de oito fichas com dois horários de chegada tardios. Refaça a agenda reservando duas vagas no turno seguinte e acompanhe os deslocamentos.",
+    "indicador": "Fichas atendidas em até dois turnos ÷ 8 × 100 e maior espera em turnos.",
+    "limite": "Desfaça a reserva se ela apenas transferir a exclusão para uma ficha que já aguardava.",
+    "volumes": [
+      2,
+      5
+    ]
+  },
+  {
+    "id": "sec-intuicao",
+    "nome": "Revisora da Intuição",
+    "fonte": "intuicao/#protocolo",
+    "missao": "Usar o protocolo H.O.N.R.A. para examinar o peso da urgência numa manchete sobre recursos.",
+    "pergunta": "A impressão de abundância resiste quando a manchete distingue riqueza acumulada de recursos disponíveis no mês?",
+    "acao": "Crie uma manchete fictícia com prazo urgente. Retire os apelos à pressa e, após uma pausa, classifique cada número por origem, unidade e período.",
+    "indicador": "Números com os três atributos identificados ÷ total de números × 100.",
+    "limite": "Se não houver período para um gasto recorrente, interrompa a comparação com o patrimônio.",
+    "volumes": [
+      1,
+      6
+    ]
+  },
+  {
+    "id": "sec-paradoxos",
+    "nome": "Editora dos Nove Percursos",
+    "fonte": "paradoxos/#percursos",
+    "missao": "Transformar a pergunta de cada Códice em um ensaio que também procure efeitos indesejados.",
+    "pergunta": "Que ação parece bem-sucedida na média e falha para o grupo que tinha menos acesso?",
+    "acao": "Escolha um dos nove percursos. Faça uma tabela de antes e depois com dois grupos fictícios de dez pessoas e anote acesso e espera em cada grupo.",
+    "indicador": "Variação do acesso em pontos percentuais e da espera em minutos por grupo.",
+    "limite": "Reabra a proposta se a média melhorar enquanto o grupo com menor acesso esperar mais.",
+    "volumes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "sec-codice-360x",
+    "nome": "Operador dos Mundos Possíveis",
+    "fonte": "codice-360x/#simulador",
+    "missao": "Distinguir os efeitos da ordem de prioridade e dos valores de referência nas nove alocações do simulador.",
+    "pergunta": "Que objetivo perde cobertura quando se troca a referência A pela B sem alterar a ordem da lista?",
+    "acao": "Anote a ordem e o valor anual simulado. Alterne entre A e B, registre as alocações e restaure a seleção inicial. Peça a outra pessoa que confira quais objetivos receberam todo o valor de referência.",
+    "indicador": "Objetivos com alocação integral em cada cenário, de 0 a 9, e diferença entre os valores alocados por objetivo, em bilhões de dólares.",
+    "limite": "Repita a comparação se a ordem ou o valor disponível variar. Uma alocação integral no modelo não comprova acesso ao serviço.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-biblia365",
+    "nome": "Companheira da Mesa",
+    "fonte": "biblia365/#mesa",
+    "missao": "Traduzir a missão breve da Bíblia Sem Jaula em um gesto de acolhida na distribuição de alimentos.",
+    "pergunta": "Um convite à mesa acolhe quem não deseja participar da leitura?",
+    "acao": "Reserve nove minutos para uma leitura e rascunhe dois convites à mesma refeição. Em um deles, deixe explícito que a reflexão é opcional.",
+    "indicador": "Convites que permitem localizar horário, lugar e liberdade de escolha, de 0 a 2.",
+    "limite": "Reescreva qualquer convite que condicione a refeição a uma declaração de fé.",
+    "volumes": [
+      5
+    ]
+  },
+  {
+    "id": "sec-cifra",
+    "nome": "Guia do Foco",
+    "fonte": "cifra/#oficina",
+    "missao": "Verificar se a oficina da página Cifra é acessível a quem navega apenas com teclado.",
+    "pergunta": "O visitante consegue chegar à oficina e sair dela acompanhando o foco visível?",
+    "acao": "Parta do início da página, percorra os elementos com Tab e retorne com Shift+Tab, sem preencher campos nem ativar controles. Anote onde o contorno some.",
+    "indicador": "Paradas com foco visível ÷ total de paradas do percurso × 100.",
+    "limite": "Se o foco ficar preso ou oculto, interrompa o percurso e registre o último elemento visível.",
+    "volumes": [
+      4
+    ]
+  },
+  {
+    "id": "sec-diversamente",
+    "nome": "Editora de Passos Curtos",
+    "fonte": "diversamente/#ferramentas",
+    "missao": "Adaptar uma tarefa de acesso à internet às ferramentas de organização do Diversamente.",
+    "pergunta": "Depois de uma interrupção, é possível retomar o pedido sem reler o formulário inteiro?",
+    "acao": "Divida um formulário fictício de seis campos em três cartões com marcador de progresso. Interrompa depois do quarto campo e ensaie a retomada nos dois formatos.",
+    "indicador": "Número de campos que precisam ser relidos ou preenchidos novamente.",
+    "limite": "Descarte a divisão se ocultar o prazo ou exigir mais dados para retomar a tarefa.",
+    "volumes": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "sec-brasil-2040",
+    "nome": "Relatora de 2040",
+    "fonte": "brasil-2040/#pilares",
+    "missao": "Ligar os pilares de educação e ciência do Brasil 2040 a marcos locais que possam ser conferidos antes do prazo final.",
+    "pergunta": "Duas escolas com a mesma meta de conectividade conseguem oferecer o mesmo tempo de laboratório?",
+    "acao": "Desenhe uma linha do tempo até 2040 para duas escolas fictícias. Marque a chegada da rede, a formação dos responsáveis e a primeira aula concluída.",
+    "indicador": "Meses entre a instalação e a primeira aula por escola.",
+    "limite": "Deixe a data da primeira aula em aberto se houver apenas uma previsão de instalação.",
+    "volumes": [
+      2,
+      6
+    ]
+  },
+  {
+    "id": "sec-academias",
+    "nome": "Curadora do Santuário",
+    "fonte": "academias/#salvaguardas",
+    "missao": "Aplicar as salvaguardas das Academias à comparação de oportunidades de pesquisa.",
+    "pergunta": "Um edital aberto a muitas turmas também chega às que estudam à noite?",
+    "acao": "Simule um edital em duas academias sem nome. Para o mesmo semestre, separe turmas elegíveis, avisadas e inscritas por turno.",
+    "indicador": "Turmas avisadas ÷ turmas elegíveis × 100 em cada turno.",
+    "limite": "Evite ordenar as academias se os critérios de elegibilidade ou os semestres forem diferentes.",
+    "volumes": [
+      6,
+      9
+    ]
+  },
+  {
+    "id": "sec-eras-perdidas",
+    "nome": "Arquivista da Régua",
+    "fonte": "eras-perdidas/#regua",
+    "missao": "Usar os selos da Régua da Prova para distinguir documento histórico, interpretação e disputa.",
+    "pergunta": "Que parte de uma frase sobre o Memorando de Budapeste aparece literalmente na fonte?",
+    "acao": "Escolha uma afirmação do Códice VII. Transcreva uma passagem curta da fonte citada e marque separadamente data, trecho e interpretação do narrador.",
+    "indicador": "Afirmações diretamente sustentadas pelo trecho ÷ afirmações examinadas × 100.",
+    "limite": "Se a fonte primária estiver indisponível, assinale a lacuna e deixe o juízo histórico em aberto.",
+    "volumes": [
+      7
+    ]
+  },
+  {
+    "id": "sec-orion",
+    "nome": "Observadora de Órion",
+    "fonte": "orion/#camadas",
+    "missao": "Transportar a distinção entre observação do céu e narrativa para uma cronologia de conflitos.",
+    "pergunta": "Dois acontecimentos no mesmo ano bastam para atribuir a um deles a origem do outro?",
+    "acao": "Coloque duas notícias de um mesmo ano numa constelação de papel. Desenhe a ligação a lápis e procure uma fonte independente que explique o mecanismo proposto.",
+    "indicador": "Ligações causais com mecanismo documentado ÷ ligações desenhadas × 100.",
+    "limite": "Apague a seta causal se a única evidência for a proximidade das datas.",
+    "volumes": [
+      3,
+      7
+    ]
+  },
+  {
+    "id": "sec-camadas",
+    "nome": "Desenhista das Camadas",
+    "fonte": "camadas/#camadas",
+    "missao": "Usar os cubos concêntricos para distinguir as condições de acesso sem hierarquizar as pessoas.",
+    "pergunta": "Qual barreira continua invisível quando a rede chega a todos os domicílios?",
+    "acao": "Desenhe três quadrados para sinal, aparelho disponível e espaço reservado. Distribua oito casas imaginárias nas regiões correspondentes e altere apenas a oferta de aparelhos.",
+    "indicador": "Casas que reúnem as três condições ÷ 8 × 100, antes e depois.",
+    "limite": "Se alguma casa ficar de fora do desenho por falta de sinal, recoloque-a no total antes de comparar.",
+    "volumes": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "sec-recomeco",
+    "nome": "Zeladora do Recomeço",
+    "fonte": "recomeco/#prontidao",
+    "missao": "Ensaiar a prontidão dos Guardados para recuperar a memória de uma rede comunitária de água.",
+    "pergunta": "Que informação sobre a distribuição se perderia se a cópia digital ficasse inacessível por um dia?",
+    "acao": "Prepare uma agenda fictícia de três pontos com horário, local e responsável. Cubra a agenda e tente reconstruí-la apenas a partir de um aviso impresso.",
+    "indicador": "Campos recuperados corretamente ÷ 9 × 100.",
+    "limite": "Se o aviso estiver sem data, suspenda o ensaio até distinguir a versão vigente da antiga.",
+    "volumes": [
+      4,
+      8
+    ]
+  },
+  {
+    "id": "sec-tradicoes",
+    "nome": "Guardiã das Três Mesas",
+    "fonte": "tradicoes/#ritos",
+    "missao": "Conciliar as Três Mesas com uma escala de retirada que respeite os dias de cada Casa.",
+    "pergunta": "Quantas famílias ficariam sem alternativa se a distribuição ocorresse em um só dia?",
+    "acao": "Faça seis cartões com indisponibilidades distintas de sexta a domingo. Compare um turno único com três turnos menores, mantendo o mesmo total de vagas.",
+    "indicador": "Famílias com pelo menos uma vaga compatível ÷ 6 × 100, sem reutilizar vagas.",
+    "limite": "Refaça a escala se exigir que alguém explique sua religião para trocar de horário.",
+    "volumes": [
+      5
+    ]
+  },
+  {
+    "id": "sec-cubo-vivo",
+    "nome": "Mediadora do Cubo Vivo",
+    "fonte": "cubo-vivo/#art-6",
+    "missao": "Dar o mesmo peso a Comunhão, Vizinhança e Serviço numa consulta sobre água.",
+    "pergunta": "Uma proposta de quem participa só do mutirão chega à mesa com a mesma chance de escuta?",
+    "acao": "Prepare duas sugestões por modo de participação. Misture os seis cartões, oculte a origem e simule a leitura em rodadas com tempo igual.",
+    "indicador": "Sugestões ouvidas ÷ 2 por modo de participação e segundos por fala.",
+    "limite": "Interrompa a rodada se a participação em culto virar condição para apresentar uma proposta.",
+    "volumes": [
+      8
+    ]
+  },
+  {
+    "id": "sec-comece",
+    "nome": "Batedora das Trilhas",
+    "fonte": "comece/#caminhos",
+    "missao": "Medir o caminho de um visitante até um experimento sobre acesso à comida.",
+    "pergunta": "Quem entra pela primeira vez encontra em cinco minutos a forma de medir o desperdício?",
+    "acao": "A partir de Comece Aqui, escolha uma trilha, procure o estudo de alimentos usando apenas os links do site e anote cada desvio. Depois volte ao início.",
+    "indicador": "Tempo até localizar a fórmula em minutos e número de links abertos.",
+    "limite": "Ao completar cinco minutos, registre o último rótulo encontrado e esboce um atalho em papel.",
+    "volumes": [
+      4,
+      5
+    ]
+  },
+  {
+    "id": "sec-atos",
+    "nome": "Escrivã das Emendas",
+    "fonte": "atos/#outros",
+    "missao": "Reconstituir como uma emenda muda o alcance de uma promessa sem apagar a redação anterior.",
+    "pergunta": "O compromisso citado continua igual depois das erratas e consolidações?",
+    "acao": "Selecione no índice um ato com complemento. Ponha as duas redações lado a lado e destaque mudanças em responsável, prazo e objeto.",
+    "indicador": "Campos com alteração verificável entre as duas versões, de 0 a 3.",
+    "limite": "Se faltar a ligação explícita entre o complemento e o ato, não atribua a mudança ao texto original.",
+    "volumes": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "sec-busca",
+    "nome": "Rastreador dos Acentos",
+    "fonte": "busca/#buscar",
+    "missao": "Conferir se a grafia digitada muda o acesso aos estudos sobre água e oxigênio.",
+    "pergunta": "A mesma evidência aparece para quem digita sem acentos?",
+    "acao": "Compare as buscas por “água” e “agua”, depois por “oxigênio” e “oxigenio”. Registre os dez primeiros destinos de cada lista e limpe a busca.",
+    "indicador": "Destinos em comum ÷ destinos distintos do par de listas × 100.",
+    "limite": "Se o índice ainda estiver carregando ou ambas as listas estiverem vazias, registre o teste como inconclusivo.",
+    "volumes": [
+      2,
+      8
+    ]
+  },
+  {
+    "id": "sec-livro",
+    "nome": "Bibliotecária de Bolso",
+    "fonte": "livro/#baixar",
+    "missao": "Avaliar qual edição do livro preserva a leitura sob uma franquia pequena de dados.",
+    "pergunta": "A edição mais leve contém o ato procurado e cabe no espaço disponível?",
+    "acao": "Escolha um ato e simule um limite de 10 MB. Compare os tamanhos anunciados, a data de corte e os sumários das edições antes de escolher uma delas.",
+    "indicador": "Edições que incluem o ato e cabem no limite ÷ edições comparadas × 100.",
+    "limite": "Se o ato for posterior à data de corte, procure a edição correspondente no Diário e encerre a comparação do livro.",
+    "volumes": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "sec-sete-livros",
+    "nome": "Conciliador dos Sete Livros",
+    "fonte": "sete-livros/#solucoes",
+    "missao": "Usar as quinze soluções dos Sete Livros para separar uma divergência de numeração de um conflito de deveres.",
+    "pergunta": "Duas promessas aparentemente incompatíveis tratam do mesmo dever ou de níveis diferentes de conduta?",
+    "acao": "Escolha a solução sobre pilares e condutas. Escreva duas cláusulas fictícias de cooperação e tente situar cada uma no nível correspondente.",
+    "indicador": "Cláusulas com destinatário e obrigação identificáveis após a separação, de 0 a 2.",
+    "limite": "Se o mesmo responsável continuar recebendo ordens incompatíveis no mesmo prazo, mantenha o conflito em aberto.",
+    "volumes": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "sec-constituicao-arcana",
+    "nome": "Relator dos Dois Andares",
+    "fonte": "constituicao-arcana/#andares",
+    "missao": "Adaptar a divisão entre Estatuto e cânone a um exercício de governança de parceria.",
+    "pergunta": "Quem pode alterar o calendário de uma iniciativa e quem pode mudar o compromisso que lhe deu origem?",
+    "acao": "Monte dois cartões de autoridade inspirados nos andares da Constituição Arcana. Distribua quatro decisões fictícias entre regra interna e alteração do pacto.",
+    "indicador": "Decisões que encontram uma autoridade prevista no modelo ÷ 4 × 100.",
+    "limite": "Deixe sem decisão qualquer caso em que uma parte tenha de conceder a si própria um poder ausente do pacto.",
+    "volumes": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "sec-constituicao",
+    "nome": "Guardião da Escada",
+    "fonte": "constituicao/#arco",
+    "missao": "Ler a Escada de Responsabilidades como distribuição de trabalho em uma oficina de equipamentos.",
+    "pergunta": "O que acontece ao pedido de reparo quando termina o turno do único guardião encarregado?",
+    "acao": "Em uma folha, simule três pedidos de reparo e uma troca de turno. Anote quem recebe, quem acompanha e quem confirma o encerramento de cada pedido.",
+    "indicador": "Pedidos com passagem de turno registrada ÷ 3 × 100.",
+    "limite": "Reabra o pedido se a única prova de conclusão for o título de quem o recebeu.",
+    "volumes": [
+      2,
+      9
+    ]
+  },
+  {
+    "id": "sec-justica",
+    "nome": "Investigadora das Raízes",
+    "fonte": "justica/#art-5",
+    "missao": "Adaptar a Tábua das Raízes à investigação de ausências sem presumir culpa.",
+    "pergunta": "Quantas faltas atribuídas a desinteresse poderiam coincidir com mudança de horário ou aviso não entregue?",
+    "acao": "Crie seis registros fictícios de ausência. Cruze os horários com uma lista de avisos e outra de transporte, preservando uma categoria de causa desconhecida.",
+    "indicador": "Ausências com barreira documentada ÷ 6 × 100, contando cada ausência uma vez.",
+    "limite": "Se duas explicações coincidirem, mantenha as duas hipóteses e evite transformar associação em causa.",
+    "volumes": [
+      2,
+      6
+    ]
+  },
+  {
+    "id": "sec-arca",
+    "nome": "Piloto da Rosácea",
+    "fonte": "arca/#provas",
+    "missao": "Reunir Autonomia e Memória, as duas frentes da Arca para a prova da inteligência artificial.",
+    "pergunta": "É possível contestar o resumo automático que declara atendidas as duas margens de um rio?",
+    "acao": "Faça um boletim fictício com quatro localidades e uma lacuna. Escreva um resumo que omita a lacuna e tente conferir cada frase na tabela original.",
+    "indicador": "Localidades com situação corretamente descrita ÷ 4 × 100, incluindo a situação desconhecida.",
+    "limite": "Se a fonte não puder ser consultada por quem revisa, retenha o resumo e registre a lacuna.",
+    "volumes": [
+      6,
+      8
+    ]
+  },
+  {
+    "id": "sec-pocus",
+    "nome": "Bibliotecário do POCUS",
+    "fonte": "pocus/#arte-pocus",
+    "missao": "Conferir se o material de ensino acompanha a presença de equipamentos no inventário de uma escola.",
+    "pergunta": "Uma turma sem internet consegue localizar os mesmos capítulos indicados na trilha do curso?",
+    "acao": "Escolha três títulos da trilha de POCUS e procure cada um no sumário da apostila salva para leitura local. Anote a página de entrada em cada caso.",
+    "indicador": "Títulos localizáveis na cópia local ÷ 3 × 100.",
+    "limite": "Encerre o teste no acesso ao material. A presença da apostila não comprova treinamento ou competência clínica.",
+    "volumes": [
+      2,
+      9
+    ]
+  },
+  {
+    "id": "sec-gratidao",
+    "nome": "Memorialista da Gratidão",
+    "fonte": "gratidao/#agradecimentos",
+    "missao": "Reconhecer as tarefas discretas que fazem uma rede de partilha funcionar.",
+    "pergunta": "Quem desaparece do agradecimento quando só se menciona quem ofereceu a comida?",
+    "acao": "Rascunhe uma nota anônima sobre uma entrega fictícia e compare-a com a lista de cinco tarefas de coleta, separação, transporte, recepção e limpeza.",
+    "indicador": "Tarefas reconhecidas no texto ÷ 5 × 100.",
+    "limite": "Remova qualquer frase que transforme um agradecimento em endosso ou vínculo institucional.",
+    "volumes": [
+      5,
+      9
+    ]
+  },
+  {
+    "id": "sec-gratuidade",
+    "nome": "Fiscal do Acesso Livre",
+    "fonte": "gratuidade/#principio",
+    "missao": "Separar a gratuidade do conteúdo do volume de dados necessário para lê-lo.",
+    "pergunta": "Que parte de uma franquia fictícia de internet seria consumida por uma única leitura?",
+    "acao": "Escolha dois materiais gratuitos do mesmo tema com tamanho publicado. Anote quantas cópias de cada um caberiam em 50 MB sem baixá-las.",
+    "indicador": "Tamanho de uma cópia em MB ÷ 50 MB × 100 por material.",
+    "limite": "Se uma versão perder páginas essenciais, suspenda a comparação de tamanho até delimitar o conteúdo comum.",
+    "volumes": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "sec-patrimonio-vivo",
+    "nome": "Conservadora do Piloto",
+    "fonte": "patrimonio-vivo/#piloto",
+    "missao": "Examinar a compatibilidade entre uma nova sala de estudo e a memória de um edifício histórico imaginário.",
+    "pergunta": "Que traçado oferece conexão à sala preservando os elementos originais e o acesso para manutenção?",
+    "acao": "Sobreponha dois desenhos removíveis a uma planta fictícia com cinco elementos a preservar. Marque conflitos e o caminho de manutenção em cada desenho.",
+    "indicador": "Elementos preservados ÷ 5 × 100 e número de pontos sem acesso para manutenção.",
+    "limite": "Descarte o desenho que exija intervenção irreversível. O exercício termina na planta fictícia.",
+    "volumes": [
+      4,
+      9
+    ]
+  },
+  {
+    "id": "sec-biblioteca",
+    "nome": "Curadora dos Códices",
+    "fonte": "biblioteca/#codices",
+    "missao": "Rastrear a edição de origem das comparações sobre fome, guerra e acesso à água.",
+    "pergunta": "A referência à Trilogia basta para reencontrar um argumento de um volume posterior?",
+    "acao": "Escolha uma passagem de cada um dos Códices III, VII e VIII e monte três fichas com título da edição, página e primeiras palavras. Tente reencontrá-las pela Biblioteca.",
+    "indicador": "Passagens recuperadas na edição citada ÷ 3 × 100.",
+    "limite": "Se a paginação mudar entre volumes e coletânea, mantenha referências separadas.",
+    "volumes": [
+      3,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "sec-estudo",
+    "nome": "Tutor dos Cartões",
+    "fonte": "estudo/",
+    "missao": "Adaptar os flashcards do aplicativo de estudo para treinar a leitura de grandezas dos Paradoxos.",
+    "pergunta": "Uma revisão curta ajuda a distinguir estoque acumulado, gasto anual e equivalente em dias?",
+    "acao": "Inspire-se nos cartões do aplicativo e prepare seis exemplos em papel. Classifique-os, revise apenas os erros e refaça a rodada na ordem inversa.",
+    "indicador": "Acertos na segunda rodada menos acertos na primeira, em cartões de um total de seis.",
+    "limite": "Se a resposta depender de uma unidade ausente, corrija o cartão antes de atribuir o erro ao leitor.",
+    "volumes": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "sec-paradoxos-oxigenio",
+    "nome": "Auditora dos Turnos",
+    "fonte": "paradoxos/oxigenio/#medir",
+    "missao": "Conferir o que a checagem de oxigênio no início do turno revela sobre a continuidade do fornecimento.",
+    "pergunta": "Duas semanas com a mesma proporção de checagens satisfatórias podem ter tempos de interrupção diferentes?",
+    "acao": "Monte duas semanas fictícias de sete turnos, com uma checagem ausente em cada uma. Simule uma interrupção após uma checagem satisfatória. Uma pessoa confere os turnos na calculadora e outra confronta o resultado com o diário de interrupções.",
+    "indicador": "Turnos com os quatro itens funcionais na checagem ÷ turnos previstos × 100. Registre também turnos sem checagem, minutos de interrupção e leitos afetados.",
+    "limite": "Conte cada turno uma vez. Mantenha os turnos sem registro no total, com estado desconhecido. Sem turnos previstos, deixe a taxa sem cálculo.",
+    "volumes": [
+      2,
+      4,
+      9
+    ]
+  },
+  {
+    "id": "sec-paradoxos-antibioticos",
+    "nome": "Revisor do Denominador",
+    "fonte": "paradoxos/antibioticos/#medir",
+    "missao": "Conferir a contagem de episódios e a janela de documentação no estudo de antibióticos.",
+    "pergunta": "Uma troca de antibiótico ou uma decisão registrada antes de 48 horas altera indevidamente a taxa?",
+    "acao": "Prepare seis episódios fictícios com horários desde a primeira dose, incluindo uma troca e uma decisão anterior às 48 h. Em dupla, reconte os episódios de forma independente até 72 h. Compare a semana de inclusão e as duas listas de registros elegíveis.",
+    "indicador": "Episódios elegíveis com decisão justificada documentada entre 48 e 72 h ÷ episódios de tratamento empírico ativos às 48 h × 100.",
+    "limite": "Conte cada episódio uma vez na semana em que completa 48 h. Separe decisões anteriores e não calcule a taxa sem episódios elegíveis. A janela serve apenas à auditoria fictícia.",
+    "volumes": [
+      2,
+      3,
+      9
+    ]
+  },
+  {
+    "id": "sec-paradoxos-alimentos",
+    "nome": "Pesadora do Excedente",
+    "fonte": "paradoxos/alimentos/#medir",
+    "missao": "Verificar se a queda do descarte por refeição acompanha o acesso a porções adequadas.",
+    "pergunta": "A média caiu porque se descartou menos comida ou porque a cozinha serviu mais refeições?",
+    "acao": "Simule duas semanas completas com o mesmo peso de descarte e números diferentes de refeições. Uma pessoa soma os totais semanais antes de dividir. Outra confere as porções inadequadas ou ausentes e compara o peso aceito pelo banco de alimentos com o que ele descartou depois.",
+    "indicador": "Excedente comestível descartado antes da distribuição (kg) × 1.000 ÷ refeições servidas na semana, em g por refeição. Pessoas sem porção adequada ÷ pessoas que pediram comida × 100.",
+    "limite": "Exclua aparas e restos de prato. Não calcule a medida com denominador zero. Reavalie a proposta se crescer a parcela de pessoas sem porção adequada.",
+    "volumes": [
+      3,
+      5,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "sec-paradoxos-conexao",
+    "nome": "Rastreadora da Fila Digital",
+    "fonte": "paradoxos/conexao/#medir",
+    "missao": "Distinguir a conclusão de horários de teleconsulta do acesso de cada pessoa que fez um pedido.",
+    "pergunta": "Uma remarcação, uma falta e um pedido sem vaga aparecem de que forma nas duas contagens?",
+    "acao": "Simule dez pedidos, incluindo uma falta, um cancelamento da unidade seguido de remarcação e um pedido sem vaga. Uma pessoa confere todos os horários. Outra reconstrói os dez pedidos conforme a ficha 83 da Rede e registra quais tiveram atendimento por qualquer via no mesmo prazo fictício.",
+    "indicador": "Teleconsultas concluídas ÷ agendadas × 100, incluindo faltas e cancelamentos no total. Pedidos únicos atendidos no prazo por qualquer via ÷ todos os pedidos únicos × 100.",
+    "limite": "Mantenha na fila quem não teve vaga. Revise se a remarcação duplicar o pedido ou se o tempo de acompanhamento diferir. Sem denominador positivo, deixe a medida sem cálculo.",
+    "volumes": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "sec-rede",
+    "nome": "Revisora da Rede de Restauração",
+    "fonte": "paradoxos/equilibrio/#casos",
+    "missao": "Submeter uma proposta do Conselho à contraprova da Rede de Restauração, incluindo quem ficou fora da conta.",
+    "pergunta": "O que uma média de acesso pode esconder quando muda a participação de cada bairro?",
+    "acao": "Compare o ensaio 14 do Conselho com a ficha 14 da Rede. Em seguida, use os pedidos fictícios da ficha 82. Uma pessoa calcula a taxa conjunta de cada semana e outra usa pesos iguais para os bairros A e B. Registrem o que muda entre as leituras.",
+    "indicador": "Variação da taxa de atendimento no prazo em pontos percentuais, no conjunto, em cada bairro e com pesos iguais.",
+    "limite": "Se a taxa conjunta subir enquanto um bairro piora, suspenda a conclusão de melhora e investigue quais pedidos sumiram. O exemplo não determina a causa.",
+    "volumes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "sec-conselho",
+    "nome": "Relatora do Conselho dos Paradoxos",
+    "fonte": "agentes/#metodo",
+    "missao": "Conferir se o Ato escolhido pelo Conselho ajuda a testar a proposta da Rede e onde a analogia com o reino perde validade.",
+    "pergunta": "O ensaio 74 consegue detectar uma entrega pontual que deixa o agricultor esperando pelo pagamento?",
+    "acao": "Cruze o ensaio 74 do Conselho com a ficha 74 da Rede. Nas doze entregas fictícias do ensaio, marque dois pagamentos atrasados. Peça a outra pessoa que confira os prazos de recepção e de pagamento separadamente e conteste a leitura baseada apenas na entrega.",
+    "indicador": "Entregas recebidas no prazo ÷ 12 × 100 e entregas com recepção e pagamento no prazo ÷ 12 × 100.",
+    "limite": "Se faltar data de vencimento ou de pagamento, sinalize a lacuna antes de comparar. Uma analogia com os Querubins não comprova benefício para os produtores.",
+    "volumes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "sec-essencias",
+    "nome": "Guardião da escolha no Astrolábio",
+    "fonte": "essencias/",
+    "missao": "Identificar quando um símbolo usado por diversão passa a excluir alguém de uma missão.",
+    "pergunta": "Um personagem que escolhe uma identidade livre pode seguir as mesmas trilhas que os demais?",
+    "acao": "Compare duas fichas fictícias com a mesma missão. Troque apenas a presença de uma constelação. Confira se as seis trilhas continuam disponíveis e se é possível trocar de escolha.",
+    "indicador": "Trilhas disponíveis nas duas fichas, entre as seis apresentadas.",
+    "limite": "Pare se o símbolo for usado para selecionar pessoas reais, restringir papéis ou inferir aptidão.",
+    "volumes": [
+      1,
+      4,
+      6,
+      9
+    ]
+  },
+  {
+    "id": "sec-legislacao",
+    "nome": "Arquivista da Legislação da Magia",
+    "fonte": "legislacao-da-magia/",
+    "missao": "Distinguir uma proposta antiga de uma regra vigente no reino antes de usá-la para discutir o mundo real.",
+    "pergunta": "Qual trecho atual limita o uso de uma regra antiga e quem ganha proteção com a mudança?",
+    "acao": "Dê a duas duplas os mesmos três recortes sobre memória e consentimento. Entregue a uma delas também a cronologia. Peça que distingam os títulos históricos do texto vigente e identifiquem como uma pessoa pode recusar.",
+    "indicador": "Recortes classificados com fonte e justificativa corretas entre os três entregues a cada dupla.",
+    "limite": "Interrompa se a regra de ficção for tratada como lei real ou se um título histórico for usado para ignorar a recusa de alguém.",
+    "volumes": [
+      2,
+      4,
+      8,
+      9
+    ]
+  }
+]

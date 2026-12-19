@@ -1,0 +1,62 @@
+[
+  {
+    "id": "frente-1",
+    "nome": "Vida e cuidado",
+    "pergunta": "Quem ficou sem atendimento mesmo depois da mudança?",
+    "acao": "Compare a fila inteira com quem foi atendido. Procure um grupo que tenha perdido acesso e marque ocorrências sem registro.",
+    "indicador": "Pedidos atendidos entre os elegíveis e tempo de espera por grupo.",
+    "limite": "Pause se alguém perder acesso ou se a proposta exigir uma decisão clínica sem responsável habilitado.",
+    "fonte": "arca/#arca",
+    "grupo": "Frentes da Arca"
+  },
+  {
+    "id": "frente-2",
+    "nome": "Autonomia digital",
+    "pergunta": "Quem depende de um aparelho, cadastro ou autorização para participar?",
+    "acao": "Simule o percurso sem aplicativo e sem dados pessoais. Registre as etapas em que só há uma opção.",
+    "indicador": "Etapas concluídas pelos dois caminhos sobre o total de etapas.",
+    "limite": "Interrompa se não houver alternativa segura ou se um dado identificável for exigido.",
+    "fonte": "arca/#arca",
+    "grupo": "Frentes da Arca"
+  },
+  {
+    "id": "frente-3",
+    "nome": "Memória e conhecimento",
+    "pergunta": "Outra pessoa consegue conferir e repetir o raciocínio?",
+    "acao": "Entregue a fonte e a unidade de medida a um segundo leitor. Peça que refaça a mesma conta e explique a divergência.",
+    "indicador": "Verificações independentes concordantes entre as tentativas.",
+    "limite": "Suspenda a conclusão quando faltar acesso à fonte, ao ano ou à definição do indicador.",
+    "fonte": "arca/#arca",
+    "grupo": "Frentes da Arca"
+  },
+  {
+    "id": "frente-4",
+    "nome": "Água e alimento",
+    "pergunta": "A oferta chegou ao destino com qualidade e no prazo?",
+    "acao": "Desenhe a rota de uma entrega fictícia. Marque perdas entre origem, transporte e destino, incluindo pedidos não atendidos.",
+    "indicador": "Entregas completas e no prazo entre os pedidos originais.",
+    "limite": "Pare se reduzir perdas em uma etapa aumentar a falta no destino ou excluir um grupo.",
+    "fonte": "arca/#arca",
+    "grupo": "Frentes da Arca"
+  },
+  {
+    "id": "frente-5",
+    "nome": "Terra e biodiversidade",
+    "pergunta": "Qual recurso está sendo consumido fora da conta principal?",
+    "acao": "Compare duas alternativas para a mesma quantidade de serviço. Inclua manutenção e descarte no levantamento.",
+    "indicador": "Unidades de recurso consumidas por unidade de serviço, na mesma janela.",
+    "limite": "Reveja o plano se a economia local transferir dano ao entorno ou ignorar uma etapa da cadeia.",
+    "fonte": "arca/#arca",
+    "grupo": "Frentes da Arca"
+  },
+  {
+    "id": "frente-6",
+    "nome": "Mediação e paz",
+    "pergunta": "Quem arca com o custo e não tem voz na escolha?",
+    "acao": "Faça duas rodadas de uma mesa simulada. Na segunda, inclua uma objeção da parte menos ouvida e uma possibilidade de recusa.",
+    "indicador": "Objeções com resposta registrada entre todas as objeções recebidas.",
+    "limite": "Interrompa a simulação se o consentimento não puder ser retirado ou se a proposta exigir exposição de alguém.",
+    "fonte": "arca/#arca",
+    "grupo": "Frentes da Arca"
+  }
+]

@@ -137,6 +137,7 @@
       link('fontes', portal + '?caso=' + c.id + '#missao-' + missao, 'Missão em Sobral · ' + missao.toUpperCase());
     }
     texto('ponte','Ler em conjunto');
+    link('ponte','../../agentes/#p-'+c.id,'Testar a hipótese com o Conselho');
     const par = fichas.get(c.conexao);
     link('ponte','#p'+par.id,par.id+' · '+par.titulo);
     $('anterior').disabled = c === visiveis[0];

@@ -1,0 +1,41 @@
+[
+  {
+    "n": 82,
+    "frente": 1,
+    "ato": 94,
+    "ponte": "A Justiça Justa começa ouvindo quem ficou de fora da média. A Rede de Restauração mostra como uma mudança na composição da fila pode mascarar perdas de acesso.",
+    "hipotese": "Exibir as taxas de cada bairro junto da média reduz conclusões equivocadas sobre o acesso.",
+    "acao": "Em 30 minutos, a equipe de leitura distribui dois exercícios inéditos com filas fictícias. Em ambos, informe pedidos atendidos, totais por bairro e período e a taxa global. Em B, destaque também as taxas calculadas por bairro. Alterne a ordem e a atribuição dos dois exercícios aos formatos. Aguarde as duas respostas para revelar o gabarito.",
+    "numerador": "Leitores que identificam a piora nos dois bairros",
+    "denominador": "Leitores que receberam o exemplo",
+    "sentido": "subir",
+    "limite": "Suspenda a conclusão sobre a fila se faltar o total de um bairro em algum período.",
+    "critica": "Quem recebeu o primeiro exercício pode ter aprendido o padrão antes de ver a tabela detalhada."
+  },
+  {
+    "n": 83,
+    "frente": 2,
+    "ato": 49,
+    "ponte": "O Oráculo aconselha e a decisão permanece humana. A equipe precisa conseguir conferir a fila durante a interrupção de uma ferramenta.",
+    "hipotese": "Um ensaio de contingência com conferência em dupla diminui os erros ao reconstruir uma fila simulada.",
+    "acao": "Em uma hora, a coordenação de um curso distribui dez pedidos fictícios e simula a indisponibilidade da agenda. Repita com outros dez de complexidade equivalente e conferência em dupla. Não altere agendas reais.",
+    "numerador": "Pedidos fictícios perdidos, duplicados ou fora da ordem, sem contar um pedido duas vezes",
+    "denominador": "Pedidos fictícios originais",
+    "sentido": "descer",
+    "limite": "Se um único pedido for perdido, reveja o procedimento antes de repetir a simulação.",
+    "critica": "Uma segunda lista mais simples também pode reduzir os erros."
+  },
+  {
+    "n": 84,
+    "frente": 5,
+    "ato": 92,
+    "ponte": "A Arca une o cuidado com a Terra e a preservação do acesso. O serviço a proteger é a aula iluminada.",
+    "hipotese": "Oferecer uma tabela para calcular o consumo diário ajuda a turma a perceber quando o aumento das horas de uso absorve a economia esperada.",
+    "acao": "Em uma aula, o professor distribui dois cenários novos de iluminação. Em ambos, informe potência e horas de uso de cada lâmpada. Só em B, inclua uma tabela em branco com a fórmula Wh = W × h. Alterne a ordem e o cenário de cada formato. Peça uma resposta por pessoa e cenário antes de revelar os totais.",
+    "numerador": "Respostas que identificam corretamente o sentido da variação do consumo diário",
+    "denominador": "Respostas esperadas, uma por participante em cada cenário do formato avaliado",
+    "sentido": "subir",
+    "limite": "Não aceite como economia uma proposta que elimine horas necessárias ao turno noturno.",
+    "critica": "A comparação depende de luminosidade e uso equivalentes. O aumento de horas, isoladamente, não prova efeito rebote."
+  }
+]

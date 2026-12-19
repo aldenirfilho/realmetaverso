@@ -1,0 +1,650 @@
+[
+  {
+    "n": 1,
+    "volume": 1,
+    "titulo": "A riqueza que não é dinheiro",
+    "tensao": "O valor de mercado dos ativos inclui dívidas e não corresponde a dinheiro disponível para gastar.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-I_Paradoxos-Inexoraveis_2026-11-14.pdf#page=3"
+  },
+  {
+    "n": 2,
+    "volume": 1,
+    "titulo": "A liquidez que tarda",
+    "tensao": "Uma ordem de venda pode ser instantânea, mas o recebimento do dinheiro leva tempo e varia conforme o ativo.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-I_Paradoxos-Inexoraveis_2026-11-14.pdf#page=3"
+  },
+  {
+    "n": 3,
+    "volume": 1,
+    "titulo": "Poucos sustentam o todo",
+    "tensao": "O mercado americano reúne muitas empresas, mas poucas concentram grande parte do seu valor.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-I_Paradoxos-Inexoraveis_2026-11-14.pdf#page=3"
+  },
+  {
+    "n": 4,
+    "volume": 1,
+    "titulo": "O bálsamo que pagaria o mundo",
+    "tensao": "No cenário do Códice, construir a rede de saúde proposta custaria o equivalente a poucos dias da despesa americana com saúde.",
+    "pagina": 4,
+    "fonte": "paradoxos/pdf/Codice-I_Paradoxos-Inexoraveis_2026-11-14.pdf#page=4"
+  },
+  {
+    "n": 5,
+    "volume": 1,
+    "titulo": "A abundância que fabrica escassez",
+    "tensao": "A promessa de IA mais acessível convive com a disputa por chips de memória que encarece os aparelhos de entrada.",
+    "pagina": 5,
+    "fonte": "paradoxos/pdf/Codice-I_Paradoxos-Inexoraveis_2026-11-14.pdf#page=5"
+  },
+  {
+    "n": 6,
+    "volume": 1,
+    "titulo": "Sobra dinheiro, falta gente",
+    "tensao": "A rede de terapia intensiva exigiria formar profissionais de enfermagem mesmo se todo o dinheiro para a obra estivesse disponível.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-I_Paradoxos-Inexoraveis_2026-11-14.pdf#page=8"
+  },
+  {
+    "n": 7,
+    "volume": 1,
+    "titulo": "O número grande que engana",
+    "tensao": "A precisão aparente das tabelas escondeu um erro de escala na passagem entre milhões e bilhões.",
+    "pagina": 9,
+    "fonte": "paradoxos/pdf/Codice-I_Paradoxos-Inexoraveis_2026-11-14.pdf#page=9"
+  },
+  {
+    "n": 8,
+    "volume": 2,
+    "titulo": "O poupador credor do Estado",
+    "tensao": "O contribuinte ajuda a pagar os juros da dívida e pode recebê-los como investidor, mas as aplicações se concentram entre os mais ricos.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-II_Paradoxos-Brasileiros_2026-11-14.pdf#page=3"
+  },
+  {
+    "n": 9,
+    "volume": 2,
+    "titulo": "Bolsa pequena, de poucas casas",
+    "tensao": "A bolsa brasileira representa uma parcela limitada da economia e concentra boa parte de seu valor em bancos, petróleo e mineração.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-II_Paradoxos-Brasileiros_2026-11-14.pdf#page=3"
+  },
+  {
+    "n": 10,
+    "volume": 2,
+    "titulo": "Quatro saúdes e meia em juros",
+    "tensao": "No recorte do livro, os juros do setor público superam várias vezes o orçamento federal da saúde, embora as duas contas tenham abrangências diferentes.",
+    "pagina": 4,
+    "fonte": "paradoxos/pdf/Codice-II_Paradoxos-Brasileiros_2026-11-14.pdf#page=4"
+  },
+  {
+    "n": 11,
+    "volume": 2,
+    "titulo": "A espada que paga a folha",
+    "tensao": "O orçamento militar brasileiro parece alto, mas salários, aposentadorias e pensões deixam pouco espaço para pesquisa e equipamentos.",
+    "pagina": 5,
+    "fonte": "paradoxos/pdf/Codice-II_Paradoxos-Brasileiros_2026-11-14.pdf#page=5"
+  },
+  {
+    "n": 12,
+    "volume": 2,
+    "titulo": "O que não se cobra",
+    "tensao": "Enquanto se discute a falta de recursos para a saúde, o volume estimado das renúncias fiscais supera o orçamento federal da área.",
+    "pagina": 6,
+    "fonte": "paradoxos/pdf/Codice-II_Paradoxos-Brasileiros_2026-11-14.pdf#page=6"
+  },
+  {
+    "n": 13,
+    "volume": 2,
+    "titulo": "Universal, pago pelo bolso",
+    "tensao": "O direito à saúde é universal no Brasil, mas famílias e setor privado respondem pela maior parte do gasto total.",
+    "pagina": 7,
+    "fonte": "paradoxos/pdf/Codice-II_Paradoxos-Brasileiros_2026-11-14.pdf#page=7"
+  },
+  {
+    "n": 14,
+    "volume": 2,
+    "titulo": "Metade dos leitos, três quartos do povo",
+    "tensao": "A média nacional de leitos de UTI esconde a menor oferta por pessoa para quem depende do SUS.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-II_Paradoxos-Brasileiros_2026-11-14.pdf#page=8"
+  },
+  {
+    "n": 15,
+    "volume": 2,
+    "titulo": "Sete dias de dinheiro, uma geração de gente",
+    "tensao": "O custo da rede proposta equivale a poucos dias de juros, mas formar e fixar intensivistas no interior levaria anos.",
+    "pagina": 10,
+    "fonte": "paradoxos/pdf/Codice-II_Paradoxos-Brasileiros_2026-11-14.pdf#page=10"
+  },
+  {
+    "n": 16,
+    "volume": 3,
+    "titulo": "Armados e inseguros",
+    "tensao": "O reforço militar que um país considera defensivo pode aumentar a sensação de ameaça do vizinho.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-III_O-Preco-do-Medo_2026-11-17.pdf#page=3"
+  },
+  {
+    "n": 17,
+    "volume": 3,
+    "titulo": "Riqueza de um ano, dignidade de trinta",
+    "tensao": "A valorização anual das bolsas equivale, no cálculo do livro, a décadas de gastos sociais, mas esse ganho não está disponível em caixa.",
+    "pagina": 4,
+    "fonte": "paradoxos/pdf/Codice-III_O-Preco-do-Medo_2026-11-17.pdf#page=4"
+  },
+  {
+    "n": 18,
+    "volume": 3,
+    "titulo": "Bombas mais caras que a fome",
+    "tensao": "O gasto mundial com armas nucleares supera a estimativa anual de combate à fome adotada neste volume.",
+    "pagina": 6,
+    "fonte": "paradoxos/pdf/Codice-III_O-Preco-do-Medo_2026-11-17.pdf#page=6"
+  },
+  {
+    "n": 19,
+    "volume": 3,
+    "titulo": "Dignidade perpétua com um ano de ganho",
+    "tensao": "Um fundo hipotético poderia financiar necessidades sociais recorrentes, desde que mantivesse o rendimento previsto e entregasse os recursos à população.",
+    "pagina": 7,
+    "fonte": "paradoxos/pdf/Codice-III_O-Preco-do-Medo_2026-11-17.pdf#page=7"
+  },
+  {
+    "n": 20,
+    "volume": 3,
+    "titulo": "Inteligência que não mata a fome",
+    "tensao": "O volume de capital de risco destinado à IA rivaliza com os custos estimados de enfrentar a fome e a pobreza.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-III_O-Preco-do-Medo_2026-11-17.pdf#page=8"
+  },
+  {
+    "n": 21,
+    "volume": 3,
+    "titulo": "O recurso mais escasso não é o dinheiro",
+    "tensao": "Mesmo com financiamento, a falta prevista de profissionais de saúde limitaria a expansão mundial do atendimento.",
+    "pagina": 9,
+    "fonte": "paradoxos/pdf/Codice-III_O-Preco-do-Medo_2026-11-17.pdf#page=9"
+  },
+  {
+    "n": 22,
+    "volume": 3,
+    "titulo": "Medo à vista, esperança a prazo",
+    "tensao": "No período estudado, os governos aumentaram a despesa militar enquanto a ajuda ao desenvolvimento diminuiu.",
+    "pagina": 9,
+    "fonte": "paradoxos/pdf/Codice-III_O-Preco-do-Medo_2026-11-17.pdf#page=9"
+  },
+  {
+    "n": 23,
+    "volume": 4,
+    "titulo": "Construir custa menos que temer",
+    "tensao": "A despesa anual estimada para as obras propostas equivale a uma fração do gasto militar mundial.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-IV_O-que-Construiriamos_2026-12-05.pdf#page=3"
+  },
+  {
+    "n": 24,
+    "volume": 4,
+    "titulo": "IA de ponta, casas no escuro",
+    "tensao": "O capital de risco aplicado em IA supera o custo anual estimado para levar eletricidade a todos.",
+    "pagina": 4,
+    "fonte": "paradoxos/pdf/Codice-IV_O-que-Construiriamos_2026-12-05.pdf#page=4"
+  },
+  {
+    "n": 25,
+    "volume": 4,
+    "titulo": "Quem mais precisa forma menos",
+    "tensao": "A escassez de profissionais de saúde na África se agrava onde há menos condições de formar e manter equipes.",
+    "pagina": 5,
+    "fonte": "paradoxos/pdf/Codice-IV_O-que-Construiriamos_2026-12-05.pdf#page=5"
+  },
+  {
+    "n": 26,
+    "volume": 4,
+    "titulo": "A UTI que cabe num cabo",
+    "tensao": "A telemedicina aproxima especialistas de leitos distantes, mas ainda exige eletricidade, oxigênio e equipes locais.",
+    "pagina": 6,
+    "fonte": "paradoxos/pdf/Codice-IV_O-que-Construiriamos_2026-12-05.pdf#page=6"
+  },
+  {
+    "n": 27,
+    "volume": 4,
+    "titulo": "A casa é a obra mais cara",
+    "tensao": "No modelo do Códice, a lacuna de moradia supera a soma das estimativas para alimentação, renda, escola e água.",
+    "pagina": 7,
+    "fonte": "paradoxos/pdf/Codice-IV_O-que-Construiriamos_2026-12-05.pdf#page=7"
+  },
+  {
+    "n": 28,
+    "volume": 5,
+    "titulo": "Quem menos se arma mais sofre",
+    "tensao": "A participação da África na despesa militar mundial é pequena diante da parcela da fome mundial que o continente concentra.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-V_Os-Tres-Continentes_2026-12-05.pdf#page=3"
+  },
+  {
+    "n": 29,
+    "volume": 5,
+    "titulo": "A África não fecha a conta sozinha",
+    "tensao": "Todo o gasto militar africano ficaria abaixo do custo estimado para enfrentar a fome e universalizar a eletricidade no continente.",
+    "pagina": 4,
+    "fonte": "paradoxos/pdf/Codice-V_Os-Tres-Continentes_2026-12-05.pdf#page=4"
+  },
+  {
+    "n": 30,
+    "volume": 5,
+    "titulo": "A fome na América Latina e o orçamento militar",
+    "tensao": "Na América Latina, a estimativa anual para enfrentar a fome equivale a poucas semanas da despesa militar da região.",
+    "pagina": 5,
+    "fonte": "paradoxos/pdf/Codice-V_Os-Tres-Continentes_2026-12-05.pdf#page=5"
+  },
+  {
+    "n": 31,
+    "volume": 5,
+    "titulo": "Corrida armamentista com fome",
+    "tensao": "O rápido aumento do gasto militar no Sudeste Asiático convive com a persistência da fome no continente.",
+    "pagina": 6,
+    "fonte": "paradoxos/pdf/Codice-V_Os-Tres-Continentes_2026-12-05.pdf#page=6"
+  },
+  {
+    "n": 32,
+    "volume": 5,
+    "titulo": "A fome mora longe do dinheiro",
+    "tensao": "Na Ásia, a maior despesa militar se concentra no leste, enquanto a fome pesa sobretudo no sul.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-V_Os-Tres-Continentes_2026-12-05.pdf#page=8"
+  },
+  {
+    "n": 33,
+    "volume": 5,
+    "titulo": "O capital evita quem mais precisa",
+    "tensao": "A África recebe uma fatia pequena do investimento em energia limpa apesar do potencial solar e da falta de eletricidade.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-V_Os-Tres-Continentes_2026-12-05.pdf#page=8"
+  },
+  {
+    "n": 34,
+    "volume": 6,
+    "titulo": "Menos pobreza, mais armas",
+    "tensao": "A redução da pobreza na China ocorreu em paralelo a décadas de crescimento do orçamento militar.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=3"
+  },
+  {
+    "n": 35,
+    "volume": 6,
+    "titulo": "A aposentadoria rural e o quartel",
+    "tensao": "A promessa chinesa de proteção social contrasta com o baixo valor da pensão rural mínima diante do orçamento militar.",
+    "pagina": 4,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=4"
+  },
+  {
+    "n": 36,
+    "volume": 6,
+    "titulo": "O povo sem voz no país do povo",
+    "tensao": "A Constituição chinesa atribui o poder ao povo, mas a censura restringe a expressão pública.",
+    "pagina": 5,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=5"
+  },
+  {
+    "n": 37,
+    "volume": 6,
+    "titulo": "O Nobel sob custódia",
+    "tensao": "O Códice contrapõe a morte de Liu Xiaobo sob custódia do Estado chinês ao crescimento dos gastos militares do país.",
+    "pagina": 5,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=5"
+  },
+  {
+    "n": 38,
+    "volume": 6,
+    "titulo": "O arsenal americano e a fome mundial",
+    "tensao": "A média anual projetada para as forças nucleares dos Estados Unidos entre 2025 e 2034 se aproxima do custo anual estimado pelo Códice para enfrentar a fome mundial.",
+    "pagina": 6,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=6"
+  },
+  {
+    "n": 39,
+    "volume": 6,
+    "titulo": "A corrida em que os dois perdem",
+    "tensao": "A expansão dos arsenais e a perda de acordos de controle podem deixar as potências rivais menos seguras.",
+    "pagina": 6,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=6"
+  },
+  {
+    "n": 40,
+    "volume": 6,
+    "titulo": "Duas potências e a ajuda em queda",
+    "tensao": "Estados Unidos e China concentram grande parcela da despesa militar mundial enquanto a ajuda internacional encolhe.",
+    "pagina": 7,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=7"
+  },
+  {
+    "n": 41,
+    "volume": 6,
+    "titulo": "Arsenais, hotéis e mesas vazias",
+    "tensao": "O livro contrasta a escassez de alimentos com a prioridade dada às armas na Coreia do Norte e à hotelaria em Cuba.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=8"
+  },
+  {
+    "n": 42,
+    "volume": 6,
+    "titulo": "A mesma palavra de paz",
+    "tensao": "As saudações de paz em hebraico e árabe têm raiz comum, mas a afinidade entre tradições religiosas não impediu guerras.",
+    "pagina": 9,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=9"
+  },
+  {
+    "n": 43,
+    "volume": 6,
+    "titulo": "Petróleo sobrando, confiança faltando",
+    "tensao": "A riqueza petrolífera do Oriente Médio convive com gastos militares superiores à estimativa mundial de combate à fome do volume.",
+    "pagina": 9,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=9"
+  },
+  {
+    "n": 44,
+    "volume": 6,
+    "titulo": "Líderes do medo, líderes presos",
+    "tensao": "O Códice contrasta os recursos dedicados à defesa militar com a escassez de apoio à paz e a prisão de seus defensores.",
+    "pagina": 11,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=11"
+  },
+  {
+    "n": 45,
+    "volume": 6,
+    "titulo": "O arsenal teme a caneta",
+    "tensao": "Governos com grande poder militar mantêm jornalistas e ativistas presos por manifestações sem armas.",
+    "pagina": 11,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=11"
+  },
+  {
+    "n": 46,
+    "volume": 6,
+    "titulo": "A paz é a defesa que soma",
+    "tensao": "Uma nova arma pode alarmar o país vizinho, enquanto uma escola amplia a segurança de uma comunidade sem ameaçar a outra.",
+    "pagina": 12,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=12"
+  },
+  {
+    "n": 47,
+    "volume": 6,
+    "titulo": "A conta de quem não participa da disputa",
+    "tensao": "Ao comparar a fome mundial com as mortes em guerras, o Códice levanta a hipótese de que a retração da ajuda atinge famílias da África e da Ásia alheias à disputa entre potências.",
+    "pagina": 16,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=16"
+  },
+  {
+    "n": 48,
+    "volume": 6,
+    "titulo": "Nenhum paciente aceita o tratamento",
+    "tensao": "Na sátira do Códice, governos que buscam segurança ampliam os gastos militares e deixam expirar acordos de controle de armas.",
+    "pagina": 16,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=16"
+  },
+  {
+    "n": 49,
+    "volume": 6,
+    "titulo": "Poucas armas, muitas mortes evitáveis",
+    "tensao": "O Códice contrasta a pequena participação da África no gasto militar mundial com a parcela muito maior das mortes por aids estimada para a África Oriental, Austral, Ocidental e Central. Os recortes geográficos diferem.",
+    "pagina": 14,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=14"
+  },
+  {
+    "n": 50,
+    "volume": 6,
+    "titulo": "Da colônia penal ao desenvolvimento humano",
+    "tensao": "A Austrália, antiga colônia penal, alcançou um índice de desenvolvimento humano superior ao do Brasil e ao da República Democrática do Congo.",
+    "pagina": 15,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=15"
+  },
+  {
+    "n": 51,
+    "volume": 6,
+    "titulo": "O mártir é sempre o filho dos outros",
+    "tensao": "O ensaio contrapõe a exaltação do martírio por líderes do Hamas às perdas sofridas pela população civil em Gaza.",
+    "pagina": 10,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=10"
+  },
+  {
+    "n": 52,
+    "volume": 6,
+    "titulo": "Divergência religiosa, aliança política",
+    "tensao": "As diferenças entre as tradições xiita e sunita não impediram o apoio do governo iraniano ao Hamas.",
+    "pagina": 10,
+    "fonte": "paradoxos/pdf/Codice-VI_O-Cruzamento-do-Medo_2026-12-15.pdf#page=10"
+  },
+  {
+    "n": 53,
+    "volume": 7,
+    "titulo": "O maior país do mundo quer mais terra",
+    "tensao": "A Rússia, já o maior país em extensão territorial, faz guerra para controlar partes da Ucrânia.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-VII_O-Gigante-e-o-Irmao_2026-12-15.pdf#page=3"
+  },
+  {
+    "n": 54,
+    "volume": 7,
+    "titulo": "Herdeiros do mesmo batismo",
+    "tensao": "Russos e ucranianos compartilham raízes históricas e religiosas que não impediram a guerra entre os dois países.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-VII_O-Gigante-e-o-Irmao_2026-12-15.pdf#page=3"
+  },
+  {
+    "n": 55,
+    "volume": 7,
+    "titulo": "O quimioterápico virou míssil",
+    "tensao": "Na leitura do Códice, o projeto de orçamento russo para 2027 prevê corte na verba do programa contra o câncer enquanto defesa e segurança ganham espaço. O livro registra que o Ministério das Finanças contesta a cifra da saúde.",
+    "pagina": 4,
+    "fonte": "paradoxos/pdf/Codice-VII_O-Gigante-e-o-Irmao_2026-12-15.pdf#page=4"
+  },
+  {
+    "n": 56,
+    "volume": 7,
+    "titulo": "Pouca terra, muitas vidas",
+    "tensao": "Os avanços territoriais limitados da Rússia na Ucrânia contrastam com a dimensão das perdas humanas.",
+    "pagina": 5,
+    "fonte": "paradoxos/pdf/Codice-VII_O-Gigante-e-o-Irmao_2026-12-15.pdf#page=5"
+  },
+  {
+    "n": 57,
+    "volume": 7,
+    "titulo": "A proteção que não chega às crianças",
+    "tensao": "A justificativa de proteger crianças de língua russa contrasta com as mortes e os ferimentos de crianças na guerra.",
+    "pagina": 5,
+    "fonte": "paradoxos/pdf/Codice-VII_O-Gigante-e-o-Irmao_2026-12-15.pdf#page=5"
+  },
+  {
+    "n": 58,
+    "volume": 7,
+    "titulo": "A promessa de Budapeste",
+    "tensao": "A Rússia assumiu compromissos de segurança com a Ucrânia durante o desarmamento nuclear e depois invadiu o país.",
+    "pagina": 6,
+    "fonte": "paradoxos/pdf/Codice-VII_O-Gigante-e-o-Irmao_2026-12-15.pdf#page=6"
+  },
+  {
+    "n": 59,
+    "volume": 7,
+    "titulo": "Um comediante à frente da resistência",
+    "tensao": "Zelensky chegou à presidência sem carreira militar e permaneceu em Kyiv para liderar a resistência à invasão.",
+    "pagina": 7,
+    "fonte": "paradoxos/pdf/Codice-VII_O-Gigante-e-o-Irmao_2026-12-15.pdf#page=7"
+  },
+  {
+    "n": 60,
+    "volume": 7,
+    "titulo": "A trégua de Natal",
+    "tensao": "O Códice contrapõe as pausas negociadas para o Natal ortodoxo à dificuldade de converter uma celebração comum em paz duradoura.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-VII_O-Gigante-e-o-Irmao_2026-12-15.pdf#page=8"
+  },
+  {
+    "n": 61,
+    "volume": 7,
+    "titulo": "O custo de reconstruir a Ucrânia",
+    "tensao": "A estimativa de reconstrução da Ucrânia se aproxima de alguns anos de despesa militar russa.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-VII_O-Gigante-e-o-Irmao_2026-12-15.pdf#page=8"
+  },
+  {
+    "n": 62,
+    "volume": 8,
+    "titulo": "A Índia e o rio que lhe deu o nome",
+    "tensao": "O nome da Índia remonta ao Indo, cujas águas se tornaram motivo de disputa com o Paquistão.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-VIII_Irmaos-de-Particao_2026-12-15.pdf#page=3"
+  },
+  {
+    "n": 63,
+    "volume": 8,
+    "titulo": "Línguas próximas, vizinhos em guerra",
+    "tensao": "Falantes de hindi e urdu conseguem se entender na conversa cotidiana, mas os governos dos dois países acumulam conflitos.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-VIII_Irmaos-de-Particao_2026-12-15.pdf#page=3"
+  },
+  {
+    "n": 64,
+    "volume": 8,
+    "titulo": "A bomba cresce, a criança não",
+    "tensao": "Índia e Paquistão ampliaram os gastos militares enquanto muitas crianças apresentavam baixa estatura para a idade.",
+    "pagina": 4,
+    "fonte": "paradoxos/pdf/Codice-VIII_Irmaos-de-Particao_2026-12-15.pdf#page=4"
+  },
+  {
+    "n": 65,
+    "volume": 8,
+    "titulo": "Socorro financeiro e expansão militar",
+    "tensao": "O Paquistão recorre ao apoio financeiro do FMI ao mesmo tempo que aumenta a despesa militar.",
+    "pagina": 4,
+    "fonte": "paradoxos/pdf/Codice-VIII_Irmaos-de-Particao_2026-12-15.pdf#page=4"
+  },
+  {
+    "n": 66,
+    "volume": 8,
+    "titulo": "O acordo das águas que resistiu a guerras",
+    "tensao": "O tratado do Indo sobreviveu a guerras entre os vizinhos, mas a Índia suspendeu sua participação em uma nova crise.",
+    "pagina": 5,
+    "fonte": "paradoxos/pdf/Codice-VIII_Irmaos-de-Particao_2026-12-15.pdf#page=5"
+  },
+  {
+    "n": 67,
+    "volume": 8,
+    "titulo": "Uma guerra regional, fome global",
+    "tensao": "Segundo os modelos citados, um conflito nuclear no Sul da Ásia poderia comprometer a produção de alimentos muito além da região.",
+    "pagina": 6,
+    "fonte": "paradoxos/pdf/Codice-VIII_Irmaos-de-Particao_2026-12-15.pdf#page=6"
+  },
+  {
+    "n": 68,
+    "volume": 8,
+    "titulo": "Sócios no golpe, inimigos na guerra",
+    "tensao": "No Sudão, os comandantes que juntos afastaram o governo civil depois passaram a lutar entre si.",
+    "pagina": 7,
+    "fonte": "paradoxos/pdf/Codice-VIII_Irmaos-de-Particao_2026-12-15.pdf#page=7"
+  },
+  {
+    "n": 69,
+    "volume": 8,
+    "titulo": "A ajuda ao Sudão e o relógio militar",
+    "tensao": "O apelo anual de ajuda ao Sudão recebeu apenas parte dos fundos pedidos, embora o total equivalha a poucas horas de gasto militar mundial.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-VIII_Irmaos-de-Particao_2026-12-15.pdf#page=8"
+  },
+  {
+    "n": 70,
+    "volume": 8,
+    "titulo": "O ouro que sai do chão volta como bala",
+    "tensao": "A riqueza mineral do Sudão alimenta o financiamento do conflito enquanto a população enfrenta uma crise humanitária.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-VIII_Irmaos-de-Particao_2026-12-15.pdf#page=8"
+  },
+  {
+    "n": 71,
+    "volume": 9,
+    "titulo": "A fatia do PIB e a escalada militar",
+    "tensao": "A despesa militar representa uma parcela limitada do PIB mundial, mas vem batendo recordes em valor absoluto.",
+    "pagina": 3,
+    "fonte": "paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf#page=3"
+  },
+  {
+    "n": 72,
+    "volume": 9,
+    "titulo": "O hospital e o quartel",
+    "tensao": "Nos países estudados em conjunto, a saúde pública recebe mais recursos que a defesa, mas a relação se inverte em parte deles.",
+    "pagina": 4,
+    "fonte": "paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf#page=4"
+  },
+  {
+    "n": 73,
+    "volume": 9,
+    "titulo": "Pesquisa pública, inovação privada",
+    "tensao": "Empresas executam boa parte da pesquisa e desenvolvem produtos a partir de descobertas financiadas pelo Estado.",
+    "pagina": 5,
+    "fonte": "paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf#page=5"
+  },
+  {
+    "n": 74,
+    "volume": 9,
+    "titulo": "A fome e os dias de gasto militar",
+    "tensao": "O aporte anual adicional para combater a fome que o estudo citado propõe equivale a poucos dias de despesa militar mundial.",
+    "pagina": 6,
+    "fonte": "paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf#page=6"
+  },
+  {
+    "n": 75,
+    "volume": 9,
+    "titulo": "A filantropia empresarial e o Pentágono",
+    "tensao": "As doações anuais das empresas americanas equivalem a poucas semanas de despesa militar dos Estados Unidos.",
+    "pagina": 6,
+    "fonte": "paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf#page=6"
+  },
+  {
+    "n": 76,
+    "volume": 9,
+    "titulo": "O carbono das empresas estatais",
+    "tensao": "O debate costuma destacar a poluição de empresas privadas, mas estatais predominam entre os maiores emissores do levantamento.",
+    "pagina": 7,
+    "fonte": "paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf#page=7"
+  },
+  {
+    "n": 77,
+    "volume": 9,
+    "titulo": "A transição energética e as armas",
+    "tensao": "O investimento em energia limpa supera o destinado aos combustíveis fósseis e ainda fica abaixo da despesa militar na comparação do livro.",
+    "pagina": 7,
+    "fonte": "paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf#page=7"
+  },
+  {
+    "n": 78,
+    "volume": 9,
+    "titulo": "Além da divisão entre Estado e mercado",
+    "tensao": "O ensaio sugere que a percepção de ameaça explica melhor as prioridades de gasto do que a distinção entre setor público e privado.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf#page=8"
+  },
+  {
+    "n": 79,
+    "volume": 9,
+    "titulo": "A defesa externa e o cuidado interno",
+    "tensao": "Nos casos de Israel e da Índia, a defesa consome uma parcela maior do PIB que a saúde pública.",
+    "pagina": 8,
+    "fonte": "paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf#page=8"
+  },
+  {
+    "n": 80,
+    "volume": 9,
+    "titulo": "A bala paga duas vezes",
+    "tensao": "Nos Estados Unidos, o contribuinte financia tanto o arsenal público quanto parte das internações por ferimentos a bala.",
+    "pagina": 10,
+    "fonte": "paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf#page=10"
+  },
+  {
+    "n": 81,
+    "volume": 9,
+    "titulo": "Gasto público alto sem cobertura universal",
+    "tensao": "Nos Estados Unidos, a despesa pública por pessoa supera o gasto total por pessoa de vários países com cobertura universal, mas há moradores sem seguro.",
+    "pagina": 11,
+    "fonte": "paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17.pdf#page=11"
+  }
+]

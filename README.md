@@ -17,6 +17,12 @@
 | Ver as artes / Explore the artwork | [Galeria](https://aldenirfilho.github.io/realmetaverso/codice/#inicio--rv-galeria) | [Gallery](https://aldenirfilho.github.io/realmetaverso/en/codice/#inicio--rv-galeria) |
 | Documentação completa / Full documentation | [README.pt-BR.md](README.pt-BR.md) | [README.en.md](README.en.md) |
 
+## 🧭 Conselho dos Paradoxos
+
+[Montar uma equipe](https://aldenirfilho.github.io/realmetaverso/agentes/) · [Simular a perda de um pedido](https://aldenirfilho.github.io/realmetaverso/agentes/#p-83) · [Guia de manutenção](docs/CONSELHO.md)
+
+Cada paradoxo tem uma fonte, uma hipótese, uma forma de comparar resultados e uma condição para interromper o teste. Os ensaios são propostas sujeitas a revisão humana.
+
 ## ✧ Astrolábio das Essências · 18/12/2026
 
 [Explore a expansão e crie sua ficha de personagem](https://aldenirfilho.github.io/realmetaverso/essencias/) — doze constelações simbólicas, nove caminhos e três chaves narrativas, doze casas e seis trilhas transversais nas Sete Escolas. A versão 0.3 integra a proposta anterior como complemento editorial, com livre escolha, pluralismo e cálculo opcional no próprio navegador. A ficha não concede XP, cargos ou credenciais.

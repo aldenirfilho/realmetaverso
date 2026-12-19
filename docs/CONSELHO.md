@@ -1,0 +1,71 @@
+# Conselho dos Paradoxos
+
+[Entrar no Conselho](https://aldenirfilho.github.io/realmetaverso/agentes/) · [Baixar os perfis](https://aldenirfilho.github.io/realmetaverso/agentes/perfis.zip) · [Ler as três contraprovas](https://github.com/aldenirfilho/realmetaverso/blob/main/docs/CONTRAPROVAS.md)
+
+O objetivo é transformar uma tensão descrita nos livros em uma pergunta que aceite uma resposta contrária. Comece com um caso, reconheça quem pode perder acesso e escolha a menor mudança reversível. A simulação é um ensaio educativo. Qualquer ação externa depende das pessoas afetadas, de dados independentes, de autorização e da revisão profissional pertinente.
+
+## Uma rodada em cinco minutos
+
+1. Abra [A fome mora longe do dinheiro](https://aldenirfilho.github.io/realmetaverso/agentes/#p-32). Confira o texto na tábua do volume V e a ressalva na Rede de Restauração. A distância entre regiões, sozinha, não explica a fome de uma família.
+2. Suponha que uma cozinha ofereça uma segunda opção de retirada. Meça pedidos atendidos no mesmo dia entre todos os pedidos, inclusive os recusados. Confira se a população e o período são comparáveis.
+3. Escolha **Simular um exemplo**. Dados fictícios mostram o funcionamento do cálculo. Uma melhora ainda exige examinar a fila, verificar o limite de pausa e questionar se a divulgação trouxe um público diferente.
+4. Em **Buscar agentes**, escolha outra perspectiva. Por exemplo, [cruze alimentação com livre escolha](https://aldenirfilho.github.io/realmetaverso/agentes/#p-32+sec-essencias). A pergunta útil é se alguém precisa aderir a um cadastro ou aceitar um rótulo para obter a refeição. Descarte analogias sem ligação demonstrável.
+5. Compare também com [a fila sem sistema](https://aldenirfilho.github.io/realmetaverso/agentes/#p-83). Na simulação, o número de erros cai e um pedido é perdido. A regra de pausa prevalece. Registre o que precisa mudar antes de repetir o exercício.
+
+O site calcula proporções, com diferença em pontos percentuais. Ele não estima causalidade ou significância estatística. O denominador precisa ser positivo. A parte contada deve estar entre zero e o total. Cada campo aceita até nove algarismos. Só use contagens fictícias ou agregadas que preservem o anonimato. **Copiar roteiro** e **Baixar análise** incluem a última comparação calculada. **Perfil para Codex** exclui as contagens. Trocar de ficha ou recarregar descarta os valores.
+
+## O que está disponível
+
+A edição inicial do Conselho reúne 1.040 perfis em 30 famílias. O relatório da rodada indica os totais da versão gerada. As versões em português e inglês de uma mesma página compartilham o perfil de seção.
+
+| Origem | Perfis | Função |
+|---|---:|---|
+| Nove volumes de Paradoxos | 81 | Identificar a fonte, formular uma hipótese e propor uma intervenção pequena |
+| Casos suplementares da Rede | 3 | Testar composição de grupos, interrupção digital e consumo de energia |
+| Oficinas | 9 | Organizar um exercício de cada volume com responsável e etapas |
+| Arca | 6 | Conferir o problema do ponto de vista de uma frente de trabalho |
+| Seções em português | 52 | Traduzir a pergunta de cada página em tarefa de revisão |
+| Rede de Restauração | 12 | Reutilizar os revisores existentes, seis por caso |
+| Leituras | 877 | Consultar Atos, artigos, conceitos, Legislação, Essências, guildas e outras ideias individualmente |
+
+As fichas 32 e 48 usam as tábuas dos volumes. Nos cinco primeiros volumes, a ordem do texto fornece a numeração. As contraprovas 82 a 84 ficam separadas dos 81 paradoxos. A associação entre cada caso, seu Ato e sua frente é uma proposta de leitura. A seleção de um estudo de caso tem prioridade sobre coincidências de vocabulário. As Essências são escolhas narrativas voluntárias. Não atribua habilidades ou direitos a uma pessoa com base em signos, números ou outros símbolos.
+
+## Usar as instruções
+
+A interface funciona por regras locais. Ela não chama um modelo, instala programas ou transmite as contagens. O pacote inclui este guia, as contraprovas, a matriz de testes da rodada e um TOML por perfil na pasta `perfis/`. Os textos do acervo são material de leitura. O perfil não inclui comandos de implantação, segredos ou configurações de permissão.
+
+O repositório contém as nove oficinas e as seis frentes em `.codex/agents/`. Os demais perfis podem ser escolhidos pela página ou pelo ZIP. Se quiser usar um deles como [subagente do Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents), leia o TOML e copie apenas os perfis necessários para `.codex/agents/` no projeto de destino. Inicie uma sessão compatível e solicite o agente pelo nome do campo `name`. Perfis disponíveis não representam sessões de IA em execução.
+
+> Exemplo de pedido para o Codex
+>
+> Use rmv_frente_1 para revisar o exercício 32. Peça a rmv_oficina_5 que proponha uma explicação concorrente. Consulte o PDF, confronte os argumentos, apresente a menor mudança reversível e indique o que faria a equipe parar. Trabalhe apenas com cenários fictícios e deixe a decisão externa a cargo do responsável.
+
+## Revisão contínua
+
+O [fluxo do Conselho](https://github.com/aldenirfilho/realmetaverso/actions/workflows/conselho.yml) confere mudanças na branch `main`, pedidos de integração e execuções manuais. Ele usa acesso de leitura ao repositório. O GitHub Pages segue seu processo de publicação independente. A cada rodada, confira a cobertura das frentes, as seções sem cruzamento automático e as propostas de revisão. O fluxo testa os programas e os arquivos. Não executa pilotos, edita o cânone ou envia dados a uma IA.
+
+Use Node 22 ou superior e Python 3.11 ou superior na raiz do repositório.
+
+```sh
+python3 scripts/ideias.py
+node scripts/conselho.mjs --caso p-32 --com sec-paradoxos-alimentos
+pasta=$(mktemp -d)
+node scripts/conselho.mjs --relatorio "$pasta/rodada.md" --exportar "$pasta/perfis"
+python3 scripts/perfis.py "$pasta/perfis" "$pasta/rodada.md"
+PYTHONPATH=src python3 -m realmetaverso verificar
+node --test tests/galeria.mjs
+```
+
+Depois de uma mudança editorial, revise a fonte, o espelho do Códice em `estudo/dados/codice.js` e o trecho correspondente em `agentes/dados/`. Se surgir uma página em português, acrescente seu perfil a `secoes.json` e sua entrada à busca. Mantenha o mapa e a versão do cache atualizados. Para mudar uma hipótese, confira a população, a direção da medida, as exceções, o exemplo e a condição de pausa. Depois, regenere e inspecione as diferenças.
+
+```sh
+python3 scripts/ideias.py --write
+pasta=$(mktemp -d)
+node scripts/conselho.mjs --atualizar --relatorio "$pasta/rodada.md" --exportar "$pasta/perfis"
+python3 scripts/perfis.py "$pasta/perfis" "$pasta/rodada.md" --gravar
+git diff --check
+```
+
+## Registro mínimo de uma revisão
+
+Guarde a versão e a ficha, a fonte conferida, a hipótese, o responsável proposto, os totais comparáveis, quem ficou de fora, a objeção mais forte, a decisão e a data da próxima avaliação. Mantenha registros individuais fora deste repositório público. Se o exercício falhar, documente por quê e mude uma condição por vez antes de repetir.

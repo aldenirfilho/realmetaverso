@@ -24,14 +24,30 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v102-legislacao-magia-20261218';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v103-conselho-paradoxos';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
 const ESPERA = 3500;               // ms à espera do servidor antes de abrir a cópia, quando ela existe
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
-const ESSENCIAIS = ['essencias/', 'essencias/essencias.css', 'essencias/essencias.js', 'assets/ilustracoes.css', 'assets/ampliar.js', 'assets/pranchas.js', 'busca/busca.js',
+const ESSENCIAIS = [
+  'essencias/', 'essencias/essencias.css', 'essencias/essencias.js',
+  'agentes/',
+  'agentes/conselho.css',
+  'agentes/conselho.js',
+  'agentes/motor.js',
+  'paradoxos/equilibrio/dados.js',
+  'agentes/dados/contraprovas.json',
+  'agentes/dados/ensaios-01-33.json',
+  'agentes/dados/ensaios-34-61.json',
+  'agentes/dados/ensaios-62-81.json',
+  'agentes/dados/frentes.json',
+  'agentes/dados/ideias.json',
+  'agentes/dados/oficinas.json',
+  'agentes/dados/paradoxos.json',
+  'agentes/dados/secoes.json',
+  'assets/ilustracoes.css', 'assets/ampliar.js', 'assets/pranchas.js', 'busca/busca.js',
   'en/biblioteca/', 'patrimonio-vivo/', 'brasil-2040/', 'pocus/',
   './', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'justica/', 'constituicao/', 'constituicao-arcana/', 'sete-livros/', 'legislacao-da-magia/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
@@ -45,7 +61,6 @@ const EXTRAS = [
   'paradoxos/equilibrio/',
   'paradoxos/equilibrio/rede.js',
   'paradoxos/equilibrio/rede.css',
-  'paradoxos/equilibrio/dados.js',
   'paradoxos/equilibrio/leituras.md',
   'paradoxos/equilibrio/rede-360x.zip',
   'paradoxos/gravuras/rede-480.webp',

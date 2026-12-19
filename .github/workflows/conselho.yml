@@ -1,0 +1,45 @@
+name: Conselho dos Paradoxos
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  conselho:
+    name: Fontes, ensaios e perfis
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Conferir a extração das ideias
+        run: python3 scripts/ideias.py
+      - name: Testar as hipóteses com dados fictícios
+        run: |
+          node scripts/conselho.mjs --relatorio "$RUNNER_TEMP/rodada.md" --exportar "$RUNNER_TEMP/perfis"
+          head -n 30 "$RUNNER_TEMP/rodada.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Conferir os perfis publicados e a documentação
+        run: python3 scripts/perfis.py "$RUNNER_TEMP/perfis" "$RUNNER_TEMP/rodada.md"
+      - name: Verificar os links, cache e imagens
+        run: |
+          PYTHONPATH=src python3 -m realmetaverso verificar
+          node --test tests/galeria.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: conselho-dos-paradoxos
+          path: |
+            ${{ runner.temp }}/rodada.md
+            agentes/perfis.zip
+          if-no-files-found: error
+          retention-days: 14

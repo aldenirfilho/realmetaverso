@@ -527,7 +527,7 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
 <section class="aba" id="agente" aria-labelledby="h-ag">
  <div class="kicker">Agente Códice 360X · funciona sem internet</div>
  <h1 id="h-ag">🤖 Agente Códice 360X</h1>
- <div class="chips"><a class="btn ouro" href="../paradoxos/equilibrio/">Rede de Restauração · 84 fichas</a><a class="btn" href="../paradoxos/equilibrio/#agentes">12 perfis de revisão</a><a class="btn" href="../paradoxos/equilibrio/rede-360x.zip" download>Baixar conjunto ZIP</a></div>
+ <div class="chips"><a class="btn ouro" href="../paradoxos/equilibrio/">Rede de Restauração · 84 fichas</a><a class="btn" href="../paradoxos/equilibrio/#agentes">12 perfis de revisão</a><a class="btn" href="../agentes/">Conselho dos Paradoxos</a><a class="btn" href="../paradoxos/equilibrio/rede-360x.zip" download>Baixar conjunto ZIP</a></div>
   <p class="lead">Pergunte sobre os nove Códices, compare valores em dias de despesa militar ou consulte a simulação. O agente usa as referências salvas no aplicativo.</p>
  <div class="card">
   <div class="chat" id="chat" aria-live="polite"></div>
@@ -1031,10 +1031,15 @@ const chat=$('#chat');
 function fala(t,q){const d=document.createElement('div');d.className='msg '+(q?'u':'a');d.innerHTML=q?esc(t):t;chat.appendChild(d);chat.scrollTop=chat.scrollHeight}
 const L=(txt,h)=>`<a href="#${h}">${txt}</a>`;
 function responde(q){const n=norm(q);
+ if(/conselho dos paradoxos|agentes do realmetaverso|testar (o )?paradoxo/.test(n)){
+   const id=Number((n.match(/\b(\d{1,3})\b/)||[])[1]);
+   const alvo=id>=1&&id<=84 ? '#p-'+id : '';
+   return '<b>Conselho dos Paradoxos</b>\nEscolha um problema, formule uma hipótese e confira quando pausar. <a href="../agentes/'+alvo+'">Abrir a mesa de trabalho</a>.';
+ }
  const fichaRede=n.match(/\b(?:ficha|paradoxo)\s*(?:n(?:o|º|°)?\.?\s*)?#?(\d{1,3})\b/);
  if(fichaRede && +fichaRede[1]>=1 && +fichaRede[1]<=84){
    const numero=+fichaRede[1];
-   return '<b>Rede de Restauração · '+(numero<=81?'Códices I a IX':'Exercício complementar')+'</b>\n<a href="../paradoxos/equilibrio/#p'+numero+'">Abrir a ficha '+numero+'</a> para examinar a afirmação, preparar um reparo e conferir quem pode ficar de fora.';
+   return '<b>Rede de Restauração · '+(numero<=81?'Códices I a IX':'Exercício complementar')+'</b>\n<a href="../paradoxos/equilibrio/#p'+numero+'">Abrir a ficha '+numero+'</a> para examinar a afirmação, preparar um reparo e conferir quem pode ficar de fora. <a href="../agentes/#p-'+numero+'">Montar um teste com o Conselho</a>.';
  }
  if(/rede de restauracao|agentes de (revisao|correcao)|equilibrio humanitario/.test(n))return '<b>Rede de Restauração</b>\nEscolha entre 81 leituras e três novos exercícios. Cinco revisores e uma especialidade compõem cada roteiro. A página prepara um plano que depende de pessoas para avaliar e decidir.\n<a href="../paradoxos/equilibrio/">Escolher um caso</a> · <a href="../paradoxos/equilibrio/#agentes">Conhecer os 12 perfis</a>.';
  if(/destaque|caderno|marca.?texto|grifo/.test(n)){const l=HL.slice(-5).reverse();return `🖍️ Você tem <b>${HL.length}</b> destaques.${l.length?'\nÚltimos:\n'+l.map(h=>`${NOMECOR[h.cor]} “${esc(h.text.slice(0,120))}”`).join('\n'):'\nSelecione uma frase em qualquer aba para começar.'}\nVeja tudo em ${L('🖍️ Caderno','caderno')}.`}

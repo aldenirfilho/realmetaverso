@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR" data-pele="pergaminho" data-fonte="dys">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conselho dos Paradoxos · Realmetaverso</title>
+<meta name="description" content="Explore 81 paradoxos, as seis frentes da Arca e as propostas de teste do Realmetaverso. Monte uma equipe de agentes e compare resultados.">
+<link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/agentes/">
+<meta property="og:title" content="Conselho dos Paradoxos · Realmetaverso">
+<meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/codice/assets/rmv-constituicao-arcana-1672.webp">
+<link rel="icon" href="../assets/brasao-oraculo.svg">
+<link rel="manifest" href="../manifest.webmanifest" data-app-escopo="/realmetaverso/">
+<link rel="stylesheet" href="conselho.css">
+<link rel="stylesheet" href="../assets/leitura.css" data-rmv-bilingual>
+<script defer src="../assets/leitura.js"></script>
+<script defer src="../paradoxos/equilibrio/dados.js"></script>
+<script defer src="motor.js"></script>
+<script defer src="conselho.js"></script>
+<script defer src="../codice/assets/aplicativo.js"></script>
+</head>
+<body>
+<a class="pular" href="#mesa">Pular para o caso aberto</a>
+<header><nav class="largura" aria-label="Realmetaverso">
+  <a class="marca" href="../"><img src="../codice/assets/brasao.svg" width="33" height="42" alt="">Realmetaverso</a>
+  <a href="../paradoxos/">Paradoxos</a><a href="../paradoxos/equilibrio/">Rede de Restauração</a><a href="../arca/#arca">Arca</a><a href="../atos/">Atos</a><a href="../codice-360x/#agente">Códice 360X</a>
+</nav></header>
+<main class="largura">
+  <section class="abertura">
+    <div>
+      <p class="rubrica">Projeto 360X · Laboratório de ideias</p>
+      <h1>Conselho dos Paradoxos</h1>
+      <p>O Realmetaverso procura saídas para problemas do mundo real. Escolha um dos 81 paradoxos e veja como testar uma pequena mudança, quem pode fazê-la e quando parar.</p>
+      <div class="acoes"><a class="primario" href="#p-32">Começar pela fome e pelo acesso</a><a href="#catalogo">Buscar agentes</a><a href="#metodo">Como funciona</a></div>
+    </div>
+    <a href="../arca/#arca" class="gravura"><img width="800" height="450" fetchpriority="high" src="../codice/assets/rmv-constituicao-arcana-800.webp" srcset="../codice/assets/rmv-constituicao-arcana-480.webp 480w, ../codice/assets/rmv-constituicao-arcana-800.webp 800w, ../codice/assets/rmv-constituicao-arcana-1672.webp 1672w" sizes="(max-width:760px) 92vw, (max-width:1210px) 43vw, 540px" alt="Representantes reunidos ao redor de uma mesa circular. Conheça as seis frentes da Arca."></a>
+  </section>
+  <nav class="trilhas" aria-label="Casos para começar"><b>Explorar</b><a href="#p-14">Leitos de UTI</a><a href="#p-26">Teleconsulta</a><a href="#p-32">Alimentação</a><a href="#p-58">Acordos de paz</a><a href="#p-73">Pesquisa e acesso</a><a href="#p-82">Uma média enganosa</a><a href="#p-83">A fila sem sistema</a><a href="#p-84">Energia na escola</a></nav>
+  <p id="carga" role="status">Preparando as fontes e os roteiros…</p>
+  <noscript>O Conselho usa JavaScript para comparar os dados. Você também pode abrir os <a href="../paradoxos/#percursos">nove roteiros de leitura</a>.</noscript>
+  <div class="painel" id="painel" hidden>
+    <aside aria-label="Catálogo de agentes" id="catalogo">
+      <div class="ferramentas">
+        <h2>Agentes</h2>
+        <label for="q">Buscar por tema ou número</label>
+        <div class="busca"><input id="q" type="search" placeholder="Água, #32" autocomplete="off"><button type="button" id="limpar">Limpar</button></div>
+        <label for="grupo">Família de agentes</label><select id="grupo"></select>
+        <div id="filtros">
+          <label for="volume">Códice</label><select id="volume"></select>
+          <label for="frente">Frente da Arca</label><select id="frente"></select>
+        </div>
+        <p id="contador" role="status"></p>
+      </div>
+      <div class="lista" id="lista" aria-label="Resultados da busca" role="navigation"></div>
+      <button type="button" id="mais" hidden>Mais resultados</button>
+    </aside>
+    <article id="mesa" tabindex="-1" aria-labelledby="titulo"></article>
+  </div>
+  <section class="metodo" id="metodo">
+    <h2>O que fazem os agentes?</h2>
+    <p id="resumo"></p>
+    <div class="acoes"><a class="primario" href="perfis.zip" download>Baixar todos os perfis (.zip)</a><a href="https://github.com/aldenirfilho/realmetaverso/blob/main/docs/CONTRAPROVAS.md">Ver três simulações comentadas</a></div>
+    <p>Cada agente reúne uma fonte, uma tarefa e um critério de revisão. O site combina esses roteiros por regras locais. Ele não envia suas contagens a uma IA. Para aprofundar um caso, copie o roteiro ou baixe o perfil para o Codex.</p>
+    <p>Os vínculos entre paradoxos, Atos e frentes da Arca são propostas editoriais. A seleção prioriza os quatro estudos de caso. Nas demais fichas, o volume e palavras em comum podem indicar outra seção. Descarte analogias que não ajudem no caso.</p>
+    <p>Nos volumes I a V, usamos a ordem dos itens para formar a sequência 1 a 33. O volume VI começa no nº 34. Os nº 32 e 48 remetem às respectivas tábuas de síntese.</p>
+    <p>O reino é ficcional. Uma analogia sugere uma pergunta e os PDFs registram o argumento do autor. Para agir fora do projeto, confira fontes independentes, ouça as pessoas afetadas e obtenha a revisão profissional necessária. Os ensaios são propostas educativas. Nenhuma medida desta página orienta uma conduta clínica individual.</p>
+    <p><a href="../paradoxos/#fontes">Método dos Códices</a> · <a href="https://github.com/aldenirfilho/realmetaverso/blob/main/docs/CONSELHO.md">Como manter e verificar os agentes</a></p>
+  </section>
+</main>
+<footer class="largura">Realmetaverso · Aldenir Rocha de Oliveira Filho · Projeto 360X<br>Ilustração e propostas assistidas por IA · Revisão humana necessária</footer>
+</body></html>
