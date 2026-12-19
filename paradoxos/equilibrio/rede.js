@@ -129,6 +129,13 @@
       const [slug,nome] = estudos.get(c.id);
       link('fontes','../'+slug+'/',nome);
     }
+    // Os três suplementos são associados por tema, fora da numeração dos Códices.
+    const suplementos = {82: 'vi', 83: 'iv', 84: 'ix'};
+    const missao = c.volume === 'Extra' ? suplementos[c.id] : c.volume.toLowerCase();
+    if (missao) {
+      const portal = 'https://aldenirfilho.github.io/projeto-360x-mundo/portal-do-acarau.html';
+      link('fontes', portal + '?caso=' + c.id + '#missao-' + missao, 'Missão em Sobral · ' + missao.toUpperCase());
+    }
     texto('ponte','Ler em conjunto');
     const par = fichas.get(c.conexao);
     link('ponte','#p'+par.id,par.id+' · '+par.titulo);
