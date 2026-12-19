@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v105-mapa-desfechos';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v106-conselho-desfechos';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -59,6 +59,7 @@ const ESSENCIAIS = [
 /* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As pranchas de 800 px ficam disponíveis offline. As ampliações são guardadas ao abrir. */
 const EXTRAS = [
   'paradoxos/desfechos/',
+  'paradoxos/desfechos/oficina.pdf',
   'paradoxos/desfechos/atlas.css',
   'paradoxos/desfechos/atlas.js',
   'paradoxos/desfechos/balanco.css',

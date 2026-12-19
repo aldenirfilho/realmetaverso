@@ -16,7 +16,7 @@ O site calcula proporções, com diferença em pontos percentuais. Ele não esti
 
 ## O que está disponível
 
-A edição inicial do Conselho reúne 1.040 perfis em 30 famílias. O relatório da rodada indica os totais da versão gerada. As versões em português e inglês de uma mesma página compartilham o perfil de seção.
+Com o [revisor de previsões e acesso à biblioteca](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-paradoxos-desfechos), o Conselho reúne 1.041 perfis em 30 famílias. [Cruze a ficha 82 com o novo revisor](https://aldenirfilho.github.io/realmetaverso/agentes/#p-82+sec-paradoxos-desfechos) para estudar a composição dos turnos. O relatório da rodada indica os totais da versão gerada. As versões em português e inglês de uma mesma página compartilham o perfil de seção.
 
 | Origem | Perfis | Função |
 |---|---:|---|
@@ -24,7 +24,7 @@ A edição inicial do Conselho reúne 1.040 perfis em 30 famílias. O relatório
 | Casos suplementares da Rede | 3 | Testar composição de grupos, interrupção digital e consumo de energia |
 | Oficinas | 9 | Organizar um exercício de cada volume com responsável e etapas |
 | Arca | 6 | Conferir o problema do ponto de vista de uma frente de trabalho |
-| Seções em português | 52 | Traduzir a pergunta de cada página em tarefa de revisão |
+| Seções em português | 53 | Traduzir a pergunta de cada página em tarefa de revisão |
 | Rede de Restauração | 12 | Reutilizar os revisores existentes, seis por caso |
 | Leituras | 877 | Consultar Atos, artigos, conceitos, Legislação, Essências, guildas e outras ideias individualmente |
 

@@ -751,5 +751,24 @@
       8,
       9
     ]
+  },
+  {
+    "id": "sec-paradoxos-desfechos",
+    "nome": "Revisor de previsões e acesso à biblioteca",
+    "fonte": "paradoxos/desfechos/#revisao",
+    "missao": "Separar um resultado observado de uma projeção e procurar perdas de acesso escondidas na média.",
+    "pergunta": "Se as remessas mundiais de celulares diminuírem, como verificar se uma turma realmente perdeu acesso ao estudo?",
+    "acao": "Leia o desfecho D6. Registre a data da previsão, a fonte e qual resultado a enfraqueceria. Refaça a ficha 82 nos dois turnos fictícios da biblioteca. Compare as taxas de conclusão de cada turno, a taxa conjunta e o resultado com pesos iguais. Confira como entrar na fila sem internet. Pergunte a quem desistiu qual obstáculo encontrou, se a pessoa quiser falar.",
+    "indicador": "Pedidos com tarefa concluída sobre pedidos recebidos por turno, incluindo recusas e abandonos no total. Conte gastos exigidos, falhas de energia e perdas de material impresso.",
+    "limite": "Com denominador desconhecido, suspenda a comparação. Se algum turno piorar, investigue antes de ampliar. Se houver cobrança, retire a exigência, garanta alternativa gratuita e reabra o prazo.",
+    "volumes": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+    ]
   }
 ]
