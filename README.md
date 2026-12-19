@@ -16,6 +16,12 @@
 | Ver as artes / Explore the artwork | [Galeria](https://aldenirfilho.github.io/realmetaverso/codice/#inicio--rv-galeria) | [Gallery](https://aldenirfilho.github.io/realmetaverso/en/codice/#inicio--rv-galeria) |
 | Documentação completa / Full documentation | [README.pt-BR.md](README.pt-BR.md) | [README.en.md](README.en.md) |
 
+## ✧ Astrolábio das Essências · 18/12/2026
+
+[Explore a expansão e crie sua ficha de personagem](https://aldenirfilho.github.io/realmetaverso/essencias/) — doze constelações simbólicas, nove caminhos e três chaves narrativas, doze casas e seis trilhas transversais nas Sete Escolas. A versão 0.3 integra a proposta anterior como complemento editorial, com livre escolha, pluralismo e cálculo opcional no próprio navegador. A ficha não concede XP, cargos ou credenciais.
+
+The new [Astrolabe of Essences](https://aldenirfilho.github.io/realmetaverso/essencias/) is available **in Portuguese**, including its local character creator. [Editorial continuity and implementation notes](docs/essencias-2026-12-18.md).
+
 ## ✨ O que você encontra / What you will find
 
 | Acervo / Collection | Nesta edição / In this edition |

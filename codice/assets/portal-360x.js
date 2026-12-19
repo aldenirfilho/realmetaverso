@@ -23,6 +23,7 @@
     const link = (sec, id, label, cls = '') => '<a class="' + cls + '" href="' + purl(sec, id) + '" data-go="' + sec + '"' + (id ? ' data-el="' + id + '"' : '') + '>' + label + '</a>';
     const picture = (key, alt, priority = false) => '<img src="assets/' + key + '-800.webp" srcset="assets/' + key + '-800.webp 800w, assets/' + key + '-1672.webp 1672w" sizes="' + (priority ? '(max-width: 900px) 100vw, calc(100vw - 272px)' : '(max-width: 650px) 100vw, 480px') + '" width="1672" height="941" alt="' + esc(alt) + '" decoding="async" ' + (priority ? 'fetchpriority="high"' : 'loading="lazy"') + '>';
     SEC.panorama = {id: 'panorama', e: '🧭', t: 'Panorama do universo', x: 'As duas linhagens, a hierarquia das normas e as instituições do Realmetaverso, em um só lugar.'};
+    SEC.essencias = {id: 'essencias', e: '✧', t: 'Astrolábio das Essências', x: 'Doze constelações simbólicas, numerologia, livre-arbítrio e um gerador de personagens.'};
     SEC.estante = {id: 'estante', e: '☆', t: 'Sua estante', x: 'Seus capítulos favoritos, guardados neste navegador para continuar no seu ritmo.'};
 
     const KEY = 'rmv-estante-v1';
@@ -56,6 +57,7 @@
     ];
     const destinos = () => '<div class="rm-worlds">' + lugares.map(a => link(a.sec, a.id, picture(a.key, a.alt) + '<span class="rm-world-caption"><small>' + a.label + '</small><strong>' + a.title + '</strong><span>' + a.desc + '</span></span>', 'rm-world')).join('') + '</div>';
     const satelites = () => '<div class="rm-satellites">' + [
+      ['../essencias/', 'Astrolábio das Essências', 'Expansão editorial v0.3: constelações simbólicas, trilhas e gerador de personagens'],
       ['../comece/', 'Comece aqui em 5 minutos', 'Primeira visita? O universo em oito ideias e cinco caminhos'],
       ['../atos/', 'Índice dos Atos', 'Todos os Atos numa página, com resumo e link'],
       ['../busca/', 'Busca única', 'Procure uma palavra no site inteiro'],
@@ -103,6 +105,8 @@
       '<section class="rm-section" id="pan-portais"><h3>Portais do Realmetaverso</h3><p class="rv-lede">Publicações complementares do mesmo universo.</p>' + satelites() + '</section>' +
       '<aside class="rm-reading-note"><b>Como acompanhar a obra</b><p>Os selos distinguem cânone, ratificação, proposta, narrativa e nota. ' + D.pend.filter(p => !p[2]).length + ' pendências continuam abertas; elas podem ser consultadas no painel de revisão.</p>' + link('revisao', 'rev-pendencias', 'Consultar as pendências') + '</aside>';
 
+    R.essencias = () => "<section class=\"rm-section\"><span class=\"rm-eyebrow\">EXPANSÃO EDITORIAL · 18 DE DEZEMBRO DE 2026</span><h3>As escolhas dão sentido aos símbolos.</h3><p>O Astrolábio reúne doze constelações simbólicas, nove caminhos numerológicos e as chaves narrativas 11, 22 e 33. Toda combinação está aberta a qualquer personagem.</p><p>Escolha virtudes, uma trilha de aprendizagem e uma missão em comunidade. As seis trilhas complementam as Sete Escolas do Ato 97. Este módulo editorial não cria um novo Ato do Diário nem atribui XP automaticamente.</p><div class=\"rm-satellites\"><a href=\"../essencias/#constelacoes\"><strong>Explorar as constelações</strong><span>Doze territórios, arquétipos e perguntas</span></a><a href=\"../essencias/#gerador\"><strong>Criar minha ficha</strong><span>Identidade livre, cálculo local opcional e ficha para baixar</span></a><a href=\"../essencias/#codice\"><strong>Ler o Códice das Essências</strong><span>Oito princípios de liberdade, dignidade e cuidado</span></a><a href=\"../essencias/#fontes\"><strong>Continuidade e fontes</strong><span>Como a proposta anterior se conecta ao universo atual</span></a></div></section>";
+
     R.estante = () => '<div class="rm-saved" id="rm-saved"></div><p class="rm-note">A estante fica apenas neste navegador. Limpar os dados do site remove os favoritos. A retomada de leitura aparece também no início.</p>';
 
     const inicioBase = R.inicio;
@@ -125,12 +129,13 @@
     };
 
     [['panorama', 'Panorama do universo', 'Organização instituições hierarquia linhagens cidade origem guardiões'], ['estante', 'Sua estante', 'Favoritos guardar capítulos leitura']].forEach(([sec, t, x]) => IDX.push({sec, el: null, t, x, qt: norm(t), q: norm(t + ' ' + x)}));
+    IDX.push({sec: 'essencias', el: null, t: SEC.essencias.t, x: SEC.essencias.x, qt: norm(SEC.essencias.t), q: norm(SEC.essencias.t + ' ' + SEC.essencias.x + ' astrologia astrology numerologia numerology zodíaco zodiac caminhos paths escolas schools personagem character liberdade freedom')});
     eixos.forEach(e => IDX.push({sec: 'panorama', el: null, t: e.t, x: e.d, qt: norm(e.t), q: norm(e.t + ' ' + e.d)}));
 
     const grupos = [
       ['DESCUBRA', ['inicio', 'panorama', 'genese', 'livro1', 'saga']],
       ['O CÓDICE', ['fundamentos', 'incisos', 'codice', 'leis', 'axiomas', 'diario']],
-      ['VIDA NO REINO', ['sociedade', 'caderno', 'paradoxos', 'empresas', 'conexoes', 'polemicas']],
+      ['VIDA NO REINO', ['sociedade', 'essencias', 'caderno', 'paradoxos', 'empresas', 'conexoes', 'polemicas']],
       ['SUA LEITURA', ['estante', 'glossario', 'revisao', 'ponte', 'acervo', 'manifesto', 'mesa']]
     ];
     const nav = document.getElementById('nav');

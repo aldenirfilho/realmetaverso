@@ -23,6 +23,7 @@
     const link = (sec, id, label, cls = '') => '<a class="' + cls + '" href="' + purl(sec, id) + '" data-go="' + sec + '"' + (id ? ' data-el="' + id + '"' : '') + '>' + label + '</a>';
     const picture = (key, alt, priority = false) => '<img src="/realmetaverso/codice/assets/' + key + '-800.webp" srcset="/realmetaverso/codice/assets/' + key + '-800.webp 800w, /realmetaverso/codice/assets/' + key + '-1672.webp 1672w" sizes="' + (priority ? '(max-width: 900px) 100vw, calc(100vw - 272px)' : '(max-width: 650px) 100vw, 480px') + '" width="1672" height="941" alt="' + esc(alt) + '" decoding="async" ' + (priority ? 'fetchpriority="high"' : 'loading="lazy"') + '>';
     SEC.panorama = {id: 'panorama', e: '🧭', t: "Universe overview", x: "The two lineages, the hierarchy of rules, and the institutions of the Realmetaverso, all in one place."};
+    SEC.essencias = {id: 'essencias', e: '✧', t: 'Astrolabe of Essences', x: 'Twelve symbolic constellations, numerology, free will and a character creator. Full module in Portuguese.'};
     SEC.estante = {id: 'estante', e: '☆', t: "Your bookshelf", x: "Your favorite chapters, saved in this browser so you can continue at your own pace."};
 
     const KEY = 'rmv-estante-v1';
@@ -75,6 +76,7 @@
       if (links.length) R[sec] = () => '<aside class="rm-reading-note"><b>Recent acts available in Portuguese</b><ul>' + links.join('') + '</ul></aside>' + render();
     }
     const satelites = () => '<div class="rm-satellites">' + [
+      ['../../essencias/', 'Astrolabe of Essences · Portuguese', 'Editorial expansion v0.3: symbolic constellations, learning tracks and character creator'],
       ['../comece/', "Start here in 5 minutes", "First visit? The universe in eight ideas and five paths"],
       ['../atos/', "Index of Acts", "Every Act on one page, with a summary and link"],
       ['../busca/', "Single search", "Search for a word across the whole site"],
@@ -117,6 +119,8 @@
       "<section class=\"rm-section\" id=\"pan-portais\"><h3>Realmetaverso portals</h3><p class=\"rv-lede\">Companion publications from the same universe.</p>" + satelites() + '</section>' +
       "<aside class=\"rm-reading-note\"><b>How to follow the work</b><p>Status labels distinguish canon, ratification, proposal, narrative, and notes. " + D.pend.filter(p => !p[2]).length + " questions remain unresolved; they can be consulted in the review panel.</p>" + link('revisao', 'rev-pendencias', "View open questions") + '</aside>';
 
+    R.essencias = () => "<section class=\"rm-section\"><span class=\"rm-eyebrow\">EDITORIAL EXPANSION · 18 DECEMBER 2026 · PORTUGUESE</span><h3>Your choices give meaning to the symbols.</h3><p>The Astrolabe brings together twelve symbolic constellations, nine numerological paths and the narrative keys 11, 22 and 33. Every combination is open to every character.</p><p>Choose virtues, a learning track and a community mission. The six tracks complement the Seven Schools established in Act 97. This is an editorial module, with no new Official Gazette Act or automatic XP.</p><div class=\"rm-satellites\"><a href=\"../../essencias/#constelacoes\" hreflang=\"pt-BR\"><strong>Explore the constellations · Portuguese</strong><span>Twelve territories, archetypes and questions</span></a><a href=\"../../essencias/#gerador\" hreflang=\"pt-BR\"><strong>Create a character · Portuguese</strong><span>Free identity, optional local calculation and a downloadable character sheet</span></a><a href=\"../../essencias/#codice\" hreflang=\"pt-BR\"><strong>Read the Codex of Essences · Portuguese</strong><span>Eight principles of freedom, dignity and care</span></a><a href=\"../../essencias/#fontes\" hreflang=\"pt-BR\"><strong>Continuity and sources · Portuguese</strong><span>How the earlier proposal connects to the current universe</span></a></div></section>";
+
     R.estante = () => "<div class=\"rm-saved\" id=\"rm-saved\"></div><p class=\"rm-note\">Your bookshelf stays in this browser. Clearing site data removes your favorites. Your reading resume point also appears on the home page.</p>";
 
     const inicioBase = R.inicio;
@@ -139,12 +143,13 @@
     };
 
     [['panorama', "Universe overview", "Organization institutions hierarchy lineages city origin guardians"], ['estante', "Your bookshelf", "Favorites save chapters reading"]].forEach(([sec, t, x]) => IDX.push({sec, el: null, t, x, qt: norm(t), q: norm(t + ' ' + x)}));
+    IDX.push({sec: 'essencias', el: null, t: SEC.essencias.t, x: SEC.essencias.x, qt: norm(SEC.essencias.t), q: norm(SEC.essencias.t + ' ' + SEC.essencias.x + ' astrologia astrology numerologia numerology zodíaco zodiac caminhos paths escolas schools personagem character liberdade freedom')});
     eixos.forEach(e => IDX.push({sec: 'panorama', el: null, t: e.t, x: e.d, qt: norm(e.t), q: norm(e.t + ' ' + e.d)}));
 
     const grupos = [
       ["DISCOVER", ['inicio', 'panorama', 'genese', 'livro1', 'saga']],
       ["THE CODEX", ['fundamentos', 'incisos', 'codice', 'leis', 'axiomas', 'diario']],
-      ["LIFE IN THE REALM", ['sociedade', 'caderno', 'paradoxos', 'empresas', 'conexoes', 'polemicas']],
+      ["LIFE IN THE REALM", ['sociedade', 'essencias', 'caderno', 'paradoxos', 'empresas', 'conexoes', 'polemicas']],
       ["YOUR READING", ['estante', 'glossario', 'revisao', 'ponte', 'acervo', 'manifesto', 'mesa']]
     ];
     const nav = document.getElementById('nav');
