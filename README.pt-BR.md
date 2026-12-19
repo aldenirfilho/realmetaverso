@@ -12,7 +12,9 @@ Publicações abertas do Realmetaverso, universo de ficção, filosofia e worldb
 
 ## Edição ilustrada do Ato 97
 
-O [índice reúne 97 Atos](https://aldenirfilho.github.io/realmetaverso/atos/). A [galeria](https://aldenirfilho.github.io/realmetaverso/codice/#inicio--rv-galeria) inclui 20 ilustrações geradas com IA pelo ChatGPT, numeradas de XXXI a L. Cada uma leva ao respectivo texto. No [app de estudo](https://aldenirfilho.github.io/realmetaverso/estudo/#/galeria), as 70 pranchas aparecem com duas imagens extras e dez diagramas.
+O [índice reúne 97 Atos](https://aldenirfilho.github.io/realmetaverso/atos/). A [galeria](https://aldenirfilho.github.io/realmetaverso/codice/#inicio--rv-galeria) inclui 20 ilustrações geradas com IA pelo ChatGPT, numeradas de XXXI a L. Cada uma leva ao respectivo texto. No [app de estudo](https://aldenirfilho.github.io/realmetaverso/estudo/#/galeria), as 120 pranchas aparecem com duas imagens extras e dez diagramas.
+
+As pranchas LXXI a C ilustram 30 seções. O [álbum de esportes de combate](https://aldenirfilho.github.io/realmetaverso/ordens/#arena-combate) reúne as pranchas CI a CXX, da roda de capoeira ao judô paralímpico. As 50 cenas são criações fictícias com IA, disponíveis para baixar em WebP ampliado para 3840 × 2160.
 
 [UNI-VERSO 360° · Da fantasia ao cotidiano](https://aldenirfilho.github.io/realmetaverso/#uni-verso-360) reúne as pranchas LI a LXX. Cada cena fictícia gerada com IA tem uma comparação com a arte original e uma versão ampliada para 3840 × 2160 em WebP. A comparação e o arquivo 4K são carregados sob demanda.
 

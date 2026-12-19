@@ -1,7 +1,7 @@
 // A marcação estática contém todas as cenas e links, inclusive sem JavaScript.
 (() => {
   'use strict';
-  const gallery = document.getElementById('uni-verso-360');
+  const gallery = document.querySelector('#uni-verso-360, #arena-combate');
   if (!gallery) return;
   const scenes = Array.from(gallery.querySelectorAll('figure.uv-scene'));
   const series = Array.from(gallery.querySelectorAll('.uv-series a'));
@@ -28,6 +28,12 @@
   const perSeries = scenes.length / series.length;
   const group = i => Math.floor(i / perSeries);
   const title = fig => fig.querySelector('strong').textContent;
+  const picker = gallery.querySelector('.uv-picker');
+  if (picker) {
+    scenes.forEach((fig, i) => picker.add(new Option(title(fig), String(i))));
+    picker.addEventListener('change', () => go(picker.selectedIndex));
+    picker.hidden = false;
+  }
   function show(i) {
     const n = (i + scenes.length) % scenes.length;
     const part = group(n);
@@ -47,6 +53,7 @@
       });
     }
     active = n;
+    if (picker) picker.selectedIndex = n;
     scenes.forEach((fig, pos) => { fig.hidden = pos !== n; });
     series.forEach((a, pos) => {
       if (pos === part) a.setAttribute('aria-current', 'true');
@@ -88,12 +95,13 @@
     go(i * perSeries);
   }));
   gallery.addEventListener('keydown', e => {
-    if (e.altKey || e.ctrlKey || e.metaKey || !['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+    if (e.target === picker || e.altKey || e.ctrlKey || e.metaKey || !['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
     e.preventDefault();
     go(active + (e.key === 'ArrowLeft' ? -1 : 1));
     thumbs.children[active % perSeries].focus({preventScroll:true});
   });
   window.addEventListener('hashchange', followHash);
+  if (!gallery.querySelector('.uv-compare')) return;
   if (!window.HTMLDialogElement || !HTMLDialogElement.prototype.showModal) return;
 
   const dialog = document.createElement('dialog');

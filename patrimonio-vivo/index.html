@@ -94,6 +94,16 @@ table{width:100%;border-collapse:collapse;background:var(--panel);border:1px sol
 </div>
 </section>
 
+<figure class="rmv-prancha rmv-cena" id="arte-cena-80-patrimonio-vivo" tabindex="-1">
+  <a href="/realmetaverso/codice/assets/rmv-cena-80-patrimonio-vivo-1672.webp" aria-label="Ampliar · Vestígios de cor" aria-describedby="arte-cena-80-patrimonio-vivo-alt">
+    <img id="arte-cena-80-patrimonio-vivo-alt" src="/realmetaverso/codice/assets/rmv-cena-80-patrimonio-vivo-800.webp" srcset="/realmetaverso/codice/assets/rmv-cena-80-patrimonio-vivo-480.webp 480w, /realmetaverso/codice/assets/rmv-cena-80-patrimonio-vivo-800.webp 800w, /realmetaverso/codice/assets/rmv-cena-80-patrimonio-vivo-1672.webp 1672w" sizes="(max-width: 1024px) 92vw, 928px" width="800" height="450" loading="lazy" decoding="async" alt="Uma restauradora de luvas compara amostras de cor com as camadas expostas de uma fachada.">
+    <span aria-hidden="true">⤢ Ampliar</span>
+  </a>
+  <figcaption>
+    <span><strong>Vestígios de cor.</strong> Ao lado da porta azul, um pedaço de reboco guarda as cores que a rua já teve.</span>
+    <small>Arte gerada com IA por ChatGPT · <a href="/realmetaverso/codice/assets/rmv-cena-80-patrimonio-vivo-3840.webp" download="rmv-cena-80-patrimonio-vivo-4k.webp" aria-label="Baixar 4K · Vestígios de cor · WebP">Baixar 4K</a> · <a href="/realmetaverso/codice/#inicio--rv-galeria">Galeria</a></small>
+  </figcaption>
+</figure>
 <section class="section" id="metodo">
 <h2>3. Como o programa funciona</h2>
 <div class="steps">
@@ -172,7 +182,7 @@ const theme=document.getElementById('theme'),font=document.getElementById('font'
 theme.addEventListener('click',()=>{const on=root.dataset.pele!=='pergaminho';root.dataset.pele=on?'pergaminho':'escura';theme.setAttribute('aria-pressed',String(on));});
 font.addEventListener('click',()=>{const on=root.dataset.fonte!=='dys';root.dataset.fonte=on?'dys':'normal';font.setAttribute('aria-pressed',String(on));});
 
-const sectionIds={"programa": "program", "tecnologias": "technologies", "metodo": "method", "desempenho": "performance", "piloto": "pilot", "governanca": "governance", "pesquisa": "research", "fontes": "sources"};
+const sectionIds={"programa": "program", "tecnologias": "technologies", "metodo": "method", "desempenho": "performance", "piloto": "pilot", "governanca": "governance", "pesquisa": "research", "fontes": "sources", "arte-cena-80-patrimonio-vivo": "arte-cena-80-patrimonio-vivo"};
 function matchLanguageSection(){
   const id=location.hash.slice(1);
   const peerId=Object.hasOwn(sectionIds,id)?sectionIds[id]:'';

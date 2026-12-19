@@ -241,9 +241,9 @@ function entrar(cx,raiz){
   }
   function galeria(){
     return '<section class="rv-gallery" id="rv-galeria" aria-labelledby="rv-galeria-t"><h2 id="rv-galeria-t">Galeria do Realmetaverso · '+ARTES.length+' pranchas</h2>'+
-      '<p class="rv-lede">Toque na imagem para ampliar. <a href="/realmetaverso/#uni-verso-360">Comparar as 20 cenas do UNI-VERSO 360° com as artes de fantasia</a>.</p><div class="rv-gallery-grid">'+
+      '<p class="rv-lede">Toque na imagem para ampliar. <a href="/realmetaverso/ordens/#arena-combate">Ver os 20 esportes de combate</a>. <a href="/realmetaverso/#uni-verso-360">Comparar as 20 cenas do UNI-VERSO 360° com as artes de fantasia</a>.</p><div class="rv-gallery-grid">'+
       ARTES.map(a=>'<figure><button type="button" data-rv-art="'+a.k+'" aria-label="Ampliar a prancha '+a.n+': '+esc(a.t)+'">'+imagem(a.k,'800',a.alt,800,450,a.href?' loading="lazy" srcset="'+arq(a.k,'480')+' 480w, '+arq(a.k,'800')+' 800w" sizes="(max-width: 760px) 90vw, 430px"':'')+'</button>'+
-        '<figcaption><h3><span class="rv-num">'+a.n+'</span>'+a.t+'</h3><p>'+a.d+'</p>'+(a.href?'<a href="'+esc(a.href)+'"'+(a.ptOnly?' hreflang="pt-BR"':'')+'>'+(a.origem?'Comparar cenas':'Ler o capítulo')+'</a>':lk(a.sec,a.id,'Ler '+SEC[a.sec].t))+'</figcaption></figure>').join('')+
+        '<figcaption><h3><span class="rv-num">'+a.n+'</span>'+a.t+'</h3><p>'+a.d+'</p>'+(a.href?'<a href="'+esc(a.href)+'"'+(a.ptOnly?' hreflang="pt-BR"':'')+'>'+(a.arena?'Abrir na Arena':a.origem?'Comparar cenas':'Ler o capítulo')+'</a>':lk(a.sec,a.id,'Ler '+SEC[a.sec].t))+'</figcaption></figure>').join('')+
       '</div></section>';
   }
   function publicacoes(onde){

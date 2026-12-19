@@ -15,6 +15,7 @@
 | Legislação e acervo fundador / Legislation and founding archive | [Legislação da Magia 360X](https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/) | [Editorial guide · Portuguese](https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/) |
 | Entender a organização / Explore the organization | [Panorama](https://aldenirfilho.github.io/realmetaverso/codice/#panorama) | [Overview](https://aldenirfilho.github.io/realmetaverso/en/codice/#panorama) |
 | Ver as artes / Explore the artwork | [Galeria](https://aldenirfilho.github.io/realmetaverso/codice/#inicio--rv-galeria) | [Gallery](https://aldenirfilho.github.io/realmetaverso/en/codice/#inicio--rv-galeria) |
+| Arena | [20 esportes de combate](https://aldenirfilho.github.io/realmetaverso/ordens/#arena-combate) | [20 combat sports](https://aldenirfilho.github.io/realmetaverso/en/ordens/#arena-combate) |
 | UNI-VERSO 360° | [Da fantasia ao cotidiano](https://aldenirfilho.github.io/realmetaverso/#uni-verso-360) | [From fantasy to everyday life](https://aldenirfilho.github.io/realmetaverso/en/#uni-verso-360) |
 | Documentação completa / Full documentation | [README.pt-BR.md](README.pt-BR.md) | [README.en.md](README.en.md) |
 
@@ -39,7 +40,7 @@ The new [Astrolabe of Essences](https://aldenirfilho.github.io/realmetaverso/ess
 | 📰 Diários Oficiais / Official Gazettes | **67 + Edição Extra / Extra Edition** |
 | 📜 Atos / Acts | **97** |
 | 🛠️ Guildas / Guilds | **52** |
-| 🎨 Ilustrações / Illustrations | **70** |
+| 🎨 Ilustrações / Illustrations | **120** |
 
 ### 🇧🇷 Leia no seu ritmo
 

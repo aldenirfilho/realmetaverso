@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v107-uni-verso-360';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v108-cenas-secoes';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -147,6 +147,56 @@ const EXTRAS = [
   'codice/assets/rmv-uv-18-conselho-800.webp',
   'codice/assets/rmv-uv-19-forja-800.webp',
   'codice/assets/rmv-uv-20-uniao-800.webp',
+  'codice/assets/rmv-cena-71-comece-800.webp',
+  'codice/assets/rmv-cena-72-origem-800.webp',
+  'codice/assets/rmv-cena-73-orion-800.webp',
+  'codice/assets/rmv-cena-74-eras-perdidas-800.webp',
+  'codice/assets/rmv-cena-75-recomeco-800.webp',
+  'codice/assets/rmv-cena-76-academias-800.webp',
+  'codice/assets/rmv-cena-77-biblioteca-800.webp',
+  'codice/assets/rmv-cena-78-livro-800.webp',
+  'codice/assets/rmv-cena-79-guildas-800.webp',
+  'codice/assets/rmv-cena-80-patrimonio-vivo-800.webp',
+  'codice/assets/rmv-cena-81-cor-800.webp',
+  'codice/assets/rmv-cena-82-anjo-800.webp',
+  'codice/assets/rmv-cena-83-protetores-800.webp',
+  'codice/assets/rmv-cena-84-camadas-800.webp',
+  'codice/assets/rmv-cena-85-querubins-800.webp',
+  'codice/assets/rmv-cena-86-ciclo-800.webp',
+  'codice/assets/rmv-cena-87-intuicao-800.webp',
+  'codice/assets/rmv-cena-88-extrato-800.webp',
+  'codice/assets/rmv-cena-89-ordens-800.webp',
+  'codice/assets/rmv-cena-90-cubo-800.webp',
+  'codice/assets/rmv-cena-91-tradicoes-800.webp',
+  'codice/assets/rmv-cena-92-concordia-800.webp',
+  'codice/assets/rmv-cena-93-biblia365-800.webp',
+  'codice/assets/rmv-cena-94-gratidao-800.webp',
+  'codice/assets/rmv-cena-95-gratuidade-800.webp',
+  'codice/assets/rmv-cena-96-cubo-vivo-800.webp',
+  'codice/assets/rmv-cena-97-arca-800.webp',
+  'codice/assets/rmv-cena-98-diversamente-800.webp',
+  'codice/assets/rmv-cena-99-brasil-2040-800.webp',
+  'codice/assets/rmv-cena-100-atos-800.webp',
+  'codice/assets/rmv-cena-101-boxe-800.webp',
+  'codice/assets/rmv-cena-102-judo-800.webp',
+  'codice/assets/rmv-cena-103-jiu-jitsu-800.webp',
+  'codice/assets/rmv-cena-104-muay-thai-800.webp',
+  'codice/assets/rmv-cena-105-esgrima-800.webp',
+  'codice/assets/rmv-cena-106-karate-800.webp',
+  'codice/assets/rmv-cena-107-taekwondo-800.webp',
+  'codice/assets/rmv-cena-108-capoeira-800.webp',
+  'codice/assets/rmv-cena-109-luta-livre-800.webp',
+  'codice/assets/rmv-cena-110-greco-romana-800.webp',
+  'codice/assets/rmv-cena-111-kendo-800.webp',
+  'codice/assets/rmv-cena-112-kickboxing-800.webp',
+  'codice/assets/rmv-cena-113-sanda-800.webp',
+  'codice/assets/rmv-cena-114-sambo-800.webp',
+  'codice/assets/rmv-cena-115-sumo-800.webp',
+  'codice/assets/rmv-cena-116-savate-800.webp',
+  'codice/assets/rmv-cena-117-boxe-adaptado-800.webp',
+  'codice/assets/rmv-cena-118-parajudo-800.webp',
+  'codice/assets/rmv-cena-119-luta-marajoara-800.webp',
+  'codice/assets/rmv-cena-120-mma-800.webp',
   'en/arca/', 'en/biblia365/', 'en/brasil-2040/', 'en/cubo/', 'en/diversamente/', 'en/gratuidade/', 'en/paradoxos/', 'en/patrimonio-vivo/', 'en/pocus/',
   'assets/brasao-oraculo.svg', 'codice/assets/memoria-800.webp', 'codice/assets/elo-800.webp', 'codice/assets/cacador-800.webp', 'codice/assets/cubo-dentro-800.webp', 'codice/assets/duas-rodas-800.webp', 'codice/assets/estrela-manha-800.webp', 'codice/assets/academias-800.webp', 'codice/assets/academias-1672.webp', 'codice/assets/linhagens-800.webp', 'codice/assets/insignias-800.webp', 'codice/assets/querubins-fases-800.webp', 'codice/assets/querubins-escada-800.webp', 'codice/assets/querubins-restauracao-800.webp', 'codice/assets/querubins-samurai-800.webp', 'codice/assets/polaridade-v-800.webp', 'en/codice/publicacoes/manifesto.html',
   'codice/assets/academias-en-800.webp', 'codice/assets/bussola-en-800.webp', 'codice/assets/cacador-en-800.webp', 'codice/assets/chamas-en-800.webp', 'codice/assets/cubo-dentro-en-800.webp', 'codice/assets/duas-rodas-en-800.webp', 'codice/assets/elo-en-800.webp', 'codice/assets/estrela-manha-en-800.webp', 'codice/assets/insignias-en-800.webp', 'codice/assets/linhagens-en-800.webp', 'codice/assets/memoria-en-800.webp', 'codice/assets/polaridade-v-en-800.webp', 'codice/assets/querubins-escada-en-800.webp', 'codice/assets/querubins-fases-en-800.webp', 'codice/assets/querubins-restauracao-en-800.webp', 'codice/assets/querubins-samurai-en-800.webp', 'codice/assets/racas-en-800.webp',
@@ -289,7 +339,7 @@ const noSite = url => url.origin === self.location.origin && url.href.startsWith
 const ePagina = url => /\/$|\.html$/.test(url.pathname);
 const ePdf = url => /\.pdf$/i.test(url.pathname);
 const eArte = url => /\.(?:webp|png|jpe?g|gif|avif|svg|ico|woff2?)$/i.test(url.pathname);
-const sobDemanda = url => /\/codice\/assets\/rmv-uv-[a-z0-9-]+-(?:3840|origem)\.webp$/.test(url.pathname);
+const sobDemanda = url => /\/codice\/assets\/rmv-(?:uv-[a-z0-9-]+-(?:3840|origem)|cena-[a-z0-9-]+-3840)\.webp$/.test(url.pathname);
 const guardavel = r => !!r && r.status === 200 && (r.type === 'basic' || r.type === 'cors');
 
 /* O endereço sob o qual uma resposta fica guardada. Uma página vale pela pasta: "codice/index.html",

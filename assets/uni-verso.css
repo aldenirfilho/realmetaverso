@@ -94,3 +94,23 @@ body:has(.uv-dialog[open]) {overflow:hidden}
 @media print{.uv-dialog,.uv-controls{display:none}}
 
 .uv-live {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* A Arena compartilha a navegação do ensaio e permite escolher uma modalidade. */
+#arena-combate {scroll-margin-top:6rem;padding:1.25rem 0;overflow-wrap:anywhere}
+#arena-combate .uv-header h2 {border:0;padding:0}
+#arena-combate .uv-header p {max-width:none;margin-top:.45rem;font-size:.88rem}
+#arena-combate .uv-step {color:var(--tinta)}
+#arena-combate .uv-thumbs img {display:block;width:100%;height:auto}
+#arena-combate .uv-series {margin:.7rem 0 1.1rem}
+#arena-combate .uv-series a {font-size:.87rem;min-height:2.65rem}
+#arena-combate .uv-download {display:inline-flex;padding:.6rem .9rem;background:var(--ciano);color:var(--fundo);font-weight:700;text-decoration:none;border-radius:5px}
+#arena-combate .uv-download:hover {text-decoration:underline}
+.uv-picker {max-width:100%;padding:.65rem .8rem;border:1px solid var(--ouro);border-radius:5px;background:var(--painel);color:var(--tinta);font:inherit;font-size:.93rem}
+@media(max-width:1000px){#arena-combate {scroll-margin-top:9rem}}
+@media(max-width:700px){
+  #arena-combate {scroll-margin-top:.25rem}
+  #arena-combate .uv-header {display:grid;grid-template-columns:minmax(0,1fr)}
+  #arena-combate .uv-series {gap:.15rem .75rem}
+  #arena-combate .uv-series a {font-size:.81rem}
+  #arena-combate .uv-thumbs img {height:44px;object-fit:cover}
+}

@@ -12,7 +12,9 @@ Publicly available editions of Realmetaverso, a universe of fiction, philosophy,
 
 ## Act 97 illustrated edition
 
-The [index covers 97 Acts](https://aldenirfilho.github.io/realmetaverso/en/atos/). The [gallery](https://aldenirfilho.github.io/realmetaverso/en/codice/#inicio--rv-galeria) includes 20 AI illustrations generated with ChatGPT, numbered XXXI through L. Each links to its chapter. The [Portuguese study app](https://aldenirfilho.github.io/realmetaverso/estudo/#/galeria) includes the 70 plates, two additional images and ten diagrams.
+The [index covers 97 Acts](https://aldenirfilho.github.io/realmetaverso/en/atos/). The [gallery](https://aldenirfilho.github.io/realmetaverso/en/codice/#inicio--rv-galeria) includes 20 AI illustrations generated with ChatGPT, numbered XXXI through L. Each links to its chapter. The [Portuguese study app](https://aldenirfilho.github.io/realmetaverso/estudo/#/galeria) includes the 120 plates, two additional images and ten diagrams.
+
+Plates LXXI to C illustrate 30 sections. The [combat sports album](https://aldenirfilho.github.io/realmetaverso/en/ordens/#arena-combate) brings together plates CI to CXX, from capoeira to Para judo. All 50 fictional scenes were created with AI and are available as WebP downloads upscaled to 3840 × 2160.
 
 [UNI-VERSO 360° · From fantasy to everyday life](https://aldenirfilho.github.io/realmetaverso/en/#uni-verso-360) brings together plates LI to LXX. Each fictional scene created with AI has a side-by-side comparison with its original artwork and a WebP download upscaled to 3840 × 2160. Both load on request.
 
