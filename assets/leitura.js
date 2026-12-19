@@ -29,8 +29,30 @@
     const readLabel=english?'Reading preferences':'Preferências de leitura';
     bar.innerHTML='<nav aria-label="'+langLabel+'"><a data-language="pt" lang="pt-BR" hreflang="pt-BR">Português</a><a data-language="en" lang="en" hreflang="en">English</a></nav><div class="rm-reading-actions" role="group" aria-label="'+readLabel+'"><span class="rm-reading-caption">'+(english?'Your reading, your pace':'Sua leitura, seu ritmo')+'</span><span class="rm-reading-skins" role="group" aria-label="'+(english?'Reading style':'Estilo de leitura')+'"><button type="button" data-reading="codice">🛰️ '+(english?'Codex':'Códice')+'</button><button type="button" data-reading="pele">📜 '+(english?'Parchment':'Pergaminho')+'</button></span><button type="button" data-reading="fonte">OpenDyslexic</button></div>';
     const links=bar.querySelectorAll('[data-language]');
-    function syncLinks(){links.forEach(a=>{const current=a.dataset.language===(english?'en':'pt');a.href=current?location.pathname+location.search+location.hash:(target||'/realmetaverso/')+location.search+location.hash;if(current)a.setAttribute('aria-current','page');});}
-    syncLinks();window.addEventListener('hashchange',syncLinks);
+    function syncLinks(){
+      const suffix=location.search+location.hash;
+      const section=location.hash&&document.getElementById(location.hash.slice(1));
+      const counterpart=section&&section.dataset.languageAnchor;
+      links.forEach(a=>{
+        const current=a.dataset.language===(english?'en':'pt');
+        if(current){
+          a.href=location.pathname+suffix;
+          a.setAttribute('aria-current','page');
+        }else if(target){
+          a.href=target+(counterpart?location.search+'#'+counterpart:suffix);
+        }else{
+          // A new edition may have no translation. Offer the other language's home explicitly.
+          a.href=english?'/realmetaverso/':'/realmetaverso/en/';
+          a.textContent=english?'Início em português':'English home';
+        }
+      });
+    }
+    syncLinks();
+    window.addEventListener('hashchange',syncLinks);
+    window.addEventListener('popstate',syncLinks);
+    // Search and the guild directory also update the URL via history.replaceState.
+    const languages=bar.querySelector('nav');
+    ['focusin','pointerdown','click'].forEach(type=>languages.addEventListener(type,syncLinks));
     // Códice and Pergaminho pick a style; OpenDyslexic toggles.
     bar.querySelectorAll('[data-reading]').forEach(b=>{const key=b.dataset.reading;b.addEventListener('click',()=>set(key,key==='fonte'?!isOn(key):true));});
     document.body.prepend(bar);

@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Realmetaverso · Códice Vivo">
-<meta property="og:description" content="Um universo de magia, conhecimento e humanidade. Explore o panorama, os livros, as histórias e oito interpretações visuais do Realmetaverso.">
+<meta property="og:description" content="Um universo de magia, conhecimento e humanidade. Explore o panorama, os livros, as histórias e a galeria ilustrada do Realmetaverso.">
 <meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/codice/">
 <meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/codice/assets/aurora-sobral-1672.webp">
 <meta property="og:image:alt" content="Interpretação fantástica da Cidade-Origem, inspirada em Sobral.">
@@ -323,6 +323,7 @@ details.ac .ac-c{padding:2px 16px 16px;border-top:1px solid var(--linha2)}
 <!-- Edição ilustrada: camada opcional. Se estes arquivos faltarem, o códice segue inteiro no modo texto. -->
 <meta name="codice-url-publica" content="https://aldenirfilho.github.io/realmetaverso/codice/">
 <link rel="stylesheet" href="assets/edicao-ilustrada.css">
+<script src="/realmetaverso/assets/pranchas.js"></script>
 <script src="assets/edicao-ilustrada.js"></script>
 <link rel="stylesheet" href="assets/portal-360x.css">
 <script src="assets/portal-360x.js"></script>
@@ -2217,7 +2218,7 @@ const ROM=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
 const ST={c:['Cânone do autor','📜'],r:['Ratificado','🔗'],p:['Pendente','⏳'],n:['Narrativa','✒️'],x:['Nota','🧭']};
 const chip=st=>st&&ST[st]?'<span class="chip st-'+st+'">'+ST[st][1]+' '+ST[st][0]+'<\/span>':'';
 const dataChip=d=>d?'<span class="data">'+dBR(d)+'<\/span>':'';
-const SEC={};D.sec.forEach(s=>{SEC[s[0]]={id:s[0],e:s[1],t:s[2],x:s[3]};});
+const SEC=Object.create(null);D.sec.forEach(s=>{SEC[s[0]]={id:s[0],e:s[1],t:s[2],x:s[3]};});
 const BODY=['genese','fundamentos','sociedade','livro1','saga','caderno','paradoxos','empresas','conexoes','revisao','ponte'];
 
 /* ───────── blocos ───────── */
@@ -2399,7 +2400,7 @@ R.diario=()=>{
       '<p class="bp"><b>O que muda:<\/b> '+o.muda+'<\/p>'+(o.pend?'<p class="bp"><span class="pend">⏳ Ficou pendente:<\/span> '+o.pend+'<\/p>':'')+
       '<p class="src">Onde está: '+o.onde+'.<\/p><\/div><\/details>';
   });
-  return h+'<div class="bc t-ambar"><h4>Próxima edição: nº 030<\/h4><p>As decisões em aberto estão em <a href="#revisao" data-go="revisao" data-el="rev-pendencias">Revisão e pendências<\/a>.<\/p><\/div>';
+  return h+'<div class="bc t-ambar"><h4>Decisões em aberto<\/h4><p>As decisões em aberto estão em <a href="#revisao" data-go="revisao" data-el="rev-pendencias">Revisão e pendências<\/a>.<\/p><\/div>';
 };
 const PST={ok:['✅ Resolvido','st-r'],sv:['🛡️ Com salvaguarda','st-c'],ab:['⏳ Em aberto','st-p']};
 R.polemicas=()=>blocks(D.polIntro)+D.pol.map(p=>
@@ -2575,7 +2576,7 @@ AFTER.revisao=v=>{
     const it=$$('[data-pd]',v).filter(c=>c.checked).map(c=>'- '+D.pend[+c.dataset.pd][0]+': '+D.pend[+c.dataset.pd][1]);
     const msg=$('#pd-msg',v),out=$('#copia-saida',v);
     if(!it.length){msg.textContent='Marque pelo menos uma pendência.';return;}
-    const txt='Aprovo para o Diário Oficial nº 030 do Realmetaverso:\n'+it.join('\n');
+    const txt='Aprovo para o Diário Oficial do Realmetaverso:\n'+it.join('\n');
     out.value=txt;out.hidden=false;
     const ok=()=>{msg.textContent=it.length+' itens copiados.';},no=()=>{msg.textContent='Selecione o texto abaixo e copie.';out.focus();out.select();};
     if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,no);else no();
@@ -2603,6 +2604,7 @@ function focusEl(id){
 }
 function route(){
   let [sec,alvo,antigo]=lerHash();
+  if(sec==='leis'&&alvo==='emp-regras'){alvo='lei-pontes';antigo=true;}
   if(sec==='mapa'){sec='inicio';alvo=alvo||'mapa-vivo';antigo=false;}
   if(!SEC[sec]){sec='inicio';alvo=null;antigo=false;}
   pending=alvo;

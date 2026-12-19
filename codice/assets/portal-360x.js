@@ -57,7 +57,7 @@
     const destinos = () => '<div class="rm-worlds">' + lugares.map(a => link(a.sec, a.id, picture(a.key, a.alt) + '<span class="rm-world-caption"><small>' + a.label + '</small><strong>' + a.title + '</strong><span>' + a.desc + '</span></span>', 'rm-world')).join('') + '</div>';
     const satelites = () => '<div class="rm-satellites">' + [
       ['../comece/', 'Comece aqui em 5 minutos', 'Primeira visita? O universo em oito ideias e cinco caminhos'],
-      ['../atos/', 'Índice dos Atos nº 1 a 85', 'Todos os Atos numa página, com resumo e link'],
+      ['../atos/', 'Índice dos Atos', 'Todos os Atos numa página, com resumo e link'],
       ['../busca/', 'Busca única', 'Procure uma palavra no site inteiro'],
       ['../livro/', 'Baixar o livro', 'O site inteiro em PDF e Word'],
       ['../biblioteca/', 'Biblioteca Livre 360X', 'Todo o acervo: livros, Diários, Códices e primeiras edições'],
@@ -88,7 +88,7 @@
       ['../ciclo/', 'O Ciclo da Oportunidade Honrada', 'O que soma XP vira mais oportunidade'],
       ['../biblia365/', 'Bíblia Sem Jaula 365', 'Leitura bíblica em 365 dias: continue de onde parou'],
       ['../diversamente/', 'DiversaMente', 'Revista de TDAH e neurodiversidade no Brasil: direitos, vínculos e fé sem estigma'],
-      ['../paradoxos/', 'Paradoxos Inexoráveis', 'Os cinco Códices em PDF: O Preço do Medo e o mundo real'],
+      ['../paradoxos/', 'Paradoxos Inexoráveis', 'Coleção de Códices em PDF, jornais e charges'],
       ['../codice-360x/', 'App Códice 360X', 'Medo × Coragem: simulador, soluções, Honra, Mensagens e o Agente Códice 360X'],
       ['../guildas/', 'Junta das Guildas', 'Registro e simulador das guildas'],
       ['../ordens/', 'Arena e Traje', 'Casas, brasões e Olimpíadas'],
@@ -118,7 +118,7 @@
       capa.outerHTML = welcome;
       const map = template.content.querySelector('.mapa');
       if (map) map.insertAdjacentHTML('beforebegin', '<div class="rm-chapter-intro"><span class="rm-eyebrow">CADA TEXTO, UMA CONEXÃO</span><p>O Mapa Vivo conecta ' + NODES.length + ' entradas do acervo. Explore um ponto, uma seção ou uma data.</p></div>');
-      const inventory = '<details class="rm-inventory"><summary>Ver o inventário completo do Códice</summary>' + counts + '<p>29 entradas do Diário: 28 edições numeradas e uma edição extra. As séries de axiomas mantêm numerações próprias.</p></details>';
+      const inventory = '<details class="rm-inventory"><summary>Ver o inventário completo do Códice</summary>' + counts + '<p>O total inclui a edição extra. As séries de axiomas mantêm numerações próprias.</p></details>';
       const gallery = template.content.querySelector('.rv-gallery');
       if (gallery) gallery.insertAdjacentHTML('beforebegin', inventory);
       return template.innerHTML;

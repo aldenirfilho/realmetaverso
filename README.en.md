@@ -10,7 +10,11 @@ Publicly available editions of Realmetaverso, a universe of fiction, philosophy,
 
 📲 **App:** the website can be installed on phones and computers and keeps a local copy for offline reading after the first visit. Open the [Living Codex](https://aldenirfilho.github.io/realmetaverso/en/codice/) and choose **Install app** when your browser offers this option.
 
-## 📚 Publications
+## Act 97 illustrated edition
+
+The [index covers 97 Acts](https://aldenirfilho.github.io/realmetaverso/en/atos/). The [gallery](https://aldenirfilho.github.io/realmetaverso/en/codice/#inicio--rv-galeria) includes 20 new AI illustrations generated with ChatGPT, numbered XXXI through L. Each links to its chapter. The [Portuguese study app](https://aldenirfilho.github.io/realmetaverso/estudo/#/galeria) includes the 50 plates, two additional images and ten diagrams.
+
+## 📚 November publication archive
 
 | Edition | Date | Act | Read |
 |---|---|---|---|
@@ -31,7 +35,7 @@ All editions, from No. 001 to No. 028, with Acts No. 1 through 58, are in the [L
 
 The [`codice/`](codice/) directory contains the complete Portuguese Living Codex: clauses, axioms, laws, Official Gazettes, politics and society, debates, and a living map. Its English edition is in [`en/codice/`](en/codice/). The portal edition dated **28 November 2026** brings together **eight illustrations**, an overview of the organization, a local bookshelf for favorites, mobile navigation, and keyboard-accessible search.
 
-The collection comprises **19 books, 116 articles of the White Magic Codex, and 21 articles of the Tribunal Rules**, with separate numbering. Its normative content covers Official Gazettes No. 001–028 and the Extra Edition, with Acts No. 1–58. The Guild Council is current through Addendum No. 2 (**52 guilds**).
+The collection comprises **19 books, 116 articles of the White Magic Codex, and 21 articles of the Tribunal Rules**, with separate numbering. The Portuguese edition covers Official Gazettes No. 001–067 and the Extra Edition, with Acts No. 1–97. The Guild Council is current through Addendum No. 2 (**52 guilds**).
 
 - Links marked 🔒 open the author's records in Notion, Drive, or Claude artifacts. They are private and require access.
 - This repository contains the public edition. Private editions and Claude artifacts may have different versions; they are not synchronized automatically.
@@ -39,7 +43,7 @@ The collection comprises **19 books, 116 articles of the White Magic Codex, and 
 
 ## 🌐 Two languages and reading preferences
 
-The [English edition](https://aldenirfilho.github.io/realmetaverso/en/codice/) translates the published HTML content, including the Living Codex, its sections, and the companion pages: Gazette, Concord, City of Origin, Guilds, Orders, and Manifesto. **Linked original PDFs remain in Portuguese.** External source references retain their original destinations.
+The [English edition](https://aldenirfilho.github.io/realmetaverso/en/codice/) includes the Codex and companion pages. The index links to the Portuguese originals for Acts 94–97. **Linked original PDFs remain in Portuguese.** External source references retain their original destinations.
 
 Use the reading bar to choose **Português** or **English**, turn **Parchment** on or off, and select **OpenDyslexic**. The font is bundled with the website and does not need to be installed on your device. Theme and font are independent preferences saved locally. Switching languages preserves the passage identified in the address.
 

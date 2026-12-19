@@ -10,7 +10,7 @@
    - imagens e fontes saem da cópia e se renovam por trás;
    - todas as fontes moram no próprio site (assets/fonts/): nenhuma chamada a servidor de fora;
    - "Guardar tudo" (botão do aplicativo) guarda de uma vez as páginas, as artes e os PDFs dos Diários Oficiais
-     e do Manifesto, para ler tudo sem internet. Sem esse pedido, um PDF só entra na cópia quando é aberto.
+     e do Manifesto e os PDFs da coleção Paradoxos, para ler sem internet. Sem esse pedido, um PDF só entra na cópia quando é aberto.
 
    O que não faz:
    - não toca em nada fora da pasta do site. O domínio aldenirfilho.github.io é dividido com outros
@@ -24,23 +24,71 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v97-sete-livros-20261218';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v98-galeria-50';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
 const ESPERA = 3500;               // ms à espera do servidor antes de abrir a cópia, quando ela existe
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
-const ESSENCIAIS = ['./', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'justica/', 'constituicao/', 'constituicao-arcana/', 'sete-livros/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
+const ESSENCIAIS = ['assets/ilustracoes.css', 'assets/ampliar.js', 'assets/pranchas.js', 'busca/busca.js',
+  'en/biblioteca/', 'patrimonio-vivo/', 'brasil-2040/', 'pocus/',
+  './', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'justica/', 'constituicao/', 'constituicao-arcana/', 'sete-livros/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
   'codice/assets/aplicativo.js', 'assets/leitura.css', 'assets/leitura.js', 'assets/barra-360x/barra-360x.js', 'manifest-en.webmanifest',
   'en/', 'en/comece/', 'en/atos/', 'en/busca/', 'en/busca/indice.json', 'en/livro/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
   'en/codice/assets/portal-360x.js', 'en/codice/assets/edicao-ilustrada.js', 'en/codice/assets/aplicativo.js', 'en/codice/assets/mesa.json',
   'assets/fonts/OpenDyslexic-Regular.woff2', 'assets/fonts/OpenDyslexic-Bold.woff2', 'manifest.webmanifest', 'codice/assets/app/icone-192.png'];
 
-/* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As três artes novas também
-   ficam disponíveis ampliadas. As demais pranchas ampliadas e os PDFs são guardados ao abrir. */
-const EXTRAS = ['assets/brasao-oraculo.svg', 'codice/assets/memoria-800.webp', 'codice/assets/elo-800.webp', 'codice/assets/cacador-800.webp', 'codice/assets/cubo-dentro-800.webp', 'codice/assets/duas-rodas-800.webp', 'codice/assets/estrela-manha-800.webp', 'codice/assets/academias-800.webp', 'codice/assets/academias-1672.webp', 'codice/assets/linhagens-800.webp', 'codice/assets/insignias-800.webp', 'codice/assets/querubins-fases-800.webp', 'codice/assets/querubins-escada-800.webp', 'codice/assets/querubins-restauracao-800.webp', 'codice/assets/querubins-samurai-800.webp', 'codice/assets/polaridade-v-800.webp', 'en/codice/publicacoes/manifesto.html',
+/* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As pranchas de 800 px ficam disponíveis offline. As ampliações são guardadas ao abrir. */
+const EXTRAS = [
+  'paradoxos/caderno.js',
+  'paradoxos/caderno.css',
+  'paradoxos/oxigenio/',
+  'paradoxos/antibioticos/',
+  'paradoxos/alimentos/',
+  'paradoxos/conexao/',
+  'en/paradoxos/oxigenio/',
+  'en/paradoxos/antibioticos/',
+  'en/paradoxos/alimentos/',
+  'en/paradoxos/conexao/',
+  'paradoxos/gravuras/alimentos-1440.webp',
+  'paradoxos/gravuras/alimentos-480.webp',
+  'paradoxos/gravuras/alimentos-900.webp',
+  'paradoxos/gravuras/antibioticos-1440.webp',
+  'paradoxos/gravuras/antibioticos-480.webp',
+  'paradoxos/gravuras/antibioticos-900.webp',
+  'paradoxos/gravuras/conexao-1440.webp',
+  'paradoxos/gravuras/conexao-480.webp',
+  'paradoxos/gravuras/conexao-900.webp',
+  'paradoxos/gravuras/oxigenio-1440.webp',
+  'paradoxos/gravuras/oxigenio-480.webp',
+  'paradoxos/gravuras/oxigenio-900.webp',
+  'paradoxos/gravuras/ponte-1440.webp',
+  'paradoxos/gravuras/ponte-480.webp',
+  'paradoxos/gravuras/ponte-900.webp',
+  'codice/assets/rmv-sete-livros-800.webp',
+  'codice/assets/rmv-universidade-guardioes-800.webp',
+  'codice/assets/rmv-constituicao-arcana-800.webp',
+  'codice/assets/rmv-grande-brasao-800.webp',
+  'codice/assets/rmv-constituicao-800.webp',
+  'codice/assets/rmv-justica-800.webp',
+  'codice/assets/rmv-porta-aberta-800.webp',
+  'codice/assets/rmv-arca-aberta-800.webp',
+  'codice/assets/rmv-brasil-2040-800.webp',
+  'codice/assets/rmv-cubo-constancia-800.webp',
+  'codice/assets/rmv-cidade-origem-800.webp',
+  'codice/assets/rmv-concordia-800.webp',
+  'codice/assets/rmv-oraculo-digital-800.webp',
+  'codice/assets/rmv-biblioteca-livre-800.webp',
+  'codice/assets/rmv-patrimonio-vivo-800.webp',
+  'codice/assets/rmv-pauta-800.webp',
+  'codice/assets/rmv-espioes-800.webp',
+  'codice/assets/rmv-diversamente-800.webp',
+  'codice/assets/rmv-biblia-365-800.webp',
+  'codice/assets/rmv-pocus-800.webp',
+  'en/arca/', 'en/biblia365/', 'en/brasil-2040/', 'en/cubo/', 'en/diversamente/', 'en/gratuidade/', 'en/paradoxos/', 'en/patrimonio-vivo/', 'en/pocus/',
+  'assets/brasao-oraculo.svg', 'codice/assets/memoria-800.webp', 'codice/assets/elo-800.webp', 'codice/assets/cacador-800.webp', 'codice/assets/cubo-dentro-800.webp', 'codice/assets/duas-rodas-800.webp', 'codice/assets/estrela-manha-800.webp', 'codice/assets/academias-800.webp', 'codice/assets/academias-1672.webp', 'codice/assets/linhagens-800.webp', 'codice/assets/insignias-800.webp', 'codice/assets/querubins-fases-800.webp', 'codice/assets/querubins-escada-800.webp', 'codice/assets/querubins-restauracao-800.webp', 'codice/assets/querubins-samurai-800.webp', 'codice/assets/polaridade-v-800.webp', 'en/codice/publicacoes/manifesto.html',
   'codice/assets/academias-en-800.webp', 'codice/assets/bussola-en-800.webp', 'codice/assets/cacador-en-800.webp', 'codice/assets/chamas-en-800.webp', 'codice/assets/cubo-dentro-en-800.webp', 'codice/assets/duas-rodas-en-800.webp', 'codice/assets/elo-en-800.webp', 'codice/assets/estrela-manha-en-800.webp', 'codice/assets/insignias-en-800.webp', 'codice/assets/linhagens-en-800.webp', 'codice/assets/memoria-en-800.webp', 'codice/assets/polaridade-v-en-800.webp', 'codice/assets/querubins-escada-en-800.webp', 'codice/assets/querubins-fases-en-800.webp', 'codice/assets/querubins-restauracao-en-800.webp', 'codice/assets/querubins-samurai-en-800.webp', 'codice/assets/racas-en-800.webp',
   'assets/fonts/OpenDyslexic-Italic.woff2', 'assets/fonts/OpenDyslexic-BoldItalic.woff2',
   'assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2', 'assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2',
@@ -68,7 +116,61 @@ const EXTRAS = ['assets/brasao-oraculo.svg', 'codice/assets/memoria-800.webp', '
 
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
-const PDFS = ['pdf/Diario_Oficial_Realmetaverso_n019_Ato_49_Do_Oraculo_Digital_2026-11-23_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+const PDFS = [
+  'biblioteca/acervo/diarios/001_Diario_Oficial_Realmetaverso_N001_2026-11-14.pdf',
+  'biblioteca/acervo/diarios/002_Diario_Oficial_Realmetaverso_N002_2026-11-14.pdf',
+  'biblioteca/acervo/diarios/002b_Diario_Oficial_Realmetaverso_EDICAO_ANUAL_2026_ECONOMICO_A4.pdf',
+  'biblioteca/acervo/diarios/003_Diario_Oficial_Realmetaverso_n003_Liberdade_Animal_e_Polaridade_XP_2026-11-15_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/004_Realmetaverso_Dossie_Leis_do_XP_e_Diario_Oficial_N004_2026-11-15_v1.2.pdf',
+  'biblioteca/acervo/diarios/005_Diario_Oficial_Realmetaverso_N005_2026-11-15.pdf',
+  'biblioteca/acervo/diarios/006_Diario_Oficial_Realmetaverso_N006_2026-11-17.pdf',
+  'biblioteca/acervo/diarios/007_Diario_Oficial_Realmetaverso_n007_Doutrina_da_Honra_2026-11-18_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/008_Diario_Oficial_Realmetaverso_n008_Conquistas_reservadas_2026-11-18_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/009_Diario_Oficial_Realmetaverso_n009_Doacao_Batismo_Continuo_e_Conservacao_do_XP_2026-11-18_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/010_Diario_Oficial_Realmetaverso_n010_Teste_da_Instituicao_Digna_2026-11-18_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/011_Diario_Oficial_Realmetaverso_n011_Axioma_da_Perseveranca_2026-11-18_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/012_Diario_Oficial_Realmetaverso_n012_Doutrina_da_Fe_em_Si_2026-11-18_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/013_Diario_Oficial_Realmetaverso_n013_Regras_do_Placar_plantao_posto_travessia_e_podio_2026-11-18_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/014_Diario_Oficial_Realmetaverso_n014_Biblioteca_de_Papel_e_Plantao_de_Ajuda_2026-11-18_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/015_Diario_Oficial_Realmetaverso_n015_Chave_do_Lar_e_Atracao_pela_Honra_2026-11-18_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/016_Diario_Oficial_Realmetaverso_n016_Arsenal_Sala_de_Trofeus_e_Axioma_no_136_2026-11-19_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/017_Diario_Oficial_Realmetaverso_n017_Do_Tempo_da_Pena_2026-11-21_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/018_Diario_Oficial_Realmetaverso_n018_Do_Rito_de_Consolidacao_2026-11-21_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/022_Diario_Oficial_Realmetaverso_n022_Da_Ratificacao_da_Cidade_Origem_2026-11-25_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/023_Diario_Oficial_Realmetaverso_n023_Das_Guildas_Empresariais_2026-11-25_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/024_Diario_Oficial_Realmetaverso_n024_Das_Ordens_da_Arena_e_do_Traje_2026-11-25_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/025_Diario_Oficial_Realmetaverso_n025_Das_Olimpiadas_Magicas_2026-11-25_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/026_Diario_Oficial_Realmetaverso_n026_Da_Rede_da_Cura_2026-11-25_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/027_Diario_Oficial_Realmetaverso_n027_Da_Ordem_da_Cupula_da_Nova_Era_2026-11-25_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/028_Diario_Oficial_Realmetaverso_n028_Da_Carta_das_Clausulas_Petreas_2026-11-25_REGENERADO.pdf',
+  'biblioteca/acervo/diarios/029_Diario_Oficial_Realmetaverso_n029_Ato_59_Das_Pontes_do_Reino_e_do_Fecho_do_Tempo_da_Pena_2026-12-05_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'biblioteca/acervo/diarios/031_Diario_Oficial_Realmetaverso_n031_Ato_61_Do_Cubo_da_Constancia_2026-12-08_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'biblioteca/acervo/diarios/033_Diario_Oficial_Realmetaverso_n033_Ato_63_Das_Guildas_Encantadas_e_do_Tesouro_de_Honra_2026-12-08_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'paradoxos/pdf/01_Genoma-x-IA_modelos-de-fundacao_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/02_Linha-Vermelha_Anthropic-x-DoD_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/03_15o-Plano-em-numeros_China_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/04_HALEU-explicado_Brasil-INB_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/05_Guia-de-compra-2026-27_crise-RAM_iPhone-Duo_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/06_Manual-antideepfake-para-a-familia_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/07_Auditoria-cruzada-multi-IA_matriz-12x12_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/Codice-IX_Empresas-x-Governos_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/Espioes-1_Boletim-do-Mapa-de-Vinculo_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/Espioes-3_IA-de-fronteira-na-UTI_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/Espioes-4_Autopsia-do-caso-Hugging-Face_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/Espioes-5_Plano-antigolpe-da-familia_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/Espioes-6_Radar-de-Sinais-Suspeitos_2026-12-17_OpenDyslexic.pdf',
+  'paradoxos/pdf/Jornal-360_Edicao-Especial-3_Empresas-x-Governos_OpenDyslexic_2026-12-17.pdf',
+  'paradoxos/pdf/Jornal-360_Edicao-Especial-4_Espioes-de-Mas-Intencoes_OpenDyslexic_2026-12-17.pdf',
+  'pdf/Codice_II_Educacao_Publica_Subsidiada_360X.pdf',
+  'pdf/Codice_I_SUS_Escalonado_360X.pdf',
+  'pdf/Diario_Oficial_Realmetaverso_n061_Ato_91_Do_Observatorio_das_Guildas_da_Terra_SIGMA-360_2026-12-12_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'pdf/Diario_Oficial_Realmetaverso_n062_Ato_92_Da_Arca_da_Humanidade_Infinita_2026-12-12_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'pdf/Diario_Oficial_Realmetaverso_n062_Ato_92_Da_Arca_da_Humanidade_Infinita_Leitura_OpenDyslexic_2026-12-12_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'pdf/Diario_Oficial_Realmetaverso_n064_Ato_94_Da_Justica_Justa_2026-12-17_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'pdf/Diario_Oficial_Realmetaverso_n065_Ato_95_Da_Constituicao_Etica_dos_Guardioes_2026-12-17_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'pdf/Diario_Oficial_Realmetaverso_n066_Ato_96_Da_Constituicao_Arcana_2026-12-17_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'pdf/Diario_Oficial_Realmetaverso_n067_Ato_97_Dos_Sete_Livros_dos_Guardioes_2026-12-18_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
+  'pdf/Diario_Oficial_Realmetaverso_n019_Ato_49_Do_Oraculo_Digital_2026-11-23_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
   'pdf/Diario_Oficial_Realmetaverso_n020_Ato_50_Da_Concordia_das_Tradicoes_2026-11-25_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
   'pdf/Diario_Oficial_Realmetaverso_n021_Ato_51_Da_Cidade_Origem_2026-11-25_Aldenir_Rocha_de_Oliveira_Filho_Projeto_360X.pdf',
   'codice/publicacoes/Manifesto_Amor_Fe_Humanidade_360X.pdf',
@@ -103,7 +205,24 @@ const PDFS = ['pdf/Diario_Oficial_Realmetaverso_n019_Ato_49_Do_Oraculo_Digital_2
   'paradoxos/pdf/Espioes-6_Radar-de-Sinais-Suspeitos_2026-12-17.pdf',
   'paradoxos/pdf/Jornal-360_Edicao-Especial-4_Espioes-de-Mas-Intencoes_2026-12-17.pdf'];
 /* As páginas que "Guardar tudo" também confere (as essenciais já entram ao instalar). */
-const PAGINAS = ['codice/publicacoes/manifesto.html', 'en/codice/publicacoes/manifesto.html'];
+const PAGINAS = [
+  'en/academias/',
+  'en/anjo/',
+  'en/camadas/',
+  'en/ciclo/',
+  'en/cifra/',
+  'en/cor/',
+  'en/cubo-vivo/',
+  'en/eras-perdidas/',
+  'en/extrato/',
+  'en/gratidao/',
+  'en/intuicao/',
+  'en/meio-consciente/',
+  'en/orion/',
+  'en/protetores/',
+  'en/querubins/',
+  'en/recomeco/',
+  'en/tradicoes/'];
 
 const noSite = url => url.origin === self.location.origin && url.href.startsWith(RAIZ);
 const ePagina = url => /\/$|\.html$/.test(url.pathname);
@@ -229,6 +348,11 @@ self.addEventListener('fetch', e => {
     return;
   }
   const k = chave(p.url, false);
+  if (/\/codice\/assets\/rmv-[a-z0-9-]+-(480|1672)\.webp$/.test(url.pathname)) {
+    e.respondWith(copiaPrimeiro(e, p, k, true).catch(async () =>
+      (await daCopia(k.replace(/-(480|1672)\.webp$/, '-800.webp'))) || Response.error()));
+    return;
+  }
   e.respondWith(eArte(url) ? copiaPrimeiro(e, p, k, true) : redePrimeiro(e, p, k).then(r => r || Response.error()));
 });
 
@@ -236,8 +360,8 @@ self.addEventListener('fetch', e => {
 async function guardarLista(c, lista, avisar) {
   const vistos = new Set();
   let feitos = 0, falhas = 0, pdfs = 0;
-  const total = Math.min(lista.length, 300);
-  for (const endereco of lista.slice(0, 300)) {
+  const total = lista.length;
+  for (const endereco of lista) {
     feitos++;
     try {
       const url = new URL(endereco);
@@ -273,7 +397,8 @@ self.addEventListener('message', e => {
   } else if (d.tipo === 'guardar-tudo') {
     e.waitUntil((async () => {
       const c = await aCopia();
-      const lista = ESSENCIAIS.concat(PAGINAS, EXTRAS, PDFS).map(u => new URL(u, RAIZ).href).concat(doSite(d.pdfs).slice(0, 40));
+      const locais = ESSENCIAIS.concat(PAGINAS, EXTRAS, PDFS).map(u => new URL(u, RAIZ).href);
+      const lista = [...new Set(locais.concat(doSite(d.pdfs).slice(0, 40)))];
       const { falhas, pdfs } = await guardarLista(c, lista, responder);
       responder({ tipo: 'tudo', arquivos: (await c.keys()).length, pdfs, falhas, versao: VERSAO });
       responder({ tipo: 'copia', arquivos: (await c.keys()).length, versao: VERSAO });

@@ -1,4 +1,4 @@
-[![A aurora da Cidade-Origem · Dawn over the City of Origin](codice/assets/aurora-sobral-1672.webp)](https://aldenirfilho.github.io/realmetaverso/codice/)
+[![Os Sete Livros dos Guardiões · The Seven Books of the Guardians](codice/assets/rmv-sete-livros-1672.webp)](https://aldenirfilho.github.io/realmetaverso/codice/)
 
 # Realmetaverso · Códice Vivo / Living Codex
 
@@ -10,7 +10,8 @@
 
 | | Português | English |
 |---|---|---|
-| **Ler o site / Read the website** | [Códice Vivo completo](https://aldenirfilho.github.io/realmetaverso/codice/) | [Complete Living Codex](https://aldenirfilho.github.io/realmetaverso/en/codice/) |
+| **Ler o site / Read the website** | [Códice Vivo completo](https://aldenirfilho.github.io/realmetaverso/codice/) | [Living Codex](https://aldenirfilho.github.io/realmetaverso/en/codice/) |
+| Edição ilustrada / Illustrated edition | [Os Sete Livros dos Guardiões](https://aldenirfilho.github.io/realmetaverso/sete-livros/) | [Act 97 · Portuguese](https://aldenirfilho.github.io/realmetaverso/sete-livros/) |
 | Entender a organização / Explore the organization | [Panorama](https://aldenirfilho.github.io/realmetaverso/codice/#panorama) | [Overview](https://aldenirfilho.github.io/realmetaverso/en/codice/#panorama) |
 | Ver as artes / Explore the artwork | [Galeria](https://aldenirfilho.github.io/realmetaverso/codice/#inicio--rv-galeria) | [Gallery](https://aldenirfilho.github.io/realmetaverso/en/codice/#inicio--rv-galeria) |
 | Documentação completa / Full documentation | [README.pt-BR.md](README.pt-BR.md) | [README.en.md](README.en.md) |
@@ -21,22 +22,22 @@
 |---|---|
 | 📚 Livros / Books | **19** |
 | ⚖️ Artigos / Articles | **116** do Códice da Magia Branca / in the White Magic Codex + **21** do Regimento do Tribunal / in the Tribunal Rules |
-| 📰 Diários Oficiais / Official Gazettes | **28 + Edição Extra / Extra Edition** |
-| 📜 Atos / Acts | **58** |
+| 📰 Diários Oficiais / Official Gazettes | **67 + Edição Extra / Extra Edition** |
+| 📜 Atos / Acts | **97** |
 | 🛠️ Guildas / Guilds | **52** |
-| 🎨 Ilustrações / Illustrations | **8** |
+| 🎨 Ilustrações / Illustrations | **50** |
 
 ### 🇧🇷 Leia no seu ritmo
 
-O site tem **edição completa em português e inglês**, **modo pergaminho** e **OpenDyslexic incluída**, sem instalar a fonte no aparelho. Troque idioma, tema e fonte pela barra de leitura. Explore o mapa vivo, use a busca por teclado e guarde capítulos na estante local de favoritos.
+O site tem **edições em português e inglês**, **modo pergaminho** e **OpenDyslexic incluída**, sem instalar a fonte no aparelho. Troque idioma, tema e fonte pela barra de leitura. Explore o mapa vivo, use a busca por teclado e guarde capítulos na estante local de favoritos.
 
-A tradução cobre o conteúdo HTML publicado. Os **PDFs originais vinculados permanecem em português**. A Mesa das Mensagens em inglês é um **retrato traduzido de 28/11/2026**, sem sincronização automática com o blog.
+Os Atos 94 a 97 estão disponíveis em português, também pelo índice em inglês. Os **PDFs originais vinculados permanecem em português**. A Mesa das Mensagens em inglês é um **retrato traduzido de 28/11/2026**, sem sincronização automática com o blog.
 
 ### 🇬🇧 Read at your own pace
 
-The website has **complete Portuguese and English editions**, a **parchment reading mode**, and **bundled OpenDyslexic**—no font installation required. Use the reading bar to choose your language, theme, and font. Explore the living map, search with your keyboard, and save chapters to your local bookshelf.
+The website has **Portuguese and English editions**, a **parchment reading mode**, and **bundled OpenDyslexic**—no font installation required. Use the reading bar to choose your language, theme, and font. Explore the living map, search with your keyboard, and save chapters to your local bookshelf.
 
-The translation covers the published HTML content. **Linked original PDFs remain in Portuguese**. The English Table of Messages is a **translated snapshot dated 28 November 2026**, with no automatic synchronization with the blog.
+The English index links to the Portuguese originals for Acts 94–97. **Linked original PDFs remain in Portuguese**. The English Table of Messages is a **translated snapshot dated 28 November 2026**, with no automatic synchronization with the blog.
 
 ## 🌟 Compartilhe a descoberta / Share the discovery
 
@@ -52,6 +53,6 @@ Besides the static website, the repository includes a **Python**, **TypeScript**
 
 ## ⚜️ Autoria e créditos / Authorship and credits
 
-**Universo / Universe:** Aldenir Rocha de Oliveira Filho · Projeto 360X. **Redação e organização / Writing and organization:** Claude com / with Equipe 360X. **Portal, tradução inglesa e revisão técnica / Portal, English translation, and technical revision:** ChatGPT, a pedido do autor / at the author's request. A arte de abertura foi gerada com IA por ChatGPT em 28/11/2026; os créditos das oito obras estão na galeria. / The opening artwork was AI-generated with ChatGPT on 28 November 2026; credits for all eight works are in the gallery. [Fontes e histórico / Sources and history](README.en.md#credits-and-sources).
+**Universo / Universe:** Aldenir Rocha de Oliveira Filho · Projeto 360X. **Redação e organização / Writing and organization:** Claude com / with Equipe 360X. **Portal, tradução inglesa e revisão técnica / Portal, English translation, and technical revision:** ChatGPT, a pedido do autor / at the author's request. As 20 novas pranchas foram geradas com IA pelo ChatGPT e integram a galeria de 50 obras. / The gallery includes 20 new AI illustrations generated with ChatGPT, bringing the collection to 50 works. [Fontes e histórico / Sources and history](README.en.md#credits-and-sources).
 
 > Obra de ficção, filosofia e worldbuilding. As normas valem apenas dentro do Realmetaverso. / A work of fiction, philosophy, and worldbuilding. Its rules apply only within Realmetaverso.

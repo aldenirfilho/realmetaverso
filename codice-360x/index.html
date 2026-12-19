@@ -172,7 +172,7 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
  <div class="barra l1">
   <button class="ib" id="tVolta" title="Voltar" aria-label="Voltar">◀</button>
   <a class="marca" href="#inicio" id="tTitulo">Códice 360X</a>
-  <span class="pag" id="tPag" title="Módulo atual">1/13</span>
+  <span class="pag" id="tPag" title="Módulo atual">1/15</span>
   <button class="ib" id="bFonte" title="Fonte OpenDyslexic" aria-label="Fonte OpenDyslexic">🔤</button>
   <button class="ib" id="tIndice" title="Índice dos módulos" aria-label="Índice dos módulos">≡</button>
   <button class="ib" id="bCad" title="Meus destaques (Caderno)" aria-label="Meus destaques">📑<b id="tConta">0</b></button>
@@ -191,7 +191,7 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
 </header>
 <nav class="abas" id="abas" aria-label="Módulos do app"></nav>
 
-<main id="conteudo">
+<main id="conteudo" tabindex="-1">
 
 <!-- ================= INÍCIO ================= -->
 <section class="aba" id="inicio" aria-labelledby="h-inicio">
@@ -774,6 +774,12 @@ $('#abas').innerHTML=ABAS.map(([id,t])=>`<a href="#${id}" data-aba="${id}">${t}<
 $('#mapaModulos').innerHTML=ABAS.slice(1).map(([id,t,d])=>`<a class="card" style="text-decoration:none;color:inherit" href="#${id}"><h3>${t}</h3><div class="mut">${d}</div></a>`).join('');
 function rota(){const id=(location.hash||'#inicio').slice(1).split('?')[0];const alvo=ABAS.some(a=>a[0]===id)?id:'inicio';$$('section.aba').forEach(s=>s.classList.toggle('on',s.id===alvo));$$('#abas a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.aba===alvo)&&a.setAttribute('aria-current','page'));const at=$(`#abas a[data-aba="${alvo}"]`);if(at)at.scrollIntoView({block:'nearest',inline:'center'});window.scrollTo(0,0);if(typeof visita==='function'&&$('#medalhas'))try{visita(alvo)}catch(e){}}
 addEventListener('hashchange',rota);
+// A âncora de acessibilidade não deve trocar o módulo escolhido pelo leitor.
+$('.pular').addEventListener('click',e=>{
+ e.preventDefault();
+ $('#conteudo').focus({preventScroll:true});
+ window.scrollTo(0,0);
+});
 
 /* ======================= PREFERÊNCIAS ======================= */
 const R=document.documentElement;
@@ -810,7 +816,17 @@ function barrasDias(){const l=CURAS.map(c=>({...c,v:est==='alta'?c.a:c.b})).sort
  const tot=l.reduce((s,c)=>s+c.v,0);$('#somaDias').textContent=`Soma das nove (ordem de grandeza, com sobreposições): US$ ${fmt(tot)} bi ≈ ${fmt(tot/DIA)} dias de gasto militar, ${fmt(tot/BASE.mil*100,1)}% de um ano de medo.`;$('#lblEst').textContent=est}
 $$('[data-est]').forEach(b=>b.onclick=()=>{est=b.dataset.est;$$('[data-est]').forEach(x=>x.classList.toggle('ouro',x===b));barrasDias()});
 barrasDias();
-function dxRender(c){$('#dxLeitos').innerHTML=DX.filter(d=>!c||d[0]===c).map(d=>`<div class="card"><div class="kicker">Códice ${d[0]} · ${d[1]} ${d[2]}</div><h3>${d[3]}</h3><div>${d[4]}</div></div>`).join('');$$('#dxFiltro button').forEach(b=>b.classList.toggle('ouro',b.dataset.c===c))}
+// Manter cada cartão no DOM preserva as referências da busca e do marca-texto.
+$('#dxLeitos').innerHTML=DX.map(d=>`<div class="card" data-codice="${d[0]}"><div class="kicker">Códice ${d[0]} · ${d[1]} ${d[2]}</div><h3>${d[3]}</h3><div>${d[4]}</div></div>`).join('');
+function dxRender(c){
+ $$('#dxLeitos [data-codice]').forEach(card=>{card.hidden=!!c&&card.dataset.codice!==c});
+ $$('#dxFiltro button').forEach(b=>{b.classList.toggle('ouro',b.dataset.c===c);b.setAttribute('aria-pressed',b.dataset.c===c)})
+}
+function mostraTrecho(el){
+ if(el.closest('#dxLeitos [hidden]'))dxRender('');
+ for(let parent=el.closest('details');parent;parent=parent.parentElement.closest('details'))parent.open=true;
+ el.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+}
 dxRender('');$('#dxFiltro').addEventListener('click',e=>{const b=e.target.closest('button');if(b)dxRender(b.dataset.c)});
 $('#dxTabua').innerHTML=TABUA.map(([c,t,l,n0])=>`<details class="card"><summary><b>Códice ${c}</b> · ${t} · nº ${n0} a ${n0+l.length-1}</summary><ol start="${n0}">${l.map(x=>`<li>${x}</li>`).join('')}</ol></details>`).join('');
 $('#paradoxos').innerHTML=PARADOXOS.map(p=>`<div class="card"><div class="kicker">${p[0]} ${p[1]}</div><h3>${p[2]}</h3><div>${p[3]}</div></div>`).join('');
@@ -864,7 +880,7 @@ $('#hLimpar').onclick=e=>{if(!confirma(e.currentTarget))return;for(const k in H)
 /* ======================= MENSAGENS ======================= */
 let MESA;try{MESA=JSON.parse($('#mesa').textContent)}catch(e){MESA={folhas:[]}}
 let fi=0,fonteMesa='cópia guardada no app ('+(MESA.gerado||'—')+')';
-const idxHoje=()=>{const F=MESA.folhas;if(!F.length)return 0;const d0=Date.UTC(2026,9,7);const n=Math.floor((Date.now()-d0)/864e5);return ((n%F.length)+F.length)%F.length};
+const idxHoje=()=>{const F=MESA.folhas;if(!F.length)return 0;const d=new Date(),d0=Date.UTC(2026,9,7);const n=(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-d0)/864e5;return ((n%F.length)+F.length)%F.length};
 function folha(){const F=MESA.folhas;if(!F.length){$('#folhaHoje').innerHTML='<p>Sem folhas disponíveis.</p>';return}const f=F[fi];const feitas=get('missoes',{});
  $('#folhaHoje').innerHTML=`<div class="kicker">Fólio ${f.n} de ${F.length} · pilar ${esc(f.pilar)}</div><h2>${f.emoji} ${esc(f.titulo)}</h2><p class="lead">${esc(f.gancho)}</p><p><b>📡 Missão:</b> ${esc(f.acao)}</p><p><b>⚓ Âncora:</b> <i>${esc(f.ancora)}</i></p><div class="chips"><button id="fFeito" class="${feitas[f.n]?'':'ouro'}">${feitas[f.n]?'✅ Missão cumprida':'☑️ Marcar missão cumprida (+10 XP)'}</button><button id="fCopia">📋 Copiar âncora</button></div>`;
  $('#fFeito').onclick=()=>{const m=get('missoes',{});m[f.n]=!m[f.n];set('missoes',m);if(m[f.n])marcaXP('missao',true);folha();folhas()};
@@ -1039,7 +1055,7 @@ $('#dBusca').oninput=caderno;
 $('#dFiltro').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;dFiltro=b.dataset.f;$$('#dFiltro button').forEach(x=>x.classList.toggle('ouro',x===b));caderno()});
 $('#dLista').addEventListener('click',e=>{const ir=e.target.closest('[data-ir]'),rm=e.target.closest('[data-rm]');
  if(rm){snap();HL=HL.filter(h=>h.id!==rm.dataset.rm);aplicaTodos();salvaHL()}
- if(ir){const h=HL.find(x=>x.id===ir.dataset.ir);if(!h)return;location.hash='#'+h.aba;setTimeout(()=>{const el=document.querySelector(`[data-hl="${h.id}"],[data-hlp="${h.id}"]`);if(el){el.scrollIntoView({block:'center',behavior:'smooth'});el.animate&&el.animate([{outline:'3px solid var(--ciano)'},{outline:'3px solid transparent'}],{duration:1600})}},120)}});
+ if(ir){const h=HL.find(x=>x.id===ir.dataset.ir);if(!h)return;location.hash='#'+h.aba;setTimeout(()=>{const el=document.querySelector(`[data-hl="${h.id}"],[data-hlp="${h.id}"]`);if(el){mostraTrecho(el);el.animate&&el.animate([{outline:'3px solid var(--ciano)'},{outline:'3px solid transparent'}],{duration:1600})}},120)}});
 const textoCaderno=()=>'MEU CADERNO · CÓDICE 360X · '+new Date().toLocaleString('pt-BR')+'\n\n'+HL.slice().sort((a,b)=>a.at-b.at).map(h=>`${NOMECOR[h.cor]} [${(ABAS.find(a=>a[0]===h.aba)||[0,h.aba])[1]}] “${h.text}”${h.nota?'\n   📝 '+h.nota:''}`).join('\n\n');
 $('#dCopiar').onclick=()=>HL.length?copiar(textoCaderno()):toast('Ainda sem destaques');
 $('#dBaixar').onclick=()=>HL.length?baixar('caderno-codice-360x.txt',textoCaderno()):toast('Ainda sem destaques');
@@ -1056,7 +1072,7 @@ const CONQ=[
  ['dez','✨','Marcador dourado','10 destaques no caderno.',()=>HL.length>=10],
  ['escriba','📜','Escriba do Códice','50 destaques no caderno.',()=>HL.length>=50],
  ['nota','📝','Comentarista','Escreveu a primeira nota num destaque.',()=>HL.some(h=>h.nota)],
- ['explorador','🧭','Explorador dos 14 módulos','Abriu todas as abas do app.',()=>ABAS.every(a=>ST.abas.includes(a[0]))],
+ ['explorador','🧭','Explorador dos '+ABAS.length+' módulos','Abriu todas as abas do app.',()=>ABAS.every(a=>ST.abas.includes(a[0]))],
  ['missao','☀️','Primeira missão','Cumpriu uma missão das Mensagens que Importam.',()=>MISSOES()>=1],
  ['missao7','🕯️','Sete missões','Cumpriu 7 missões.',()=>MISSOES()>=7],
  ['seq3','🔥','Coragem em sequência','3 dias seguidos no Códice.',()=>seq()>=3],
@@ -1131,22 +1147,40 @@ $('#tTela').onclick=()=>{const d=document;if(d.fullscreenElement||d.webkitFullsc
  const el=d.documentElement,f=el.requestFullscreen||el.webkitRequestFullscreen;if(f)Promise.resolve(f.call(el)).catch(()=>toast('Tela cheia indisponível aqui'));else toast('📱 No iPhone: Compartilhar → Adicionar à Tela de Início abre em tela cheia')};
 // painel inferior (folha)
 const painelEl=$('#folha'),pane=$('#folhaPane');
-function abreFolha(html){pane.innerHTML=html;painelEl.classList.add('on');const f=pane.querySelector('input,button');if(f)f.focus()}
-const fechaFolha=()=>painelEl.classList.remove('on');
+let tq,retornoFolha;
+function abreFolha(html){
+ clearTimeout(tq);
+ if(!painelEl.classList.contains('on'))retornoFolha=document.activeElement;
+ pane.innerHTML=html;painelEl.classList.add('on');
+ const f=pane.querySelector('input')||pane.querySelector('button');if(f)f.focus()
+}
+function fechaFolha(){
+ clearTimeout(tq);
+ if(!painelEl.classList.contains('on'))return;
+ painelEl.classList.remove('on');
+ if(retornoFolha)retornoFolha.focus({preventScroll:true})
+}
 painelEl.addEventListener('click',e=>{if(e.target===painelEl||e.target.closest('[data-fecha]'))fechaFolha()});
-addEventListener('keydown',e=>{if(e.key==='Escape')fechaFolha();if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='f'&&!e.shiftKey){e.preventDefault();$('#tBusca').click()}});
+addEventListener('keydown',e=>{
+ if(e.key==='Escape')fechaFolha();
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='f'&&!e.shiftKey){e.preventDefault();$('#tBusca').click()}
+ if(e.key!=='Tab'||!painelEl.classList.contains('on'))return;
+ const controls=$$('input,button,a[href]',pane),first=controls[0],last=controls[controls.length-1];
+ if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+});
 const cab=t=>`<h3>${t}<button data-fecha aria-label="Fechar">✕</button></h3>`;
 $('#tIndice').onclick=()=>{const n=id=>HL.filter(h=>h.aba===id).length;const at=(location.hash||'#inicio').slice(1);
  abreFolha(cab('≡ Índice do Códice')+ABAS.map(([id,t,d],i)=>`<a class="btn res" href="#${id}" data-fecha ${id===at?'style="border-color:var(--ouro)"':''}><b>${i+1}. ${t}</b>${n(id)?` · 🖍️ ${n(id)}`:''}<small>${esc(d)}</small></a>`).join('')+`<div class="chips" style="margin-top:.6rem"><button id="fDys">🔤 OpenDyslexic: ${P.fonte==='dys'?'ligada':'desligada'}</button><button id="fCad">📑 Meus destaques (${HL.length})</button></div>`);
  $('#fDys').onclick=()=>{$('#bFonte').click();$('#tIndice').click()};$('#fCad').onclick=()=>{fechaFolha();location.hash='#caderno'}};
 function busca(q){const t=norm(q);if(t.length<2)return'<p class="mut">Digite pelo menos 2 letras.</p>';const out=[];
- $$('section.aba').forEach(sec=>{const nome=(ABAS.find(a=>a[0]===sec.id)||[0,sec.id])[1];$$('h2,h3,p,li,td,.card > div',sec).forEach(el=>{if(el.querySelector('p,li,div,table'))return;const tx=el.textContent.replace(/\s+/g,' ').trim();const k=norm(tx).indexOf(t);if(k<0)return;
+ $$('section.aba').forEach(sec=>{const nome=(ABAS.find(a=>a[0]===sec.id)||[0,sec.id])[1];$$('h1,h2,h3,p,li,td,.card > div',sec).forEach(el=>{if(el.querySelector('p,li,div,table'))return;const tx=el.textContent.replace(/\s+/g,' ').trim();const k=norm(tx).indexOf(t);if(k<0)return;
   const a=Math.max(0,k-50),trecho=(a?'…':'')+esc(tx.slice(a,k))+'<mark>'+esc(tx.slice(k,k+q.length))+'</mark>'+esc(tx.slice(k+q.length,k+q.length+80))+'…';
   if(!el.dataset.busca)el.dataset.busca='b'+Math.random().toString(36).slice(2,8);out.push(`<button class="res" data-vai="${sec.id}|${el.dataset.busca}"><small>${nome}</small>${trecho}</button>`)})});
  return out.length?`<p class="mut">${out.length} resultado(s)</p>`+out.slice(0,60).join(''):'<p class="mut">Nada encontrado. Tente outra palavra.</p>'}
-$('#tBusca').onclick=()=>{abreFolha(cab('🔍 Buscar no Códice')+'<input type="text" inputmode="search" id="fQ" placeholder="Ex.: fome, honra, coragem, dízimo" autocomplete="off"><div id="fRes"><p class="mut">Busca em todos os módulos do app.</p></div>');
- let tq;$('#fQ').oninput=e=>{clearTimeout(tq);tq=setTimeout(()=>{$('#fRes').innerHTML=busca(e.target.value)},200)};
- $('#fRes').onclick=e=>{const b=e.target.closest('[data-vai]');if(!b)return;const[aba,id]=b.dataset.vai.split('|');fechaFolha();location.hash='#'+aba;setTimeout(()=>{const el=document.querySelector(`[data-busca="${id}"]`);if(el){el.scrollIntoView({block:'center',behavior:'smooth'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}},150)}};
+$('#tBusca').onclick=()=>{abreFolha(cab('🔍 Buscar no Códice')+'<input type="text" inputmode="search" id="fQ" aria-label="Buscar no Códice" placeholder="Ex.: fome, honra, coragem, dízimo" autocomplete="off"><div id="fRes"><p class="mut">Busca em todos os módulos do app.</p></div>');
+ $('#fQ').oninput=e=>{clearTimeout(tq);tq=setTimeout(()=>{$('#fRes').innerHTML=busca(e.target.value)},200)};
+ $('#fRes').onclick=e=>{const b=e.target.closest('[data-vai]');if(!b)return;const[aba,id]=b.dataset.vai.split('|');fechaFolha();location.hash='#'+aba;setTimeout(()=>{const el=document.querySelector(`[data-busca="${id}"]`);if(el){mostraTrecho(el);el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}},150)}};
 pintaBarra();contaHL();atualizaTopo();
 
 rota();

@@ -55,9 +55,28 @@
       {key: 'conselho', label: "LIFE IN SOCIETY", title: "Honor in every decision", desc: "Discover the institutions of the realm.", sec: 'sociedade', id: 'soc-instituicoes', alt: "An artistic interpretation of guardians gathered around an illuminated table."}
     ];
     const destinos = () => '<div class="rm-worlds">' + lugares.map(a => link(a.sec, a.id, picture(a.key, a.alt) + '<span class="rm-world-caption"><small>' + a.label + '</small><strong>' + a.title + '</strong><span>' + a.desc + '</span></span>', 'rm-world')).join('') + '</div>';
+    // Only the Portuguese edition contains the complete text of these recent entries.
+    // Keep the same anchors when a reader switches editions or resumes a saved passage.
+    const originals = [
+      ['067', 97, 'sete-livros', 'sete-livros', 'The Seven Books of the Guardians'],
+      ['066', 96, 'constituicao-arcana', 'constituicao-arcana', 'The Arcane Constitution'],
+      ['065', 95, 'constituicao-guardioes', 'constituicao', 'The Ethical Constitution of the Guardians'],
+      ['064', 94, 'justica-justa', 'justica', 'Fair Justice']
+    ].filter(([number]) => !D.dos.some(o => o.n === number));
+    for (const sec of ['leis', 'diario', 'acervo']) {
+      const render = R[sec];
+      const links = originals.map(([number, act, law, page, title]) => {
+        const el = sec === 'leis' ? 'lei-' + law : sec === 'diario' ? 'do-' + number : 'fonte-diario-oficial-n-' + number;
+        const t = 'Act No. ' + act + ' · ' + title;
+        const x = 'Official Gazette No. ' + number + ' (Portuguese)';
+        if (sec === 'leis') IDX.push({sec, el, t, x, qt: norm(t), q: norm(t + ' ' + x)});
+        return '<li id="' + el + '"><a hreflang="pt-BR" href="../../' + page + '/">' + t + '</a> · ' + x + '</li>';
+      });
+      if (links.length) R[sec] = () => '<aside class="rm-reading-note"><b>Recent acts available in Portuguese</b><ul>' + links.join('') + '</ul></aside>' + render();
+    }
     const satelites = () => '<div class="rm-satellites">' + [
       ['../comece/', "Start here in 5 minutes", "First visit? The universe in eight ideas and five paths"],
-      ['../atos/', "Index of Acts No. 1 to 85", "Every Act on one page, with a summary and link"],
+      ['../atos/', "Index of Acts", "Every Act on one page, with a summary and link"],
       ['../busca/', "Single search", "Search for a word across the whole site"],
       ['../livro/', "Download the book", "The whole site in PDF and Word (in Portuguese)"],
       ['../biblioteca/', 'Biblioteca Livre 360X', "The whole collection: books, Gazettes, Codices and first editions"],
@@ -66,6 +85,7 @@
       ['../orion/', 'Orion 360X', "Act No. 82: Sobral, the Hunter's Buckle, and the study of Orion"],
       ['../concordia/', "Concord of Traditions", "Many voices at one table"],
       ['../tradicoes/', "The Enlarged Table of the Traditions", "Act No. 85: Spiritism, Judaism and Islam at the Table, and the Morning Star"],
+      ...originals.map(([, act, , page, title]) => ['../../' + page + '/', title, 'Act No. ' + act + ' (Portuguese)']),
       ['../arca/', "The Ark of Infinite Humanity", "Act No. 92: the 360X World as the Map of the Trials and the realm as its resolution"],
       ['../gratuidade/', 'A Porta Aberta', "Act No. 93: free access as a Work of Donation and the Guardian of the Open Door"],
       ['../cubo/', "Cube of Constancy", "The Cubic Clock that starts from Sobral"],
@@ -83,7 +103,7 @@
       ['../ciclo/', "The Cycle of Honoured Opportunity", "What earns XP becomes more opportunity"],
       ['../biblia365/', "Bible Without a Cage 365", "Bible reading in 365 days: continue where you left off"],
       ['../diversamente/', 'DiversaMente', "Magazine on ADHD and neurodiversity in Brazil: rights, bonds and faith without stigma"],
-      ['../paradoxos/', "Inexorable Paradoxes", "The five Codices in PDF: The Price of Fear and the real world"],
+      ['../paradoxos/', "Inexorable Paradoxes", "PDF collection of Codices, newspapers and cartoons"],
       ['../guildas/', "Guild Council", "Guild register and simulator"],
       ['../ordens/', "Arena and Attire", "Houses, coats of arms, and Olympics"],
       ['../patrimonio-vivo/', "Living Heritage 360X", "Regenerating and modernizing historic buildings without erasing their memory"]
@@ -112,7 +132,7 @@
       capa.outerHTML = welcome;
       const map = template.content.querySelector('.mapa');
       if (map) map.insertAdjacentHTML('beforebegin', "<div class=\"rm-chapter-intro\"><span class=\"rm-eyebrow\">EVERY TEXT, A CONNECTION</span><p>The Living Map connects " + NODES.length + " collection entries. Explore a point, a section, or a date.</p></div>");
-      const inventory = "<details class=\"rm-inventory\"><summary>View the full Codex inventory</summary>" + counts + "<p>29 Gazette entries: 28 numbered editions and one extra edition. Each axiom series retains its own numbering.</p></details>";
+      const inventory = "<details class=\"rm-inventory\"><summary>View the full Codex inventory</summary>" + counts + "<p>The total includes the extra edition. Each axiom series retains its own numbering.</p></details>";
       const gallery = template.content.querySelector('.rv-gallery');
       if (gallery) gallery.insertAdjacentHTML('beforebegin', inventory);
       return template.innerHTML;

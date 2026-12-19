@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" data-pele="escura" data-fonte="normal">
+<html data-language-peer="/realmetaverso/en/patrimonio-vivo/" lang="pt-BR" data-pele="escura" data-fonte="normal">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,6 +9,7 @@
 <link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/patrimonio-vivo/">
 <link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/realmetaverso/patrimonio-vivo/">
 <link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/realmetaverso/en/patrimonio-vivo/">
+<link rel="alternate" hreflang="x-default" href="https://aldenirfilho.github.io/realmetaverso/patrimonio-vivo/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Realmetaverso">
 <meta property="og:title" content="Patrimônio Vivo 360X · Regenerar sem apagar a história">
@@ -40,6 +41,10 @@ table{width:100%;border-collapse:collapse;background:var(--panel);border:1px sol
 @media(max-width:720px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero:after{opacity:.4;right:-220px}main{padding-inline:16px}header{padding-inline:16px}table{font-size:.9rem}th,td{padding:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+
+<link rel="stylesheet" href="/realmetaverso/assets/ilustracoes.css">
+<script defer src="/realmetaverso/assets/ampliar.js"></script>
+<meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/codice/assets/rmv-patrimonio-vivo-1672.webp">
 </head>
 <body>
 <header>
@@ -47,7 +52,7 @@ table{width:100%;border-collapse:collapse;background:var(--panel);border:1px sol
 <div class="tools" aria-label="Preferências de leitura">
 <button id="theme" type="button" aria-pressed="false">📜 Pergaminho</button>
 <button id="font" type="button" aria-pressed="false">🔤 OpenDyslexic</button>
-<a class="back" href="../en/patrimonio-vivo/">English</a>
+<a class="back" href="../en/patrimonio-vivo/" lang="en" hreflang="en">English</a>
 </div>
 </header>
 <main>
@@ -60,6 +65,11 @@ table{width:100%;border-collapse:collapse;background:var(--panel);border:1px sol
 <div class="actions"><a class="primary" href="#programa">Conhecer o programa</a><a class="back" href="#tecnologias">Explorar as tecnologias</a></div>
 </section>
 
+
+<figure class="rmv-prancha" id="arte-patrimonio-vivo">
+  <a href="/realmetaverso/codice/assets/rmv-patrimonio-vivo-1672.webp" aria-label="Ampliar · Patrimônio Vivo 360X" aria-describedby="arte-patrimonio-vivo-descricao"><img id="arte-patrimonio-vivo-descricao" src="/realmetaverso/codice/assets/rmv-patrimonio-vivo-800.webp" srcset="/realmetaverso/codice/assets/rmv-patrimonio-vivo-480.webp 480w, /realmetaverso/codice/assets/rmv-patrimonio-vivo-800.webp 800w, /realmetaverso/codice/assets/rmv-patrimonio-vivo-1672.webp 1672w" sizes="(max-width: 860px) 92vw, (max-width: 1120px) 65vw, 756px" width="1672" height="941" alt="Uma profissional usa um scanner em um tripé. Pontos azuis delineiam os arcos e as janelas de um sobrado." decoding="async" loading="lazy"><span aria-hidden="true">⤢ Ampliar</span></a>
+  <figcaption><span><strong>Patrimônio Vivo 360X.</strong> O levantamento digital de uma fachada imaginária ilustra a proposta de conservação.</span><small>Arte com IA por ChatGPT · <a href="/realmetaverso/codice/#inicio--rv-galeria">Galeria</a></small></figcaption>
+</figure>
 <section class="section" id="programa">
 <h2>1. A proposta</h2>
 <p class="intro">O Patrimônio Vivo 360X é uma proposta de pesquisa, engenharia e inovação para recuperar construções históricas protegidas, mantendo seus valores culturais e elevando, tanto quanto tecnicamente possível, seu desempenho estrutural, ambiental, energético, funcional e de segurança.</p>
@@ -152,7 +162,7 @@ table{width:100%;border-collapse:collapse;background:var(--panel);border:1px sol
 <footer>
 <strong>REALMETAVERSO · PROJETO 360X</strong><br>
 Patrimônio Vivo 360X · página de pesquisa e proposição · 14/12/2026<br>
-<a href="../codice/">Voltar ao Códice Vivo</a> · <a href="../en/patrimonio-vivo/">English edition</a><br>
+<a href="../codice/">Voltar ao Códice Vivo</a> · <a href="../en/patrimonio-vivo/" lang="en" hreflang="en">English edition</a><br>
 <span class="small">A tecnologia deve servir à memória, à segurança e à vida humana.</span>
 </footer>
 </main>
@@ -161,6 +171,15 @@ const root=document.documentElement;
 const theme=document.getElementById('theme'),font=document.getElementById('font');
 theme.addEventListener('click',()=>{const on=root.dataset.pele!=='pergaminho';root.dataset.pele=on?'pergaminho':'escura';theme.setAttribute('aria-pressed',String(on));});
 font.addEventListener('click',()=>{const on=root.dataset.fonte!=='dys';root.dataset.fonte=on?'dys':'normal';font.setAttribute('aria-pressed',String(on));});
+
+const sectionIds={"programa": "program", "tecnologias": "technologies", "metodo": "method", "desempenho": "performance", "piloto": "pilot", "governanca": "governance", "pesquisa": "research", "fontes": "sources"};
+function matchLanguageSection(){
+  const id=location.hash.slice(1);
+  const peerId=Object.hasOwn(sectionIds,id)?sectionIds[id]:'';
+  document.querySelectorAll('a[hreflang]').forEach(link=>{link.hash=peerId;});
+}
+matchLanguageSection();
+window.addEventListener('hashchange',matchLanguageSection);
 </script>
 </body>
 </html>

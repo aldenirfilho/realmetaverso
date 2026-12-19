@@ -10,7 +10,11 @@ Publicações abertas do Realmetaverso, universo de ficção, filosofia e worldb
 
 📲 **Aplicativo:** o site pode ser instalado no celular e no computador e conserva uma cópia local para leitura sem internet após o primeiro acesso. Abra o [Códice Vivo](https://aldenirfilho.github.io/realmetaverso/codice/) e toque em **Instalar aplicativo**, quando o navegador oferecer essa opção.
 
-## 📚 Publicações
+## Edição ilustrada do Ato 97
+
+O [índice reúne 97 Atos](https://aldenirfilho.github.io/realmetaverso/atos/). A [galeria](https://aldenirfilho.github.io/realmetaverso/codice/#inicio--rv-galeria) ganhou 20 ilustrações geradas com IA pelo ChatGPT, numeradas de XXXI a L. Cada uma leva ao respectivo texto. No [app de estudo](https://aldenirfilho.github.io/realmetaverso/estudo/#/galeria), as 50 pranchas aparecem com duas imagens extras e dez diagramas.
+
+## 📚 Histórico das publicações de novembro
 
 | Edição | Data | Ato | Ler |
 |---|---|---|---|
@@ -31,7 +35,7 @@ Todas as edições, da nº 001 à nº 028, com os Atos nº 1 a 58, estão no [C�
 
 A pasta [`codice/`](codice/) traz o Códice Vivo inteiro: incisos, axiomas, leis, Diários Oficiais, política e sociedade, polêmicas e mapa vivo. A edição do portal de **28/11/2026** reúne **oito ilustrações**, panorama da organização, estante local de favoritos, navegação móvel e busca acessível por teclado.
 
-O acervo reúne **19 livros, 116 artigos do Códice da Magia Branca e 21 artigos do Regimento do Tribunal**, com numerações próprias. O conteúdo normativo cobre os Diários nº 001–028 e a Edição Extra, com os Atos nº 1–58; a Junta das Guildas está atualizada pela Apostila nº 2 (**52 guildas**).
+O acervo reúne **19 livros, 116 artigos do Códice da Magia Branca e 21 artigos do Regimento do Tribunal**, com numerações próprias. O conteúdo normativo cobre os Diários nº 001–067 e a Edição Extra, com os Atos nº 1–97. A Junta das Guildas está atualizada pela Apostila nº 2 (**52 guildas**).
 
 - Os links com 🔒 abrem fichas do autor no Notion, no Drive ou em artefatos Claude: são privadas e pedem acesso.
 - Este repositório contém a edição pública. As edições privadas e os artefatos Claude podem ter versões distintas; não são sincronizados automaticamente.
@@ -39,7 +43,7 @@ O acervo reúne **19 livros, 116 artigos do Códice da Magia Branca e 21 artigos
 
 ## 🌐 Dois idiomas e preferências de leitura
 
-A [edição em inglês](https://aldenirfilho.github.io/realmetaverso/en/codice/) traduz o conteúdo HTML publicado, incluindo o Códice Vivo, suas seções e as páginas complementares: Diário, Concórdia, Cidade-Origem, Guildas, Ordens e Manifesto. Os **PDFs originais vinculados continuam em português**. As referências a fontes externas conservam seus destinos originais.
+A [edição em inglês](https://aldenirfilho.github.io/realmetaverso/en/codice/) inclui o Códice e as páginas complementares. Para os Atos 94 a 97, o índice aponta aos originais em português. Os **PDFs originais vinculados continuam em português**. As referências a fontes externas conservam seus destinos originais.
 
 Na barra de leitura, escolha **Português** ou **English**, ative ou desative **Pergaminho** e escolha **OpenDyslexic**. A fonte está incluída no site e não exige instalação no aparelho. Tema e fonte são preferências independentes, guardadas localmente. A troca de idioma conserva o trecho indicado no endereço.
 

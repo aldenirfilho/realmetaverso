@@ -122,7 +122,7 @@ doc.body.insertAdjacentHTML('beforeend', '<dialog class="app-janela" id="app-jan
   '<p class="app-botoes"><button type="button" class="app-b app-forte" data-app-agora hidden>Instalar agora</button>' +
   '<button type="button" class="app-b" data-app-fechar>Fechar</button></p>' +
   '<div class="app-guardar-caixa"><h3>📥 Guardar tudo</h3>' +
-  '<p>Leva para a cópia sem internet também os PDFs dos Diários Oficiais e do Manifesto: cerca de 2 MB, uma vez só.</p>' +
+  '<p>A cópia inicial ocupa cerca de 68 MB. Inclui páginas, artes, Diários, Manifesto e Paradoxos. Os PDFs adicionais desta página podem aumentar o tamanho. Prefira Wi-Fi.</p>' +
   '<div class="app-barra" hidden><i></i></div><p class="app-menor app-guardar-estado" role="status" aria-live="polite"></p>' +
   '<p class="app-botoes"><button type="button" class="app-b" data-app-guardar>Guardar tudo</button></p></div>' +
   '<p class="app-menor">Para desfazer, apague o aplicativo como qualquer outro. A cópia fica só neste aparelho: nada é enviado a ninguém.</p>' +
@@ -170,7 +170,18 @@ doc.addEventListener('click', e => {
   if (g) { e.preventDefault(); quemAbriu = g; if (oferta) chamarOferta(); else abrirJanela(); return; }
   if (alvo.closest('[data-app-agora]')) { fecharJanela(); if (oferta) chamarOferta(); return; }
   if (alvo.closest('[data-app-fechar]')) { fecharJanela(); return; }
-  if (alvo.closest('[data-app-guardar]')) { e.preventDefault(); guardarTudo(); return; }
+  const botaoGuardar = alvo.closest('[data-app-guardar]');
+  if (botaoGuardar) {
+    e.preventDefault();
+    if (janela.contains(botaoGuardar)) guardarTudo();
+    else {
+      quemAbriu = botaoGuardar;
+      abrirJanela();
+      caixaGuardar.querySelector('[data-app-guardar]').focus();
+      caixaGuardar.scrollIntoView({block:'nearest'});
+    }
+    return;
+  }
   if (alvo.closest('[data-app-recarregar]')) { location.reload(); return; }
   if (alvo === janela) {             // clique fora da caixa, sobre o fundo escurecido
     const b = janela.getBoundingClientRect();
@@ -241,7 +252,7 @@ function estadoGuardar(texto, fracao) {
 function lembrete() {
   try {
     const g = JSON.parse(localStorage.getItem(GUARDADO) || 'null');
-    if (g && g.em && !guardando) estadoGuardar('Guardado por completo neste aparelho em ' + dataBR(g.em) + ', com ' + g.pdfs + ' PDFs. Pode guardar de novo para conferir.');
+    if (g && g.em && !guardando && g.versao && g.versao === raiz.dataset.appVersao) estadoGuardar('Guardado por completo neste aparelho em ' + dataBR(g.em) + ', com ' + g.pdfs + ' PDFs. Pode guardar de novo para conferir.');
   } catch (e) {}
 }
 function pdfsDaPagina() {
@@ -311,6 +322,7 @@ function registrar() {
   sw.addEventListener('message', e => {
     const d = e.data || {};
     if (d.tipo === 'copia' && Number.isInteger(d.arquivos) && d.arquivos > 0) {
+      raiz.dataset.appVersao = d.versao;
       copiaFalhou = false; raiz.dataset.appCopia = String(d.arquivos); rede();
     }
     progressoGuardar(d);

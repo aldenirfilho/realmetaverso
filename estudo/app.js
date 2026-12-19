@@ -8,6 +8,10 @@
 (function(){
 'use strict';
 const C=window.CODICE,X=window.EXTRA,D=C.D,PZ=C.PZ,CT=C.CT;
+C.ARTES.unshift(...(window.RMV_PRANCHAS || []));
+const numeradas=C.ARTES.filter(a=>a.n&&a.n!=='—').length;
+const extras=C.ARTES.length-numeradas;
+const imagemArte=a=>a.href?'../codice/assets/'+a.k+'-800.webp':'img/'+a.k+'.webp';
 const $=(s,r)=>(r||document).querySelector(s);
 const $$=(s,r)=>Array.from((r||document).querySelectorAll(s));
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -45,7 +49,8 @@ const chip=st=>st&&ST[st]?'<span class="chip st-'+st+'">'+ST[st][1]+' '+ST[st][0
 const dataChip=d=>d?'<span class="data">'+dBR(d)+'</span>':'';
 const SEC={};D.sec.forEach(s=>{SEC[s[0]]={id:s[0],e:s[1],t:s[2],x:s[3]};});
 const BODY=['genese','fundamentos','sociedade','livro1','saga','caderno','paradoxos','empresas','conexoes','revisao','ponte'];
-function fixLinks(h){return String(h).replace(/href="\.\.\/([^"]*)"/g,'href="'+SITE+'$1" target="_blank" rel="noopener"').replace(/href="(https?:[^"]*)"(?![^>]*target)/g,'href="$1" target="_blank" rel="noopener"');}
+function fixLinks(h){return String(h).replace(/href="\.\.\/([^"]*)"/g,'href="'+SITE+'$1" target="_blank" rel="noopener"').replace(/href="(https?:[^"]*)"(?![^>]*target)/g,'href="$1" target="_blank" rel="noopener"')
+  .replace(/(src|href)="assets\//g,'$1="../codice/assets/');}
 function tbl(head,rows,cap){return '<div class="tw"><table><thead><tr>'+head.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'+(cap?'<p class="cap">'+cap+'</p>':'');}
 function blocks(bs){return (bs||[]).map(b=>{switch(b.k){
   case 'h':return '<h3 class="bh" id="'+b.id+'"><span>'+b.e+'</span><span>'+b.t+'</span>'+chip(b.st)+dataChip(b.d)+'</h3>'+(b.s?'<p class="bh-s">'+b.s+'</p>':'');
@@ -60,7 +65,7 @@ function conto(k){
   const body=(CT[k]||[]).map(p=>p[0]==='h'?'<h4>'+esc(p[1])+'</h4>':'<p>'+esc(p[1])+'</p>').join('');
   const m=D.contoMeta[k];
   if(m)return '<details class="ac conto" id="conto-'+k+'"><summary><span class="s-e">'+m[0]+'</span><span class="s-t">'+m[1]+' '+chip('n')+'</span><span class="s-s">'+m[2]+'</span></summary><div class="ac-c">'+body+'</div></details>';
-  return '<div class="conto">'+body+'</div>';
+  return '<div class="conto" id="conto-'+k+'">'+body+'</div>';
 }
 function custom(id){
   if(id.indexOf('conto:')===0)return conto(id.slice(6));
@@ -112,7 +117,7 @@ R.axiomas=()=>{let h=blocks(D.axIntro);
     for(let n=x[2];n<=x[3];n++){if(n<=60){const a=PZ.ax60[n-1];h+=axHtml(a.n,a.e,a.t,a.x,a.eco,a.note,'');}else{const a=D.axNovos[n-61];h+=axHtml(a[0],a[1],a[2],a[3],'','',a[4]);}}});
   h+='<h3 class="bh" id="ax-juizo"><span>⚖️</span><span>Os 7 axiomas do Juízo</span></h3><ol class="bol">'+D.axJuizo.map(a=>'<li>'+a+'</li>').join('')+'</ol>';
   h+='<h3 class="bh" id="ax-amb"><span>🏅</span><span>Os 46 axiomas de autoria da Magia Branca</span></h3><p class="bh-s">Placar de autoria: '+nBR(PZ.amb.reduce((s,a)=>s+a.xp,0))+' XP.</p>'+tbl(['Nº','Axioma de autoria','Livro','XP'],PZ.amb.map(a=>[a.n,esc(a.t),a.l,nBR(a.xp)]));
-  return h+blocks([D.axNota]);};
+  return h+'<h3 class="bh" id="ax-series"><span>🧮</span><span>Séries que não se somam</span></h3>'+blocks([D.axNota]);};
 R.diario=()=>{let h=blocks(D.doIntro)+tbl(['Nº','Data','Conteúdo'],D.dos.map(o=>['<a href="#/ler/diario/do-'+o.n+'"><b>'+o.n+'</b></a>',dBR(o.d),o.t+' <span class="src">· '+o.atos.map(a=>a.n).join(', ')+'</span>']))+ACOES;
   D.dos.forEach(o=>{h+='<details class="ac" id="do-'+o.n+'"><summary><span class="s-e">📰</span><span class="s-t">'+(o.n==='Extra'?'Edição Extra':'Edição nº '+o.n)+' · '+o.t+' '+dataChip(o.d)+'</span><span class="s-s">'+o.atos.length+(o.atos.length>1?' atos':' ato')+(o.p?' · '+o.p+' páginas':'')+'</span></summary><div class="ac-c">'+
     tbl(['Ato','Conteúdo','Situação'],o.atos.map(a=>['<b>'+a.n+'</b>','<a href="#/ler/'+a.to[0]+'/'+a.to[1]+'">'+a.t+'</a><br>'+a.x,chip(a.st)]))+(o.titulos?tbl(['Título','Conteúdo'],o.titulos):'')+
@@ -314,10 +319,10 @@ TELAS['']=()=>{
   s+='<div class="acoes"><a class="btn pri" href="#/cards/revisao">🃏 Revisar agora'+(ven?' ('+ven+')':'')+'</a><a class="btn" href="#/quiz/*">✅ Simulado rápido</a><a class="btn" href="#/trilhas">🧭 Trilhas</a>'+(P.ultimo?'<a class="btn" href="'+P.ultimo+'">📖 Continuar a leitura</a>':'')+'</div>';
   s+='<h2>Hoje no Códice</h2><div class="grade">';
   s+='<div class="cartao"><small class="src">Axioma do dia · '+esc(ax.eixo||'')+'</small><h3 style="margin:.3em 0">'+ax.e+' Axioma '+ax.n+' '+esc(ax.t)+'</h3><p>'+esc(ax.x)+'</p><a href="#/ler/axiomas/ax-'+ax.n+'">Abrir no Códice →</a></div>';
-  s+='<figure class="cartao" style="margin:0;padding:0;overflow:hidden;cursor:zoom-in" data-prancha="'+art.k+'"><img src="img/'+art.k+'.webp" alt="'+esc(art.alt)+'" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block" loading="lazy"><figcaption style="padding:12px"><small class="src">Prancha do dia · '+art.n+'</small><br><b>'+esc(art.t)+'</b><br><span class="src">'+esc(art.d)+'</span></figcaption></figure>';
+  s+='<figure class="cartao" style="margin:0;padding:0;overflow:hidden;cursor:zoom-in" data-prancha="'+art.k+'"><img src="'+imagemArte(art)+'" alt="'+esc(art.alt)+'" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block" loading="lazy"><figcaption style="padding:12px"><small class="src">Prancha do dia · '+art.n+'</small><br><b>'+esc(art.t)+'</b><br><span class="src">'+esc(art.d)+'</span></figcaption></figure>';
   s+='<div class="cartao"><small class="src">🤓 Curiosidade'+(cur.real?' (mundo real)':' (do cânone)')+'</small><h3 style="margin:.3em 0">'+cur.e+' '+esc(cur.t)+'</h3><p>'+esc(cur.x)+'</p></div>';
   s+='</div><h2>Estude por onde quiser</h2><div class="grade g2">';
-  [['#/ler','📖','Ler o Códice',LER.length+' seções completas'],['#/cards','🃏','Flashcards',tot+' cards em '+L.length+' baralhos'],['#/quiz','✅','Questões','geração infinita + '+X.QUEST.length+' comentadas'],['#/mnemo','🧠','Mnemônicos',X.MNEMO.length+' ganchos de memória'],['#/galeria','🖼️','Pranchas e diagramas',C.ARTES.length+' pranchas + '+DIAGRAMAS.length+' diagramas'],['#/trilhas','🧭','Trilhas',X.TRILHAS.length+' roteiros de estudo']].forEach(t=>{s+='<a class="tile" href="'+t[0]+'"><span class="e">'+t[1]+'</span><b>'+t[2]+'</b><small>'+t[3]+'</small></a>';});
+  [['#/ler','📖','Ler o Códice',LER.length+' seções completas'],['#/cards','🃏','Flashcards',tot+' cards em '+L.length+' baralhos'],['#/quiz','✅','Questões','geração infinita + '+X.QUEST.length+' comentadas'],['#/mnemo','🧠','Mnemônicos',X.MNEMO.length+' ganchos de memória'],['#/galeria','🖼️','Pranchas e diagramas',numeradas+' pranchas + '+extras+' extras + '+DIAGRAMAS.length+' diagramas'],['#/trilhas','🧭','Trilhas',X.TRILHAS.length+' roteiros de estudo']].forEach(t=>{s+='<a class="tile" href="'+t[0]+'"><span class="e">'+t[1]+'</span><b>'+t[2]+'</b><small>'+t[3]+'</small></a>';});
   s+='</div>'+(window.CXH&&CXH.home?CXH.home():'')+instalar();
   return s;
 };
@@ -427,13 +432,19 @@ TELAS.trilhas=(id)=>{
   return s;
 };
 
-TELAS.galeria=()=>{let s=cab('🖼️ Pranchas e diagramas','As '+C.ARTES.length+' pranchas da Edição Ilustrada e '+DIAGRAMAS.length+' diagramas didáticos feitos para este app. Toque para ampliar.');
+TELAS.galeria=()=>{let s=cab('🖼️ Pranchas e diagramas',numeradas+' pranchas da Edição Ilustrada, '+extras+' imagens extras e '+DIAGRAMAS.length+' diagramas didáticos feitos para este app. Toque para ampliar.');
   s+='<h2>Diagramas para memorizar</h2><div class="galeria">'+DIAGRAMAS.map(d=>'<figure data-diag="'+d[0]+'"><div class="svgw">'+svgDe(d[0])+'</div><figcaption><b>'+d[1]+'</b>'+d[2]+'</figcaption></figure>').join('')+'</div>';
-  s+='<h2>Pranchas da Edição Ilustrada</h2><div class="galeria">'+C.ARTES.map(a=>'<figure data-prancha="'+a.k+'"><img src="img/'+a.k+'.webp" alt="'+esc(a.alt)+'" loading="lazy"><figcaption><b>'+(a.n&&a.n!=='—'?'Prancha '+a.n+' · ':'')+esc(a.t)+'</b>'+esc(a.d)+'</figcaption></figure>').join('')+'</div>';
+  s+='<h2>Pranchas da Edição Ilustrada</h2><div class="galeria">'+C.ARTES.map(a=>'<figure data-prancha="'+a.k+'"><img src="'+imagemArte(a)+'" alt="'+esc(a.alt)+'" loading="lazy"><figcaption><b>'+(a.n&&a.n!=='—'?'Prancha '+a.n+' · ':'')+esc(a.t)+'</b>'+esc(a.d)+'</figcaption></figure>').join('')+'</div>';
   return s;};
-function caixa(html){const c=$('#caixa');$('.caixa-c',c).innerHTML=html;c.hidden=false;$('.fechar',c).focus();}
-function fechaCaixa(){$('#caixa').hidden=true;}
-function abrePrancha(k){const a=C.ARTES.find(x=>x.k===k);if(!a)return;caixa('<img src="img/'+a.k+'.webp" alt="'+esc(a.alt)+'"><h2>'+(a.n&&a.n!=='—'?'Prancha '+a.n+' · ':'')+esc(a.t)+'</h2><p>'+esc(a.d)+'</p><p class="src" style="color:#aaa">'+esc(a.alt)+(a.credito?' · '+esc(a.credito):'')+'</p>'+(a.sec?'<a href="'+ref(a.sec,a.id)+'" data-fecha="1">Abrir o trecho no Códice →</a>':''));}
+let focoAnterior;
+function caixa(html){const c=$('#caixa');if(c.hidden)focoAnterior=document.activeElement;$('.caixa-c',c).innerHTML=html;c.hidden=false;$('.fechar',c).focus();}
+function fechaCaixa(){
+  const c=$('#caixa');
+  if(c.hidden)return;
+  c.hidden=true;
+  if(focoAnterior&&focoAnterior.isConnected)focoAnterior.focus({preventScroll:true});
+}
+function abrePrancha(k){const a=C.ARTES.find(x=>x.k===k);if(!a)return;caixa('<img src="'+imagemArte(a)+'" alt="'+esc(a.alt)+'"><h2>'+(a.n&&a.n!=='—'?'Prancha '+a.n+' · ':'')+esc(a.t)+'</h2><p>'+esc(a.d)+'</p><p class="src" style="color:#aaa">'+esc(a.alt)+(a.credito?' · '+esc(a.credito):'')+'</p>'+(a.href?'<a href="'+esc(a.href)+'">Abrir a página ilustrada →</a>':a.sec?'<a href="'+ref(a.sec,a.id)+'" data-fecha="1">Abrir o trecho no Códice →</a>':''));}
 function abreDiag(k){const d=DIAGRAMAS.find(x=>x[0]===k);caixa('<div style="background:#0b0e17;border-radius:12px;padding:10px;color:#e9e4d6">'+svgDe(k)+'</div>'+(d?'<h2>'+d[1]+'</h2><p>'+d[2]+'</p><a href="'+ref(d[3],d[4])+'" data-fecha="1">Abrir no Códice →</a>':''));}
 
 /* busca em tudo */
@@ -449,9 +460,9 @@ function indice(){if(IDX)return IDX;IDX=[];const add=(t,s,h,tipo)=>IDX.push({t:s
   D.dos.forEach(o=>{add('Diário nº '+o.n+' · '+o.t,o.atos.map(a=>a.n+' '+a.t+' '+a.x).join(' '),ref('diario','do-'+o.n),'Diário');});
   D.pol.forEach(p=>add(p.e+' '+p.t,p.a+' '+p.f,ref('polemicas',p.id),'Polêmicas'));
   X.MNEMO.forEach(m=>add('🧠 '+m.t,m.chave+' '+m.x,'#/mnemo','Mnemônico'));
-  Object.keys(CT).forEach(k=>add('Conto: '+(D.contoMeta[k]?D.contoMeta[k][1]:k),CT[k].map(p=>p[1]).join(' '),ref('saga','conto-'+k),'Saga'));
+  Object.keys(CT).forEach(k=>add('Conto: '+(D.contoMeta[k]?D.contoMeta[k][1]:k),CT[k].map(p=>p[1]).join(' '),ref(k==='cisao_curta'?'codice':'saga','conto-'+k),'Saga'));
   return IDX;}
-TELAS.busca=()=>{setTimeout(()=>{const i=$('#q');i.focus();i.oninput=()=>busca(i.value);if(TELAS.busca.ult){i.value=TELAS.busca.ult;busca(i.value);}},0);
+TELAS.busca=()=>{setTimeout(()=>{const i=$('#q');if(!i)return;i.focus();i.oninput=()=>busca(i.value);if(TELAS.busca.ult){i.value=TELAS.busca.ult;busca(i.value);}},0);
   return cab('🔎 Busca','Procura em todo o Códice: leis, artigos, axiomas, glossário, Diários, contos e mnemônicos.')+'<input class="campo" id="q" type="search" placeholder="Ex.: tombamento, Sobral, XP negativo…" aria-label="Buscar no Códice"><div id="res" role="list"></div>';};
 function busca(v){TELAS.busca.ult=v;const out=$('#res');const t=norm(v.trim());if(t.length<2){out.innerHTML='';return;}
   const ps=t.split(/\s+/);const r=indice().filter(x=>ps.every(p=>x.q.indexOf(p)>=0)).slice(0,80);
@@ -478,6 +489,11 @@ function rota(){
   if(h&&h[0]!=='/'){if(R[h]||SEC[h]){location.replace('#/ler/'+h);return;}h='/';}
   const p=h.replace(/^\//,'').split('/');const nome=p[0]||'';const f=TELAS[nome]||TELAS[''];
   main.innerHTML=f(p[1],p[2]);
+  $$('figure[data-prancha],figure[data-diag]',main).forEach(el=>{
+    el.setAttribute('role','button');
+    el.setAttribute('aria-haspopup','dialog');
+    el.tabIndex=0;
+  });
   if(window.CXH&&CXH.pos)CXH.pos(nome,p);
   $$('[data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r===nome||(nome===''&&a.dataset.r==='')));
   if(nome==='ler'&&p[2]){const el=document.getElementById(p[2]);if(el){let d=el.closest('details');while(d){d.open=true;d=d.parentElement.closest('details');}if(el.tagName==='DETAILS')el.open=true;setTimeout(()=>{el.scrollIntoView({block:'start'});el.classList.add('realce');},30);}else window.scrollTo(0,0);}
@@ -487,6 +503,7 @@ function rota(){
 window.addEventListener('hashchange',rota);
 document.addEventListener('click',e=>{
   const a=e.target.closest('a');
+  if(a&&a.matches('.pular')){e.preventDefault();main.focus({preventScroll:true});window.scrollTo(0,0);return;}
   if(a&&a.dataset.go){e.preventDefault();location.hash='#/ler/'+a.dataset.go+(a.dataset.el?'/'+a.dataset.el:'');return;}
   if(a&&a.dataset.fecha)fechaCaixa();
   if(a&&a.dataset.refaz&&location.hash===a.getAttribute('href')){e.preventDefault();rota();return;}
@@ -514,6 +531,9 @@ document.addEventListener('change',e=>{
 });
 document.addEventListener('input',e=>{if(e.target.id==='gl-f'){const v=norm(e.target.value);$$('.glos>div').forEach(d=>{d.hidden=v&&d.dataset.q.indexOf(v)<0;});}});
 document.addEventListener('keydown',e=>{
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches('figure[data-prancha],figure[data-diag]')){
+    e.preventDefault();e.target.click();return;
+  }
   if(e.key==='Escape'&&!$('#caixa').hidden){fechaCaixa();return;}
   if(sessaoCards.tecla)sessaoCards.tecla(e);else if(sessaoQuiz.tecla)sessaoQuiz.tecla(e);
   else if(e.key==='/'&&!e.target.closest('input,textarea')){e.preventDefault();location.hash='#/busca';}

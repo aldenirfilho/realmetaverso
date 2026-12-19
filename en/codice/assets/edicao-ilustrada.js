@@ -57,6 +57,7 @@ function entrar(cx,raiz){
 
   /* ───────── conteúdo desta camada ───────── */
   const ARTES=[
+    ...(window.RMV_PRANCHAS || []),
     {k:'hero',n:'I',t:"The Fortress of Knowledge",sec:'sociedade',id:'soc-instituicoes',
      alt:"An obsidian and gold fortress on a promontory, with a great astrolabe-shaped stained-glass window beneath a blue aurora and a cosmic sky.",
      d:"An artistic interpretation of the architecture and pathways of the Realmetaverso."},
@@ -239,10 +240,10 @@ function entrar(cx,raiz){
       '</div></section>';
   }
   function galeria(){
-    return "<section class=\"rv-gallery\" id=\"rv-galeria\" aria-labelledby=\"rv-galeria-t\"><h2 id=\"rv-galeria-t\">Eight windows into the Realmetaverso</h2>"+
-      "<p class=\"rv-lede\">Original AI-generated artworks for this edition. Select an image to enlarge it and follow its link to the related chapter.</p><div class=\"rv-gallery-grid\">"+
-      ARTES.map(a=>'<figure><button type="button" data-rv-art="'+a.k+"\" aria-label=\"Enlarge artwork "+a.n+': '+esc(a.t)+'">'+imagem(a.k,'800',a.alt,800,450)+'</button>'+
-        '<figcaption><h3><span class="rv-num">'+a.n+'</span>'+a.t+'</h3><p>'+a.d+'</p>'+lk(a.sec,a.id,"Read "+SEC[a.sec].t)+'</figcaption></figure>').join('')+
+    return "<section class=\"rv-gallery\" id=\"rv-galeria\" aria-labelledby=\"rv-galeria-t\"><h2 id=\"rv-galeria-t\">Realmetaverso gallery · "+ARTES.length+" artworks</h2>"+
+      "<p class=\"rv-lede\">Select an image to enlarge it or follow the link to read its chapter.</p><div class=\"rv-gallery-grid\">"+
+      ARTES.map(a=>'<figure><button type="button" data-rv-art="'+a.k+"\" aria-label=\"Enlarge artwork "+a.n+': '+esc(a.t)+'">'+imagem(a.k,'800',a.alt,800,450,a.href?' loading="lazy" srcset="'+arq(a.k,'480')+' 480w, '+arq(a.k,'800')+' 800w" sizes="(max-width: 760px) 90vw, 430px"':'')+'</button>'+
+        '<figcaption><h3><span class="rv-num">'+a.n+'</span>'+a.t+'</h3><p>'+a.d+'</p>'+(a.href?'<a href="'+esc(a.href)+'"'+(a.ptOnly?' hreflang="pt-BR"':'')+'>'+(a.ptOnly?'Read in Portuguese':'Read the chapter')+'</a>':lk(a.sec,a.id,"Read "+SEC[a.sec].t))+'</figcaption></figure>').join('')+
       '</div></section>';
   }
   function publicacoes(onde){
@@ -258,7 +259,7 @@ function entrar(cx,raiz){
   const inicioBase=R.inicio;
   R.inicio=()=>{
     let h=inicioBase();
-    const A=ARTES[0];
+    const A=ARTES.find(a=>a.k==='hero');
     const prancha='<figure class="rv-frontis"><img src="'+arq('hero','1200')+'" srcset="'+arq('hero','800')+' 800w, '+arq('hero','1200')+' 1200w, '+arq('hero','1672')+' 1672w" '+
       'sizes="(max-width:900px) calc(100vw - 32px), (max-width:1500px) calc(100vw - 336px), 1180px" alt="'+esc(A.alt)+'" width="1672" height="941" decoding="async" fetchpriority="high">'+
       "<figcaption>Artwork I. "+A.t+". AI-generated art.</figcaption></figure>";

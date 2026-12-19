@@ -57,6 +57,7 @@ function entrar(cx,raiz){
 
   /* ───────── conteúdo desta camada ───────── */
   const ARTES=[
+    ...(window.RMV_PRANCHAS || []),
     {k:'hero',n:'I',t:'A Fortaleza do Conhecimento',sec:'sociedade',id:'soc-instituicoes',
      alt:'Fortaleza de obsidiana e ouro sobre um promontório, com um grande vitral em forma de astrolábio, sob uma aurora azul e um céu cósmico.',
      d:'Uma interpretação artística da arquitetura e dos caminhos do Realmetaverso.'},
@@ -239,10 +240,10 @@ function entrar(cx,raiz){
       '</div></section>';
   }
   function galeria(){
-    return '<section class="rv-gallery" id="rv-galeria" aria-labelledby="rv-galeria-t"><h2 id="rv-galeria-t">Oito janelas para o Realmetaverso</h2>'+
-      '<p class="rv-lede">Artes originais geradas com IA para esta edição. Toque numa prancha para ampliar e siga para o capítulo ligado a ela.</p><div class="rv-gallery-grid">'+
-      ARTES.map(a=>'<figure><button type="button" data-rv-art="'+a.k+'" aria-label="Ampliar a prancha '+a.n+': '+esc(a.t)+'">'+imagem(a.k,'800',a.alt,800,450)+'</button>'+
-        '<figcaption><h3><span class="rv-num">'+a.n+'</span>'+a.t+'</h3><p>'+a.d+'</p>'+lk(a.sec,a.id,'Ler '+SEC[a.sec].t)+'</figcaption></figure>').join('')+
+    return '<section class="rv-gallery" id="rv-galeria" aria-labelledby="rv-galeria-t"><h2 id="rv-galeria-t">Galeria do Realmetaverso · '+ARTES.length+' pranchas</h2>'+
+      '<p class="rv-lede">Toque numa prancha para ampliar ou siga o link para ler o capítulo ilustrado.</p><div class="rv-gallery-grid">'+
+      ARTES.map(a=>'<figure><button type="button" data-rv-art="'+a.k+'" aria-label="Ampliar a prancha '+a.n+': '+esc(a.t)+'">'+imagem(a.k,'800',a.alt,800,450,a.href?' loading="lazy" srcset="'+arq(a.k,'480')+' 480w, '+arq(a.k,'800')+' 800w" sizes="(max-width: 760px) 90vw, 430px"':'')+'</button>'+
+        '<figcaption><h3><span class="rv-num">'+a.n+'</span>'+a.t+'</h3><p>'+a.d+'</p>'+(a.href?'<a href="'+esc(a.href)+'"'+(a.ptOnly?' hreflang="pt-BR"':'')+'>'+'Ler o capítulo'+'</a>':lk(a.sec,a.id,'Ler '+SEC[a.sec].t))+'</figcaption></figure>').join('')+
       '</div></section>';
   }
   function publicacoes(onde){
@@ -258,7 +259,7 @@ function entrar(cx,raiz){
   const inicioBase=R.inicio;
   R.inicio=()=>{
     let h=inicioBase();
-    const A=ARTES[0];
+    const A=ARTES.find(a=>a.k==='hero');
     const prancha='<figure class="rv-frontis"><img src="'+arq('hero','1200')+'" srcset="'+arq('hero','800')+' 800w, '+arq('hero','1200')+' 1200w, '+arq('hero','1672')+' 1672w" '+
       'sizes="(max-width:900px) calc(100vw - 32px), (max-width:1500px) calc(100vw - 336px), 1180px" alt="'+esc(A.alt)+'" width="1672" height="941" decoding="async" fetchpriority="high">'+
       '<figcaption>Prancha I. '+A.t+'. Arte gerada com IA.</figcaption></figure>';

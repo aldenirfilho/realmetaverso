@@ -1,13 +1,14 @@
 // Roda a calculadora JavaScript que está NO SITE (cor/index.html) sem navegador,
 // para conferir que Python, TypeScript e site dão o mesmo resultado.
-// Uso: node tests/paridade/calculadora_do_site.mjs tests/casos_cor.json [--gerar]
+// Uso: node tests/paridade/calculadora_do_site.mjs tests/casos_cor.json [--en | --gerar]
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import vm from "node:vm";
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
-const html = readFileSync(join(raiz, "cor", "index.html"), "utf8");
+const [arquivo, flag] = process.argv.slice(2);
+const html = readFileSync(join(raiz, flag === "--en" ? "en" : "", "cor", "index.html"), "utf8");
 const ini = html.indexOf('<section class="sec" id="calculadora">');
 const s0 = html.indexOf("<script>", ini) + "<script>".length;
 const codigo = html.slice(s0, html.indexOf("</script>", s0));
@@ -20,11 +21,13 @@ export function rodar(caso) {
     "cc-local": { value: "" },
     "cc-fuso": { value: String(caso.fuso ?? -3) },
     "cc-saida": { innerHTML: "" },
-    "cc-ir": { addEventListener(_t, fn) { this.fn = fn; } },
+    "cc-form": new EventTarget(),
   };
   const document = { getElementById: (id) => campos[id] };
   vm.runInNewContext(codigo, { document, Math, Date, String, Number });
-  campos["cc-ir"].fn();
+  const envio = new Event("submit", { cancelable: true });
+  campos["cc-form"].dispatchEvent(envio);
+  if (!envio.defaultPrevented) throw new Error("O envio da calculadora não foi interceptado.");
   const out = campos["cc-saida"].innerHTML;
   const linhas = [...out.matchAll(/<tr><td>(.+?)<\/td><td>(.*?)<\/td><td><b[^>]*>(.+?)<\/b><\/td><\/tr>/g)];
   const nomes = { "🕰️ Hora": "Hora", "📅 Data": "Data", "✍️ Nome": "Nome", "☀️ Signo": "Signo", "🌙 Lua": "Lua", "🔁 Ano": "Ano" };
@@ -35,7 +38,6 @@ export function rodar(caso) {
   return { frequencias, cor_de_nascimento: dom, anjo, segundo_tom: seg ? seg[1] : null, empate: out.includes("Houve empate") };
 }
 
-const [arquivo, flag] = process.argv.slice(2);
 if (arquivo) {
   const casos = JSON.parse(readFileSync(arquivo, "utf8"));
   let falhas = 0;

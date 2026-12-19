@@ -157,7 +157,8 @@ td i{color:var(--tinta2)}
 .chip.res{border-color:var(--ambar);color:var(--ambar)}
 .filtro{width:100%;font:inherit;font-size:1.05rem;padding:.7em .9em;border-radius:12px;border:1px solid var(--linha);background:var(--painel);color:var(--tinta)}
 .filtro:focus{outline:2px solid var(--ciano);outline-offset:2px}
-.res-busca{list-style:none;padding:0;margin:14px 0}
+#mais[hidden]{display:none}
+.res-busca{overflow-wrap:anywhere;list-style:none;padding:0;margin:14px 0}
 .res-busca li{background:var(--painel);border:1px solid var(--linha2);border-radius:12px;padding:10px 14px;margin:0 0 10px}
 .res-busca li a.t{font-weight:700;font-size:1.05rem}
 .res-busca .p{color:var(--tinta2);font-size:.86rem}
@@ -174,7 +175,7 @@ td i{color:var(--tinta2)}
 <p>A single search for the Living Codex and all the pages of the Acts in this English edition. Type one or more words; accents do not matter.</p>
 <p><input aria-label="Search the site" autofocus="" class="filtro" id="q" placeholder="E.g.: honour, Sobral 1919, Guardian Angel, XP…" type="search"/></p>
 <p class="sub" id="st" role="status">Loading the index…</p>
-<ul class="res-busca" id="res"></ul></section>
+<ul class="res-busca" id="res"></ul><button class="btn" type="button" id="mais" aria-controls="res" hidden>Show more results</button></section>
 <section class="sec" id="dicas"><h2><span>💡</span>Tips</h2>
 <ul><li>Several words: only the passages that contain <b>all</b> of them appear.</li><li>In quotation marks, the search looks for the <b>exact phrase</b>: "City of Origin".</li><li>To find an Act by number, the <a href="../atos/">📜 Index of Acts</a> is faster.</li><li>The Living Codex also has its own search, at the top.</li></ul></section>
 </main></div>
@@ -190,15 +191,4 @@ td i{color:var(--tinta2)}
   bf.addEventListener('click',function(){var on=bf.getAttribute('aria-pressed')!=='true';liga(bf,'data-fonte','dys',on);pref('rm-fonte',on?'1':'0');});
   if(window.matchMedia&&window.matchMedia('(max-width:860px)').matches)ix.removeAttribute('open');
 })();
-</script><script src="/realmetaverso/en/codice/assets/aplicativo.js"></script><script>(function(){var q=document.getElementById('q'),st=document.getElementById('st'),res=document.getElementById('res'),I=null;
-function n(s){return (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();}
-function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-fetch('indice.json').then(function(r){return r.json();}).then(function(d){I=d.map(function(x){return{t:x[0],u:'../'+x[1],p:x[2],x:x[3],nt:n(x[0]),nx:n(x[3]),np:n(x[2])};});st.textContent=I.length+' passages in the index. Type to search.';var h=new URLSearchParams(location.search).get('q');if(h){q.value=h;run();}}).catch(function(){st.textContent='The index could not be loaded. Check your connection.';});
-function termos(v){var t=[],m,re=/"([^"]+)"|(\S+)/g;while((m=re.exec(v)))t.push(n(m[1]||m[2]));return t.filter(Boolean);}
-function trecho(x,w){var nx=n(x),i=-1;for(var k=0;k<w.length&&i<0;k++)i=nx.indexOf(w[k]);if(i<0)i=0;var a=Math.max(0,i-90),s=(a>0?'… ':'')+x.slice(a,a+260)+(x.length>a+260?' …':'');var h=esc(s);w.forEach(function(t){if(t.length<2)return;var ns=n(h),o='',j=0,p;while((p=ns.indexOf(t,j))>=0){o+=h.slice(j,p)+'<mark>'+h.slice(p,p+t.length)+'</mark>';j=p+t.length;}h=o+h.slice(j);});return h;}
-var tm;function run(){if(!I)return;var w=termos(q.value);if(!w.length){res.innerHTML='';st.textContent=I.length+' passages in the index. Type to search.';return;}
-var r=[];I.forEach(function(e){var s=0;for(var k=0;k<w.length;k++){var t=w[k],a=e.nt.indexOf(t)>=0,b=e.nx.indexOf(t)>=0,c=e.np.indexOf(t)>=0;if(!a&&!b&&!c)return;s+=(a?10:0)+(c?3:0)+(b?1:0);}r.push([s,e]);});
-r.sort(function(a,b){return b[0]-a[0];});st.textContent=r.length?(r.length+' result'+(r.length>1?'s':'')+(r.length>60?' · showing the first 60':'')):'Nothing found. Try another word.';
-res.innerHTML=r.slice(0,60).map(function(z){var e=z[1];return '<li><a class="t" href="'+esc(e.u)+'">'+esc(e.t)+'</a><div class="p">'+esc(e.p)+'</div><div>'+trecho(e.x,w)+'</div></li>';}).join('');
-try{history.replaceState(null,'','?q='+encodeURIComponent(q.value));}catch(_){}}
-q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,160);});})();</script><script src="/realmetaverso/en/codice/assets/aplicativo.js"></script></body></html>
+</script><script src="/realmetaverso/en/codice/assets/aplicativo.js"></script><script src="../../busca/busca.js"></script></body></html>

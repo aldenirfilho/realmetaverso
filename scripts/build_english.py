@@ -63,6 +63,8 @@ def structure(a,b,path=''):
     elif isinstance(a,list):
         assert isinstance(b,list) and len(a)==len(b),f'Array mismatch: {path}'
         for i,(x,y) in enumerate(zip(a,b)):structure(x,y,path+'/'+str(i))
+    elif re.search(r'/(?:id|d|to/[01]|o/[01])$',path) or (isinstance(a,str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}',a)):
+        assert a==b,f'Route or date changed in translation: {path}'
     elif not isinstance(a,str):assert a==b,f'Non-text value changed: {path}'
     else:assert isinstance(b,str),f'Text missing: {path}'
 
