@@ -45,6 +45,50 @@
     $('mais').hidden=lista.length===achados.length;
   }
 
+  function cozinha() {
+    return `<section class="campo rodada" aria-labelledby="rodada-titulo">
+      <p class="rubrica">Rodada 32 × 82 · Simulação fictícia</p>
+      <h3 id="rodada-titulo">Mais refeições no total, menos acesso em cada região?</h3>
+      <p>Uma cozinha abriu um segundo ponto de retirada. Veja quantos pedidos viraram refeições entregues no mesmo dia em duas semanas de igual duração.</p>
+      <table><caption>Refeições recebidas por pedidos</caption>
+        <thead><tr><th scope="col">Distância</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+        <tbody><tr><th scope="row">Perto</th><td>9/10 <b>90%</b></td><td>72/90 <b>80%</b></td></tr>
+        <tr><th scope="row">Longe</th><td>36/90 <b>40%</b></td><td>3/10 <b>30%</b></td></tr>
+        <tr><th scope="row">Total</th><td>45/100 <b>45%</b></td><td>75/100 <b>75%</b></td></tr></tbody>
+      </table>
+      <p>A parcela de pedidos próximos passou de 10% para 90%. O que acontece se as duas semanas tiverem a mesma composição?</p>
+      <label for="peso">Percentual de pedidos próximos em ambas as semanas</label>
+      <input id="peso" type="range" min="0" max="100" step="10" value="50">
+      <p id="mistura"></p>
+      <div class="barras" aria-hidden="true"><b>A</b><span><i id="barra-a"></i></span><b id="taxa-a"></b>
+        <b>B</b><span><i id="barra-b"></i></span><b id="taxa-b"></b></div>
+      <output id="balanco" for="peso"></output>
+      <p>Em cada região, a taxa caiu 10 pontos percentuais. Com qualquer proporção fixa, a queda aparece. Essa inversão é o ${interno('p-82','paradoxo de Simpson')}. A causa continua em aberto.</p>
+      <p><b>Decisão da equipe · pausar a mudança.</b> Entre os 100 pedidos de B, um foi recusado por falta de nome. A coordenação manteria a distribuição habitual, devolveria a vez à pessoa e ofereceria retirada por senha anônima.</p>
+      <p>Antes de repetir, investigue a queda de 90 para 10 pedidos distantes. Confira os horários, a oferta de alimentos e as porções. Inclua as recusas no total e altere só uma condição por vez.</p>
+      <p class="aux">Leituras do reino · ${link('constituicao-arcana/#art-21','Ato 96, art. 21')} · ${interno('oficina-5','Ponte dos Alimentos')} · ${interno('p-32+sec-manifesto','Ouvir o Guardião da Escolha')}</p>
+    </section>`;
+  }
+
+  function ligarCozinha(){
+    const peso=$('peso');
+    function atualizar(){
+      const n=Number(peso.value), [a,b]=M.padronizar(n);
+      const legenda=`${n}% perto e ${100-n}% longe`;
+      $('mistura').textContent=legenda;
+      peso.setAttribute('aria-valuetext',legenda);
+      $('barra-a').style.width=$('taxa-a').textContent=a+'%';
+      $('barra-b').style.width=$('taxa-b').textContent=b+'%';
+      $('balanco').textContent=`Composição fixa · ${a}% → ${b}% (queda de ${a-b} pontos percentuais).`;
+    }
+    $('ver-rodada').onclick=()=>{
+      peso.focus({preventScroll:true});
+      $('rodada-titulo').scrollIntoView({block:'start'});
+    };
+    peso.oninput=atualizar;
+    atualizar();
+  }
+
   function medicao(p) {
     const par=(titulo,n)=>`<fieldset><legend>${titulo}</legend>
       <label for="n${n}">Parte contada</label><input type="text" inputmode="numeric" autocomplete="off" maxlength="9" id="n${n}" required>
@@ -80,7 +124,8 @@
       try {
         const r=M.comparar(p,v,$('pausa').value,$('equivalentes').value);
         const rotulo=exemplo?'Exemplo fictício':'Dados digitados, sem verificação independente';
-        const detalhe=exemplo && p.n===83 && $('pausa').value==='pausa' ? ' Em B, um pedido desapareceu. ' : ' ';
+        const detalhes={32:' Em B, recusaram um pedido por falta de nome. A participação dos pedidos próximos também mudou. ',83:' Em B, um pedido desapareceu. '};
+        const detalhe=exemplo && $('pausa').value==='pausa' ? (detalhes[p.n]||' ') : ' ';
         const resultado=rotulo+' · '+r.resumo+detalhe+r.decisao+'. '+r.explicacao;
         out.textContent=resultado;
         consulta=`\n\n${resultado}\nA = ${v[0]} / ${v[1]}\nB = ${v[2]} / ${v[3]}\nComparáveis — ${$('equivalentes').selectedOptions[0].text}\nLimite atingido — ${$('pausa').selectedOptions[0].text}`;
@@ -92,8 +137,8 @@
       limpar();
       const v=M.exemplo(p);
       campos.forEach((k,i)=>$(k).value=v[i]);
-      $('equivalentes').value='sim';
-      $('pausa').value=p.n===83?'pausa':[82,84].includes(p.n)?'ok':'incerto';
+      $('equivalentes').value=p.n===32?'nao':'sim';
+      $('pausa').value=[32,83].includes(p.n)?'pausa':[82,84].includes(p.n)?'ok':'incerto';
       exemplo=true;calcular();
     };
   }
@@ -124,6 +169,7 @@
       <p class="fonte">${link(p.fonte,base)}${p.n?' · '+interno('frente-'+p.frente,index.get('frente-'+p.frente).nome):''}</p>
       ${p.sentido?'<div class="acoes"><button type="button" id="ir-teste">Ir ao teste</button><button type="button" id="ver-exemplo">Simular um exemplo</button></div>':''}
       <p>${esc(p.tensao||p.missao||p.base||p.pergunta)}</p>
+      ${p.n===32?'<button type="button" id="ver-rodada">Explorar as duas regiões ↓</button>':''}
       ${p.ponte?`<h3>O que o reino sugere</h3><p>${esc(p.ponte)} ${p.ato?link('atos/#ato-'+p.ato,'Ler o Ato '+p.ato):link(p.secao,'Ver no reino')}</p>`:''}
       <section class="ensaio">
         ${p.hipotese?`<h3>Hipótese</h3><p>${esc(p.hipotese)}</p>`:''}
@@ -133,6 +179,7 @@
       </section>
       <dl>${item(p.entrega?'Entrega esperada':'Indicador',p.indicador)}${item('Explicação alternativa',p.critica)}${item('Efeito a vigiar',p.contrapeso)}${item('Quando parar ou rever',p.limite)}</dl>
       ${p.n && extra?`<section class="campo"><h3>Agente adicionado · ${esc(extra.nome)}</h3><p>${esc(extra.base||extra.missao||extra.pergunta||extra.critica)}</p><p>${esc(extra.acao||extra.hipotese)}</p>${interno(p.id,'Retirar da equipe')}</section>`:''}
+      ${p.n===32?cozinha():''}
       ${p.n?relacoes(p):`<label for="escolher">Cruzar este agente com um caso</label>
       <select id="escolher">${[...index.values()].filter(x=>x.n).map(a=>opt(a.id,a.n+' · '+a.nome)).join('')}</select>
       <div class="botoes">${botao('juntar','Adicionar ao caso')+interno(volta.id,'Voltar ao nº '+volta.n)}</div>`}
@@ -192,6 +239,7 @@
       $('escolher').value=ultimo;
       $('juntar').onclick=()=>location.hash=$('escolher').value+'+'+p.id;
     }
+    if(p.n===32)ligarCozinha();
     if(p.sentido) {
       ligarFormulario(p);
       $('ir-teste').onclick=()=>{

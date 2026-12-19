@@ -110,6 +110,13 @@ function rodada(){
   const juntos=M.comparar(caso,[45,100,75,100],'ok','nao');
   assert.equal(juntos.decisao,'Revisar');
   assert.deepEqual([bairroA.delta,bairroB.delta,juntos.delta],[-10,-10,30]);
+  assert.deepEqual(M.padronizar(50),[65,55]);
+  for(let n=0;n<=100;n++){
+    const [a,b]=M.padronizar(n);
+    assert.equal(a-b,10);
+  }
+  const comida=index.get('p-32');
+  assert.equal(M.comparar(comida,M.exemplo(comida),'pausa','nao').decisao,'Pausar');
   const fila=index.get('p-83');
   const interrupcao=M.comparar(fila,M.exemplo(fila),'pausa','sim');
   assert.equal(interrupcao.decisao,'Pausar');

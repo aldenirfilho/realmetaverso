@@ -108,6 +108,19 @@ textarea{display:block;width:100%;padding:.7rem;background:var(--fundo);color:va
   .botoes button{flex:auto}
   #contador{margin:.7rem 0}
 }
+#rodada-titulo{scroll-margin-top:1rem}
+.rodada table{border-collapse:collapse;width:100%;margin:.8rem 0 1.2rem;font-size:.9rem}
+.rodada caption{text-align:left;padding-bottom:.5rem}
+.rodada :is(td,th){text-align:right;padding:.5rem .1rem;border-bottom:1px solid var(--linha)}
+.rodada th:first-child{text-align:left}
+.rodada td b{display:block;color:var(--ciano)}
+.rodada input{padding:.4rem 0;accent-color:var(--ciano);cursor:pointer}
+.barras{display:grid;grid-template-columns:auto 1fr auto;gap:.4rem .8rem;align-items:center}
+.barras span{background:var(--painel2);border:1px solid var(--linha);border-radius:4px;overflow:hidden}
+.barras i{display:block;height:1rem;background:var(--ciano)}
+#barra-b{background:var(--ouro2)}
+#balanco{margin:.9rem 0;font-weight:bold}
+@media(max-width:430px){.rodada table{font-size:.78rem}.campo.rodada{padding:.75rem}}
 @media print{
   header,.abertura,.trilhas,aside,footer,.botoes,.metodo,.pular,.aux,.aviso,.app-avisos,button{display:none!important}
   .painel{display:block}

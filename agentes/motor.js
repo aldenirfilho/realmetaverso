@@ -145,8 +145,16 @@
     return {inicial,final,delta,decisao,resumo,explicacao:motivo+alerta+' A diferença observada não demonstra causalidade.'};
   }
 
+  // Refeições da simulação 32 × 82. Os dois períodos recebem a mesma composição.
+  function padronizar(perto) {
+    if(!Number.isInteger(perto) || perto<0 || perto>100) throw Error('Participação inválida.');
+    const taxa=(a,b)=>(perto*a+(100-perto)*b)/100;
+    return [taxa(90,40),taxa(80,30)];
+  }
+
   function exemplo(p) {
-    const casos={"p-15":[2,4,3,4],
+    const casos={"p-32":[45,100,75,100],
+      "p-15":[2,4,3,4],
       "p-62":[2,8,1,8],
       "p-63":[2,4,3,4],
       "p-65":[2,4,1,4],
@@ -176,7 +184,7 @@
       'description = ' + JSON.stringify((p.grupo+' · '+p.nome).slice(0,195)) + '\n' +
       'developer_instructions = ' + JSON.stringify(instrucao(index,p,lente)) + '\n';
   }
-  const api={arquivos,origem,romano,norm,montar,equipe,instrucao,ficha,comparar,exemplo,toml};
+  const api={arquivos,origem,romano,norm,montar,equipe,instrucao,ficha,comparar,padronizar,exemplo,toml};
   if (typeof module !== 'undefined' && module.exports) module.exports=api;
   else root.ConselhoRMV=api;
 })(globalThis);
