@@ -175,3 +175,33 @@ body:has(.rmv-ampliador[open]) { overflow: hidden; }
   .rmv-legado {grid-template-columns:minmax(0,1fr); gap:1rem}
   .legado-capa {grid-row:1}
 }
+
+/* A paisagem de Sobral acompanha a proposta cívica, fora do texto dos Atos. */
+.rmv-piloto {
+  position:relative; isolation:isolate; overflow:hidden; margin-bottom:2rem;
+  background:#002125; color:#f7f5e9; border-radius:1rem;
+}
+.rmv-piloto img {
+  position:absolute; inset:0; z-index:-2; height:100%; object-fit:cover; object-position:right;
+  outline:none;
+}
+.rmv-piloto::before {
+  content:""; position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(90deg,#002125 12%,rgba(0,33,37,.94) 45%,rgba(0,33,37,.80) 56%,transparent 76%);
+}
+.rmv-piloto > div { width:62%; padding:clamp(1.3rem,3vw,2.6rem); }
+.rmv-piloto .rmv-rotulo { color:#86e4cf; }
+.rmv-piloto h2 { display:block; color:#ffdb87; font-size:clamp(1.35rem,2.45vw,2rem); margin:.5rem 0 1rem; }
+.rmv-piloto h2::after { content:none; }
+.rmv-piloto p { margin:0 0 .85rem; }
+.rmv-piloto .rmv-acoes { margin-top:1.35rem; gap:.75rem 1.1rem; }
+.rmv-piloto a { color:#abefdf; }
+.rmv-piloto a:hover { color:#fff; }
+.rmv-piloto a:focus-visible { outline-color:#fff; }
+:root .rmv-piloto .btn.forte { background:#ffdb87; border-color:transparent; color:#002125; }
+:root .rmv-piloto .btn.forte:hover { background:#ffedba; color:#002125; }
+@media(max-width:900px) {
+  .rmv-piloto > div { width:100%; padding:1.2rem; }
+  .rmv-piloto img { position:static; aspect-ratio:2.6; height:auto; object-position:right 28%; }
+  .rmv-piloto::before { content:none; }
+}

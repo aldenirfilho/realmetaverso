@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v110-diarreia';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v111-piloto-sobral';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -82,6 +82,7 @@ const ESSENCIAIS = [
 
 /* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As pranchas de 800 px ficam disponíveis offline. As ampliações são guardadas ao abrir. */
 const EXTRAS = [
+  'assets/sobral-acarau.webp',
   'paradoxos/diarreia/',
   'paradoxos/diarreia/jornal.css',
   'paradoxos/diarreia/jornal.js',
