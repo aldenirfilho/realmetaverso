@@ -1,0 +1,58 @@
+/* O mesmo papel e as opções de leitura do Caderno de campo. */
+.abertura .atalhos,.linha {display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+.abertura .atalhos a:first-child {background:var(--tinta);color:var(--fundo)}
+.linha {justify-content:space-between;margin:.7rem 0}
+.texto h3 {font-family:var(--serifa);font-size:1.32rem;line-height:1.5;margin:1.8rem 0 .55rem}
+.texto h4 {margin:1.3rem 0 0;color:var(--ciano)}
+.texto h4+p,.texto h3+p,.texto #passo {margin-top:.3rem}
+.texto li {margin-bottom:1rem}
+.texto ol {padding-left:1.35rem}
+.refs,.linha,.campos,#escolha,#aviso,details p {font-size:.94rem;line-height:1.7}
+.refs {color:var(--tinta2);margin:1.4rem 0}
+#filtros {margin:1.7rem 0}
+.campos {display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:1rem}
+#filtros label {display:block;font-weight:700;min-width:0}
+#filtros input,#filtros select {display:block;background:var(--painel);color:var(--tinta);border:1px solid var(--tinta2);padding:.6rem;border-radius:.3rem;width:100%;min-height:3rem;font:400 1rem/1.5 var(--f-corpo,Atkinson,system-ui,sans-serif);margin-top:.3rem;text-overflow:ellipsis}
+select:focus-visible {outline:3px solid var(--ciano);outline-offset:3px}
+#limpar {background:none;border:0;color:var(--ciano);cursor:pointer;font:inherit;text-decoration:underline;padding:.5rem}
+#ficha {padding:clamp(1rem,3vw,2.1rem);border:1px solid var(--linha);border-top:4px solid var(--ouro);background:var(--painel);border-radius:0 0 .5rem .5rem}
+#ficha:focus {outline:none}
+#ficha .linha {margin:0 0 .8rem}
+#titulo {margin-top:0;color:var(--ouro2);font-size:clamp(1.2rem,2vw,1.65rem);line-height:1.5}
+#ficha a {text-underline-offset:.22rem}
+.estudo button:disabled {opacity:.5;cursor:default;text-decoration:none}
+.pergunta {padding:.85rem 1.15rem;border-left:4px solid var(--ciano);background:var(--fundo);margin:1.4rem 0}
+#rodada .pergunta {background:var(--painel)}
+#parecer label {display:flex;align-items:flex-start;gap:.9rem;cursor:pointer;padding:1rem .55rem;border-bottom:1px solid var(--linha);font-size:1rem}
+#parecer .risco {font-weight:700;border:2px solid var(--ouro)}
+#parecer input {flex:none;width:1.3rem;height:1.3rem;margin:.2rem 0 0;accent-color:var(--ciano)}
+#perfis details,details.tarefa {border-top:1px solid var(--linha)}
+#perfis summary,.tarefa summary {color:var(--ciano);font-size:1rem;padding:.85rem 0;cursor:pointer;font-weight:700}
+#perfis p {padding:0 1rem}
+#perfis p:first-of-type {font-weight:700}
+#roteiro {white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.94rem}
+@media(max-width:690px){
+ .campos {grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+ .campos label:first-child {grid-column:1/-1}
+ .abertura .atalhos a,.estudo .botoes button {font-size:.86rem;padding:.65rem .76rem}
+ #ficha {margin-inline:-.55rem}
+}
+@media print{
+ #filtros,.faixa,.botoes,#perfis,#agentes,#ensaio,#ciclo,.atalhos,details.tarefa,header.abertura {display:none!important}
+ #ficha {padding:0;border:0}
+ #casos>p,#casos>h2 {display:none}
+ #parecer label {padding:.3rem 0}
+ #ficha,#rodada {break-inside:auto}
+}
+#parecer fieldset {min-width:0;margin:0;padding:.7rem}
+#parecer fieldset legend {padding-inline:.35rem;line-height:1.6}
+#parecer fieldset label {font-weight:400;padding:.6rem}
+#parecer fieldset label:last-child {border:0}
+#parecer label:has(input:disabled) {color:var(--tinta2);cursor:default}
+#simpson {padding:1rem;margin:1.1rem 0;background:var(--fundo);font-size:1rem}
+#simpson h4 {margin:0 0 .75rem}
+#peso {width:100%;accent-color:var(--ciano);margin:.75rem 0 0}
+.par {display:grid;grid-template-columns:5em minmax(20px,1fr) 4.4em;align-items:center;gap:.5rem}
+.par b {text-align:right}
+.par meter {width:100%;height:1.6em}
+#interpretacao {display:block;margin-top:.8rem;font-size:.9rem}

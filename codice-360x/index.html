@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Códice 360X · Medo × Coragem · o app dos Paradoxos Inexoráveis</title>
-<meta name="claude:search" content="App de estudo e reflexão que compara o gasto militar mundial com o custo de acabar com a fome, a pobreza e outras carências. Tem simulador de cenários, guia de decisão, mensagem do dia, régua de índole empresarial e um agente de perguntas offline. Visual escuro de códice dourado, com modo pergaminho e fonte OpenDyslexic.">
+<meta name="claude:search" content="Códice 360X compara a despesa militar mundial com estimativas sociais e metas de financiamento. Inclui simulador, guia de decisão, mensagem do dia, régua de índole empresarial e agente de perguntas offline.">
 <meta name="author" content="ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X">
 <meta name="description" content="App Códice 360X: o Preço do Medo e o contraste da coragem, simulador dos mundos possíveis, soluções com tecnologia e magia, Mundo 360X, Bússola da Honra, Mensagens que Importam, Índole 360, fé com inteligência e o Agente Códice 360X.">
 <meta name="theme-color" content="#0a0d16">
@@ -198,10 +198,10 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
  <div class="heroi">
   <div class="kicker">Projeto 360X · Realmetaverso · Mundo 360X</div>
   <h1 id="h-inicio">O Preço do Medo e o contraste da Coragem</h1>
-  <p class="lead">O mundo gasta com armas, em poucas semanas, o que pagaria um ano inteiro de dignidade humana. Este app mostra <b>a realidade do medo</b>, <b>o que a coragem poderia construir</b> e <b>o que cada um de nós pode fazer hoje</b>, com dados datados e uma linha clara entre fato, estimativa, síntese e ficção.</p>
-  <p class="mut">Desde 1º de janeiro deste ano, no ritmo de 2025, o mundo gastou com forças armadas aproximadamente:</p>
+  <p class="lead">Quanto custa levar eletricidade a uma comunidade? E quanto tempo de despesa militar mundial equivale a esse valor? Explore as comparações dos <b>nove Códices</b>, mude as prioridades e veja quais hipóteses alteram o resultado.</p>
+  <p class="mut">Se a despesa militar mundial seguisse o ritmo médio de 2025, este seria o valor acumulado desde 1º de janeiro deste ano.</p>
   <div class="relogio" id="relogio" aria-live="off">US$ —</div>
-  <p class="mut">US$ 91.546 por segundo · US$ 7,91 bi por dia <span class="selo e">ESTIMATIVA</span> derivada de SIPRI 2026 (US$ 2.887 bi em 2025 ÷ 365). O total real de cada ano só sai com o anuário seguinte.</p>
+  <p class="mut">Cerca de US$ 91.546 por segundo ou US$ 7,91 bilhões por dia <span class="selo e">ESTIMATIVA</span>. O relógio aplica uma taxa constante a partir dos US$ 2.887 bilhões que o <a href="https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025">SIPRI</a> estimou para os 365 dias de 2025.</p>
   <div class="chips">
    <a class="btn ouro" href="#contraste">⚖️ Ver o contraste</a>
    <a class="btn" href="#simulador">🧮 Simular um mundo possível</a>
@@ -224,9 +224,9 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
 
 <!-- ================= CONTRASTE ================= -->
 <section class="aba" id="contraste" aria-labelledby="h-contraste">
- <div class="kicker">Códices I a VIII · O Preço do Medo</div>
+  <div class="kicker">Códices I a IX · O Preço do Medo</div>
  <h1 id="h-contraste">⚖️ Medo × Coragem</h1>
- <p class="lead">À esquerda, o mundo como ele gasta. À direita, o que um mundo justo, digno e corajoso escolheria construir com uma fração do mesmo dinheiro.</p>
+  <p class="lead">Compare despesas militares, necessidades sociais e cenários do autor. As equivalências em dias mostram a escala dos valores. O que seria preciso para transformar recursos em atendimento?</p>
  <div class="duo">
   <div>
    <h2 style="color:var(--medo)">🛡️ O mundo do medo</h2>
@@ -239,26 +239,26 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
  </div>
 
  <div class="card">
-  <h2>📅 Quantos dias de medo pagam um ano de cura?</h2>
-  <p class="mut">Cada barra é o custo anual estimado de uma necessidade, medido em dias de gasto militar mundial (US$ 7,91 bi/dia). Estimativa <b id="lblEst">baixa</b>.</p>
-  <div class="chips"><button data-est="baixa" class="ouro">Estimativa baixa</button><button data-est="alta">Estimativa alta</button></div>
+  <h2>📅 A quantos dias de despesa militar equivale cada valor?</h2>
+  <p class="mut">Dividimos cada referência anual pela média diária mundial de 2025, cerca de US$ 7,91 bilhões. O cenário <b id="lblEst">A</b> vale aqui e no simulador. Só mudam as referências para fome, atenção primária e adaptação climática. Os três pares vêm de premissas ou estudos distintos.</p>
+  <div class="chips"><button data-est="baixa" class="ouro">Cenário A · valores menores</button><button data-est="alta">Cenário B · valores maiores</button></div>
   <div class="barras" id="barrasDias"></div>
   <p class="mut" id="somaDias"></p>
  </div>
 
  <h2>♾️ Os paradoxos que gritam</h2>
  <div class="grade" id="paradoxos"></div>
- <div class="aviso">🔎 <b>Por que não somamos “US$ 845 bi = 106 dias” como cifra atual?</b> O total dos PDFs junta estudos de datas e métodos diferentes, que podem se sobrepor. A Biblioteca dos Códices explica a revisão de 15/12/2026. <a href="https://aldenirfilho.github.io/realmetaverso/paradoxos/">Abrir a Biblioteca dos Paradoxos</a>.</div>
+  <div class="aviso">🔎 <b>O que mudou na conta dos 106 dias?</b> Na edição histórica do Códice III, cinco valores somam US$ 845 bilhões. A equivalência dá cerca de 106 dias com a despesa militar anual arredondada para US$ 2,9 trilhões ou 107 dias com a base de US$ 2.887 bilhões. O simulador usa nove referências com metas e anos distintos. <a href="../paradoxos/#fontes">Entenda o cálculo histórico e suas limitações</a>.</div>
 </section>
 
 <!-- ================= PRONTUÁRIO ================= -->
 <section class="aba" id="prontuario" aria-labelledby="h-pront">
  <div class="kicker">Códices VI a IX · Sátira clínica com dados públicos</div>
  <h1 id="h-pront">🩺 Prontuário 360X</h1>
- <p class="lead">Cada governo no seu leito, com o diagnóstico satírico e o sinal clínico que os números mostram. O diagnóstico é sempre do governo ou do comando armado, <b>nunca do povo</b>: povos, crianças e vítimas não são pacientes.</p>
+ <p class="lead">O Prontuário usa a sátira para questionar decisões de governos, empresas e comandos armados. As metáforas expressam a opinião da obra. Nenhuma delas permite diagnosticar pessoas, povos ou religiões.</p>
  <div class="chips" id="dxFiltro"><button type="button" class="ouro" data-c="">Todos</button><button type="button" data-c="VI">Códice VI · Medo cruzado</button><button type="button" data-c="VII">Códice VII · Rússia × Ucrânia</button><button type="button" data-c="IX">Códice IX · Empresas × Governos</button><button type="button" data-c="VIII">Códice VIII · Partição e Sudão</button></div>
  <div class="grade" id="dxLeitos"></div>
- <div class="aviso">🤓 <b>Glossário de plantão.</b> <b>Diarreia paradoxal</b>: escapa ao redor de um fecaloma; parece solto, está entupido. <b>Broncoaspiração</b>: o conteúdo vai ao pulmão. <b>Mutismo acinético</b>: acordado, mas não fala nem se move. <b>Anúria</b>: nada sai. <b>Acromegalia</b>: continua crescendo depois da idade adulta. <b>Glasgow 15</b>: grave, mas acordado e orientado. <b>CIVD</b>: o corpo sangra e coagula ao mesmo tempo, consumindo a si mesmo.</div>
+ <div class="aviso">🔎 <b>Como ler a sátira.</b> Escolha uma frase, identifique a decisão que ela critica e procure o documento, a data e as consequências para os civis. Preserve o direito de resposta e registre o que ficou sem comprovação. <a href="../paradoxos/equilibrio/#p48">Exemplo de revisão</a></div>
  <h2>📋 A Tábua dos Paradoxos nº 34 a 81</h2>
  <div id="dxTabua"></div>
  <h2>📚 Ler os códices</h2>
@@ -274,7 +274,8 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
 
  <h2 id="midia">🗞️ Jornal, charges e carrossel</h2>
  <p class="lead">As últimas peças da coleção dentro do app. Sátira política: os delegados são figuras genéricas com a placa do país, sem rosto de líder real, e os diagnósticos miram <b>governos, nunca povos</b>.</p>
- <div class="jornal360"><div class="kicker">Jornal 360 · Edição Especial nº 3 · 17/12/2026</div><h3>📰 Empresas × Governos</h3><p>O Códice IX em formato de jornal, 7 páginas em duas colunas: o orçamento do medo, quem inventa, quem doa, quem polui, a bala que paga duas vezes, o SUS mais caro do mundo e a tábua dos paradoxos nº 71 a 81.</p><div class="chips">
+ <div class="jornal360"><div class="kicker">Jornal 360 · Edição Especial nº 4 · 17/12/2026</div><h3>📰 Espiões de Más Intenções</h3><p>Riscos ligados à IA e cuidados para interpretar os sinais em uma página.</p><div class="chips"><a class="btn ouro" href="../paradoxos/pdf/Jornal-360_Edicao-Especial-4_Espioes-de-Mas-Intencoes_2026-12-17.pdf">📰 Ler o Jornal nº 4</a><a class="btn" href="../paradoxos/pdf/Jornal-360_Edicao-Especial-4_Espioes-de-Mas-Intencoes_OpenDyslexic_2026-12-17.pdf">🔤 Versão OpenDyslexic</a></div></div>
+ <div class="jornal360"><div class="kicker">Jornal 360 · Edição Especial nº 3 · 17/12/2026</div><h3>📰 Empresas × Governos</h3><p>O Códice IX em formato de jornal, com sete páginas sobre orçamentos, pesquisa, emissões, saúde nos EUA e os paradoxos nº 71 a 81.</p><div class="chips">
   <a class="btn ouro" href="https://aldenirfilho.github.io/realmetaverso/paradoxos/pdf/Jornal-360_Edicao-Especial-3_Empresas-x-Governos_2026-12-17.pdf">📰 Ler o Jornal nº 3</a>
   <a class="btn" href="https://aldenirfilho.github.io/realmetaverso/paradoxos/pdf/Jornal-360_Edicao-Especial-3_Empresas-x-Governos_OpenDyslexic_2026-12-17.pdf">🔤 Versão OpenDyslexic</a></div></div>
  <div class="jornal360"><div class="kicker">Jornal 360 · Edição Especial nº 2 · 15/12/2026</div><h3>📰 O Cruzamento do Medo</h3><p>O Códice VI em formato de jornal, 8 páginas em duas colunas, com o Prontuário 360X, a tábua dos 19 paradoxos e duas charges.</p><div class="chips">
@@ -304,9 +305,10 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
 
 <!-- ================= SIMULADOR ================= -->
 <section class="aba" id="simulador" aria-labelledby="h-sim">
- <div class="kicker">Simulador dos Mundos Possíveis · Códice III</div>
- <h1 id="h-sim">🧮 E se uma parte do medo virasse cura?</h1>
- <p class="lead">Mexa nas alavancas. A verba paga as curas na ordem de prioridade; cada cura recebe só o que sobrou das anteriores. Mesma lógica da planilha do Códice III.</p>
+ <div class="kicker">Simulador dos Mundos Possíveis · Códices III e IV</div>
+ <h1 id="h-sim">🧮 Onde você aplicaria os recursos?</h1>
+ <p class="lead">Escolha as fontes e ajuste a ordem das prioridades na tabela. Cada item recebe até o valor de referência. O saldo passa ao seguinte. O percentual indica a parcela da soma coberta no exercício. O acesso das pessoas também depende de equipes, infraestrutura e tempo.</p>
+ <p class="mut">As referências misturam investimentos, necessidades adicionais e metas de financiamento de anos diferentes. Há sobreposições e os preços conservam as bases de cada estudo. Use a simulação para discutir escolhas. <a href="#carta">Consultar fontes</a></p>
  <div class="duo">
   <div class="card">
    <h3>🎚️ Alavancas</h3>
@@ -314,47 +316,50 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
    <input type="range" id="sMil" min="0" max="50" step="1" value="10">
    <label for="sDiv">💰 % dos dividendos redirecionado: <span id="vDiv"></span></label>
    <input type="range" id="sDiv" min="0" max="50" step="1" value="10">
-   <label for="sFun">💎 % do valor das bolsas num Fundo Perpétuo (uma única vez): <span id="vFun"></span></label>
+   <label for="sFun">💎 Parcela das bolsas para formar um fundo hipotético, uma vez · <span id="vFun"></span></label>
    <input type="range" id="sFun" min="0" max="5" step="0.5" value="0">
-   <label for="sRen">📈 Rendimento real anual do fundo (hipótese): <span id="vRen"></span></label>
+   <label for="sRen">📈 Retirada anual planejada sobre o fundo inicial · <span id="vRen"></span></label>
    <input type="range" id="sRen" min="0" max="8" step="0.5" value="4">
-   <label for="sEst">📏 Estimativa de custo</label>
-   <select id="sEst"><option value="baixa">baixa</option><option value="alta">alta</option></select>
+   <p class="mut">A retirada pode consumir parte do patrimônio. Se o fundo receber dividendos já incluídos na outra fonte, a soma pode contar a mesma receita duas vezes.</p>
+   <label for="sEst">📏 Referências de fome, atenção primária e clima</label>
+   <select id="sEst"><option value="baixa">A · valores menores</option><option value="alta">B · valores maiores</option></select>
    <div class="chips">
     <button id="bPlano360">Plano 360X (10% + 10%)</button>
     <button id="bDizimo">Só o Dízimo da Paz (10%)</button>
-    <button id="bCodiceIV">Cenário do Códice IV</button>
+    <button id="bCodiceIV">Códice IV · base WFE</button>
    </div>
   </div>
   <div class="card">
-   <h3>📊 Resultado</h3>
+   <h3>📊 Resultado da simulação <span class="selo e">ESTIMATIVA</span></h3>
    <div class="grade" style="grid-template-columns:1fr 1fr">
-    <div><div class="num" id="rVerba">—</div><div class="mut">verba por ano (US$ bi)</div></div>
-    <div><div class="num" id="rDias">—</div><div class="mut">equivale a dias de gasto militar</div></div>
-    <div><div class="num" id="rCuras">—</div><div class="mut">curas pagas por inteiro (de 9)</div></div>
-    <div><div class="num" id="rCob">—</div><div class="mut">cobertura do pacote completo</div></div>
+    <div><div class="num" id="rVerba">—</div><div class="mut">valor anual simulado (US$ bi)</div></div>
+    <div><div class="num" id="rDias">—</div><div class="mut">dias equivalentes de despesa militar em 2025</div></div>
+    <div><div class="num" id="rCuras">—</div><div class="mut">itens com alocação integral (de 9)</div></div>
+    <div><div class="num" id="rCob">—</div><div class="mut">parcela da soma de referência</div></div>
    </div>
-   <p id="rFrase" class="lead"></p>
+   <p id="rFrase" class="lead" aria-live="polite"></p>
+   <p id="rFontes" class="mut"></p>
+   <details><summary>Como reproduzir o Códice IV</summary><p>Na edição histórica, o autor usou uma capitalização de US$ 157,8 trilhões. Com 20% da despesa militar, um fundo de 5% das bolsas e retirada anual de 4%, o exercício resulta em US$ 893 bilhões. O botão aplica as mesmas proporções aos US$ 151,94 trilhões registrados pela WFE no fim de 2025. São US$ 577,40 bilhões da primeira parcela e US$ 303,88 bilhões do fundo, totalizando US$ 881,28 bilhões anuais. O livro distribui recursos entre seis frentes e o simulador deixa você ordenar nove prioridades.</p></details>
   </div>
  </div>
  <div class="card tabela">
-  <h3>🩺 As nove curas, em ordem de prioridade</h3>
-  <table><thead><tr><th>Prioridade</th><th>Cura</th><th>Custo/ano</th><th>Dias de medo</th><th>Pago</th><th>Situação</th></tr></thead><tbody id="tCuras"></tbody></table>
-  <p class="mut">Fontes: Ceres2030 e PMA (fome), Sahoo et al. 2026 (pobreza), Banco Mundial 2016 (água), UNESCO 2023 (educação), AIE (luz e cozinha limpa), Stenberg et al. Lancet Glob Health 2019 (atenção primária), PNUMA 2025 (adaptação), Marco Global de Biodiversidade (meta 19). Valores-base: SIPRI 2026, Capital Group 2026, WFE 2026.</p>
+  <h3>🩺 Nove referências em ordem de prioridade</h3>
+  <table><thead><tr><th>Prioridade</th><th>Objetivo</th><th>Referência anual</th><th>Dias equivalentes</th><th>Alocação simulada</th><th>Parcela</th></tr></thead><tbody id="tCuras"></tbody></table>
+  <p class="mut">A ordem altera a distribuição. As opções A e B agrupam hipóteses distintas e não formam um intervalo estatístico. A meta de biodiversidade abrange todas as fontes de financiamento. Parte dos valores pode já contar com recursos locais.</p>
  </div>
  <div class="duo">
   <div class="card">
    <h3>🗓️ Faça a sua conta</h3>
-   <label for="cValor">Custo anual de qualquer coisa (US$ bi)</label>
+   <label for="cValor">Valor a comparar, em bilhões de dólares americanos</label>
    <input type="number" id="cValor" value="50" min="0" step="0.1">
    <p id="cRes" class="lead"></p>
   </div>
   <div class="card">
-   <h3>👷 Empregos por dólar (EUA)</h3>
-   <label for="eValor">Valor redirecionado (US$ bi) · exemplo: 10% do gasto militar dos EUA</label>
+   <h3>👷 Empregos diretos e indiretos nos EUA</h3>
+   <label for="eValor">Montante hipotético, em bilhões de dólares de 2015</label>
    <input type="number" id="eValor" value="95.4" min="0" step="0.1">
    <div class="barras" id="eBarras"></div>
-   <p class="mut">Garrett-Peltier, PERI/UMass e Instituto Watson, 2017, dólares de 2015 <span class="selo f">FATO</span>. Vale a proporção entre setores, não o número absoluto de hoje.</p>
+   <p class="mut"><a href="https://costsofwar.watson.brown.edu/sites/default/files/papers/Peltier-Job-Opportunity-Cost-of-War-2017.pdf#page=6">Garrett-Peltier, tabela A1 (2017)</a> <span class="selo e">ESTIMATIVA</span>. Cada barra aplica os coeficientes dos EUA em 2015 ao mesmo valor hipotético. Os resultados são empregos brutos estimados pelo modelo daquele ano. Não projetam contratações atuais.</p>
   </div>
  </div>
 </section>
@@ -368,8 +373,8 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
  <div id="frentes"></div>
  <div class="card tabela">
   <h2>🏗️ Construção Humana · as seis frentes de obra do Códice IV</h2>
-  <p class="mut">Cenário contábil do Códice IV: ≈ US$ 893 bi por ano (20% da despesa militar de 2025 mais retirada planejada de um fundo). Metas ilustrativas, não promessas. <span class="selo e">ESTIMATIVA</span></p>
-  <table><thead><tr><th>Frente de obra</th><th>US$ bi/ano</th><th>Em 2036</th><th>Em 2046</th></tr></thead><tbody id="tObra"></tbody></table>
+  <p class="mut">Cenário histórico do Códice IV <span class="selo e">ESTIMATIVA</span>. O autor propôs distribuir cerca de US$ 893 bilhões anuais entre seis frentes. A tabela conserva as metas ilustrativas do livro. A base de mercado da WFE leva a US$ 881,28 bilhões com as mesmas proporções. <a href="#simulador">Consultar a conta e as hipóteses</a>.</p>
+  <table><thead><tr><th>Frente de obra</th><th>US$ bi/ano</th><th>Meta para 2036</th><th>Meta para 2046</th></tr></thead><tbody id="tObra"></tbody></table>
  </div>
 </section>
 
@@ -500,6 +505,7 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
 <section class="aba" id="fe" aria-labelledby="h-fe">
  <div class="kicker">Bíblia Sem Jaula · contra a ignorância religiosa</div>
  <h1 id="h-fe">📖 Fé com inteligência</h1>
+ <div class="chips">A fé pode inspirar serviço. Cada pessoa pode também escolher uma ação de solidariedade sem conteúdo religioso, com o mesmo reconhecimento, ou recusar. Nenhum atendimento depende de adesão.</div>
  <p class="lead">Entrar na fé sem desligar a inteligência. O antídoto da ignorância religiosa não é tirar a fé de ninguém: é ler melhor, praticar mais e não deixar que usem o sagrado para explorar.</p>
  <div class="duo">
   <div class="card medo"><h3>🕳️ Ignorância religiosa</h3><ul id="feMedo"></ul></div>
@@ -521,19 +527,20 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
 <section class="aba" id="agente" aria-labelledby="h-ag">
  <div class="kicker">Agente Códice 360X · funciona sem internet</div>
  <h1 id="h-ag">🤖 Agente Códice 360X</h1>
- <p class="lead">Pergunte sobre o medo, a coragem, uma cura, uma decisão, uma empresa ou a mensagem de hoje. Ele responde com os dados do app e mostra o selo de cada número.</p>
+ <div class="chips"><a class="btn ouro" href="../paradoxos/equilibrio/">Rede de Restauração · 84 fichas</a><a class="btn" href="../paradoxos/equilibrio/#agentes">12 perfis de revisão</a><a class="btn" href="../paradoxos/equilibrio/rede-360x.zip" download>Baixar conjunto ZIP</a></div>
+  <p class="lead">Pergunte sobre os nove Códices, compare valores em dias de despesa militar ou consulte a simulação. O agente usa as referências salvas no aplicativo.</p>
  <div class="card">
   <div class="chat" id="chat" aria-live="polite"></div>
   <div class="chips" id="sugestoes"></div>
   <form id="fChat" style="display:flex;gap:.4rem;margin-top:.4rem">
    <label for="qChat" class="pular">Pergunta</label>
-   <input type="text" id="qChat" placeholder="Ex.: quantos dias de medo pagam a fome?" autocomplete="off">
+   <input type="text" id="qChat" placeholder="Ex.: qual é a estimativa para a fome?" autocomplete="off">
    <button class="ouro" type="submit">Enviar</button>
   </form>
  </div>
  <details>
   <summary>🧩 Kit do Agente Códice 360X para Claude ou ChatGPT</summary>
-  <p class="mut">Cole estas instruções num Projeto do Claude ou num GPT personalizado para ter o mesmo agente com raciocínio livre. Nada é enviado automaticamente.</p>
+   <p class="mut">Copie o roteiro para um projeto no Claude ou para um GPT personalizado. O kit oferece as instruções e as referências. Os textos dos livros e seus dados pessoais ficam fora da cópia.</p>
   <pre id="kit" style="white-space:pre-wrap;font-size:.82rem"></pre>
   <button id="kitCopiar">📋 Copiar instruções</button>
  </details>
@@ -543,23 +550,28 @@ body[data-pena="x"] mark.hl,body[data-pena="x"] [data-hlp]{cursor:not-allowed}
 <section class="aba" id="carta" aria-labelledby="h-carta">
  <div class="kicker">Rumo à Humanidade Infinita</div>
  <h1 id="h-carta">📜 Carta da Nova Era</h1>
- <p class="lead">Uma nova ordem só merece o nome se for <b>pacífica, voluntária, transparente e provada</b>. Nada se tira, tudo se converte. Construir custa menos que temer.</p>
+ <p class="lead">Uma nova ordem só merece o nome se for <b>pacífica, voluntária, transparente e provada</b>. Uma proposta de paz começa pequena. Antes de ampliá-la, confira quem ganhou tempo, quem assumiu o custo e quem ainda não foi ouvido.</p>
  <div class="grade" id="principios"></div>
  <div class="card">
   <h2>🏆 Compromisso de hoje <span class="xp" id="xpTotal"></span></h2>
-  <p class="mut">Marque o que fez. O XP fica só neste aparelho e não existe XP negativo.</p>
+  <p class="mut">Marque apenas o que fez. Uma ação solidária de livre escolha vale a mesma pontuação da missão. Você pode desmarcar a ação. A pontuação fica neste aparelho e não mede fé ou dignidade.</p>
   <div id="compromissos"></div>
  </div>
  <div class="card">
   <h2>🔬 Método e fontes</h2>
   <ul>
-   <li>Despesa militar: SIPRI, Trends in World Military Expenditure 2025 (abr/2026). Armas nucleares: ICAN 2026; ogivas: anuário SIPRI 2026.</li>
-   <li>Fome: SOFI 2026; Ceres2030; PMA Global Outlook 2026. Pobreza: Banco Mundial 2025; Sahoo et al. 2026.</li>
-   <li>Água: JMP 2025; Banco Mundial 2016. Energia: SDG7 2026; AIE. Educação: UNESCO. Saúde: OMS; Stenberg et al. 2019.</li>
-   <li>Mercados: WFE 2026; Capital Group 2026. Paz: Global Peace Index 2026. Empregos: PERI/UMass 2017.</li>
-   <li>Obra do autor: Códices I a V (14/11 a 05/12/2026), Códice III ampliado e Caderno de Aprofundamento (17/11/2026), Dossiê Projeto 360X Mundo (17/11/2026), O Atlas e a Arca (30/11/2026), Diário Oficial nº 062, Ato nº 92 (12/12/2026).</li>
+   <li>Despesa militar e arsenais · <a href="https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025">SIPRI 2025</a> e <a href="https://www.sipri.org/sites/default/files/2026-06/yb26_summary_en_0.pdf#page=13">anuário de 2026</a>, <a href="https://www.icanw.org/2025_nuclear_weapons_spending_reaches_119_billion">ICAN</a>, <a href="https://www.visionofhumanity.org/wp-content/uploads/2026/06/2026-GPI-Press-Release.pdf">Global Peace Index 2026</a>, <a href="https://www.war.gov/serve-from-netstorage/News/Releases/Release/Article/4466038/department-of-war-releases-the-presidents-fiscal-year-2027-budget/index.html">proposta orçamentária dos EUA</a> e <a href="https://www.armscontrol.org/factsheets/ukraine-nuclear-weapons-and-security-assurances-glance">cronologia da Ucrânia</a>.</li>
+   <li>Financiamento hipotético · <a href="https://www.world-exchanges.org/news/articles/new-wfe-data-public-markets-post-strong-growth-2025-despite-geopolitical-instability">WFE, capitalização no fim de 2025</a> e <a href="https://www.capitalgroup.com/institutions/no/en/investments/capabilities/equity-perspectives/global-equity-study.html">Capital Group, Dividend Watch 2025</a>. Os totais vêm de levantamentos com coberturas diferentes.</li>
+   <li>Alimentação · <a href="https://www.fao.org/hunger/en">FAO, SOFI 2026</a>, <a href="https://ceres2030.iisd.org/wp-content/uploads/2021/03/ceres2030-en-what-would-it-cost.pdf#page=15">Ceres2030, cenário A</a> e <a href="https://www.un.org/peaceandsecurity/choose-people-and-planet">ONU, cenário B</a>.</li>
+   <li>Pobreza · <a href="https://www.worldbank.org/en/news/press-release/2026/10/26/more-and-better-jobs-key-to-putting-poverty-reduction-back-on-track">Banco Mundial, 2026</a> e <a href="https://arxiv.org/pdf/2609.02013#page=28">Sahoo e colaboradores, seção 5.1</a>. O estudo estima US$ 211 bilhões para 34 países e US$ 304 bilhões na extrapolação mundial. A linha principal de US$ 2,15 por dia em paridade de poder de compra de 2017 difere da linha de US$ 3 em paridade de 2021 usada pelo Banco Mundial.</li>
+   <li>Água e educação · <a href="https://www.who.int/news-room/fact-sheets/detail/drinking-water/">OMS</a>, <a href="https://documents.worldbank.org/curated/en/847191468000296045/pdf/103172-PUB-Box394556B-PUBLIC-EPI-K8632-ADD-SERIES.pdf#page=13">Banco Mundial, 2016</a> e <a href="https://www.unesco.org/gem-report/en/finance/funding-education">UNESCO</a> e <a href="https://www.unesco.org/en/articles/transforming-education-summit-unesco-mobilizes-leaders-113-countries-spend-more-debt-payments">ajuda internacional à educação</a>.</li>
+   <li>Energia · <a href="https://www.worldbank.org/en/news/press-release/2026/06/16/accelerating-universal-energy-access">Tracking SDG 7</a> e estudos da AIE sobre <a href="https://www.iea.org/reports/financing-electricity-access-in-africa/executive-summary">eletricidade</a> e <a href="https://www.iea.org/files/2b0ded44-6a47-495b-96d9-2fac0ac735a8/WorldEnergyOutlook2023.pdf#page=186">cozinha limpa</a>.</li>
+   <li>Saúde · <a href="https://www.who.int/teams/health-workforce/global-strategy">projeção da OMS</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/31564629/">Stenberg e colaboradores, atenção primária</a> e <a href="https://www.who.int/news-room/questions-and-answers/item/sustainable-development-goals-health-price-tag">OMS, investimentos para 2030</a>. Os US$ 371 bilhões da última projeção representam o investimento adicional no ano final do cenário ambicioso, com uma abrangência maior que a atenção primária.</li>
+   <li>Ambiente · <a href="https://www.unep.org/en/publications/report/adaptation-gap-report-2025">PNUMA, Adaptação 2025</a>, <a href="https://www.cbd.int/gbf/targets">Convenção sobre Diversidade Biológica, meta 19</a> e <a href="https://carbonmajors.org/briefing/Carbon-Majors-2024-Data-Update-35466?lang=EN">Carbon Majors 2024</a>.</li>
+   <li>Brasil · <a href="https://bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202610_Texto_de_estatisticas_fiscais.pdf#page=2">Banco Central, juros nominais</a> e <a href="https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/janeiro/presidente-sanciona-orcamento-de-2026-com-foco-em-desenvolvimento-social-e-equilibrio-fiscal">Orçamento da União de 2026</a>. Nos EUA, <a href="https://www.gao.gov/assets/gao-21-515.pdf#page=18">GAO, custos hospitalares</a> e <a href="https://costsofwar.watson.brown.edu/sites/default/files/papers/Peltier-Job-Opportunity-Cost-of-War-2017.pdf#page=6">Garrett-Peltier, empregos</a>.</li>
+   <li>Obra do autor · <a href="../paradoxos/#colecao">Códices I a IX dos Paradoxos Inexoráveis</a> (novembro e dezembro de 2026), Códice III ampliado e Caderno de Aprofundamento, Dossiê Projeto 360X Mundo, O Atlas e a Arca, Diário Oficial nº 062 e Ato nº 92.</li>
   </ul>
-  <p class="mut">Data de revisão deste app: 15/12/2026. Instituições, países e empresas citados não endossam a obra.</p>
+  <p class="mut">Revisão das comparações · dezembro de 2026. A seleção das nove referências e a prioridade de cada simulação são exercícios editoriais. As instituições citadas respondem pelos próprios estudos.</p>
  </div>
 </section>
 
@@ -634,78 +646,83 @@ const selo=k=>`<span class="selo ${k}">${SELO[k]}</span>`;
 const BASE={mil:2887,eua:954,div:2090,bolsas:151940,apd:165.5,ods:4000};
 const DIA=BASE.mil/365;
 const CURAS=[
- {id:'fome',e:'🍞',n:'Fim da fome',b:33,a:93,h:'até 2030',f:'Ceres2030 (2020) · PMA (nov/2025)',k:['fome','comida','alimento','desnutri']},
- {id:'pobreza',e:'🏚️',n:'Fim da pobreza extrema',b:170,a:170,h:'por ano',f:'Sahoo, Niehaus, Blumenstock e Wager',k:['pobreza','miseria','renda']},
- {id:'agua',e:'🚰',n:'Água, saneamento e higiene para todos',b:114,a:114,h:'até 2030',f:'Banco Mundial (2016)',k:['agua','saneamento','esgoto']},
- {id:'educ',e:'📚',n:'Metas de educação (ODS 4)',b:97,a:97,h:'até 2030',f:'UNESCO (2023)',k:['educacao','escola','ensino']},
- {id:'luz',e:'💡',n:'Luz para a África Subsaariana',b:15,a:15,h:'até 2035',f:'AIE (2025)',k:['luz','eletricidade','energia','africa']},
- {id:'cozinha',e:'🔥',n:'Cozinha limpa universal',b:8,a:8,h:'até 2030',f:'AIE (2023)',k:['cozinha','fogao','lenha']},
- {id:'aps',e:'🏥',n:'Atenção primária à saúde (67 países)',b:200,a:328,h:'até 2030',f:'Stenberg et al., Lancet Glob Health (2019)',k:['saude','hospital','medic','primaria','uti']},
- {id:'clima',e:'🌦️',n:'Adaptação climática',b:310,a:365,h:'até 2035',f:'PNUMA, Adaptation Gap Report (2025)',k:['clima','adaptacao','enchente','seca']},
- {id:'bio',e:'🦋',n:'Proteção da biodiversidade',b:200,a:200,h:'até 2030',f:'Marco Global de Biodiversidade, meta 19',k:['biodiversidade','natureza','floresta','especie']}
+ {id:'fome',e:'🍞',n:'Combate à fome',b:33,a:93,h:'até 2030',f:'Ceres2030 (2020) e ONU (2025)',detalhe:['Ceres2030 · média de investimento adicional, incluindo apoio à agricultura familiar','ONU · estimativa para enfrentar a fome até 2030'],k:['fome','comida','alimento','desnutri']},
+ {id:'pobreza',e:'🏚️',n:'Pobreza extrema mundial a 1%',b:304,a:304,h:'Transferências em dólares de 2023. Linha de US$ 2,15/dia em PPC de 2017',f:'Sahoo et al. (2026), extrapolação de 34 países',k:['pobreza','miseria','renda']},
+ {id:'agua',e:'🚰',n:'Água, saneamento e higiene',b:114,a:114,h:'Investimento de capital em 140 países até 2030, sem operação e manutenção',f:'Banco Mundial (2016)',k:['agua','saneamento','esgoto']},
+ {id:'educ',e:'📚',n:'Metas nacionais de educação',b:97,a:97,h:'Lacuna anual em 79 países até 2030',f:'UNESCO (2023)',k:['educacao','escola','ensino']},
+ {id:'luz',e:'💡',n:'Eletricidade na África',b:15,a:15,h:'Investimento médio anual até 2035',f:'AIE, cenário ACCESS (2025)',k:['luz','eletricidade','energia','eletrificacao']},
+ {id:'cozinha',e:'🔥',n:'Acesso à cozinha limpa',b:8,a:8,h:'Investimento anual até 2030',f:'AIE (2023)',k:['cozinha','fogao','lenha']},
+ {id:'aps',e:'🏥',n:'Atenção primária em 67 países',b:200,a:328,h:'Gasto adicional de 2020 a 2030',f:'Stenberg et al. (2019)',detalhe:['Escopo mais restrito de serviços','Escopo mais amplo de serviços'],k:['saude','hospital','medic','primaria','uti']},
+ {id:'clima',e:'🌦️',n:'Adaptação climática',b:310,a:365,h:'Países em desenvolvimento em 2035, preços de 2023',f:'PNUMA (2025)',detalhe:['Custos modelados','Extrapolação de planos nacionais'],k:['clima','adaptacao','enchente','seca']},
+ {id:'bio',e:'🦋',n:'Financiamento da biodiversidade',b:200,a:200,h:'Meta mínima anual de todas as fontes em 2030',f:'Marco Global de Biodiversidade, meta 19',k:['biodiversidade','natureza','floresta','especie']}
 ];
+const totalReferencia=chave=>CURAS.reduce((s,c)=>s+c[chave],0);
+const valorPorDia=valor=>fmt(valor/DIA,1);
+const objetivoPobreza=CURAS.find(c=>c.id==='pobreza').b;
+const metaFome=CURAS.find(c=>c.id==='fome');
+const jurosBrasil='Os juros nominais do setor público consolidado nos 12 meses até setembro de 2026 somaram R$ 1.205 bilhões. A União autorizou R$ 271,3 bilhões para a saúde em 2026. A razão de 4,44 compara períodos e esferas de governo distintos. Não indica verba livre para o SUS.';
 const MEDO=[
- {n:'US$ 2,887 tri',d:'gasto militar mundial em 2025; 2,5% do PIB, 11º ano seguido de alta',f:'SIPRI 2026',s:'f'},
- {n:'US$ 119 bi',d:'gasto com armas nucleares das nove potências em 2025 (+19% em um ano)',f:'ICAN 2026',s:'f'},
- {n:'12.187',d:'ogivas nucleares no mundo em jan/2026; 4.012 instaladas',f:'SIPRI 2026',s:'f'},
- {n:'61',d:'conflitos armados com Estados envolvidos, o maior número desde a 2ª Guerra',f:'SIPRI 2026',s:'f'},
- {n:'US$ 21,81 tri',d:'custo econômico da violência; 10,5% do PIB mundial',f:'GPI 2026',s:'f'},
- {n:'37 horas',d:'de gasto militar igualam um ano inteiro de ajuda mundial para educação',f:'UNESCO 2025',s:'f'},
- {n:'US$ 1,5 tri',d:'pedido dos EUA para 2027, ainda no Congresso (+44% sobre 2026)',f:'CRFB',s:'f'}
+ {n:'US$ 2.887 bi',d:'despesa militar mundial em 2025, equivalente a 2,5% do PIB mundial. Foi o 11º aumento anual consecutivo',f:'SIPRI (2026)',s:'f'},
+ {n:'≈ US$ 119 bi',d:'despesa estimada das nove potências com armas nucleares em 2025',f:'ICAN (2026)',s:'e'},
+ {n:'≈ 12.187',d:'ogivas nucleares no inventário mundial em janeiro de 2026, das quais cerca de 4.012 estavam em forças operacionais',f:'SIPRI Yearbook 2026',s:'e'},
+ {n:'61',d:'conflitos armados ativos envolvendo Estados no recorte do índice',f:'Institute for Economics & Peace, GPI 2026',s:'f'},
+ {n:'US$ 21,81 tri',d:'impacto econômico estimado da violência em 2025, em paridade de poder de compra. Inclui gastos militares',f:'Institute for Economics & Peace, GPI 2026',s:'e'},
+ {n:'37 horas',d:'de despesa militar mundial em 2025 equivalem à ajuda internacional anual para educação',f:'UNESCO (2026)',s:'e'},
+ {n:'US$ 1,5 tri',d:'pedido presidencial de defesa dos EUA para o ano fiscal de 2027. A cifra indica a proposta inicial',f:'Pentágono, proposta de 2026',s:'f'}
 ];
 const FERIDAS=[
- {n:'645 mi',d:'pessoas com fome',f:'SOFI 2026',s:'f'},
- {n:'817 mi',d:'pessoas abaixo de US$ 3 por dia',f:'Banco Mundial 2025',s:'f'},
- {n:'2,1 bi',d:'pessoas sem água potável segura',f:'JMP 2025',s:'f'},
- {n:'655 mi',d:'pessoas sem luz elétrica',f:'SDG7 2026',s:'f'},
- {n:'≈ 11 mi',d:'profissionais de saúde e cuidado faltando até 2030',f:'OMS',s:'e'}
+ {n:'645 milhões',d:'de pessoas em situação de fome em 2025',f:'FAO, SOFI 2026',s:'e'},
+ {n:'811 milhões',d:'de pessoas abaixo de US$ 3 por dia em 2026, em paridade de poder de compra de 2021',f:'Banco Mundial, outubro de 2026',s:'e'},
+ {n:'2,1 bilhões',d:'de pessoas sem serviço de água potável gerido com segurança em 2024',f:'OMS e UNICEF, JMP 2025',s:'e'},
+ {n:'655 milhões',d:'de pessoas sem eletricidade em 2024',f:'Tracking SDG 7 (2026)',s:'e'},
+ {n:'≈ 11 milhões',d:'de profissionais de saúde e cuidado em falta na projeção mundial para 2030',f:'OMS',s:'e'}
 ];
 const PARADOXOS=[
- ['🇺🇸','Códice I','A riqueza que não é dinheiro','Valor de mercado não é caixa: um estoque só vale enquanto não é vendido de uma vez.'],
- ['🇺🇸','Códice I','O bálsamo que pagaria o mundo','Uma fração do que se gasta com defesa e saúde caras cobriria redes básicas de cuidado no mundo.'],
+ ['🇺🇸','Códice I','A riqueza que não é dinheiro','O valor dos ativos depende do preço de mercado. A venda em larga escala pode reduzir o valor obtido.'],
+ ['🇺🇸','Códice I','O bálsamo que pagaria o mundo','O exercício compara o custo inicial da obra com despesas anuais dos EUA. A operação da rede exige financiamento recorrente.'],
  ['🇺🇸','Códice I','Sobra dinheiro, falta gente','O gargalo da saúde é formar e manter profissionais, não só comprar equipamentos.'],
- ['🇧🇷','Códice II','Quatro saúdes e meia em juros','Na comparação do Códice, os juros da dívida superam quatro vezes o orçamento federal da saúde.'],
- ['🇧🇷','Códice II','Metade dos leitos, três quartos do povo','O SUS atende a maioria da população com cerca de metade dos leitos de UTI.'],
- ['🇧🇷','Códice II','Sete dias de dinheiro, uma geração de gente','Dinheiro se libera em dias; intensivistas levam uma década para se formar.'],
- ['🌍','Códice III','Armados e inseguros','O gasto sobe pelo 11º ano e o mundo fica menos pacífico: o dilema da segurança.'],
- ['🌍','Códice III','Bombas mais caras que a fome','Só o gasto nuclear (US$ 119 bi) passa a estimativa anual mais alta contra a fome (US$ 93 bi).'],
+ ['🇧🇷','Códice II','Quatro saúdes e meia em juros',jurosBrasil],
+ ['🇧🇷','Códice II','Metade dos leitos, três quartos do povo','A comparação do Códice usa o cadastro de leitos de 2024. A disponibilidade depende também de pessoal e equipamentos. Usuários de planos podem recorrer ao SUS.'],
+ ['🇧🇷','Códice II','Sete dias de dinheiro, uma geração de gente','A obra teórica equivale a cerca de 7,5 dias dos juros usados no livro. Manter as escalas de trabalho exige formação e retenção de profissionais.'],
+ ['🌍','Códice III','Armados e inseguros','A despesa militar cresceu até 2025. Ameaças também podem impulsionar a despesa. As tendências por si só deixam a direção causal em aberto.'],
+ ['🌍','Códice III','Bombas mais caras que a fome','A ICAN estimou US$ 119 bilhões para arsenais nucleares em 2025. A ONU citou US$ 93 bilhões anuais para enfrentar a fome até 2030. A comparação mostra escala.'],
  ['🌍','Códice III','O recurso mais escasso não é o dinheiro','Faltam confiança, gente formada e decisão política, mais do que verba.'],
- ['🐉','Códice VI','Socialismo de menos de 1 dólar por dia','Na China, a aposentadoria mínima é de 163 yuans por mês; o Exército recebe ≈ 5,2 bi de yuans por dia.'],
- ['🇺🇸','Códice VI','Bombas que custam a fome do mundo','Só as forças nucleares dos EUA custam US$ 94,6 bi por ano, o preço estimado de acabar com a fome.'],
- ['🌍','Códice VI','Quem menos se arma mais morre','A África tem 2% das armas do mundo e 61% das mortes por aids.'],
- ['🐻','Códice VII','O maior país do mundo quer mais terra','Com 17,1 mi km², a Rússia guerreia por menos de 1% de um vizinho 28 vezes menor.'],
- ['💊','Códice VII','O quimioterápico virou míssil','O programa russo contra o câncer cai 91% enquanto defesa e segurança chegam a 44% do orçamento.'],
- ['☢️','Códice VII','Quem entregou a bomba foi invadido','A Ucrânia entregou 1.900 ogivas em 1994 com garantias, inclusive da Rússia, que a invadiu.'],
+ ['🐉','Códice VI','Socialismo de menos de 1 dólar por dia','O Códice contrasta uma aposentadoria básica mensal por pessoa com um orçamento militar nacional. Os denominadores diferem.'],
+ ['🇺🇸','Códice VI','Bombas que custam a fome do mundo','A ICAN estima US$ 69,2 bilhões para o arsenal nuclear dos EUA em 2025. Outros estudos usam escopos diferentes.'],
+ ['🌍','Códice VI','Quem menos se arma mais morre','O Códice compara a participação da África na despesa militar mundial e nas mortes relacionadas à aids. A comparação não estabelece causalidade.'],
+ ['🐻','Códice VII','O maior país do mundo quer mais terra','A área territorial de cada país pouco explica, por si só, os motivos e os custos da invasão russa da Ucrânia.'],
+ ['💊','Códice VII','O quimioterápico virou míssil','O Códice compara uma rubrica de oncologia com defesa e segurança. É preciso acompanhar o orçamento completo para identificar para onde o dinheiro foi.'],
+ ['☢️','Códice VII','Quem entregou a bomba foi invadido','A Ucrânia assinou o Memorando de Budapeste em 1994. A transferência das últimas ogivas estratégicas à Rússia terminou em 1996.'],
  ['🌊','Códice VIII','A Índia leva o nome do rio que ameaça secar','"Índia" vem de Sindhu, o Indo; em 2025 a Índia suspendeu o tratado que divide essas águas.'],
- ['👶','Códice VIII','A bomba cresce, a criança não','Índia e Paquistão: ≈ 360 ogivas e 35% a 40% das crianças pequenas com nanismo por desnutrição.'],
- ['🆘','Códice VIII','A maior crise do mundo cabe em 13 horas de armas','O apelo humanitário do Sudão (US$ 4,2 bi) custa ≈ 13 horas do gasto militar mundial; só 40% chegou.'],
- ['🏥','Códice IX','O hospital ganha do quartel, menos onde o medo governa','Nos 12 maiores, a saúde pública soma ≈ 2,5× as armas; em Rússia, Arábia Saudita, Israel e Índia a conta se inverte.'],
- ['🏭','Códice IX','O maior poluidor tem bandeira, não acionista','16 dos 20 maiores emissores de CO₂ fóssil de 2024 são estatais (InfluenceMap).'],
- ['🔫','Códice IX','A bala paga duas vezes','Nos EUA o imposto paga o arsenal e, pelo Medicaid, 52% da internação dos baleados; a prevenção recebe ≈ 14 minutos de Pentágono por ano.'],
- ['💸','Códice IX','O SUS mais caro do mundo é o de um país sem SUS','O governo dos EUA gasta ≈ US$ 7.263 por pessoa em saúde, mais que o gasto total de 11 de 12 países universais (OMS, 2023).']
+ ['👶','Códice VIII','A bomba cresce, a criança não','Em janeiro de 2026 o SIPRI estimava 190 ogivas na Índia e 170 no Paquistão, cerca de 360 no conjunto. O livro contrasta os arsenais com a baixa estatura para a idade em crianças menores de cinco anos.'],
+ ['🆘','Códice VIII','A maior crise do mundo cabe em 13 horas de armas','O apelo para o Sudão usado no livro, de US$ 4,2 bilhões, equivale a cerca de 13 horas da despesa militar mundial de 2025. O apelo cobre apenas parte das necessidades.'],
+ ['🏥','Códice IX','O hospital ganha do quartel, menos onde o medo governa','O Códice compara a saúde pública e a despesa militar em doze países. O resultado depende da seleção, do período e da definição de gasto público.'],
+ ['🏭','Códice IX','O maior poluidor tem bandeira, não acionista','Na base Carbon Majors de 2024, 16 dos 20 produtores com mais emissões de CO₂ atribuídas à produção fóssil eram estatais.'],
+ ['🔫','Códice IX','A bala paga duas vezes','Nos EUA, pacientes cobertos pelo Medicaid responderam por cerca de 52% dos custos das internações iniciais por ferimentos a bala em 2016 e 2017, segundo o GAO.'],
+ ['💸','Códice IX','O SUS mais caro do mundo é o de um país sem SUS','O volume compara gasto público por pessoa nos EUA com gasto total por pessoa em doze países. Cobertura, preços e resultados exigem indicadores próprios.']
 ];
 const DX=[
- ['VI','🇺🇸','EUA','Diarreia Paradoxal','US$ 954 bi em armas; ajuda externa cortada pela metade.'],
- ['VI','🇨🇳','China','Broncoaspiração + Diarreia','31 anos seguidos de alta militar; 109 jornalistas presos.'],
- ['VI','🇰🇵','Coreia do Norte','Broncoaspiração Fecaloide','≈ 60 ogivas e 4 em cada 10 pessoas com fome.'],
- ['VI','🇨🇺','Cuba','Diarreia Hoteleira','Hotéis vazios recebem 12× o que vai para saúde e escola.'],
- ['VI','🇪🇺','União Europeia','Paralisia Catatônica e Mutismo Acinético','Fala, mas não age.'],
- ['VI','🇧🇷','Brasil','Bipolaridade Geopolítica','Sem lado, apoia todos e não resolve. (Sentido figurado de oscilar entre polos.)'],
- ['VI','🇺🇳','ONU','Omissa e Anúrica','Seis vetos sobre Gaza; orçamento cortado em 15%.'],
- ['VI','🕍','Israel · Irã · Iraque','Fé Fecaloide e Encefalopatia Diarreica','US$ 218 bi em armas na região em 2025.'],
- ['VI','⚠️','Hamas','Alucinação Religiosa Diarreica','7/10/2023; Gaza com ≈ 74.800 mortos. Sunita, armado pelo Irã xiita.'],
- ['VI','🌍','África (vítima)','Choque Hemorrágico','2% das armas e 61% das mortes por aids. Não causou a doença.'],
- ['VI','🦘','Austrália','Remissão com Sequela','8º IDH do mundo, mas com a ferida dos povos aborígenes.'],
- ['VII','🐻','Rússia (Kremlin)','Acromegalia Imperial com Delírio Persecutório','17,1 mi km² e ainda cresce nas extremidades; câncer −91%, defesa 44% do orçamento.'],
- ['VII','🇺🇦','Ucrânia (vítima)','Politrauma com Glasgow 15','Atingida por todos os lados, mas acordada, orientada e lutando.'],
+ ['VI','🇺🇸','EUA','Diarreia Paradoxal','US$ 954 bilhões em despesa militar em 2025, segundo o SIPRI.'],
+ ['VI','🇨🇳','China','Broncoaspiração + Diarreia','31 aumentos anuais consecutivos na despesa militar até 2025, segundo o SIPRI.'],
+ ['VI','🇰🇵','Coreia do Norte','Broncoaspiração Fecaloide','O SIPRI estimou cerca de 60 ogivas em janeiro de 2026.'],
+ ['VI','🇨🇺','Cuba','Diarreia Hoteleira','O livro compara investimentos em turismo, saúde e educação com escopos distintos.'],
+ ['VI','🇪🇺','União Europeia','Promessas na sala de espera','Quais compromissos de ajuda chegaram aos destinatários no prazo anunciado?'],
+ ['VI','🇧🇷','Brasil · política externa','Mediação em observação','Para avaliar uma mediação, confira a proposta, a resposta das partes e os efeitos para os civis.'],
+ ['VI','🇺🇳','ONU','Omissa e Anúrica','O volume discute o impacto dos vetos sobre a resposta à crise em Gaza.'],
+ ['VI','🌐','Israel · Irã · Iraque · decisões de governo','O custo regional da escalada','O SIPRI estimou US$ 218 bilhões de despesa militar para todo o Oriente Médio em 2025.'],
+ ['VI','⚠️','Hamas · comando armado','Civis sob risco','O Códice discute os ataques de 7 de outubro de 2023 e a guerra em Gaza.'],
+ ['VI','🌍','África · financiamento da saúde','O que a média esconde','O gasto militar continental e os dados de saúde de algumas regiões usam recortes distintos. Compare o acesso aos serviços por território.'],
+ ['VI','🦘','Austrália','Remissão com Sequela','O desenvolvimento médio do país pode ocultar desigualdades que afetam os povos originários.'],
+ ['VII','🐻','Rússia (Kremlin)','Acromegalia Imperial com Delírio Persecutório','O Códice discute expansão territorial e prioridades do orçamento russo.'],
+ ['VII','🇺🇦','Ucrânia · proteção civil','Reconstrução em curso','A recuperação de uma moradia inclui serviços essenciais e o direito de escolher quando voltar em segurança.'],
  ['VIII','🇮🇳','Índia (governo)','Hipertensão Nacionalista com Retenção Hídrica','A pressão sobe a cada crise e segura a água que devia correr ao vizinho.'],
- ['VIII','🇵🇰','Paquistão (governo e militares)','Dependência Transfusional com Marca-passo Nuclear','24º programa do FMI; ≈ 170 ogivas.'],
- ['VIII','🇸🇩','Sudão (Exército × RSF)','Coagulação Intravascular Disseminada','Sangra e coagula em 13 dos 18 estados; ≈ 14 mi deslocados.'],
- ['VIII','🪙','Quem arma o Sudão de fora','Vetor Assintomático','Não adoece, nega a infecção e transmite a doença: o ouro sai, a arma entra.'],
- ['IX','😰','Governos do medo (Rússia, Arábia Saudita, Israel, Índia)','Hiperativação Simpática Crônica','Luta-ou-fuga permanente: gastam mais em armas do que em saúde pública.'],
- ['IX','🇪🇺','Bem-estar em rearmamento (Europa)','Homeostase com Taquicardia de Esforço','Ainda cuida de si, mas o coração dispara: Alemanha +24%, Espanha +50%.'],
+ ['VIII','🇵🇰','Paquistão (governo e militares)','Dependência Transfusional com Marca-passo Nuclear','O SIPRI estimou cerca de 170 ogivas em janeiro de 2026.'],
+ ['VIII','🇸🇩','Sudão (Exército × RSF)','Coagulação Intravascular Disseminada','O Códice descreve os deslocamentos de civis durante o conflito.'],
+ ['VIII','🪙','Sudão · cadeias de abastecimento','A rota invisível','Vínculos entre comércio de ouro e financiamento da guerra exigem evidências específicas para cada transação.'],
+ ['IX','😰','Orçamentos de Rússia, Arábia Saudita, Israel e Índia','Hiperativação Simpática Crônica','Na comparação histórica do livro, a despesa militar supera a saúde pública nos países selecionados.'],
+ ['IX','🇪🇺','Bem-estar em rearmamento (Europa)','Homeostase com Taquicardia de Esforço','Alta real da despesa militar em 2025 segundo o SIPRI. Alemanha +24% e Espanha +50%.'],
  ['IX','📈','Mercado sem regra','Anabolismo sem Freio','Inova e alimenta o corpo; sem controle, o crescimento vira tumor.'],
- ['IX','🛢️','Petroleiras estatais','Tabagismo de Estado','16 dos 20 maiores emissores de CO₂ fóssil são estatais.']
+ ['IX','🛢️','Petroleiras estatais','Tabagismo de Estado','Em 2024, 16 dos 20 produtores com maior emissão atribuída na base Carbon Majors eram estatais.']
 ];
 const TABUA=[
  ['VI','O Cruzamento do Medo · China, EUA, Oriente Médio, África, Austrália',['Quem mais venceu a pobreza mais aumenta as armas','Socialismo de menos de 1 dólar por dia','O povo sem voz no país do povo','O Nobel morre preso, o arsenal cresce','Bombas que custam a fome do mundo','A corrida em que os dois perdem','Quem mais teme menos ajuda','Broncoaspiração fecaloide','Guerra de Deus entre irmãos de Abraão','Petróleo sobrando, confiança faltando','Líderes do medo, líderes presos','O arsenal teme a caneta','A paz é a defesa que soma','O medo se paga com a vida de quem não teme ninguém','Nenhum paciente aceita o tratamento','Quem menos se arma mais morre','Os piratas fizeram melhor que os nobres','O mártir é sempre o filho dos outros','Inimigos na teologia, aliados no ódio'],34],
@@ -722,7 +739,7 @@ const FRENTES=[
  {e:'🕊️',n:'Mediação e paz',prova:'D2 · Bifurcação (com Terra) e D4 · Militarização (com Vida)',tec:['Tratados de controle de armas e decisão humana sobre o uso da força, sobretudo a nuclear','Diplomacia científica e canais de segurança de IA entre potências','Mediação comunitária e justiça restaurativa contra a violência urbana'],mag:'A arena no lugar da guerra: a vontade de conquistar vai para as Olimpíadas Mágicas. Dois sistemas, uma só Mesa.',hoje:'Antes de responder a uma irritação hoje, espere 60 segundos.'}
 ];
 const OBRA=[
- ['⚡ Luz e cozinha limpa',27,'ninguém sem eletricidade; ≈ 1 bi sem cozinha limpa','ninguém sem cozinha limpa (meta da AIE: 2040)'],
+ ['⚡ Luz e cozinha limpa',27,'ninguém sem eletricidade; ≈ 1 bi sem cozinha limpa','ninguém sem cozinha limpa'],
  ['🌐 Internet para todos',270,'quase ninguém fora da rede (acesso pago)','manutenção e habilidades'],
  ['🏫 Escolas',97,'quase ninguém fora do ensino básico','a primeira geração inteira formada'],
  ['🏥 Saúde e formação',371,'metade da falta de profissionais formada','falta de profissionais perto de zero'],
@@ -758,7 +775,7 @@ const COMPROMISSOS=[
  ['coragem','🦁 Fiz uma coisa certa que eu estava adiando por medo',10],
  ['verdade','🔍 Conferi uma informação antes de repassar',5],
  ['cuidado','🩺 Cuidei de alguém com atenção inteira',10],
- ['missao','☀️ Cumpri a missão da Mensagem de hoje',10],
+ ['missao','☀️ Cumpri a missão de hoje ou uma ação solidária de minha escolha',10],
  ['honra','🛡️ Usei o HONRA numa decisão',10],
  ['clareza','✨ Converti um “não quero” em “quero” e num plano',5],
  ['golpe','🚨 Recusei pressa, segredo ou pagamento suspeito',10]
@@ -769,7 +786,7 @@ const FE_GOLPE=['<b>Cobrança</b>: pedem dinheiro para liberar bênção, cura, 
 const MAPA_NAO={guerra:'paz verificável: tratados com inspeção, mediação e a coragem de negociar',corrupcao:'transparência: contas abertas, responsáveis identificados e resultado medido',corrupção:'transparência: contas abertas, responsáveis identificados e resultado medido',fome:'comida no prato de todos: renda mínima, merenda e menos desperdício',pobreza:'renda e trabalho digno para todos, com piso garantido',golpe:'segurança financeira: decisões lentas, conferidas e com testemunha',medo:'coragem com clareza: um passo pequeno, conferido e possível hoje',violencia:'convivência segura: polícia inteligente, escola, emprego e mediação',violência:'convivência segura: polícia inteligente, escola, emprego e mediação',mentira:'verdade conferida: fonte, data e contexto antes de compartilhar',injustica:'justiça que alcança todos, rápida e igual',injustiça:'justiça que alcança todos, rápida e igual',desigualdade:'oportunidade real para todos, com teto para o dinheiro e sem teto para a honra',solidao:'vínculos de verdade: uma conversa inteira por dia',solidão:'vínculos de verdade: uma conversa inteira por dia',caos:'organização simples: uma lista, um próximo passo, um horário',preguica:'energia bem gasta: começar por 5 minutos',preguiça:'energia bem gasta: começar por 5 minutos',doenca:'saúde: prevenção, sono, movimento e cuidado no tempo certo',doença:'saúde: prevenção, sono, movimento e cuidado no tempo certo',arma:'segurança que constrói: cuidado, escola e emprego',armas:'segurança que constrói: cuidado, escola e emprego',odio:'respeito firme, mesmo na discordância',ódio:'respeito firme, mesmo na discordância',ignorancia:'conhecimento aberto e perguntas bem feitas',ignorância:'conhecimento aberto e perguntas bem feitas'};
 
 /* ======================= ABAS ======================= */
-const ABAS=[['inicio','🏠 Início','Comece aqui: o relógio do medo e o mapa do app.'],['contraste','⚖️ Medo × Coragem','A realidade do medo lado a lado com o que a coragem construiria.'],['prontuario','🩺 Prontuário','O diagnóstico de cada governo e os paradoxos nº 34 a 70 (Códices VI a VIII).'],['simulador','🧮 Simulador','Quanto do medo vira cura? As nove curas do Códice III.'],['solucoes','🛠️ Soluções','Tecnologia + magia: seis Frentes da Arca e a Construção Humana.'],['mundo','🌍 Mundo 360X','12 temas, 6 desfechos, 4 mundos: o Mapa das Provas.'],['honra','🛡️ Honra','Bússola da Honra e a Política da Justiça Justa.'],['hoje','☀️ Mensagens','Mensagens que Importam: a folha do dia, a missão e a âncora.'],['mente','✨ Mentalidade','Ideias da Lei da Atração com o freio da ciência, para pessoas e para a IA.'],['indole','🏢 Índole','A base da índole empresarial: honra, mérito e 30/30/30/10.'],['fe','📖 Fé com inteligência','Contra a ignorância religiosa e os golpes em nome da fé.'],['agente','🤖 Agente','O Agente Códice 360X, offline, e o kit para Claude ou ChatGPT.'],['carta','📜 Carta','A Carta da Nova Era: pacífica, voluntária, transparente, provada.'],['codice','📕 Códice Vivo','Realmetaverso Códice Vivo acoplado: a obra inteira, a Biblioteca 360X e os PDFs, dentro do app.'],['caderno','🖍️ Caderno','Seus destaques, notas, nível e conquistas.']];
+const ABAS=[['inicio','🏠 Início','Comece aqui: o relógio do medo e o mapa do app.'],['contraste','⚖️ Medo × Coragem','A realidade do medo lado a lado com o que a coragem construiria.'],['prontuario','🩺 Prontuário','Sátira e os paradoxos nº 34 a 81 (Códices VI a IX).'],['simulador','🧮 Simulador','Compare nove referências e ajuste as prioridades.'],['solucoes','🛠️ Soluções','Tecnologia + magia: seis Frentes da Arca e a Construção Humana.'],['mundo','🌍 Mundo 360X','12 temas, 6 desfechos, 4 mundos: o Mapa das Provas.'],['honra','🛡️ Honra','Bússola da Honra e a Política da Justiça Justa.'],['hoje','☀️ Mensagens','Mensagens que Importam: a folha do dia, a missão e a âncora.'],['mente','✨ Mentalidade','Ideias da Lei da Atração com o freio da ciência, para pessoas e para a IA.'],['indole','🏢 Índole','A base da índole empresarial: honra, mérito e 30/30/30/10.'],['fe','📖 Fé com inteligência','Contra a ignorância religiosa e os golpes em nome da fé.'],['agente','🤖 Agente','O Agente Códice 360X, offline, e o kit para Claude ou ChatGPT.'],['carta','📜 Carta','A Carta da Nova Era: pacífica, voluntária, transparente, provada.'],['codice','📕 Códice Vivo','Realmetaverso Códice Vivo acoplado: a obra inteira, a Biblioteca 360X e os PDFs, dentro do app.'],['caderno','🖍️ Caderno','Seus destaques, notas, nível e conquistas.']];
 $('#abas').innerHTML=ABAS.map(([id,t])=>`<a href="#${id}" data-aba="${id}">${t}</a>`).join('');
 $('#mapaModulos').innerHTML=ABAS.slice(1).map(([id,t,d])=>`<a class="card" style="text-decoration:none;color:inherit" href="#${id}"><h3>${t}</h3><div class="mut">${d}</div></a>`).join('');
 function rota(){const id=(location.hash||'#inicio').slice(1).split('?')[0];const alvo=ABAS.some(a=>a[0]===id)?id:'inicio';$$('section.aba').forEach(s=>s.classList.toggle('on',s.id===alvo));$$('#abas a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.aba===alvo)&&a.setAttribute('aria-current','page'));const at=$(`#abas a[data-aba="${alvo}"]`);if(at)at.scrollIntoView({block:'nearest',inline:'center'});window.scrollTo(0,0);if(typeof visita==='function'&&$('#medalhas'))try{visita(alvo)}catch(e){}}
@@ -801,21 +818,20 @@ relogio();setInterval(relogio,1000);
 const cardNum=(o,cls)=>`<div class="card ${cls}"><div class="num">${o.n}</div><div>${o.d} ${selo(o.s)}</div><div class="mut">${o.f}</div></div>`;
 $('#colMedo').innerHTML=MEDO.map(o=>cardNum(o,'medo')).join('')+'<h3 style="margin-top:1rem">🩸 As feridas que continuam abertas</h3>'+FERIDAS.map(o=>cardNum(o,'medo')).join('');
 const coragem=[
- {n:'4 a 12 dias',d:'de gasto militar pagam um ano inteiro de combate à fome, conforme a estimativa',f:'cálculo do Códice III sobre SIPRI, Ceres2030 e PMA',s:'e'},
- {n:'US$ 209 bi',d:'10% dos dividendos de um ano pagariam toda a pobreza extrema (US$ 170 bi) e sobrariam US$ 39 bi para a fome',f:'Capital Group 2026; Sahoo et al. 2026',s:'e'},
- {n:'até maio ou junho',d:'o que o mundo gasta com armas até o fim de maio (ou junho, na estimativa alta) pagaria um ano das nove curas (US$ 1.147 a 1.390 bi)',f:'Códice III ampliado',s:'e'},
- {n:'≈ US$ 893 bi/ano',d:'Construção Humana: luz, internet, escolas, saúde, Tele-UTI e moradia, com metas para 2036 e 2046',f:'Códice IV',s:'e'},
- {n:'19,2 × 6,9',d:'empregos por US$ 1 milhão: ensino básico contra defesa. O mesmo dólar gera quase três vezes mais trabalho na escola',f:'PERI/UMass 2017',s:'f'},
- {n:'1 dia',d:'de gasto militar (US$ 7,91 bi) paga 5 anos de Tele-UTI na escala do Códice IV (US$ 1,5 bi/ano)',f:'cálculo deste app',s:'e'},
+ {n:valorPorDia(metaFome.b)+' ou '+valorPorDia(metaFome.a)+' dias',d:'equivalência dos US$ 33 bilhões anuais do Ceres2030 e dos US$ 93 bilhões citados pela ONU. As metas e os estudos diferem',f:'Ceres2030 (2020), ONU (2025) e SIPRI (2026)',s:'e'},
+ {n:'US$ '+fmt(BASE.div/10)+' bi',d:'10% dos dividendos globais estimados para 2025 equivalem a cerca de '+fmt(BASE.div/10/objetivoPobreza*100)+'% dos US$ '+fmt(objetivoPobreza)+' bilhões anuais do modelo de pobreza a 1%. A comparação usa dólares de anos diferentes',f:'Capital Group e Sahoo et al. (2026)',s:'e'},
+ {n:valorPorDia(totalReferencia('b'))+' ou '+valorPorDia(totalReferencia('a'))+' dias',d:'equivalência das somas aritméticas dos cenários A e B. As nove referências têm horizontes diferentes e podem se sobrepor',f:'Simulador 360X e SIPRI (2026)',s:'e'},
+ {n:'US$ 881,28 bi/ano',d:'com a base da WFE. O cenário histórico de US$ 893 bilhões do Códice IV adotou outra capitalização. Ambos pressupõem uma retirada anual de 4% do fundo',f:'Códice IV, WFE e SIPRI (2026)',s:'e'},
+ {n:'19,2 e 6,9',d:'empregos diretos e indiretos estimados por US$ 1 milhão no ensino básico e na defesa federal dos EUA, respectivamente, com dados de 2015',f:'Garrett-Peltier (2017)',s:'e'},
+ {n:'1 dia',d:'a média diária de US$ 7,91 bilhões equivale a pouco mais de cinco anos do custeio hipotético da tele-UTI a US$ 1,5 bilhão por ano',f:'Cenário histórico do Códice IV',s:'e'},
  {n:'Coragem',d:'não é falta de medo: é decidir com clareza apesar dele, com honra e com prova',f:'leitura do autor',s:'s'}
 ];
 $('#colCoragem').innerHTML=coragem.map(o=>cardNum(o,'coragem')).join('');
-let est='baixa';
+let est=null;
 function barrasDias(){const l=CURAS.map(c=>({...c,v:est==='alta'?c.a:c.b})).sort((x,y)=>x.v-y.v);const max=Math.max(...l.map(c=>c.v/DIA));
  $('#barrasDias').innerHTML=l.map(c=>{const d=c.v/DIA;return `<div class="linha"><span>${c.e} ${c.n}</span><span class="trilho"><span class="enche" style="width:${(d/max*100).toFixed(1)}%"></span></span><b>${fmt(d,1)} d</b></div>`}).join('');
- const tot=l.reduce((s,c)=>s+c.v,0);$('#somaDias').textContent=`Soma das nove (ordem de grandeza, com sobreposições): US$ ${fmt(tot)} bi ≈ ${fmt(tot/DIA)} dias de gasto militar, ${fmt(tot/BASE.mil*100,1)}% de um ano de medo.`;$('#lblEst').textContent=est}
-$$('[data-est]').forEach(b=>b.onclick=()=>{est=b.dataset.est;$$('[data-est]').forEach(x=>x.classList.toggle('ouro',x===b));barrasDias()});
-barrasDias();
+ const tot=l.reduce((s,c)=>s+c.v,0);$('#somaDias').textContent=`A soma de referência é de US$ ${fmt(tot)} bilhões, equivalente a ${valorPorDia(tot)} dias ou ${fmt(tot/BASE.mil*100,1)}% da despesa militar de 2025. Há sobreposições e as metas têm prazos diferentes.`;$('#lblEst').textContent=est==='alta'?'B':'A';$$('[data-est]').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.est===est));b.classList.toggle('ouro',b.dataset.est===est)})}
+$$('[data-est]').forEach(b=>b.onclick=()=>{S.est=b.dataset.est;sim()});
 // Manter cada cartão no DOM preserva as referências da busca e do marca-texto.
 $('#dxLeitos').innerHTML=DX.map(d=>`<div class="card" data-codice="${d[0]}"><div class="kicker">Códice ${d[0]} · ${d[1]} ${d[2]}</div><h3>${d[3]}</h3><div>${d[4]}</div></div>`).join('');
 function dxRender(c){
@@ -828,29 +844,58 @@ function mostraTrecho(el){
  el.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
 }
 dxRender('');$('#dxFiltro').addEventListener('click',e=>{const b=e.target.closest('button');if(b)dxRender(b.dataset.c)});
-$('#dxTabua').innerHTML=TABUA.map(([c,t,l,n0])=>`<details class="card"><summary><b>Códice ${c}</b> · ${t} · nº ${n0} a ${n0+l.length-1}</summary><ol start="${n0}">${l.map(x=>`<li>${x}</li>`).join('')}</ol></details>`).join('');
+$('#dxTabua').innerHTML=TABUA.map(([c,t,l,n0])=>`<details class="card"><summary><b>Códice ${c}</b> · ${t} · nº ${n0} a ${n0+l.length-1}</summary><ol start="${n0}">${l.map((x,i)=>`<li>${x} · <a href="../paradoxos/equilibrio/#p${n0+i}">Revisar ${n0+i}</a></li>`).join('')}</ol></details>`).join('');
 $('#paradoxos').innerHTML=PARADOXOS.map(p=>`<div class="card"><div class="kicker">${p[0]} ${p[1]}</div><h3>${p[2]}</h3><div>${p[3]}</div></div>`).join('');
 
 /* ======================= SIMULADOR ======================= */
-const S=get('sim',{mil:10,div:10,fun:0,ren:4,est:'baixa',ord:CURAS.map(c=>c.id)});
-function simula(st=S){const verba=st.mil/100*BASE.mil+st.div/100*BASE.div+st.fun/100*BASE.bolsas*st.ren/100;let resto=verba;const linhas=st.ord.map((id,i)=>{const c=CURAS.find(x=>x.id===id);const custo=st.est==='alta'?c.a:c.b;const pago=Math.min(custo,Math.max(0,resto));resto-=pago;return {c,custo,pago,pr:i+1,pct:custo?pago/custo:0}});const total=linhas.reduce((s,l)=>s+l.custo,0),pago=linhas.reduce((s,l)=>s+l.pago,0);return {verba,linhas,total,pago,inteiras:linhas.filter(l=>l.pct>=.9999).length,cob:total?pago/total:0,dias:verba/DIA,sobra:Math.max(0,verba-total)}}
-function sim(){['mil','div','fun','ren'].forEach(k=>{$('#s'+k[0].toUpperCase()+k.slice(1)).value=S[k]});$('#sEst').value=S.est;
- $('#vMil').textContent=S.mil+'%';$('#vDiv').textContent=S.div+'%';$('#vFun').textContent=S.fun+'%';$('#vRen').textContent=S.ren+'% a.a.';
- const r=simula();$('#rVerba').textContent=fmt(r.verba,1);$('#rDias').textContent=fmt(r.dias,1);$('#rCuras').textContent=r.inteiras;$('#rCob').textContent=fmt(r.cob*100,0)+'%';
- $('#rFrase').innerHTML=r.inteiras===9?`🌅 Com essa verba, as nove curas são pagas e ainda sobram <b>US$ ${fmt(r.sobra,1)} bi</b> por ano.`:r.verba<=0?'🛡️ Sem verba redirecionada, o medo continua com tudo.':`🕊️ Essa verba paga <b>${r.inteiras} de 9</b> curas por inteiro e cobre <b>${fmt(r.cob*100,0)}%</b> do pacote. Faltam US$ ${fmt(r.total-r.pago,1)} bi por ano.`;
- $('#tCuras').innerHTML=r.linhas.map((l,i)=>`<tr><td class="prio"><b>${l.pr}</b><button data-sobe="${i}" aria-label="Subir ${esc(l.c.n)}" ${i?'':'disabled'}>▲</button><button data-desce="${i}" aria-label="Descer ${esc(l.c.n)}" ${i<8?'':'disabled'}>▼</button></td><td>${l.c.e} ${l.c.n}<div class="mut">${l.c.h} · ${l.c.f}</div></td><td>US$ ${fmt(l.custo)} bi</td><td>${fmt(l.custo/DIA,1)}</td><td>US$ ${fmt(l.pago,1)} bi</td><td class="${l.pct>=.9999?'ok':l.pct>0?'parc':'sem'}">${l.pct>=.9999?'✅ paga':l.pct>0?'◐ '+fmt(l.pct*100,0)+'%':'— sem verba'}</td></tr>`).join('');
+const ordemPadrao=CURAS.map(c=>c.id);
+const S=get('sim',{mil:10,div:10,fun:0,ren:4,est:'baixa',ord:ordemPadrao});
+S.ord=[...new Set([...(Array.isArray(S.ord)?S.ord:[]),...ordemPadrao])].filter(id=>ordemPadrao.includes(id));
+const exibirParcela=p=>p>=1?'100%':p<=0?'0%':p>=.9995?'mais de 99,9%':p<.0005?'menos de 0,1%':fmt(p*100,1)+'%';
+const criterio=st=>st.est==='alta'?'B':'A';
+const planoIV={mil:20,div:0,fun:5,ren:4};
+const plano360={mil:10,div:10,fun:0,ren:4};
+const planoPaz={mil:10,div:0,fun:0,ren:4};
+function simula(st=S){
+ const militar=st.mil/100*BASE.mil,dividendos=st.div/100*BASE.div,retirada=st.fun/100*BASE.bolsas*st.ren/100;
+ const verba=militar+dividendos+retirada;
+ let resto=verba;
+ const linhas=st.ord.map((id,i)=>{
+  const c=CURAS.find(x=>x.id===id),custo=st.est==='alta'?c.a:c.b;
+  const pago=resto>=custo-1e-9?custo:Math.max(0,resto);
+  resto-=pago;
+  return {c,custo,pago,pr:i+1,pct:pago/custo};
+ });
+ const total=linhas.reduce((s,l)=>s+l.custo,0),pago=linhas.reduce((s,l)=>s+l.pago,0);
+ return {militar,dividendos,retirada,verba,linhas,total,pago,inteiras:linhas.filter(l=>l.pago===l.custo).length,cob:total?pago/total:0,dias:verba/DIA,sobra:Math.max(0,verba-total)}
+}
+function sim(){
+ if(S.est!==est){est=S.est;barrasDias()}
+ ['mil','div','fun','ren'].forEach(k=>{$('#s'+k[0].toUpperCase()+k.slice(1)).value=S[k]});$('#sEst').value=S.est;
+ $('#vMil').textContent=S.mil+'%';$('#vDiv').textContent=S.div+'%';$('#vFun').textContent=fmt(S.fun,1)+'%';$('#vRen').textContent=fmt(S.ren,1)+'% a.a.';
+ const r=simula();$('#rVerba').textContent=fmt(r.verba,2);$('#rDias').textContent=fmt(r.dias,1);$('#rCuras').textContent=r.inteiras;$('#rCob').textContent=exibirParcela(r.cob);
+ $('#rFontes').textContent=`Bases de 2025, em US$ bilhões. Despesa militar de 2.887 × ${S.mil}% = ${fmt(r.militar,2)}. Dividendos de 2.090 × ${S.div}% = ${fmt(r.dividendos,2)}. Capitalização de 151.940 × ${fmt(S.fun,1)}% × ${fmt(S.ren,1)}% = ${fmt(r.retirada,2)}. Os cálculos usam valores sem arredondar.`;
+ $('#rFrase').innerHTML=`Cenário ${criterio(S)} · US$ ${fmt(r.total)} bilhões em referências. ${r.inteiras===CURAS.length?`A alocação alcança os nove valores. Saldo simulado de US$ ${fmt(r.sobra,2)} bilhões.`:`Restam US$ ${fmt(r.total-r.pago,2)} bilhões sem alocação.`}`;
+ $('#tCuras').innerHTML=r.linhas.map((l,i)=>`<tr><td class="prio"><b>${l.pr}</b><button data-sobe="${i}" aria-label="Subir ${esc(l.c.n)}" ${i?'':'disabled'}>▲</button><button data-desce="${i}" aria-label="Descer ${esc(l.c.n)}" ${i<r.linhas.length-1?'':'disabled'}>▼</button></td><td>${l.c.e} ${l.c.n}<div class="mut">${l.c.h} · ${l.c.f}${l.c.detalhe?' · '+l.c.detalhe[S.est==='alta'?1:0]:''}</div></td><td>US$ ${fmt(l.custo)} bi</td><td>${valorPorDia(l.custo)}</td><td>US$ ${fmt(l.pago,2)} bi</td><td class="${l.pct===1?'ok':l.pct>0?'parc':'sem'}">${exibirParcela(l.pct)}</td></tr>`).join('');
  set('sim',S);try{if(r.inteiras===9&&!ST.curas9){ST.curas9=true;set('estado',ST);checa()}}catch(e){}}
 [['sMil','mil'],['sDiv','div'],['sFun','fun'],['sRen','ren']].forEach(([i,k])=>$('#'+i).addEventListener('input',e=>{S[k]=+e.target.value;sim()}));
 $('#sEst').onchange=e=>{S.est=e.target.value;sim()};
 $('#tCuras').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+(b.dataset.sobe??b.dataset.desce);const j=b.dataset.sobe!==undefined?i-1:i+1;if(j<0||j>8)return;[S.ord[i],S.ord[j]]=[S.ord[j],S.ord[i]];sim()});
-$('#bPlano360').onclick=()=>{Object.assign(S,{mil:10,div:10,fun:0,ren:4});sim();toast('Plano 360X: 10% + 10%')};
-$('#bDizimo').onclick=()=>{Object.assign(S,{mil:10,div:0,fun:0,ren:4});sim();toast('Dízimo da Paz: 10% do gasto militar')};
-$('#bCodiceIV').onclick=()=>{Object.assign(S,{mil:20,div:0,fun:5,ren:4});sim();toast('Códice IV: 20% + fundo de 5% a 4% a.a.')};
+$('#bPlano360').onclick=()=>{Object.assign(S,plano360);sim();toast('Plano 360X · 10% da despesa militar e 10% dos dividendos')};
+$('#bDizimo').onclick=()=>{Object.assign(S,planoPaz);sim();toast('Dízimo da Paz · 10% da despesa militar')};
+$('#bCodiceIV').onclick=()=>{Object.assign(S,planoIV);sim();toast('Códice IV com a base WFE · US$ 881,28 bilhões por ano')};
 sim();
-function conta(){const v=+$('#cValor').value||0;const d=v/DIA;const dt=new Date(2025,0,1);dt.setDate(dt.getDate()+Math.max(0,Math.round(d)-1));$('#cRes').innerHTML=`US$ ${fmt(v,1)} bi/ano = <b>${fmt(d,2)} dias</b> (${fmt(d*24,1)} horas) de gasto militar mundial. Contando de 1º de janeiro, estaria pago em <b>${dt.toLocaleDateString('pt-BR')}</b>. ${selo('e')}`}
+function conta(){
+ const v=$('#cValor').valueAsNumber;
+ if(!Number.isFinite(v)||v<0||!Number.isFinite(v/DIA*24)){$('#cRes').textContent='Digite um valor válido a partir de zero.';return}
+ const d=v/DIA;
+ const dt=new Date(Date.UTC(2025,0,1)+Math.max(0,Math.ceil(d)-1)*86400000);
+ const data=d>0&&Number.isFinite(dt.getTime())?` Na escala iniciada em 1º de janeiro de 2025, esse total seria alcançado no dia ${dt.toLocaleDateString('pt-BR',{timeZone:'UTC'})}.`:'';
+ $('#cRes').innerHTML=`US$ ${fmt(v,2)} bi equivalem a <b>${fmt(d,2)} dias</b> (${fmt(d*24,1)} horas) de despesa militar mundial de 2025.${data} ${selo('e')}`
+}
 $('#cValor').oninput=conta;conta();
 const EMP=[['Defesa (referência)',6.9],['Energia eólica',8.4],['Energia solar',9.5],['Energia limpa (média)',9.8],['Infraestrutura',9.8],['Eficiência energética',10.6],['Ensino superior',11.2],['Saúde',14.3],['Educação (média)',15.2],['Ensino básico',19.2]];
-function emp(){const v=+$('#eValor').value||0;$('#eBarras').innerHTML=EMP.map(([n,k],i)=>`<div class="linha"><span>${n}</span><span class="trilho"><span class="enche ${i?'':'m'}" style="width:${k/19.2*100}%"></span></span><b>${fmt(v*k,0)} mil</b></div>`).join('')}
+function emp(){const v=$('#eValor').valueAsNumber;if(!Number.isFinite(v*19.2)||v<0){$('#eBarras').textContent='Digite um valor válido a partir de zero.';return}$('#eBarras').innerHTML=EMP.map(([n,k],i)=>`<div class="linha"><span>${n}</span><span class="trilho"><span class="enche ${i?'':'m'}" style="width:${v>0?k/19.2*100:0}%"></span></span><b>${fmt(v*k,1)} mil</b></div>`).join('')}
 $('#eValor').oninput=emp;emp();
 
 /* ======================= SOLUÇÕES ======================= */
@@ -954,59 +999,94 @@ DESCRIÇÃO: Mostra a realidade do medo e o contraste da coragem, mede soluçõe
 
 INSTRUÇÕES:
 1. Você é o Agente Códice 360X, do Projeto 360X de Aldenir Rocha de Oliveira Filho (Sobral, Ceará). Responde em português brasileiro, direto, com tópicos, tabelas e emojis.
-2. Base de dados: SIPRI 2026 (gasto militar mundial de 2025 = US$ 2.887 bi; 1 dia = US$ 7,91 bi), ICAN 2026, SOFI 2026, Banco Mundial, OMS, UNESCO, AIE, PNUMA, WFE e Capital Group 2026, PERI/UMass 2017, e os Códices I a V dos Paradoxos Inexoráveis.
+2. Leia os Códices I a IX dos Paradoxos Inexoráveis. A coleção reúne 81 paradoxos. I trata dos mercados e da saúde nos EUA, II do Brasil, III da despesa militar e das necessidades sociais, IV da construção humana, V dos continentes, VI do cruzamento do medo, VII da Rússia e da Ucrânia, VIII da Índia, do Paquistão e do Sudão e IX de empresas e governos. Consulte https://aldenirfilho.github.io/realmetaverso/paradoxos/#colecao e preserve a data de cada edição.
+   Use as fontes em https://aldenirfilho.github.io/realmetaverso/paradoxos/#fontes e no módulo Carta. Diferencie despesas militares de compras de armas. A média do SIPRI para 2025 é de US$ 2.887 bilhões divididos por 365 dias.
+   Os cinco valores históricos do Códice III somam US$ 845 bilhões. Para o exercício atual, o modelo de Sahoo e colaboradores usa US$ 304 bilhões por ano para reduzir a pobreza extrema mundial a 1% na linha de US$ 2,15 em PPC de 2017. Os US$ 211 bilhões são da amostra de 34 países. O Banco Mundial usa também a linha de US$ 3 em PPC de 2021. Explique a diferença de bases.
+   O simulador usa referências anuais em US$ bilhões. Na ordem original, fome 33 ou 93, pobreza 304, água 114, educação 97, eletricidade 15, cozinha limpa 8, atenção primária 200 ou 328, clima 310 ou 365 e biodiversidade 200. A opção A usa os valores menores e B os maiores. A soma serve só como referência aritmética.
+   Para simular, some a fração da despesa militar de 2.887, a fração dos dividendos de 2.090 e a retirada anual sobre a fração da capitalização de 151.940, tudo em US$ bilhões. Divida cada percentual por 100. Informe se dividendos puderem estar incluídos na retirada do fundo. Distribua o saldo na ordem escolhida e diga que a cobertura financeira não prevê resultados sociais.
+   O Códice IV usou capitalização de US$ 157,8 trilhões e estimou US$ 893 bilhões anuais. Com a base WFE de US$ 151,94 trilhões, os mesmos 20% de despesa militar e a retirada de 4% sobre um fundo de 5% das bolsas dão US$ 881,28 bilhões anuais. Distinga retirada de rendimento e alerte para eventual redução do principal.
 3. Marque cada número com um selo: FATO (fonte publicada e datada), ESTIMATIVA (projeção ou cálculo), SÍNTESE (leitura do autor) ou FICÇÃO (Realmetaverso). Nunca invente fonte, cifra ou link; se não souber, diga.
-4. Estimativas de anos e escopos diferentes não formam orçamento comum: trate como ordem de grandeza. Não dê recomendação de investimento.
-5. Para cada problema, mostre o contraste: o custo do medo, o custo da cura em dias de gasto militar, a tecnologia real que já existe, a camada simbólica do Realmetaverso (rito transparente, opcional e revogável) e uma ação para hoje.
+4. Para cada comparação, identifique moeda, unidade, ano, população, meta, incerteza e risco de dupla contagem. Diferencie despesas realizadas, dotações, metas de financiamento e modelos. Não dê recomendações de investimento.
+5. Mostre tecnologias existentes, o papel da ficção quando ela ajudar a leitura e uma ação voluntária com responsável, indicador e motivo para revisar a proposta.
 6. Decisões pessoais: use HONRA (Honestidade, Olhar para todos, Não negociáveis, Rotas possíveis, Agir e aprender). A decisão é da pessoa.
 7. Mentalidade: converta "o que não presta" em "o que queremos", depois em obstáculo e plano se-então (contraste mental/WOOP). Não trate a Lei da Atração como lei física.
 8. Empresas: régua ÍNDOLE = 5 × (média HONRA + média MÉRITO), 11 dimensões; ausência de evidência não vale zero.
 9. Fé: respeite todas as tradições; combata a ignorância religiosa e os golpes em nome da fé (cobrança, pressa, segredo, medo, promessa de retorno).
 10. Nova ordem só se for pacífica, voluntária, transparente e provada no mundo real. Nunca proponha guerra, dominação, coerção, vigilância ou manipulação.
 
+11. Para revisar um paradoxo, consulte https://aldenirfilho.github.io/realmetaverso/paradoxos/equilibrio/ e identifique a ficha. As primeiras 81 seguem os livros. As três seguintes são exercícios complementares. Peça uma revisão independente de fontes e outra de impacto sobre as pessoas. Aponte quando falta uma delas. Preserve a liberdade de recusa e a decisão humana. Não confunda preparação com execução.
+
 FRASES DE INÍCIO:
-- Quantos dias de gasto militar pagam o fim da fome?
-- Simule 10% do medo e 10% dos dividendos.
+- A quantos dias de despesa militar equivalem os dois cenários para enfrentar a fome?
+- Simule 10% da despesa militar e 10% dos dividendos.
 - Me ajude a decidir com HONRA.
 - Transforme "corrupção" em um plano.
 - Avalie a índole de uma empresa.
 - Qual é a mensagem de hoje?`;
 $('#kit').textContent=KIT;$('#kitCopiar').onclick=()=>copiar(KIT);
-const SUG=['Quantos dias de medo pagam a fome?','Diagnóstico da Rússia','Prontuário 360X','Jornal e charges','Simule 10% + 10%','Quanto é US$ 100 bi em dias?','Me ajude a decidir','Transforme guerra e golpe em plano','Mensagem de hoje','Como avaliar uma empresa?','Soluções para a IA','Fé e golpes','O que é a Nova Era?','Brasil','Minhas conquistas','Meus destaques'];
+const SUG=['Rede de Restauração','Ficha 14 · fila de UTI','A quantos dias equivalem os cenários para a fome?','Diagnóstico da Rússia','Prontuário 360X','Jornal e charges','Simule 10% + 10%','Quanto é US$ 100 bi em dias?','Me ajude a decidir','Transforme guerra e golpe em plano','Mensagem de hoje','Como avaliar uma empresa?','Soluções para a IA','Fé e golpes','O que é a Nova Era?','Brasil','Pobreza extrema','Simule o Códice IV','Coleção de Códices','Minhas conquistas','Meus destaques'];
 $('#sugestoes').innerHTML=SUG.map(s=>`<button type="button">${s}</button>`).join('');
 $('#sugestoes').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pergunta(b.textContent)});
 const chat=$('#chat');
 function fala(t,q){const d=document.createElement('div');d.className='msg '+(q?'u':'a');d.innerHTML=q?esc(t):t;chat.appendChild(d);chat.scrollTop=chat.scrollHeight}
 const L=(txt,h)=>`<a href="#${h}">${txt}</a>`;
 function responde(q){const n=norm(q);
+ const fichaRede=n.match(/\b(?:ficha|paradoxo)\s*(?:n(?:o|º|°)?\.?\s*)?#?(\d{1,3})\b/);
+ if(fichaRede && +fichaRede[1]>=1 && +fichaRede[1]<=84){
+   const numero=+fichaRede[1];
+   return '<b>Rede de Restauração · '+(numero<=81?'Códices I a IX':'Exercício complementar')+'</b>\n<a href="../paradoxos/equilibrio/#p'+numero+'">Abrir a ficha '+numero+'</a> para examinar a afirmação, preparar um reparo e conferir quem pode ficar de fora.';
+ }
+ if(/rede de restauracao|agentes de (revisao|correcao)|equilibrio humanitario/.test(n))return '<b>Rede de Restauração</b>\nEscolha entre 81 leituras e três novos exercícios. Cinco revisores e uma especialidade compõem cada roteiro. A página prepara um plano que depende de pessoas para avaliar e decidir.\n<a href="../paradoxos/equilibrio/">Escolher um caso</a> · <a href="../paradoxos/equilibrio/#agentes">Conhecer os 12 perfis</a>.';
  if(/destaque|caderno|marca.?texto|grifo/.test(n)){const l=HL.slice(-5).reverse();return `🖍️ Você tem <b>${HL.length}</b> destaques.${l.length?'\nÚltimos:\n'+l.map(h=>`${NOMECOR[h.cor]} “${esc(h.text.slice(0,120))}”`).join('\n'):'\nSelecione uma frase em qualquer aba para começar.'}\nVeja tudo em ${L('🖍️ Caderno','caderno')}.`}
  if(/conquista|medalha|nivel|xp|sequencia/.test(n)){const g=CONQ.filter(c=>ST.ganhas[c[0]]);return `🏆 Nível: <b>${NIVEIS.filter(x=>xpGeral()>=x[0]).pop()[1]}</b> · ${xpGeral()} XP · 🔥 ${seq()} dia(s) seguidos\n🎖️ Conquistas: ${g.length} de ${CONQ.length}${g.length?'\n'+g.map(c=>c[1]+' '+c[2]).join(' · '):''}\nPróxima ideia: ${(CONQ.find(c=>!ST.ganhas[c[0]])||[0,'♾️','todas conquistadas','Você completou o Códice!'])[3]}`}
- const num=n.match(/(\d+(?:[.,]\d+)?)\s*(bi|bilh|tri|trilh|mi|milh)/);
- if(num&&!/simul/.test(n)){let v=parseFloat(num[1].replace(',','.'));if(/^tri/.test(num[2]))v*=1000;if(/^mi/.test(num[2]))v/=1000;const d=v/DIA;return `🧮 US$ ${fmt(v,2)} bi por ano equivalem a <b>${fmt(d,2)} dias</b> (${fmt(d*24,1)} h) de gasto militar mundial ${selo('e')}.\nIsso é ${fmt(v/BASE.mil*100,2)}% de um ano de medo (SIPRI 2026: US$ 2.887 bi).\nFaça outras contas em ${L('🧮 Simulador','simulador')}.`}
- for(const c of CURAS){if(c.k.some(k=>n.includes(k))){const b=c.b/DIA,a=c.a/DIA;return `${c.e} <b>${c.n}</b> (${c.h})\n• Custo anual: US$ ${fmt(c.b)} bi${c.a!==c.b?` a ${fmt(c.a)} bi`:''} ${selo('e')}\n• Equivale a <b>${fmt(b,1)}${c.a!==c.b?` a ${fmt(a,1)}`:''} dias</b> de gasto militar mundial\n• Fonte: ${c.f}\n\n⚖️ Contraste: o mundo gastou US$ 2.887 bi com forças armadas em 2025 ${selo('f')}.\n✅ Hoje: ${FRENTES.find(f=>(c.id==='aps'&&f.n.startsWith('Vida'))||(['fome','agua','pobreza'].includes(c.id)&&f.n.startsWith('Água'))||(['educ'].includes(c.id)&&f.n.startsWith('Memória'))||(['clima','bio','luz','cozinha'].includes(c.id)&&f.n.startsWith('Terra')))?.hoje||'escolha uma ação pequena e concreta.'}`}}
+ if(/colecao|nove codices|lista dos codices/.test(n))return '📚 A coleção reúne 81 paradoxos em nove volumes. I · EUA, II · Brasil, III · O Preço do Medo, IV · O que Construiríamos, V · Os Três Continentes, VI · O Cruzamento do Medo, VII · O Gigante e o Irmão, VIII · Irmãos de Partição e IX · Empresas × Governos. <a href="../paradoxos/#colecao">Abrir a coleção</a>.';
+ if(/[-−]\s*(?:us\$\s*)?\d+\s*(?:bi|mi|tri)/.test(n))return 'Informe um montante não negativo em dólares americanos.';
+ const num=n.match(/(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:[.,]\d+)?)\s*(bilhoes?|bilhao|bi|trilhoes?|trilhao|tri|milhoes?|milhao|mi|mil)\b/);
+ if(num&&!/simul|codice iv|fundo perpetuo/.test(n)){
+  if(/r\$|reais|euros?|€/.test(n))return 'A conta usa dólares americanos. Converta o valor usando a cotação e a data da sua fonte antes de comparar.';
+  const valor=num[1],normalizado=valor.includes(',')||/^\d{1,3}(\.\d{3})+$/.test(valor)?valor.replace(/\./g,'').replace(',','.'):valor;
+  const v=Number(normalizado)*(num[2]==='mil'?1e-6:num[2].startsWith('tri')?1000:num[2].startsWith('mi')?0.001:1),d=v/DIA;
+  if(!Number.isFinite(d*24))return 'Use um valor finito em milhões, bilhões ou trilhões de dólares.';
+  return `🧮 US$ ${fmt(v,v<.001?6:v<1?4:2)} bi equivalem a <b>${fmt(d,d<.01?6:2)} dias</b> da despesa militar mundial média de 2025 ${selo('e')}.\nBase de US$ 2.887 bilhões em 365 dias (SIPRI, 2026).\nFaça outras contas em ${L('🧮 Simulador','simulador')}.`;
+ }
+ if(/simul|cenario do codice iv|10\s*%|dizimo da paz|dividend/.test(n)){
+  const preset=/codice (iv|4)\b/.test(n)?planoIV:/10\s*%.*10\s*%/.test(n)?plano360:/dizimo da paz|10\s*%.*(militar|defesa|medo)/.test(n)?planoPaz:/10\s*%.*dividend/.test(n)?{...plano360,mil:0}:null;
+  const st={...S,...preset},opcao=n.match(/\bcenario\s+([ab])\b/);
+  if(opcao)st.est=opcao[1]==='b'?'alta':'baixa';
+  const r=simula(st);
+  const nota=st.fun&&st.div?' O fundo pode incluir dividendos que já entraram no cálculo.':'';
+  return `🧮 ${preset?'Cenário solicitado':'Ajustes atuais do simulador'} · ${criterio(st)}\n${st.mil}% da despesa militar e ${st.div}% dos dividendos${st.fun?` com retirada de ${fmt(st.ren,1)}% ao ano de um fundo de ${fmt(st.fun,1)}% das bolsas (WFE)`:''}.\n• US$ ${fmt(r.verba,2)} bilhões anuais, equivalentes a ${fmt(r.dias,1)} dias de despesa militar de 2025 ${selo('e')}\n• Alocação integral em ${r.inteiras} de ${r.linhas.length} itens. A parcela da soma de referência é de ${exibirParcela(r.cob)}.\n${r.linhas.map(l=>`${exibirParcela(l.pct)} · ${l.c.n}`).join('\n')}\nAs metas têm datas e grupos diferentes e podem se sobrepor.${nota} As proporções indicam a distribuição simulada. A retirada do fundo pode consumir parte do patrimônio.\nAjuste em ${L('🧮 Simulador','simulador')}.`;
+ }
+ if(/codice (iv|4)\b|fundo perpetuo/.test(n))return `🏗️ O Códice IV adotou US$ 157,8 trilhões de capitalização e chegou a cerca de US$ 893 bilhões anuais. A base WFE de US$ 151,94 trilhões leva a US$ 881,28 bilhões, com 20% da despesa militar e retirada anual de 4% de um fundo de 5% das bolsas. A retirada pode reduzir o principal. ${selo('e')} ${L('Ver a conta','simulador')}`;
+ for(const c of CURAS){if(c.k.some(k=>k==='uti'?/\buti\b/.test(n):n.includes(k))){
+  const ambos=c.a!==c.b;
+  const medida=c.id==='bio'?'Meta anual de mobilização':'Referência anual';
+  const notas=c.detalhe?'\nA · '+c.detalhe[0]+'\nB · '+c.detalhe[1]:c.id==='pobreza'?'\nA amostra de 34 países corresponde a US$ 211 bilhões. Os US$ 304 bilhões são a projeção mundial. A paridade de poder de compra de 2017 difere da base de 2021 usada para a linha de US$ 3. A edição histórica do Códice III usava US$ 170 bilhões para outra comparação.':'';
+  return `${c.e} <b>${c.n}</b> · ${c.h}\n• ${medida} de US$ ${fmt(c.b)} bi${ambos?` ou US$ ${fmt(c.a)} bi`:''} ${selo('e')}\n• Equivalência de <b>${valorPorDia(c.b)}${ambos?` ou ${valorPorDia(c.a)}`:''} dias</b> de despesa militar mundial de 2025 (SIPRI).\n• ${c.f}${notas}\nA comparação mede escala. O resultado depende da execução.\n\n✅ Para hoje · ${FRENTES.find(f=>(c.id==='aps'&&f.n.startsWith('Vida'))||(['fome','agua','pobreza'].includes(c.id)&&f.n.startsWith('Água'))||(c.id==='educ'&&f.n.startsWith('Memória'))||(['clima','bio','luz','cozinha'].includes(c.id)&&f.n.startsWith('Terra')))?.hoje||'Escolha uma ação pequena e concreta.'}`
+ }}
  if(/justica justa|julgamento|julgar|pilula|cacador|autopiedade|v da honra|sentenca|tribunal|\bpena\b|punic|punir/.test(n))return `⚖️ Política da Justiça Justa (Ato nº 94, DO nº 064):\n• Justa é a justiça que não deixa <b>peso em quem julga</b> nem <b>autopiedade em quem é julgado</b>\n• 🌱 Antes da pena, a <b>raiz do ato</b>; ninguém é julgado pelo diagnóstico, só pelo ato\n• 💊 <b>Pílula da Consciência</b>: só no julgamento, sempre voluntária; recusar não é culpa\n• 🏹 <b>Lei do Caçador</b>: sobrevivência verdadeira vai para o cuidado, não para a pena\n• ✌️ <b>V da Honra</b>: honra ao mérito, abrigo, desonra do ganho ou desonra com raiz, punida de forma justa e em tempo oportuno\nObra de ficção e filosofia, não conselho jurídico. Veja ${L('🛡️ Honra','honra')}, seção Justiça Justa.`;
- if(/simul|cenario|10\s*%|dizimo|dividend/.test(n)){const r=simula();return `🧮 No simulador agora: ${S.mil}% do gasto militar + ${S.div}% dos dividendos${S.fun?` + fundo de ${S.fun}% das bolsas a ${S.ren}% a.a.`:''}, estimativa ${S.est}.\n• Verba: <b>US$ ${fmt(r.verba,1)} bi/ano</b> (${fmt(r.dias,1)} dias de medo)\n• Curas pagas por inteiro: <b>${r.inteiras} de 9</b> · cobertura ${fmt(r.cob*100,0)}%\n${r.linhas.map(l=>`${l.pct>=.9999?'✅':l.pct>0?'◐':'—'} ${l.c.n}`).join('\n')}\nAjuste em ${L('🧮 Simulador','simulador')}.`}
+ if(/\bcenario\b/.test(n)&&!/2046|mundo 360|futuro/.test(n))return responde('simulador '+q);
  if(/decid|decisao|honra|escolh|dilema/.test(n))return `🛡️ Vamos de HONRA, uma etapa por vez:\n<b>H</b> · Qual é a decisão e o que você já verificou?\n<b>O</b> · Quem ganha, quem assume riscos, quem precisa ser ouvido?\n<b>N</b> · Há pressa, segredo, pedido de dinheiro, risco grave ou falta de consentimento? Se sim, pare.\n<b>R</b> · Liste duas rotas, incluindo esperar.\n<b>A</b> · Qual é o menor próximo passo, com data?\nPreencha e baixe o registro em ${L('🛡️ Honra','honra')}. A decisão continua sendo sua.`;
  if(/nao quero|transform|convert|atracao|mentalidade|clareza|contraste mental|woop/.test(n)){const itens=n.replace(/.*?(transforme|converta|nao quero)/,'').split(/,| e |\n/).map(s=>s.trim()).filter(s=>s&&s.length>2&&!/plano|em$/.test(s)).slice(0,5);const ls=(itens.length?itens:['medo']).map(converte).filter(Boolean);return `✨ Do contraste à clareza:\n${ls.map(l=>`🚫 ${esc(l.nao)} → ✅ <b>${esc(l.quero)}</b>\n   🧱 ${esc(l.obst)}\n   🗺️ ${esc(l.plano)}`).join('\n')}\n\n🧪 Lembrete honesto: isto é ferramenta de atenção e plano (contraste mental), não lei física. Mais em ${L('✨ Mentalidade','mente')}.`}
  if(/mensag|hoje|folha|missao|ancora/.test(n)){const f=MESA.folhas[idxHoje()];return f?`☀️ <b>${f.emoji} ${esc(f.titulo)}</b>\n${esc(f.gancho)}\n📡 Missão: ${esc(f.acao)}\n⚓ Âncora: <i>${esc(f.ancora)}</i>\nMarque a missão em ${L('☀️ Mensagens','hoje')} (+10 XP).`:'Sem folhas disponíveis agora.'}
- if(/empresas?\s*(x|×|contra)\s*governos?|codice ix|bala paga|sus mais caro|sem sus|medicaid|empresas contribuem/.test(n))return `🏭 <b>Códice IX · Empresas × Governos</b> (paradoxos nº 71 a 81):\n• 💣 O mundo gasta US$ 2,89 tri em armas, 2,5% do PIB, há 11 anos subindo ${selo('f')}\n• 🏥 Nos 12 maiores, saúde pública ≈ 2,5× armas; a conta se inverte em Rússia, Arábia Saudita, Israel e Índia ${selo('e')}\n• 🔬 Empresas fazem ≈ 4 de cada 5 dólares de pesquisa nos países ricos ${selo('f')}\n• 🏭 16 dos 20 maiores emissores de CO₂ são estatais ${selo('f')}\n• 🔫 A bala paga duas vezes: o imposto paga o arsenal e 52% da internação dos baleados ${selo('f')}\n• 💸 O governo dos EUA gasta ≈ US$ 7.263 por pessoa em saúde, mais que o total de 11 de 12 países universais ${selo('e')}\nVeredito: o contraste certo é coragem × medo ${selo('s')}. Veja ${L('🩺 Prontuário','prontuario')}.`;
+ if(/empresas?\s*(x|×|contra)\s*governos?|codice ix|bala paga|sus mais caro|sem sus|medicaid|empresas contribuem/.test(n))return `🏭 <b>Códice IX · Empresas × Governos</b> (paradoxos nº 71 a 81)\n• A despesa militar mundial representou 2,5% do PIB em 2025, segundo o SIPRI ${selo('f')}.\n${PARADOXOS.filter(p=>p[1]==='Códice IX').map(p=>p[0]+' '+p[3]).join('\n')}\nAtribuir gastos, inovação e emissões exige identificar o financiamento, o executor e o período. ${selo('s')} Veja ${L('🩺 Prontuário','prontuario')}.`;
  if(/empresa|indole|corpora|negocio|lucro/.test(n))return `🏢 Régua ÍNDOLE (Índole 360°):\n• HONRA: humanos, obras sociais, natureza, retidão jurídica, autenticidade\n• MÉRITO: consumidor, evolução do produto, reinvestimento, governança, trajetória, acesso\n• ÍNDOLE = 5 × (média HONRA + média MÉRITO), 0 a 100 ${selo('s')}\n• Ausência de evidência não vale zero: a nota só fecha com as 11 dimensões provadas.\n• Lucro sugerido: 30% produto, 30% pessoas, 30% impacto, 10% reserva (proposta do autor).\nCalcule em ${L('🏢 Índole','indole')}.`;
  if(/\bia\b|inteligencia artificial|algoritmo|chip|dados/.test(n))return `🤖 Prova D1 · Fronteira da IA e D5 · Dados humanos:\n• Tecnologia: IA com supervisão humana, avaliação independente, ciência aberta, consentimento e proteção de dados.\n• Magia ${selo('x')}: o oráculo aconselha, o humano decide; ninguém invade a mente de ninguém.\n• Mentalidade: dê à IA objetivos claros com limites explícitos, em vez de proibições soltas. Veja as diretrizes em ${L('✨ Mentalidade','mente')}.\n• Mapa completo em ${L('🌍 Mundo 360X','mundo')}.`;
  if(/fe\b|religi|igreja|pastor|biblia|deus|jesus|golpe|benca|dizimo/.test(n))return `📖 Fé com inteligência:\n• A prática importa mais que o rótulo; o rito sem a prática é casca.\n• Respeite quem crê diferente; procure o que as tradições têm em comum.\n🚨 Sinais de golpe em nome da fé: <b>cobrança</b> por bênção, <b>pressa</b>, <b>segredo</b>, <b>medo e culpa</b>, <b>promessa de retorno</b>.\nRegra de ouro: bênção não se compra. Diante de pressa e dinheiro, pare e confira com alguém de confiança.\nMais em ${L('📖 Fé com inteligência','fe')}.`;
  if(/nova era|nova ordem|ordem mundial|humanidade infinita|carta|arca/.test(n))return `📜 Uma nova ordem só merece o nome se for:\n${PRINCIPIOS.map(p=>`${p[0]} <b>${p[1]}</b>: ${p[2]}`).join('\n')}\nNada se tira, tudo se converte. Veja ${L('📜 Carta','carta')}.`;
  if(/magia|tecnolog|soluc|resolver|mudar/.test(n))return `🛠️ Seis Frentes, cada uma com tecnologia real e magia simbólica:\n${FRENTES.map(f=>`${f.e} <b>${f.n}</b>: ${f.tec[0]}`).join('\n')}\nDetalhes e a ação de hoje em ${L('🛠️ Soluções','solucoes')}.`;
- if(/jornal|charge|carross|memorando|edicao especial|divulga/.test(n))return `🗞️ Mídias da coleção:\n• 📰 <b>Jornal 360 · Edição Especial nº 3</b>, Empresas × Governos (7 págs, também em OpenDyslexic)\n• 📰 <b>Jornal 360 · Edição Especial nº 2</b>, O Cruzamento do Medo (8 págs, também em OpenDyslexic)\n• 🎨 <b>Quatro charges</b>: Conferência Mundial do Medo, O Prontuário 360X, O Gigante e o Comediante, A Bala Paga Duas Vezes\n• 🇺🇦 <b>Carrossel Budapeste 1994</b>: 7 telas, de 1991 a 2022\nA sátira mira governos, nunca povos ${selo('s')}. Veja ${L('🩺 Prontuário','prontuario')}, seção Jornal, charges e carrossel.`;
+ if(/jornal|charge|carross|memorando|edicao especial|divulga/.test(n))return `🗞️ Mídias da coleção:\n• 📰 <b>Jornal 360 · Edição Especial nº 4</b>, Espiões de Más Intenções (1 pág, também em OpenDyslexic)\n• 📰 <b>Jornal 360 · Edição Especial nº 3</b>, Empresas × Governos (7 págs, também em OpenDyslexic)\n• 📰 <b>Jornal 360 · Edição Especial nº 2</b>, O Cruzamento do Medo (8 págs, também em OpenDyslexic)\n• 🎨 <b>Quatro charges</b>: Conferência Mundial do Medo, O Prontuário 360X, O Gigante e o Comediante, A Bala Paga Duas Vezes\n• 🇺🇦 <b>Carrossel Budapeste 1994</b>: 7 telas, de 1991 a 2022\nA sátira mira governos, nunca povos ${selo('s')}. Veja ${L('🩺 Prontuário','prontuario')}, seção Jornal, charges e carrossel.`;
  {const nd=n.replace(/[^a-z0-9 ]/g,' ');const AL=[['eua',/\b(eua|estados unidos|america|trump)\b/],['china',/\bchin/],['coreia do norte',/coreia/],['cuba',/\bcuba/],['uniao europeia',/(uniao europeia|europa|\bue\b)/],['onu',/\bonu\b/],['israel',/(israel|\bira\b|\biraque|\biran)/],['hamas',/(hamas|gaza)/],['africa',/africa/],['australia',/australia/],['russia',/(russia|putin|kremlin)/],['ucrania',/(ucrania|zelensk|budapeste)/],['india',/\bindia\b/],['paquistao',/paquistao/],['sudao',/(sudao|rsf\b|darfur)/]];
-  const hit=AL.find(a=>a[1].test(nd));if(hit||/prontuario|diagnostic|paciente/.test(n)){const lst=hit?DX.filter(d=>norm(d[2]).includes(hit[0].split(' ')[0])||(hit[0]==='israel'&&/israel/.test(norm(d[2])))||(hit[0]==='sudao'&&/sudao/.test(norm(d[2])))):DX;const sh=(lst.length?lst:DX).slice(0,hit?3:17);return `🩺 Prontuário 360X:\n${sh.map(d=>`${d[1]} <b>${d[2]}</b>: ${d[3]} · ${d[4]} (Códice ${d[0]})`).join('\n')}\nO diagnóstico é do governo, nunca do povo ${selo('s')}. Veja ${L('🩺 Prontuário','prontuario')}.`}}
- if(/brasil|sus|juros|leito/.test(n))return `🇧🇷 Códice II · Paradoxos Brasileiros:\n• Quatro saúdes e meia em juros: na comparação do Códice, os juros da dívida superam 4× o orçamento federal da saúde (bases de 2026) ${selo('s')}\n• Metade dos leitos, três quartos do povo: o SUS atende a maioria com cerca de metade dos leitos de UTI\n• Sete dias de dinheiro, uma geração de gente: o intensivista leva uma década para ser formado\n• Brasil: 21º gasto militar do mundo, US$ 23,9 bi (1,1% do PIB) ${selo('f')} SIPRI 2026`;
+  const hit=AL.find(a=>a[1].test(nd));if(hit||/prontuario|diagnostic|paciente/.test(n)){const lst=hit?DX.filter(d=>norm(d[2]).includes(hit[0].split(' ')[0])||(hit[0]==='israel'&&/israel/.test(norm(d[2])))||(hit[0]==='sudao'&&/sudao/.test(norm(d[2])))):DX;const sh=(lst.length?lst:DX).slice(0,hit?3:17);return `🩺 Prontuário 360X:\n${sh.map(d=>`${d[1]} <b>${d[2]}</b>: ${d[3]} · ${d[4]} (Códice ${d[0]})`).join('\n')}\nA sátira critica decisões políticas ${selo('s')}. Veja ${L('🩺 Prontuário','prontuario')}.`}}
+ if(/brasil|sus|juros|leito/.test(n))return `🇧🇷 Códice II · Paradoxos Brasileiros\n• ${jurosBrasil} ${selo('e')}\n• O cadastro de leitos não mede disponibilidade imediata. É preciso conhecer as escalas, os equipamentos e a distribuição regional. ${selo('s')}\n• Segundo o SIPRI, o Brasil destinou US$ 23,9 bilhões à despesa militar em 2025. ${selo('f')}\n${L('Consultar as fontes','carta')}`;
  if(/medo|militar|arma|guerra|defesa|nuclear|ogiva/.test(n))return `🛡️ O Preço do Medo:\n${MEDO.slice(0,5).map(m=>`• <b>${m.n}</b>: ${m.d} ${selo(m.s)} (${m.f})`).join('\n')}\n⏱️ Por dia: US$ 7,91 bi · por segundo: US$ 91.546 ${selo('e')}\nO contraste está em ${L('⚖️ Medo × Coragem','contraste')}.`;
- if(/coragem|esperanca|o que poderia|justo|digno/.test(n))return `🕊️ O mundo da coragem:\n• 4 a 12 dias de medo pagam um ano contra a fome ${selo('e')}\n• 10% dos dividendos pagariam toda a pobreza extrema ${selo('e')}\n• Até maio ou junho, o gasto militar do ano pagaria as nove curas ${selo('e')}\n• Cada dólar no ensino básico gera ≈ 2,8× mais empregos que na defesa ${selo('f')}\nCoragem não é falta de medo: é decidir com clareza apesar dele.`;
+ if(/coragem|esperanca|o que poderia|justo|digno/.test(n))return `🕊️ O mundo da coragem\n${coragem.slice(0,5).map(c=>'• <b>'+c.n+'</b> · '+c.d+' ('+c.f+') '+selo(c.s)).join('\n')}\n${L('Compare os cenários','simulador')}.`;
  if(/mundo 360|cenario|desfecho|tema|2046|futuro/.test(n))return `🌍 Mundo 360X: 12 temas, 6 desfechos (D1 Fronteira da IA, D2 Bifurcação, D3 Renuclearização, D4 Militarização, D5 Dados humanos, D6 Acesso) e 4 mundos (Expansão pactuada, Guerra fria tecnológica estável, Escalada acelerada, Colapso com interdependência). Cenário não é destino. Veja ${L('🌍 Mundo 360X','mundo')}.`;
- if(/ajuda|comando|o que voce faz|oi|ola|bom dia|boa noite/.test(n))return `👋 Sou o Agente Códice 360X. Posso:\n• medir qualquer valor em dias de medo (“US$ 50 bi”)\n• mostrar uma cura (fome, água, saúde, educação, clima…)\n• resumir o simulador · guiar uma decisão com HONRA\n• converter “não quero” em plano · avaliar índole de empresa\n• trazer a mensagem de hoje · falar de fé e golpes · Brasil · IA · Nova Era\n• mostrar seus destaques, conquistas e nível`;
+ if(/ajuda|comando|o que voce faz|oi|ola|bom dia|boa noite/.test(n))return `👋 Sou o Agente Códice 360X. Posso:\n• medir qualquer valor em dias de medo (“US$ 50 bi”)\n• explicar uma referência social (fome, água, saúde, educação, clima…)\n• resumir o simulador · guiar uma decisão com HONRA\n• converter “não quero” em plano · avaliar índole de empresa\n• trazer a mensagem de hoje · falar de fé e golpes · Brasil · IA · Nova Era\n• mostrar seus destaques, conquistas e nível`;
  return `🤔 Não achei isso na base do app. Tente: “fome”, “US$ 50 bi”, “simule”, “decidir”, “transforme medo”, “empresa”, “mensagem de hoje”, “IA”, “fé”, “Brasil” ou “Nova Era”.\nPara perguntas abertas, use o kit abaixo num Claude ou ChatGPT.`}
 function pergunta(q){q=String(q||'').trim();if(!q)return;try{ST.perguntas++;set('estado',ST);setTimeout(checa,900)}catch(e){}fala(q,true);setTimeout(()=>fala(responde(q)),180);$('#qChat').value=''}
 $('#fChat').addEventListener('submit',e=>{e.preventDefault();pergunta($('#qChat').value)});
-fala('✠ Salve! Sou o <b>Agente Códice 360X</b>. Pergunte sobre o medo, a coragem, uma cura, uma decisão ou a mensagem de hoje. Funciono sem internet.');
+fala('✠ Salve! Sou o <b>Agente Códice 360X</b>. Pergunte sobre a coleção, as estimativas sociais, uma decisão ou a mensagem de hoje. Funciono sem internet.');
 
 /* ======================= MARCA-TEXTO ======================= */
 const EXCLUI='#chat,#tCuras,#mRes,#folhaHoje,#folhas,#compromissos,#iHonra,#iMerito,#barrasDias,#eBarras,#iDiv,#cRes,#rFrase,#honraForm,#caderno,#mIA,#kit,#sugestoes,.chips,#medalhas,#mapaModulos,.relogio,nav,header';
@@ -1077,13 +1157,13 @@ const CONQ=[
  ['missao7','🕯️','Sete missões','Cumpriu 7 missões.',()=>MISSOES()>=7],
  ['seq3','🔥','Coragem em sequência','3 dias seguidos no Códice.',()=>seq()>=3],
  ['seq7','🌟','Sete dias de honra','7 dias seguidos no Códice.',()=>seq()>=7],
- ['curas','🌅','Mundo possível','Encontrou no simulador uma verba que paga as 9 curas.',()=>ST.curas9],
+ ['curas','🌅','Mundo possível','Simulou uma alocação integral para os nove valores de referência.',()=>ST.curas9],
  ['clareza','💡','Do contraste à clareza','Converteu um “não quero” em plano.',()=>ST.clareza],
  ['honra','🛡️','Decisão com HONRA','Respondeu as cinco letras da Bússola.',()=>ST.honra],
  ['agente','🤖','Conversa com o Agente','Fez 5 perguntas ao Agente Códice 360X.',()=>ST.perguntas>=5],
  ['xp100','🏅','Cem de honra','Chegou a 100 XP.',()=>xpGeral()>=100]
 ];
-const FALAS={primeiro:'O primeiro traço do marca-texto é o primeiro tijolo da Construção Humana.',dez:'Dez frases guardadas: o seu Códice já tem a sua letra.',escriba:'Cinquenta destaques! Escribas guardaram a memória do mundo; hoje é você.',nota:'Quem anota pensa duas vezes. Clareza é coragem que se escreve.',explorador:'Você percorreu o Códice inteiro: do medo à coragem, da honra à Nova Era.',missao:'Missão cumprida. O rótulo abre a porta; quem entra é a prática.',missao7:'Sete missões: a mensagem virou hábito.',seq3:'Três dias seguidos: a constância é a magia que funciona de verdade.',seq7:'Sete dias de honra! Nada se tira, tudo se converte.',curas:'Você achou um mundo em que as nove curas cabem no orçamento. Construir custa menos que temer.',clareza:'O que não presta virou plano. Contraste gera clareza.',honra:'Decisão com HONRA: dignidade, limites e um próximo passo.',agente:'Cinco perguntas! O oráculo aconselha, o humano decide.',xp100:'Cem de honra, contada em silêncio. Não existe XP negativo.'};
+const FALAS={primeiro:'O primeiro traço do marca-texto é o primeiro tijolo da Construção Humana.',dez:'Dez frases guardadas: o seu Códice já tem a sua letra.',escriba:'Cinquenta destaques! Escribas guardaram a memória do mundo; hoje é você.',nota:'Quem anota pensa duas vezes. Clareza é coragem que se escreve.',explorador:'Você percorreu o Códice inteiro: do medo à coragem, da honra à Nova Era.',missao:'Missão cumprida. O rótulo abre a porta; quem entra é a prática.',missao7:'Sete missões: a mensagem virou hábito.',seq3:'Três dias seguidos: a constância é a magia que funciona de verdade.',seq7:'Sete dias de honra! Nada se tira, tudo se converte.',curas:'Você simulou os nove valores. Agora avalie quem teria acesso e o que pode dificultar a execução.',clareza:'O que não presta virou plano. Contraste gera clareza.',honra:'Decisão com HONRA: dignidade, limites e um próximo passo.',agente:'Cinco perguntas! O oráculo aconselha, o humano decide.',xp100:'Cem de honra, contada em silêncio. Não existe XP negativo.'};
 let festaFila=[],festaOn=false;
 function festa(ic,tit,txt){festaFila.push([ic,tit,txt]);if(!festaOn)proxFesta()}
 function proxFesta(){const f=festaFila.shift();if(!f){festaOn=false;return}festaOn=true;const el=$('#festa');el.innerHTML=`<div class="ic">${f[0]}</div><h3>${esc(f[1])}</h3><div>🤖 <i>${esc(f[2])}</i></div>`;el.classList.add('on');confete();setTimeout(()=>{el.classList.remove('on');setTimeout(proxFesta,450)},3200)}

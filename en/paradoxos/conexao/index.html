@@ -34,28 +34,36 @@
 <p>Coverage measures network reach. Internet use includes fixed and mobile connections. Subtracting these percentages cannot tell us exactly who lives within reach yet remains offline. Neither measure captures the quality of a video consultation.</p><a class="ref" href="#referencias">See sources ↓</a></section>
 <section><h2>A possible scenario</h2><p>A family shares one mobile phone. The appointment is at ten, when the person carrying the phone is at work. Logging a missed visit without further detail can make a scheduling and access problem look like a lack of interest.</p><blockquote>What gets in the way of completing the appointment?</blockquote></section>
 <section id="plano"><p class="rubrica">Proposal for discussion</p><h2>A 30-day pilot</h2>
-<ol class="plano"><li><strong>Days 1–7</strong><p>Primary care staff distinguish scheduling, connection, device, privacy and login issues. Record unknown reasons too. Discuss aggregate counts with the team.</p></li><li><strong>Days 8–21</strong><p>Offer a private room with a connection and help joining the call. Agree on a suitable time and keep an in-person option for people who prefer or clinically need it.</p></li><li><strong>Days 22–30</strong><p>Compare neighbourhoods and shifts. Check whether those leaving the digital route received in-person care and how long it took. Ask people who could not book about their experience.</p></li></ol>
+<ol class="plano">
+<li><strong>Days 1–7</strong><p>Primary care staff log requests for care, including those without a booking. Ask what got in the way. It could be timing, connectivity, a shared device, privacy or access to the platform. Record unknown reasons too.</p></li>
+<li><strong>Days 8–21</strong><p>Agree on a workable time and offer a private room, internet access and help joining the call. Confirm that the person freely gives informed consent. In Brazil, patients can decline a remote visit and request in-person care.</p></li>
+<li><strong>Days 22–28</strong><p>Repeat the count on the same shifts and weekdays. Find out whether people who switched to in-person care were seen and how long they waited from their first request.</p></li>
+<li><strong>Days 29–30</strong><p>Contact people who could not book. Offer to hear from them by phone or in person. Assign a team member to follow up pending requests. Combine small groups before publishing results to protect privacy.</p></li>
+</ol>
+<h3>When to pause and how to respond</h3>
+<p>If consent, privacy or suitable clinical conditions are lacking, stop the remote visit and offer in-person care. Preserve clinical priority and the original request date. Arrange immediate assessment for urgent cases. Resume a call only when conditions are safe and the person agrees.</p>
 
 </section>
 <section class="medir" id="medir">
 <h2>Measuring change</h2>
-<p class="formula"><strong>Share as a percentage</strong> = completed remote appointments ÷ scheduled remote appointments × 100.</p>
-<p>Include missed visits in the total. Track time to care by any route separately. Completion can rise if the clinic stops booking people who face access barriers.</p>
+<p class="formula"><strong>Remote visit completion (%)</strong> = completed remote appointments ÷ scheduled remote appointments × 100.</p>
+<p>Count each slot booked for the week once. Include missed appointments and cancellations, recording which ones the clinic cancelled. Rescheduling can create two bookings for a single request.</p>
+<p>To assess access, count each request once, even if no slot was available. Count requests that led to care by any route within the timeframe set for each level of clinical priority. Track outstanding requests separately and compare groups after equal follow-up.</p>
 <form hidden data-factor="100" data-example="32,50,45,60" novalidate>
-<p class="nota">Compare periods of similar length and case mix. Enter totals only, without personal details. The numbers stay on this page.</p>
-<div class="pares"><fieldset><legend>First period</legend><label>Completed remote appointments<input inputmode="numeric" name="num0" required type="text" maxlength="12" autocomplete="off"></label><label>Scheduled remote appointments<input inputmode="numeric" name="den0" required type="text" maxlength="12" autocomplete="off"></label></fieldset><fieldset><legend>Next period</legend><label>Completed remote appointments<input inputmode="numeric" name="num1" required type="text" maxlength="12" autocomplete="off"></label><label>Scheduled remote appointments<input inputmode="numeric" name="den1" required type="text" maxlength="12" autocomplete="off"></label></fieldset></div>
+<p class="nota">Compare two full weeks with the same shifts and similar demand. If the denominator is zero, mark the result as unavailable for that week. Enter totals only, without personal details. The numbers stay on this page.</p>
+<div class="pares"><fieldset><legend>Days 1–7</legend><label>Completed remote appointments<input inputmode="numeric" name="num0" required type="text" maxlength="12" autocomplete="off"></label><label>Scheduled remote appointments<input inputmode="numeric" name="den0" required type="text" maxlength="12" autocomplete="off"></label></fieldset><fieldset><legend>Days 22–28</legend><label>Completed remote appointments<input inputmode="numeric" name="num1" required type="text" maxlength="12" autocomplete="off"></label><label>Scheduled remote appointments<input inputmode="numeric" name="den1" required type="text" maxlength="12" autocomplete="off"></label></fieldset></div>
 <div class="botoes"><button type="submit">Compare</button><button type="button" data-example-btn>Load example</button><button type="reset">Clear</button></div>
 <output role="status" aria-live="polite"></output>
 </form>
-<p class="exemplo"><strong>Illustrative example</strong> · 32 / 50 → 45 / 60. Completion rose from 64% to 75%. In the second period 15 scheduled visits still did not go ahead remotely. How many of those people received care another way?</p>
+<p class="exemplo"><strong>Illustrative example</strong> · 32 / 50 → 45 / 60. Completion rose from 64% to 75%. In the first week, 18 booked slots did not result in a remote visit. In the second week, 15 did not. How many requests still await care, including those the clinic never booked?</p>
 <p class="nota">A change between two periods alone cannot establish its cause.</p>
 </section>
-<section id="referencias"><h2>Sources and further reading</h2><ul><li><a href="https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-mobile-network-coverage/">ITU · Mobile network coverage, 2026</a></li><li><a href="https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/">ITU · Internet use, 2026</a></li></ul>
+<section id="referencias"><h2>Sources and further reading</h2><ul><li><a href="https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-mobile-network-coverage/">ITU · Mobile network coverage, 2026</a></li><li><a href="https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/">ITU · Internet use, 2026</a></li><li><a href="https://www2.camara.leg.br/legin/fed/lei/2022/lei-14510-27-dezembro-2022-793576-publicacaooriginal-166678-pl.html">Brazil · Law 14,510/2022, article 26-A of Law 8,080 · Consent, confidentiality and in-person care (Portuguese)</a></li></ul>
 <p class="nota">The figures come from the cited sources. The scenario and pilot are editorial proposals. The illustration was generated with AI.</p></section>
 <section class="seguir"><h2>For the next team meeting</h2>
 <blockquote>Who can ask for help when the help channel itself requires internet access?</blockquote>
 <button type="button" hidden data-print>Print study and plan</button>
-<h3>In the 360X collection (Portuguese)</h3><div class="atalhos"><a href="/realmetaverso/paradoxos/#codice-iv" hreflang="pt-BR">IV · Internet and tele-ICU</a><a href="/realmetaverso/paradoxos/#pauta-5" hreflang="pt-BR">Access to devices</a><a href="/realmetaverso/paradoxos/#espioes-5" hreflang="pt-BR">Family safety</a></div></section>
+<h3>In the 360X collection (Portuguese)</h3><div class="atalhos"><a href="/realmetaverso/paradoxos/#codice-iv" hreflang="pt-BR">IV · Internet and tele-ICU</a><a href="/realmetaverso/paradoxos/#pauta-5" hreflang="pt-BR">Access to devices</a><a href="/realmetaverso/paradoxos/#espioes-5" hreflang="pt-BR">Family safety</a><a href="/realmetaverso/paradoxos/equilibrio/#p83" hreflang="pt-BR">Restoration network · Case 83 (PT)</a></div></section>
 </article>
 <nav class="faixa fim" aria-label="Continue reading"><a href="../#pratica">← All four studies</a><a href="../oxigenio/">Does oxygen reach the bedside? →</a></nav>
 </main>

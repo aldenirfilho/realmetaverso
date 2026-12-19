@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v98-galeria-50';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v99-rede-restauracao-360x';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -42,6 +42,15 @@ const ESSENCIAIS = ['assets/ilustracoes.css', 'assets/ampliar.js', 'assets/pranc
 
 /* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As pranchas de 800 px ficam disponíveis offline. As ampliações são guardadas ao abrir. */
 const EXTRAS = [
+  'paradoxos/equilibrio/',
+  'paradoxos/equilibrio/rede.js',
+  'paradoxos/equilibrio/rede.css',
+  'paradoxos/equilibrio/dados.js',
+  'paradoxos/equilibrio/leituras.md',
+  'paradoxos/equilibrio/rede-360x.zip',
+  'paradoxos/gravuras/rede-480.webp',
+  'paradoxos/gravuras/rede-900.webp',
+  'paradoxos/gravuras/rede-1440.webp',
   'paradoxos/caderno.js',
   'paradoxos/caderno.css',
   'paradoxos/oxigenio/',

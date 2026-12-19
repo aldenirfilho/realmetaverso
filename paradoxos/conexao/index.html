@@ -34,28 +34,36 @@
 <p>Os indicadores medem coisas diferentes. A cobertura descreve o alcance de uma rede. O uso inclui conexões fixas e móveis. A diferença entre as porcentagens não identifica quem vive em área coberta e está desconectado. Nenhum desses dados mede diretamente a qualidade de uma teleconsulta.</p><a class="ref" href="#referencias">Consultar as fontes ↓</a></section>
 <section><h2>Uma situação possível</h2><p>Uma família compartilha o único celular da casa. A consulta é às dez horas, quando a pessoa que leva o aparelho está no trabalho. Se a unidade registrar apenas uma falta, a equipe pode confundir uma dificuldade de horário e acesso com desinteresse.</p><blockquote>Qual etapa impede a pessoa de concluir a consulta?</blockquote></section>
 <section id="plano"><p class="rubrica">Proposta para discussão</p><h2>Um piloto de 30 dias</h2>
-<ol class="plano"><li><strong>Dias 1 a 7</strong><p>A unidade básica de saúde separa problemas de horário, conexão, aparelho, privacidade e acesso à plataforma. Registra também quando o motivo é desconhecido. Usar contagens agregadas na discussão da equipe.</p></li><li><strong>Dias 8 a 21</strong><p>Oferecer uma sala reservada com conexão e ajuda para entrar na chamada. Combinar horário compatível e preservar uma via presencial quando for a preferência da pessoa ou houver necessidade clínica.</p></li><li><strong>Dias 22 a 30</strong><p>Comparar bairros e turnos. Conferir se quem saiu do fluxo digital conseguiu atendimento presencial e quanto tempo esperou. Ouvir também as pessoas que não conseguiram agendar.</p></li></ol>
+<ol class="plano">
+<li><strong>Dias 1 a 7</strong><p>A unidade básica de saúde registra os pedidos de consulta, inclusive os que ficaram sem vaga. Se houver dificuldade, identifique o motivo com a pessoa. Pode ser horário, sinal, aparelho, privacidade ou acesso à plataforma. Registre também quando o motivo for desconhecido.</p></li>
+<li><strong>Dias 8 a 21</strong><p>Combine um horário viável e ofereça sala reservada com internet e ajuda para entrar na chamada. Confirme o consentimento livre e informado. A pessoa pode recusar a teleconsulta e pedir atendimento presencial.</p></li>
+<li><strong>Dias 22 a 28</strong><p>Repita a contagem nos mesmos turnos e dias da semana. Confira se quem mudou de modalidade conseguiu atendimento e quanto tempo esperou desde o primeiro pedido.</p></li>
+<li><strong>Dias 29 e 30</strong><p>Use o telefone ou uma conversa presencial para ouvir quem não conseguiu agendar. Escolha quem acompanhará os pedidos pendentes. Agrupe os dados de bairros e turnos com poucos casos para evitar identificar pessoas.</p></li>
+</ol>
+<h3>Quando interromper e como agir</h3>
+<p>Sem consentimento, privacidade ou condições clínicas adequadas, interrompa a etapa remota e ofereça atendimento presencial, preservando a prioridade clínica e a data original do pedido. Encaminhe urgências para avaliação imediata. Só retome a chamada quando houver condições seguras e a pessoa concordar.</p>
 
 </section>
 <section class="medir" id="medir">
 <h2>Como medir a mudança</h2>
-<p class="formula"><strong>Proporção em %</strong> = teleconsultas concluídas ÷ teleconsultas agendadas × 100.</p>
-<p>Inclua as faltas entre os agendamentos. Acompanhe separadamente a espera até o atendimento por qualquer via. A taxa pode subir se a unidade parar de agendar quem tem dificuldade de acesso.</p>
+<p class="formula"><strong>Conclusão de teleconsultas (%)</strong> = teleconsultas concluídas ÷ teleconsultas agendadas × 100.</p>
+<p>Conte cada horário marcado para a semana uma vez. Inclua faltas e cancelamentos, identificando os cancelamentos da unidade. Uma remarcação pode gerar dois horários para o mesmo pedido.</p>
+<p>Para avaliar o acesso, conte cada pedido uma só vez, mesmo sem vaga. Registre quantos pedidos resultaram em atendimento por qualquer via no prazo definido pela equipe conforme a prioridade clínica. Separe os pedidos ainda em espera e compare os grupos após o mesmo tempo de acompanhamento.</p>
 <form hidden data-factor="100" data-example="32,50,45,60" novalidate>
-<p class="nota">Compare dois períodos de duração e perfil semelhantes. Use apenas totais, sem dados pessoais. Os números ficam nesta página.</p>
-<div class="pares"><fieldset><legend>Período inicial</legend><label>Teleconsultas concluídas<input inputmode="numeric" name="num0" required type="text" maxlength="12" autocomplete="off"></label><label>Teleconsultas agendadas<input inputmode="numeric" name="den0" required type="text" maxlength="12" autocomplete="off"></label></fieldset><fieldset><legend>Período seguinte</legend><label>Teleconsultas concluídas<input inputmode="numeric" name="num1" required type="text" maxlength="12" autocomplete="off"></label><label>Teleconsultas agendadas<input inputmode="numeric" name="den1" required type="text" maxlength="12" autocomplete="off"></label></fieldset></div>
+<p class="nota">Compare duas semanas completas com os mesmos turnos e demanda semelhante. Se o denominador for zero, registre a semana como sem base para cálculo. Insira apenas totais, sem dados pessoais. Os números ficam nesta página.</p>
+<div class="pares"><fieldset><legend>Dias 1 a 7</legend><label>Teleconsultas concluídas<input inputmode="numeric" name="num0" required type="text" maxlength="12" autocomplete="off"></label><label>Teleconsultas agendadas<input inputmode="numeric" name="den0" required type="text" maxlength="12" autocomplete="off"></label></fieldset><fieldset><legend>Dias 22 a 28</legend><label>Teleconsultas concluídas<input inputmode="numeric" name="num1" required type="text" maxlength="12" autocomplete="off"></label><label>Teleconsultas agendadas<input inputmode="numeric" name="den1" required type="text" maxlength="12" autocomplete="off"></label></fieldset></div>
 <div class="botoes"><button type="submit">Comparar</button><button type="button" data-example-btn>Ver exemplo</button><button type="reset">Limpar</button></div>
 <output role="status" aria-live="polite"></output>
 </form>
-<p class="exemplo"><strong>Exemplo fictício</strong> · 32 / 50 → 45 / 60. A conclusão subiu de 64% para 75%. O segundo período ainda teve 15 agendamentos sem teleconsulta concluída. Quantas dessas pessoas receberam atendimento de outra forma?</p>
+<p class="exemplo"><strong>Exemplo fictício</strong> · 32 / 50 → 45 / 60. A conclusão subiu de 64% para 75%. Restaram 18 horários sem consulta remota na primeira semana e 15 na segunda. Quantos pedidos continuam sem atendimento, incluindo os que nunca entraram na agenda?</p>
 <p class="nota">Uma variação entre dois períodos, por si só, não demonstra a causa da mudança.</p>
 </section>
-<section id="referencias"><h2>Fontes e leitura</h2><ul><li><a href="https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-mobile-network-coverage/">UIT · Cobertura das redes móveis, 2026</a></li><li><a href="https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/">UIT · Uso da internet, 2026</a></li></ul>
+<section id="referencias"><h2>Fontes e leitura</h2><ul><li><a href="https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-mobile-network-coverage/">UIT · Cobertura das redes móveis, 2026</a></li><li><a href="https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/">UIT · Uso da internet, 2026</a></li><li><a href="https://www2.camara.leg.br/legin/fed/lei/2022/lei-14510-27-dezembro-2022-793576-publicacaooriginal-166678-pl.html">Brasil · Lei 14.510/2022, art. 26-A da Lei 8.080 · Consentimento, sigilo e atendimento presencial</a></li></ul>
 <p class="nota">Os dados vêm das fontes citadas. O cenário e o piloto são propostas editoriais do caderno. A ilustração foi gerada com IA.</p></section>
 <section class="seguir"><h2>Para levar à reunião</h2>
 <blockquote>Quem consegue pedir ajuda quando o próprio canal de ajuda exige internet?</blockquote>
 <button type="button" hidden data-print>Imprimir estudo e plano</button>
-<h3>No acervo 360X</h3><div class="atalhos"><a href="/realmetaverso/paradoxos/#codice-iv" hreflang="pt-BR">IV · Internet e tele-UTI</a><a href="/realmetaverso/paradoxos/#pauta-5" hreflang="pt-BR">Acesso a aparelhos</a><a href="/realmetaverso/paradoxos/#espioes-5" hreflang="pt-BR">Segurança da família</a></div></section>
+<h3>No acervo 360X</h3><div class="atalhos"><a href="/realmetaverso/paradoxos/#codice-iv" hreflang="pt-BR">IV · Internet e tele-UTI</a><a href="/realmetaverso/paradoxos/#pauta-5" hreflang="pt-BR">Acesso a aparelhos</a><a href="/realmetaverso/paradoxos/#espioes-5" hreflang="pt-BR">Segurança da família</a><a href="/realmetaverso/paradoxos/equilibrio/#p83" hreflang="pt-BR">Rede de Restauração · Ficha 83</a></div></section>
 </article>
 <nav class="faixa fim" aria-label="Continuar a leitura"><a href="../#pratica">← Os quatro estudos</a><a href="../oxigenio/">O oxigênio chega ao leito? →</a></nav>
 </main>

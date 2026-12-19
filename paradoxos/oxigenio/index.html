@@ -32,30 +32,38 @@
 <section><h2>O que mostram os dados</h2>
 <p class="dado"><strong>30%</strong> das pessoas com necessidade aguda ou cirúrgica receberam oxigenoterapia adequada na estimativa para países de renda baixa e média.</p>
 <p>A comissão da revista The Lancet Global Health estimou que 89,3 milhões de 299,3 milhões de pessoas receberam o suporte adequado. O modelo publicado em 2025 usa a necessidade estimada para 2021 e trata a covid-19 separadamente. Inclui quem sequer conseguiu chegar ao serviço. Uma UTI precisa de dados próprios para avaliar seu desempenho.</p><a class="ref" href="#referencias">Consultar as fontes ↓</a></section>
-<section><h2>Uma situação possível</h2><p>Pense em um plantão com cilindro de reserva cheio, mas sem regulador compatível. A contagem do almoxarifado indicaria disponibilidade. A equipe à beira do leito registraria uma interrupção. O mesmo desencontro pode ocorrer com energia, tubulação, manutenção ou oximetria.</p><blockquote>Quantos turnos conseguem fornecer e monitorar oxigênio do início ao fim?</blockquote></section>
+<section><h2>Uma situação possível</h2><p>Pense em um plantão com cilindro de reserva cheio, mas sem regulador compatível. A contagem do almoxarifado indicaria disponibilidade. Se a fonte principal falhasse, a equipe não conseguiria usar essa reserva. O mesmo desencontro pode ocorrer com energia, tubulação, manutenção ou oximetria.</p><blockquote>Quantos turnos conseguem fornecer e monitorar oxigênio do início ao fim?</blockquote></section>
 <section id="plano"><p class="rubrica">Proposta para discussão</p><h2>Um piloto de 30 dias</h2>
-<ol class="plano"><li><strong>Dias 1 a 7</strong><p>Enfermagem e engenharia clínica escolhem um setor. Em cada turno, registram a disponibilidade da fonte, da reserva, do fluxômetro e do oxímetro. Uma falha crítica exige resposta imediata conforme o plano local.</p></li><li><strong>Dias 8 a 21</strong><p>Mapear o trajeto da fonte ao leito. Escolher a falha recorrente mais frequente, designar quem resolve e documentar a correção. Simular a contingência fora da assistência ao paciente.</p></li><li><strong>Dias 22 a 30</strong><p>Repetir a medição nos mesmos horários, incluindo noites e fins de semana. Conferir o registro com as equipes de todos os turnos antes de ampliar a mudança.</p></li></ol>
+<ol class="plano">
+<li><strong>Dias 1 a 7</strong><p>A enfermagem e a engenharia clínica escolhem um setor. Em cada turno, conferem a fonte principal, a reserva com regulador compatível, o fluxômetro e o oxímetro. Anotam o horário da checagem e eventuais interrupções.</p></li>
+<li><strong>Dias 8 a 21</strong><p>A equipe acompanha o trajeto da fonte ao leito, identifica a falha de maior risco e registra quem fará o reparo. A engenharia clínica simula a contingência em ambiente separado da assistência.</p></li>
+<li><strong>Dias 22 a 28</strong><p>Repita as checagens no mesmo setor e nos mesmos horários, incluindo noites e fins de semana. Confira quanto tempo durou cada interrupção e quais leitos foram afetados.</p></li>
+<li><strong>Dias 29 e 30</strong><p>Ouça os profissionais de todos os turnos. Investigue interrupções que ocorreram mesmo depois de uma checagem satisfatória e combine a correção antes de ampliar o piloto.</p></li>
+</ol>
+<h3>Quando interromper e como agir</h3>
+<p>Em qualquer fase, se faltar oxigênio ou a reserva estiver indisponível, acione imediatamente o plano de contingência do hospital e interrompa qualquer simulação em curso. A equipe assistente garante a continuidade do cuidado. Só retome a simulação após a engenharia clínica confirmar a correção.</p>
 <p class="nota">A proposta organiza a avaliação do serviço. Decisões clínicas cabem à equipe assistente, de acordo com o caso e o protocolo institucional.</p>
 </section>
 <section class="medir" id="medir">
 <h2>Como medir a mudança</h2>
-<p class="formula"><strong>Proporção em %</strong> = turnos com os quatro itens funcionais ÷ turnos previstos × 100.</p>
-<p>Acompanhe também os minutos de interrupção e os turnos sem registro. Um turno sem registro entra no total de turnos previstos e exige apuração. Uma checagem pontual pode ocultar uma falha posterior.</p>
+<p class="formula"><strong>Turnos com checagem satisfatória (%)</strong> = turnos com os quatro itens funcionais na checagem ÷ turnos previstos × 100.</p>
+<p>Conte cada turno uma vez. Mantenha no total os turnos sem registro e informe quantos foram. Sem a checagem, o estado do equipamento permanece desconhecido.</p>
+<p>Registre também os minutos sem fornecimento no setor e quantos leitos foram afetados. Uma checagem satisfatória no início do plantão pode ocultar uma interrupção posterior.</p>
 <form hidden data-factor="100" data-example="21,28,26,28" novalidate>
-<p class="nota">Compare dois períodos de duração e perfil semelhantes. Use apenas totais, sem dados pessoais. Os números ficam nesta página.</p>
-<div class="pares"><fieldset><legend>Período inicial</legend><label>Turnos com os quatro itens funcionais<input inputmode="numeric" name="num0" required type="text" maxlength="12" autocomplete="off"></label><label>Turnos previstos<input inputmode="numeric" name="den0" required type="text" maxlength="12" autocomplete="off"></label></fieldset><fieldset><legend>Período seguinte</legend><label>Turnos com os quatro itens funcionais<input inputmode="numeric" name="num1" required type="text" maxlength="12" autocomplete="off"></label><label>Turnos previstos<input inputmode="numeric" name="den1" required type="text" maxlength="12" autocomplete="off"></label></fieldset></div>
+<p class="nota">Compare duas semanas completas com os mesmos turnos e demanda semelhante. Se o denominador for zero, registre a semana como sem base para cálculo. Insira apenas totais, sem dados pessoais. Os números ficam nesta página.</p>
+<div class="pares"><fieldset><legend>Dias 1 a 7</legend><label>Turnos com os quatro itens funcionais<input inputmode="numeric" name="num0" required type="text" maxlength="12" autocomplete="off"></label><label>Turnos previstos<input inputmode="numeric" name="den0" required type="text" maxlength="12" autocomplete="off"></label></fieldset><fieldset><legend>Dias 22 a 28</legend><label>Turnos com os quatro itens funcionais<input inputmode="numeric" name="num1" required type="text" maxlength="12" autocomplete="off"></label><label>Turnos previstos<input inputmode="numeric" name="den1" required type="text" maxlength="12" autocomplete="off"></label></fieldset></div>
 <div class="botoes"><button type="submit">Comparar</button><button type="button" data-example-btn>Ver exemplo</button><button type="reset">Limpar</button></div>
 <output role="status" aria-live="polite"></output>
 </form>
 <p class="exemplo"><strong>Exemplo fictício</strong> · 21 / 28 → 26 / 28. Cinco turnos a mais passaram pela checagem completa. Para avaliar a continuidade do fornecimento, ainda precisamos dos registros de interrupção.</p>
 <p class="nota">Uma variação entre dois períodos, por si só, não demonstra a causa da mudança.</p>
 </section>
-<section id="referencias"><h2>Fontes e leitura</h2><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11865010/">Comissão da Lancet Global Health · figura 3, 2025</a></li><li><a href="https://www.who.int/teams/health-product-and-policy-standards/assistive-and-medical-technology/medical-devices/oxygen">OMS · Como funciona um sistema de oxigênio</a></li></ul>
+<section id="referencias"><h2>Fontes e leitura</h2><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11865010/">Comissão da Lancet Global Health · figura 3, 2025</a></li><li><a href="https://www.who.int/teams/health-product-and-policy-standards/assistive-and-medical-technology/medical-devices/oxygen">OMS · Como funciona um sistema de oxigênio</a></li><li><a href="https://www.who.int/publications/i/item/9789240101616">OMS · Especificações técnicas para sistemas hospitalares de oxigênio, 2024</a></li></ul>
 <p class="nota">Os dados vêm das fontes citadas. O cenário e o piloto são propostas editoriais do caderno. A ilustração foi gerada com IA.</p></section>
 <section class="seguir"><h2>Para levar à reunião</h2>
 <blockquote>Que peça de baixo custo impede o uso de um equipamento caro no seu serviço?</blockquote>
 <button type="button" hidden data-print>Imprimir estudo e plano</button>
-<h3>No acervo 360X</h3><div class="atalhos"><a href="/realmetaverso/paradoxos/#codice-ii" hreflang="pt-BR">II · Leitos no Brasil</a><a href="/realmetaverso/paradoxos/#codice-iv" hreflang="pt-BR">IV · Tele-UTI</a><a href="/realmetaverso/paradoxos/#espioes-3" hreflang="pt-BR">IA na UTI</a></div></section>
+<h3>No acervo 360X</h3><div class="atalhos"><a href="/realmetaverso/paradoxos/#codice-ii" hreflang="pt-BR">II · Leitos no Brasil</a><a href="/realmetaverso/paradoxos/#codice-iv" hreflang="pt-BR">IV · Tele-UTI</a><a href="/realmetaverso/paradoxos/#espioes-3" hreflang="pt-BR">IA na UTI</a><a href="/realmetaverso/paradoxos/equilibrio/#p14" hreflang="pt-BR">Rede de Restauração · Ficha 14</a></div></section>
 </article>
 <nav class="faixa fim" aria-label="Continuar a leitura"><a href="../#pratica">← Os quatro estudos</a><a href="../antibioticos/">Quando rever o antibiótico? →</a></nav>
 </main>

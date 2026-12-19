@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR" data-pele="pergaminho" data-fonte="dys">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rede de Restauração 360X · Paradoxos Inexoráveis</title>
+<meta name="description" content="Leituras críticas dos 81 paradoxos, três casos novos e doze perfis de agentes para propor, acompanhar e corrigir pequenas ações humanitárias.">
+<meta property="og:title" content="Rede de Restauração 360X · Paradoxos Inexoráveis">
+<meta property="og:description" content="Escolha um paradoxo, examine a evidência e prepare uma ação com as pessoas afetadas.">
+<meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/paradoxos/equilibrio/">
+<meta property="og:type" content="article"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/paradoxos/gravuras/rede-1440.webp">
+<meta property="og:image:alt" content="Moradores tecem uma rede dourada ligada às ruas da cidade.">
+<link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/paradoxos/equilibrio/">
+<link rel="icon" href="../../assets/brasao-oraculo.svg">
+<link rel="stylesheet" href="../../assets/leitura.css" data-rmv-bilingual>
+<link rel="stylesheet" href="../caderno.css"><link rel="stylesheet" href="rede.css">
+<script defer src="../../assets/leitura.js" data-rmv-bilingual></script>
+<script defer src="../caderno.js"></script>
+<script defer src="dados.js"></script><script defer src="rede.js"></script>
+</head>
+<body class="estudo">
+<a class="saltar" href="#casos">Pular para os casos</a>
+<nav class="faixa" aria-label="Rede de Restauração"><a href="../">← Paradoxos Inexoráveis</a><a href="#ensaio">Leitura crítica</a><a href="#agentes">Os 12 agentes</a><a href="#ciclo">Ciclo de 30 dias</a></nav>
+<main>
+<header class="abertura">
+<div><p class="rubrica">Paradoxos Inexoráveis · 360X</p>
+<h1>Rede de Restauração</h1>
+<p class="entrada">Uma vaga de UTI aparece no cadastro. Uma família continua à espera. O que falta entre essas duas pontas?</p>
+<div class="atalhos"><a href="#casos">Explorar os 81 paradoxos</a><a href="#p82">3 novos casos</a></div>
+</div>
+<figure><a class="arte" href="../gravuras/rede-1440.webp" aria-label="Ampliar a gravura"><img src="../gravuras/rede-900.webp" srcset="../gravuras/rede-480.webp 480w, ../gravuras/rede-900.webp 900w, ../gravuras/rede-1440.webp 1440w" sizes="(max-width: 820px) 94vw, (max-width: 1240px) 49vw, 640px" width="900" height="600" alt="Três pessoas à beira de um rio remendam uma rede de fios dourados que se estendem pelas ruas da cidade." fetchpriority="high"></a></figure>
+</header>
+<div class="texto">
+<section id="casos">
+<p class="rubrica">01 · Caderno de campo</p>
+<h2>Onde começa o reparo?</h2>
+<p>Os títulos de 1 a 81 vêm das tábuas dos nove Códices. São provocações do autor. Cada ficha examina o que a frase permite concluir e sugere uma ação local. Os casos 82 a 84 são exercícios novos com dados fictícios.</p>
+<div id="filtros" hidden>
+<div class="campos">
+<label>Buscar por termo ou número<input id="termo" type="search" placeholder="UTI, água, trégua…" autocomplete="off"></label>
+<label>Tema<select id="eixo"><option value="">Todos os temas</option></select></label>
+<label>Origem<select id="volume"><option value="">Todas as origens</option></select></label>
+</div>
+<div class="linha"><span id="quantos" role="status"></span><button id="limpar" type="button">Limpar filtros</button></div>
+<label id="escolha">Escolha uma ficha<select id="lista"></select></label>
+</div>
+<p id="reserva">Consulte as <a href="leituras.md">84 fichas em texto</a> ou <a href="rede-360x.zip" download>baixe o conjunto de agentes e leituras</a>. A seleção interativa requer JavaScript.</p>
+<article id="ficha" tabindex="-1" hidden>
+<div class="linha"><span id="origem" class="rubrica"></span><a id="permalink" href="#p14">Link da ficha</a></div>
+<h3 id="titulo"></h3>
+<p id="revisao"></p>
+<div id="simpson" hidden>
+<h4>Compare os bairros com os mesmos pesos</h4>
+<label for="peso">Participação de A nas duas semanas</label>
+<input id="peso" type="range" min="0" max="100" value="50" step="1">
+<div class="linha"><span>A · <b id="pesoA"></b></span><span>B · <b id="pesoB"></b></span></div>
+<div class="par"><span>Antes</span><meter id="antes" aria-label="Atendidos antes" min="0" max="100"></meter><b id="taxaA"></b></div>
+<div class="par"><span>Depois</span><meter id="depois" aria-label="Atendidos depois" min="0" max="100"></meter><b id="taxaB"></b></div>
+<output id="interpretacao" for="peso"></output>
+</div>
+<h4>Reparo possível</h4><p id="reparo"></p>
+<h4>Como saber se ajudou</h4><p id="medida"></p>
+<div class="refs" id="fontes"></div>
+<p class="pergunta"><strong id="frente"></strong><br><span id="pergunta"></span></p>
+<p class="refs" id="ponte"></p>
+<div class="botoes"><button type="button" id="preparar">Preparar a rodada ↓</button><button id="anterior" type="button">← Anterior</button><button id="proxima" type="button">Próxima →</button></div>
+</article>
+</section>
+<section id="rodada" hidden>
+<p class="rubrica">Oficina · <span id="caso"></span></p>
+<h2>O que a equipe já sabe?</h2>
+<p>Marque somente o que alguém verificou. A orientação muda conforme as respostas. As marcações ficam nesta página até você mudar de ficha ou sair da página. Nenhum dado pessoal é necessário.</p>
+<form id="parecer" autocomplete="off">
+<fieldset class="risco"><legend>Há dano, pressão para participar ou risco ao serviço essencial?</legend>
+<label><input type="radio" name="risco" value="pendente" checked>Ainda não avaliamos.</label>
+<label><input type="radio" name="risco" value="dano">Sim, há risco ou dano.</label>
+<label><input type="radio" name="risco" value="avaliado">Avaliamos e não identificamos risco ou dano até aqui.</label>
+</fieldset>
+<label><input type="checkbox" name="fonte">Conferimos a fonte, a data e quem entrou na conta.</label>
+<label><input type="checkbox" name="voz">Ouvimos os afetados, inclusive quem ficou de fora, e há como recusar ou recorrer.</label>
+<label><input type="checkbox" name="limite">Há um responsável, prazo, limite de recursos e alternativa segura se for preciso parar.</label>
+<label><input type="checkbox" name="revisao">A instância humana responsável avaliou a proposta e autorizou o ensaio local.</label>
+<label><input type="checkbox" name="resultado">Comparamos dois períodos equivalentes, com perdas e efeitos por grupo.</label>
+<label><input type="checkbox" name="retorno">Quem recebeu a ação relata melhora, sem piora identificada nos grupos acompanhados.</label>
+</form>
+<div class="pergunta" role="status"><strong id="situacao"></strong><p id="passo"></p></div>
+<details class="tarefa"><summary>Ver o roteiro dos seis agentes deste caso</summary><pre id="roteiro"></pre></details>
+<div class="botoes"><button id="baixar" type="button">Baixar plano da rodada</button><button id="copiar" type="button">Copiar roteiro</button><button type="button" id="zerar">Zerar respostas</button></div>
+<div id="aviso" role="status"></div>
+<p class="refs">O painel usa regras locais. Gera um roteiro para uma equipe humana ou para agentes de IA acionados à parte. As respostas dependem de quem preencheu a ficha. A ferramenta não aprova projetos, contata pessoas ou inicia atividades em segundo plano.</p>
+</section>
+<section id="ensaio">
+<p class="rubrica">02 · Leitura crítica dos nove Códices</p>
+<h2>Do dinheiro à porta aberta</h2>
+<p>Nos primeiros volumes, quase tudo cabe numa conta. No fim da coleção, a mesma conta parece pequena diante do que uma guerra tira de uma família. Entre uma ponta e outra, a obra muda de pergunta. Quanto temos? Quem decide? Quem chega a tempo?</p>
+<h3>I e II · Quem pode usar o que existe?</h3>
+<p>Uma ação tem preço de mercado, uma secretaria tem orçamento e um hospital tem leitos cadastrados. Em cada frase, o verbo <em>ter</em> esconde uma condição diferente. A venda precisa de comprador. A verba precisa chegar à unidade. O leito precisa de equipe e estrutura naquele turno. O primeiro trabalho de restauração é localizar a condição que falhou.</p>
+<p>O <a href="#p14">paradoxo 14</a> divide a população conforme a cobertura por plano. A divisão desenha dois mundos fechados. Na prática, uma pessoa com plano conserva o <a href="https://www2.camara.leg.br/legin/fed/lei/1990/lei-8080-19-setembro-1990-365093-normaatualizada-pl.html">direito ao SUS</a>. E, se medirmos a espera apenas dos transferidos, a família que mais esperou pode sumir da estatística.</p>
+<aside class="pergunta"><strong>Parecer de abertura · A espera que desaparece</strong>
+<p>Imagine dez pedidos num plantão. Entre os seis transferidos, a espera média foi de duas horas. Quatro ainda esperam há pelo menos oito horas cada. Juntos, os dez pedidos já acumulam pelo menos 44 horas de espera. São 4 horas e 24 minutos por pedido até aqui. A média final segue desconhecida.</p>
+<p>Em cada turno, a regulação pode conferir vagas operacionais, tempo até a admissão, tempo de espera dos pedidos abertos e motivos de encerramento sem transferência. Compare regiões com necessidades semelhantes e proteja a identidade das famílias em grupos pequenos.</p>
+<p>Uma pergunta para escuta voluntária seria “Desde o pedido da vaga, em que momento faltou apoio?”. Ofereça também a ouvidoria. A recusa preserva a prioridade. O exemplo é fictício e a consulta às famílias ainda precisaria acontecer.</p>
+</aside>
+<h3>III a V · O que cabe em um dia?</h3>
+<p>Converter bilhões em dias de despesa militar torna a escala visível. Mas imagine duas escolas com a mesma verba. Uma precisa trocar a fiação. A outra precisa levar a rede elétrica até a comunidade. Repartir o custo pela quantidade de alunos subestima justamente a escola mais distante. O <a href="#p29">cálculo continental</a> pode repetir esse erro.</p>
+<p>Há também duas maneiras de chegar ao orçamento do Códice IV. Em bilhões de dólares, 20% de 2.887 somam 577,4. Com a base do livro, retirar 4% de um fundo equivalente a 5% de 157.800 acrescentaria 315,6. Com a <a href="https://www.world-exchanges.org/news/articles/new-wfe-data-public-markets-post-strong-growth-2025-despite-geopolitical-instability">base da WFE</a> de 151.940, acrescentaria 303,88. Os totais são <strong>893 e 881,28</strong>. Ambos dependem de acordos e de um patrimônio hipotético que pode diminuir. <a href="../#fontes">Conferir as bases</a>.</p>
+<h3>VI a VIII · Onde a metáfora perde força?</h3>
+<p>A linguagem do medo dá unidade à obra. Perde precisão quando vira diagnóstico de um povo. Um aumento de gasto pode refletir ameaça anterior, preço maior ou escolha política. Quem assinou a decisão? Qual documento mostra isso? Qual consequência foi observada? A pergunta protege tanto as vítimas como o direito de discordar.</p>
+<p>O <a href="#p60">anúncio de uma trégua</a> permite ver a diferença. Uma data no calendário informa a intenção anunciada. Para uma família, o que importa é se pôde buscar água em segurança. Essa pergunta exige outra fonte, em outra data, com cuidado para preservar quem relata.</p>
+<h3>IX · Quem fica com a conta?</h3>
+<p>A doação de uma máquina pode ampliar o atendimento e, ao mesmo tempo, prender a unidade a um fornecedor de insumos. A fotografia da entrega deixa essa questão em aberto. Volte meses depois. Pergunte quantas pessoas foram atendidas, quantos dias a máquina ficou parada e qual serviço perdeu recursos para mantê-la.</p>
+<blockquote>Que parte do ganho de hoje continua sendo um ganho quando ouvimos quem pagou por ele?</blockquote>
+<p>Esse é o sentido de prosperidade adotado aqui. Medir o tempo devolvido às pessoas, a continuidade do cuidado, o acesso a comida, água e abrigo e a liberdade de discordar. Uma melhora na média pode conviver com perdas em todos os bairros. <a href="#p82">Veja a conta de Simpson</a>.</p>
+</section>
+<section id="agentes">
+<p class="rubrica">03 · Rede civil de cooperação</p>
+<h2>Doze agentes, seis por vez</h2>
+<p>As cinco primeiras funções participam de toda rodada. Uma das sete especialidades entra conforme o caso. A contraprova deve poder discordar de quem propôs a ação. Quem vive o problema pode contestar ambas.</p>
+<div id="perfis"></div>
+<p><a href="rede-360x.zip" download>Baixar os 12 perfis, o guia e as 84 fichas (ZIP)</a> · <a href="leituras.md" download>Somente as leituras</a> · <a href="../../codice-360x/#agente">Agente de consulta do Códice</a></p>
+<p class="refs">O conjunto inclui instruções em português, dados em JSON e perfis TOML. Para uma reunião, basta o guia. Se usar IA, confirme as fontes e registre os desacordos antes de aceitar uma proposta.</p>
+</section>
+<section id="ciclo">
+<p class="rubrica">04 · Equilíbrio humanitário</p>
+<h2>Como crescer sem perder o cuidado?</h2>
+<p>Uma rede pode acolher ideias diferentes sem crescer em todas as direções ao mesmo tempo. Cada comunidade escolhe um problema. O que une as iniciativas é o dever de escutar, medir, reparar e devolver o resultado. A expansão fica aberta. Cada experiência tem começo, limite e fim.</p>
+<h3>Um ciclo de 30 dias</h3>
+<ol>
+<li><b>Dias 1 a 7.</b> Escolha uma barreira com a comunidade. Conte pedidos, atendimentos, perdas e danos no horário habitual. Combine o responsável, o esforço máximo e como voltar atrás.</li>
+<li><b>Dias 8 a 21.</b> Com autorização local, experimente uma mudança em um único lugar. Se houver dano, pare a mudança, preserve o serviço essencial e ofereça reparação. Só considere retomar após verificar a correção.</li>
+<li><b>Dias 22 a 28.</b> Repita a contagem nos mesmos dias da semana e turnos. Mostre numerador, denominador e faltantes. Procure quem piorou. Duas semanas diferentes podem refletir mudanças de público.</li>
+<li><b>Dias 29 e 30.</b> Apresente também os resultados ruins. Escute quem desistiu. A comunidade pode encerrar, corrigir ou propor um próximo passo em apenas mais um local, com nova avaliação.</li>
+</ol>
+<p>Exemplos para aprofundar a discussão sobre <a href="#p83">falhas da automação</a> e <a href="#p84">consumo de energia</a>. Nos estudos de <a href="../oxigenio/">oxigênio</a>, <a href="../antibioticos/">antibióticos</a>, <a href="../alimentos/">alimentação</a> e <a href="../conexao/">acesso à consulta</a>, há planos e calculadoras. O material é educativo. Toda aplicação em saúde requer avaliação da equipe responsável.</p>
+<h3>Uma inspiração cristã, uma porta aberta</h3>
+<p>Na parábola do bom samaritano, o cuidado inclui parar, prestar auxílio e voltar para saber de quem ficou no caminho (Lucas 10,25–37). É uma inspiração para esta rede. Pessoas de todas as crenças e sem religião têm igual voz. Ninguém precisa orar, aderir a uma ideia ou contar sua história para receber ajuda.</p>
+<p>Na ficção do Realmetaverso, a <a href="../../arca/#art-27">Arca</a> pergunta o que vale a pena guardar. Aqui, a pergunta volta ao território. O que uma pessoa voltou a poder fazer depois que a comunidade mudou algo?</p>
+</section>
+</div>
+</main>
+<footer class="faixa fim"><a href="../#biblioteca">← Abrir os nove Códices</a><a href="#casos">Voltar às fichas ↑</a>
+<p class="refs">Projeto 360X · Obra de Aldenir Rocha de Oliveira Filho. Suplemento editorial de 18/12/2026 com apoio de IA na análise e na gravura. Os textos críticos e os ensaios sugeridos são propostas. As páginas indicadas localizam as tábuas na coleção completa de 17/12/2026. Nem todas as afirmações originais tiveram verificação independente.</p></footer>
+</body></html>
