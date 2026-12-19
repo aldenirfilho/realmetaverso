@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v108-cenas-secoes';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v109-legado-360';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,29 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  // Simulador, ensaio e leitor. Os arquivos de download ficam sob demanda.
+  'legado-360/',
+  'legado-360/espiral/',
+  'legado-360/espiral/livro.html',
+  'legado-360/assets/amanha.webp',
+  'legado-360/assets/areas.webp',
+  'legado-360/assets/dm-sans.woff2',
+  'legado-360/assets/estilo.css',
+  'legado-360/assets/fraunces-italic.woff2',
+  'legado-360/assets/fraunces.woff2',
+  'legado-360/assets/modelo.js',
+  'legado-360/assets/realmetaverso.css',
+  'legado-360/assets/referencias.js',
+  'legado-360/assets/simbolo.svg',
+  'legado-360/assets/site.js',
+  'legado-360/espiral/assets/app.js',
+  'legado-360/espiral/assets/content.js',
+  'legado-360/espiral/assets/destino-livro.png',
+  'legado-360/espiral/assets/espiral-capa.png',
+  'legado-360/espiral/assets/espiral-livro.png',
+  'legado-360/espiral/assets/icon.svg',
+  'legado-360/espiral/assets/models.js',
+  'legado-360/espiral/assets/styles.css',
   'essencias/', 'essencias/essencias.css', 'essencias/essencias.js',
   'agentes/',
   'agentes/conselho.css',
@@ -227,6 +250,7 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'legado-360/espiral/downloads/livro-360x.pdf',
   'biblioteca/acervo/primeiras-edicoes/COMPENDIO_INTEGRAL_REAMETAVERSO_360X_2026.pdf',
   'biblioteca/acervo/diarios/001_Diario_Oficial_Realmetaverso_N001_2026-11-14.pdf',
   'biblioteca/acervo/diarios/002_Diario_Oficial_Realmetaverso_N002_2026-11-14.pdf',
@@ -317,6 +341,7 @@ const PDFS = [
   'paradoxos/pdf/Jornal-360_Edicao-Especial-4_Espioes-de-Mas-Intencoes_2026-12-17.pdf'];
 /* As páginas que "Guardar tudo" também confere (as essenciais já entram ao instalar). */
 const PAGINAS = [
+  'legado-360/espiral/downloads/livro-360x.docx',
   'en/academias/',
   'en/anjo/',
   'en/camadas/',

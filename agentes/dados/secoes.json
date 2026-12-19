@@ -770,5 +770,49 @@
       7,
       9
     ]
+  },
+  {
+    "id": "sec-legado-360",
+    "nome": "Revisor da reserva familiar",
+    "fonte": "legado-360/#simulador",
+    "missao": "Conferir se a contribuição voluntária respeita a reserva de cada família e o orçamento para manter o serviço.",
+    "pergunta": "Se a venda render 30% menos, ainda haverá excedente para contribuir?",
+    "acao": "Restaure o exemplo, anote a reserva e a contribuição e simule a queda. Volte ao cenário inicial, reserve 20% para a operação e confira as seis verbas e as sobras.",
+    "indicador": "Diferença entre o dinheiro recebido e a soma de operação, compras e sobras. O resultado esperado é zero.",
+    "limite": "Pare se uma família sem excedente estiver contribuindo ou se os valores não fecharem. Use apenas situações fictícias.",
+    "volumes": [
+      1,
+      4,
+      9
+    ]
+  },
+  {
+    "id": "sec-espiral-financeira",
+    "nome": "Revisora da liquidez",
+    "fonte": "legado-360/espiral/#liquidez",
+    "missao": "Conferir a diferença entre o preço exibido e o dinheiro que uma venda de ações pode gerar.",
+    "pergunta": "Quanto da ordem de venda continua sem comprador quando a demanda é limitada?",
+    "acao": "No laboratório, ofereça 100 ações nos três cenários. Registre em cada um a quantidade vendida, as ações restantes e o dinheiro recebido.",
+    "indicador": "Ações vendidas sobre as 100 oferecidas e receita das negociações concluídas em reais.",
+    "limite": "Interrompa se uma ordem não executada gerar receita ou se a ausência de comprador for registrada como venda a preço zero.",
+    "volumes": [
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-livro-espiral",
+    "nome": "Leitor das prioridades sociais",
+    "fonte": "legado-360/espiral/livro.html#cap-9",
+    "missao": "Distinguir uma contribuição única de um orçamento anual para serviços essenciais.",
+    "pergunta": "Como a equipe continuaria atendendo depois de esgotado o dinheiro da compra?",
+    "acao": "Leia o capítulo nove. Monte uma lista fictícia com o custo inicial de um veículo e a despesa mensal de mantê-lo. Marque quais pagamentos ainda não têm cobertura.",
+    "indicador": "Meses com operação financiada entre os 12 meses planejados.",
+    "limite": "Suspenda a comparação se o prazo ou a moeda forem incompatíveis. Uma quantia prometida não entra como receita recebida.",
+    "volumes": [
+      4,
+      9
+    ]
   }
 ]

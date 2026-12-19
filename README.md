@@ -16,6 +16,7 @@
 | Entender a organização / Explore the organization | [Panorama](https://aldenirfilho.github.io/realmetaverso/codice/#panorama) | [Overview](https://aldenirfilho.github.io/realmetaverso/en/codice/#panorama) |
 | Ver as artes / Explore the artwork | [Galeria](https://aldenirfilho.github.io/realmetaverso/codice/#inicio--rv-galeria) | [Gallery](https://aldenirfilho.github.io/realmetaverso/en/codice/#inicio--rv-galeria) |
 | Arena | [20 esportes de combate](https://aldenirfilho.github.io/realmetaverso/ordens/#arena-combate) | [20 combat sports](https://aldenirfilho.github.io/realmetaverso/en/ordens/#arena-combate) |
+| Legado 360° | [Simulador de contribuições e ensaio](https://aldenirfilho.github.io/realmetaverso/legado-360/) | [Legado 360° · Portuguese](https://aldenirfilho.github.io/realmetaverso/legado-360/) |
 | UNI-VERSO 360° | [Da fantasia ao cotidiano](https://aldenirfilho.github.io/realmetaverso/#uni-verso-360) | [From fantasy to everyday life](https://aldenirfilho.github.io/realmetaverso/en/#uni-verso-360) |
 | Documentação completa / Full documentation | [README.pt-BR.md](README.pt-BR.md) | [README.en.md](README.en.md) |
 

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "F01",
+    "organization": "SEC Investor gov",
+    "title": "Stocks FAQs",
+    "publication_date": "Página educativa sem data editorial indicada na consulta",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+    "scope": "Natureza da participação societária e possibilidade de perda. Referência americana para conceitos, sem transportar regras ao Brasil.",
+    "consulted_on": "2026-10-19"
+  },
+  {
+    "id": "F02",
+    "organization": "SEC Investor gov",
+    "title": "Liquidity or Marketability",
+    "publication_date": "Glossário sem data editorial indicada na consulta",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/liquidity-or-marketability",
+    "scope": "Facilidade de negociação e possibilidade de não encontrar mercado para o ativo.",
+    "consulted_on": "2026-10-19",
+    "rechecked_on": "2026-11-25"
+  },
+  {
+    "id": "F03",
+    "organization": "SEC Investor gov",
+    "title": "Ponzi Scheme",
+    "publication_date": "Página educativa sem data editorial indicada na consulta",
+    "url": "https://www.investor.gov/protect-your-investments/fraud/types-fraud/ponzi-scheme",
+    "scope": "Definição de Ponzi e dependência de novas entradas para pagamentos fraudulentamente apresentados.",
+    "consulted_on": "2026-10-19",
+    "rechecked_on": "2026-11-25"
+  },
+  {
+    "id": "F04",
+    "organization": "SEC Investor gov",
+    "title": "Pyramid Schemes",
+    "publication_date": "Página educativa sem data editorial indicada na consulta",
+    "url": "https://www.investor.gov/protect-your-investments/fraud/types-fraud/pyramid-schemes",
+    "scope": "Distinção conceitual entre recrutamento remunerado e revenda de participação.",
+    "consulted_on": "2026-10-19"
+  },
+  {
+    "id": "F05",
+    "organization": "SEC Investor gov",
+    "title": "Market Capitalization",
+    "publication_date": "Glossário sem data editorial indicada na consulta",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization",
+    "scope": "Definição de capitalização como preço multiplicado pela quantidade de ações.",
+    "consulted_on": "2026-10-19",
+    "rechecked_on": "2026-11-25"
+  },
+  {
+    "id": "F06",
+    "organization": "CVM Portal do Investidor",
+    "title": "Oferta primária x secundária",
+    "publication_date": "1 de novembro de 2022",
+    "url": "https://www.gov.br/investidor/pt-br/investir/como-investir/ofertas-publicas-de-distribuicao/oferta-primaria-x-secundaria",
+    "scope": "Destino dos recursos em ofertas primárias, secundárias e mistas.",
+    "consulted_on": "2026-10-19",
+    "rechecked_on": "2026-11-25"
+  },
+  {
+    "id": "F07",
+    "organization": "CVM Portal do Investidor",
+    "title": "A intermediação dos negócios em bolsa",
+    "publication_date": "Página educativa consultada em 19 de outubro de 2026",
+    "url": "https://www.gov.br/investidor/pt-br/investir/como-investir/como-funciona-a-bolsa/a-intermediacao-dos-negocios-em-bolsa",
+    "scope": "Função dos intermediários habilitados na negociação em bolsa.",
+    "consulted_on": "2026-10-19"
+  },
+  {
+    "id": "F08",
+    "organization": "SEC Investor gov",
+    "title": "Investor Bulletin Understanding Margin Accounts",
+    "publication_date": "10 de junho de 2021",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-29",
+    "scope": "Riscos de crédito para compra de ativos, garantias e vendas forçadas no contexto dos Estados Unidos.",
+    "consulted_on": "2026-10-19"
+  },
+  {
+    "id": "F09",
+    "organization": "SEC Investor gov",
+    "title": "Investor Bulletin How to Read Confirmation Statements",
+    "publication_date": "27 de setembro de 2012",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-62",
+    "scope": "Diferença entre atuação como agente e por conta própria. Regras descritas pertencem aos Estados Unidos.",
+    "consulted_on": "2026-10-19"
+  },
+  {
+    "id": "F10",
+    "organization": "B3",
+    "title": "Área do Investidor",
+    "publication_date": "Página de serviço consultada em 19 de outubro de 2026",
+    "url": "https://www.b3.com.br/pt_br/produtos-e-servicos/central-depositaria/canal-com-investidores/area-do-investidor/",
+    "scope": "Consulta de posições e movimentações abrangidas pelos registros da infraestrutura. Não garante preço ou rentabilidade.",
+    "consulted_on": "2026-10-19"
+  },
+  {
+    "id": "F11",
+    "organization": "SEC",
+    "title": "Beginners Guide to Financial Statement",
+    "publication_date": "4 de fevereiro de 2007",
+    "url": "https://www.sec.gov/about/reports-publications/investorpubsbegfinstmtguide",
+    "scope": "Diferença entre resultado contábil, balanço e fluxos de caixa. Referência conceitual.",
+    "consulted_on": "2026-10-19"
+  },
+  {
+    "id": "F12",
+    "organization": "Aswath Damodaran Universidade de Nova York",
+    "title": "The Little Book of Valuation Cash Flows",
+    "publication_date": "Material acadêmico sem data editorial indicada na consulta",
+    "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/littlebook/cashflows.htm",
+    "scope": "Distribuições e recompras na avaliação de benefícios aos acionistas. Não valida preço de um ativo específico.",
+    "consulted_on": "2026-10-19"
+  },
+  {
+    "id": "F13",
+    "organization": "Organização Internacional do Trabalho",
+    "title": "New ILO working paper highlights overwhelming social protection financing gap for low income countries",
+    "publication_date": "20 de maio de 2024 sobre Working Paper 113 de 23 de abril de 2024",
+    "url": "https://www.ilo.org/resource/news/new-ilo-working-paper-highlights-overwhelming-social-protection-financing",
+    "scope": "Lacuna estimada de financiamento anual para proteção social básica e saúde essencial em 133 países. Valor de 2024, sem atualização monetária nesta edição.",
+    "consulted_on": "2026-10-19",
+    "rechecked_on": "2026-11-25"
+  },
+  {
+    "id": "F14",
+    "organization": "Claudio Borio BIS Working Paper 293",
+    "title": "Ten propositions about liquidity crises",
+    "publication_date": "20 de novembro de 2009",
+    "url": "https://www.bis.org/publ/work293.htm",
+    "scope": "Análise conceitual de liquidez de mercado, restrição de financiamento e vendas forçadas. As opiniões do autor não representam necessariamente o BIS.",
+    "consulted_on": "2026-10-19"
+  },
+  {
+    "id": "F15",
+    "organization": "B3",
+    "title": "Manual de Administração de Risco da Câmara B3",
+    "publication_date": "Versão identificada de 1 de setembro de 2025 páginas 6 a 8",
+    "url": "https://sistemasweb.b3.com.br/normativos/MANUAL_DE_ADMINISTRACAO_DE_RISCO_DA_CAMARA_B3-01092025.pdf",
+    "scope": "Contraparte central, riscos e salvaguardas para operações aceitas. A referência não declara ausência de risco nem vigência como edição mais recente.",
+    "consulted_on": "2026-10-19"
+  }
+]

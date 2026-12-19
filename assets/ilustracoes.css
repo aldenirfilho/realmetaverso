@@ -155,3 +155,23 @@ body:has(.rmv-ampliador[open]) { overflow: hidden; }
   .rmv-atalhos {padding-block: .55rem; column-gap: .9rem; row-gap: .1rem; font-size: .84rem}
   .rmv-capa h1 {font-size: clamp(1.65rem,7.8vw,2.1rem)}
 }
+
+/* O Legado é um exercício complementar, fora da numeração das pranchas. */
+.rmv-legado {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0, .93fr);
+  align-items:center; gap:clamp(1.5rem,4vw,3.6rem); padding:clamp(1.2rem,3vw,2.2rem);
+  margin:2rem 0; border:1px solid var(--linha); border-radius:1rem;
+  background:var(--painel); scroll-margin-top:6rem;
+}
+.rmv-legado h2 {font-size:clamp(1.75rem,3.2vw,2.65rem);color:var(--ouro2);margin:.35rem 0 .7rem}
+.rmv-legado h2 a {color:inherit;text-decoration:none}
+.rmv-legado h2 a:hover {text-decoration:underline}
+.rmv-legado h2::after {content:none}
+.rmv-legado p {margin:0 0 1rem}
+.rmv-legado .rmv-acoes {gap:.8rem 1rem}
+.rmv-legado .rmv-acoes a {white-space:normal}
+.rmv-legado .legado-capa img {aspect-ratio:1.6;object-fit:cover;object-position:right}
+@media(max-width:760px) {
+  .rmv-legado {grid-template-columns:minmax(0,1fr); gap:1rem}
+  .legado-capa {grid-row:1}
+}
