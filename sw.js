@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v123-fichas-ilustradas';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v124-fichas-ilustradas';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -87,6 +87,26 @@ const ESSENCIAIS = [
 
 /* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As pranchas de 800 px ficam disponíveis offline. As ampliações são guardadas ao abrir. */
 const EXTRAS = [
+  'codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-800.webp',
+  'codice/assets/rmv-ficha-p18-aviso-da-fila-800.webp',
+  'codice/assets/rmv-ficha-p21-resumo-na-recepcao-800.webp',
+  'codice/assets/rmv-ficha-p30-janela-da-feira-800.webp',
+  'codice/assets/rmv-ficha-p31-fim-do-turno-800.webp',
+  'codice/assets/rmv-ficha-p37-cronologia-e-fontes-800.webp',
+  'codice/assets/rmv-ficha-p38-estimativa-e-entrega-800.webp',
+  'codice/assets/rmv-ficha-p40-entregas-sem-cobertura-800.webp',
+  'codice/assets/rmv-ficha-p44-avaliar-sem-o-cargo-800.webp',
+  'codice/assets/rmv-ficha-p48-clausulas-e-calendario-800.webp',
+  'codice/assets/rmv-ficha-p49-funcao-de-cada-canal-800.webp',
+  'codice/assets/rmv-ficha-p51-consequencias-para-familias-800.webp',
+  'codice/assets/rmv-ficha-p52-quem-tomou-a-decisao-800.webp',
+  'codice/assets/rmv-ficha-p53-territorio-habitado-800.webp',
+  'codice/assets/rmv-ficha-p56-limites-da-contagem-800.webp',
+  'codice/assets/rmv-ficha-p57-recusa-na-campanha-800.webp',
+  'codice/assets/rmv-ficha-p69-pedido-promessa-recebimento-800.webp',
+  'codice/assets/rmv-ficha-p74-trajeto-da-entrega-800.webp',
+  'codice/assets/rmv-ficha-p79-cobertura-de-turno-800.webp',
+  'codice/assets/rmv-ficha-p80-um-evento-no-registro-800.webp',
   'codice/assets/rmv-ficha-p04-abrir-e-manter-800.webp',
   'codice/assets/rmv-ficha-p09-bolsa-e-empregos-800.webp',
   'codice/assets/rmv-ficha-p10-contas-com-periodos-800.webp',
