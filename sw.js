@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v112-cenas-dos-capitulos';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v113-medo-da-ia';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -107,6 +107,26 @@ const EXTRAS = [
   'paradoxos/diarreia/',
   'paradoxos/diarreia/jornal.css',
   'paradoxos/diarreia/jornal.js',
+  'paradoxos/diarreia/medo-ia/01-trono-de-papel-480.webp',
+  'paradoxos/diarreia/medo-ia/02-descarga-presidencial-480.webp',
+  'paradoxos/diarreia/medo-ia/03-descarga-sem-sinal-480.webp',
+  'paradoxos/diarreia/medo-ia/04-privatizacao-da-descarga-480.webp',
+  'paradoxos/diarreia/medo-ia/05-planilha-de-emergencia-480.webp',
+  'paradoxos/diarreia/medo-ia/06-coletiva-de-descarga-480.webp',
+  'paradoxos/diarreia/medo-ia/07-diarreia-de-torneiras-480.webp',
+  'paradoxos/diarreia/medo-ia/08-enchente-de-decretos-480.webp',
+  'paradoxos/diarreia/medo-ia/09-microfone-no-ralo-480.webp',
+  'paradoxos/diarreia/medo-ia/10-auditoria-do-ralo-480.webp',
+  'paradoxos/diarreia/medo-ia/11-filtro-de-carimbos-480.webp',
+  'paradoxos/diarreia/medo-ia/12-taxa-de-retorno-480.webp',
+  'paradoxos/diarreia/medo-ia/13-filtro-da-realidade-480.webp',
+  'paradoxos/diarreia/medo-ia/14-cano-da-mesa-diretora-480.webp',
+  'paradoxos/diarreia/medo-ia/15-rolo-tradutor-480.webp',
+  'paradoxos/diarreia/medo-ia/16-o-trem-do-rolo-480.webp',
+  'paradoxos/diarreia/medo-ia/17-tribunal-dos-sosias-480.webp',
+  'paradoxos/diarreia/medo-ia/18-fantasmas-do-carimbo-480.webp',
+  'paradoxos/diarreia/medo-ia/19-corredor-de-espelhos-480.webp',
+  'paradoxos/diarreia/medo-ia/20-a-mata-no-espelho-480.webp',
   'paradoxos/diarreia/decisoes.json',
   'paradoxos/diarreia/pautas/bolsonaro-absorventes.txt',
   'paradoxos/diarreia/pautas/kim-jong-un.txt',
@@ -304,6 +324,7 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'paradoxos/diarreia/o-medo-da-ia.pdf',
   'paradoxos/diarreia/duas-charges.pdf', 'paradoxos/diarreia/album.pdf',
   'legado-360/espiral/downloads/livro-360x.pdf',
   'biblioteca/acervo/primeiras-edicoes/COMPENDIO_INTEGRAL_REAMETAVERSO_360X_2026.pdf',

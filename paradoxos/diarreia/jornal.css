@@ -95,3 +95,104 @@
 }
 @media(max-width:390px){.jornal{font-size:.98rem}.banca,.rotas{font-size:.82rem}.jornal .inversa h2{font-size:1.1rem}}
 @media print{.jornal{padding:0;font-size:10pt}.filtros,.banca,.rotas,#controle,.carimbo+.rotas{display:none}.jornal figure,.manchete,.conta{break-inside:avoid}.quadros{display:block}.estampa{max-width:144mm}.jornal section{break-before:auto}.caso summary{break-after:avoid}.jornal .conta{grid-template-columns:1fr 1fr}}
+
+/* As quatro séries da edição sobre inteligência artificial. */
+.nova-edicao > header {
+  padding-bottom: 1.4rem;
+}
+
+.nova-edicao > header .banca {
+  margin-bottom: .45rem;
+}
+
+.pdf-info {
+  color: var(--tinta2);
+  font-size: .84rem;
+  margin: 0;
+}
+
+.series-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem 1rem;
+  margin-top: 1.25rem;
+}
+
+.series-links a,
+.series-retorno a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: bold;
+}
+
+.serie-charges {
+  border-top: 1px solid var(--tinta2);
+  margin-top: 1.7rem;
+  padding-top: 1.15rem;
+}
+
+.nova-edicao .serie-charges h3 {
+  margin: 0 0 1.2rem;
+  text-align: start;
+}
+
+.grade-charges {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.6rem, 3vw, 2.5rem);
+}
+
+.nova-charge {
+  min-width: 0;
+  margin: 0;
+}
+
+.nova-charge figcaption {
+  margin-top: .8rem;
+}
+
+.nova-charge h4 {
+  font-family: var(--serif-j);
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  line-height: 1.4;
+  margin: 0 0 .2rem;
+}
+
+.nova-charge figcaption p {
+  margin: .45rem 0 0;
+}
+
+.nome-retratado {
+  color: var(--tinta2);
+  font-size: .84rem;
+}
+
+.series-retorno {
+  margin: 1.5rem 0 0;
+}
+
+@media (max-width: 720px) {
+  .grade-charges {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 460px) {
+  .series-links {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .15rem;
+  }
+
+  .nova-edicao .banca {
+    align-items: stretch;
+  }
+}
+
+@media print {
+  .series-links,
+  .series-retorno {
+    display: none;
+  }
+}
