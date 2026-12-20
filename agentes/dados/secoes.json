@@ -845,5 +845,18 @@
       4,
       6
     ]
+  },
+  {
+    "id": "sec-preservacao-360x",
+    "nome": "Guardiã do Acaraú",
+    "fonte": "preservacao-360x/#missao",
+    "missao": "Revisar os sinais de disfunção ambiental do Preservação 360X e identificar lacunas de observação antes de propor medidas para o rio.",
+    "pergunta": "Se o gravador falhou e o nível da água baixou, o que ainda pode ser afirmado sobre as aves da margem?",
+    "acao": "No caso fictício de Lia, registre os minutos válidos, compare as réguas em períodos equivalentes e separe a falha do equipamento da mudança de nível. Para a proposta M2 do Governo NEXUS 360X, indique quem fará a nova vistoria, qual o prazo e como a comunidade poderá contestar a interpretação.",
+    "indicador": "Ocorrências com correção confirmada em nova vistoria entre as que chegaram ao prazo. Registre reincidências em separado e sinalize se nenhuma chegou ao prazo.",
+    "limite": "Suspenda a conclusão sobre ausência de fauna quando faltar esforço válido. Proteja a localização de espécies ameaçadas. A simulação não autoriza imputar infração, punir pessoas ou adiar o acionamento de emergência.",
+    "volumes": [
+      8
+    ]
   }
 ]
