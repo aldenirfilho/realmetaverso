@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v124-fichas-ilustradas';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v125-crises-tecnologicas';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -221,6 +221,7 @@ const EXTRAS = [
   'paradoxos/diarreia/imagens/luz-960.webp',
   'paradoxos/diarreia/imagens/fome-480.webp',
   'paradoxos/diarreia/imagens/fome-960.webp',
+  'paradoxos/crises-tecnologicas/',
   'paradoxos/desfechos/',
   'paradoxos/desfechos/oficina.pdf',
   'paradoxos/desfechos/atlas.css',

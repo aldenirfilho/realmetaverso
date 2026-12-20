@@ -858,5 +858,19 @@
     "volumes": [
       8
     ]
+  },
+  {
+    "id": "sec-paradoxos-crises-tecnologicas",
+    "nome": "Guardião da continuidade da biblioteca",
+    "fonte": "paradoxos/crises-tecnologicas/",
+    "missao": "Verificar se a biblioteca consegue atender os leitores durante uma falha na nuvem e um atraso na reposição de memória RAM.",
+    "pergunta": "Quando o sistema volta, como a equipe de Sobral sabe se algum pedido sumiu da fila?",
+    "acao": "Na biblioteca fictícia de Sobral, simule a falta de acesso à nuvem com um computador à espera de memória. Numere dez pedidos fictícios em papel. Ofereça uma consulta local ou impressa e registre o resultado de cada pedido. Ao restabelecer a conexão, confira em dupla a ordem e o destino de cada número, como na ficha 83.",
+    "indicador": "Pedidos atendidos até o fim do turno entre todos os pedidos originais, incluindo recusas e desistências no total. Conte à parte as pausas, os pedidos perdidos e as duplicações.",
+    "limite": "Se um único pedido desaparecer, pause a sincronização, mantenha o atendimento em papel e reconstrua a fila em dupla antes de retomar.",
+    "volumes": [
+      1,
+      4
+    ]
   }
 ]
