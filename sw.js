@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v116-fichas-ilustradas';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v117-diversamente-proposito';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,8 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'diversamente/proposito/', 'diversamente/proposito/ensaio.css', 'diversamente/proposito/ensaio.js',
+  'diversamente/proposito/dupla-excepcionalidade.png', 'codice/assets/rmv-uv-08-cartografa-1672.webp',
   'assets/cenas-dos-capitulos.css',
   // Simulador, ensaio e leitor. Os arquivos de download ficam sob demanda.
   'legado-360/',
