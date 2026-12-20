@@ -44,7 +44,7 @@
 
   function abrirDestino() {
     const destino = $(location.hash.slice(1));
-    if (!casos.includes(destino)) return;
+    if (!destino?.matches('details.caso, details.proposta-ia')) return;
     if (destino.hidden) limpar();
     destino.open = true;
     destino.querySelector('summary').focus({preventScroll: true});

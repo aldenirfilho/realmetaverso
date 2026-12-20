@@ -39,6 +39,28 @@
     [[13, 79, 82], "bolsonaro-absorventes", "Jair Bolsonaro · O veto à distribuição de absorventes"],
     [[62, 66, 67], "modi-indo", "Narendra Modi · A suspensão anunciada do tratado do Indo"]
   ];
+  const chargesIA = [
+    [[83, 20], "01-trono-de-papel", "O trono de papel"],
+    [[7, 73], "02-descarga-presidencial", "A descarga presidencial"],
+    [[26, 83], "03-descarga-sem-sinal", "Descarga sem sinal"],
+    [[33, 82], "04-privatizacao-da-descarga", "A privatização da descarga"],
+    [[7, 33], "05-planilha-de-emergencia", "A planilha de emergência"],
+    [[39, 45], "06-coletiva-de-descarga", "A coletiva de descarga"],
+    [[24, 26], "07-diarreia-de-torneiras", "A nuvem desceu"],
+    [[84, 73], "08-enchente-de-decretos", "Enchente de decretos"],
+    [[5, 36], "09-microfone-no-ralo", "O ralo pediu a palavra"],
+    [[7, 82], "10-auditoria-do-ralo", "A auditoria do ralo"],
+    [[36, 73], "11-filtro-de-carimbos", "O filtro de carimbos"],
+    [[41, 83], "12-taxa-de-retorno", "A taxa de retorno"],
+    [[41, 83], "13-filtro-da-realidade", "O filtro da realidade"],
+    [[41, 7], "14-cano-da-mesa-diretora", "O cano da Mesa Diretora"],
+    [[20, 82], "15-rolo-tradutor", "O tradutor entupiu"],
+    [[36, 83], "16-o-trem-do-rolo", "O trem do rolo"],
+    [[59], "17-tribunal-dos-sosias", "O tribunal dos sósias"],
+    [[82, 83], "18-fantasmas-do-carimbo", "Os fantasmas do carimbo"],
+    [[36, 73], "19-corredor-de-espelhos", "O corredor de espelhos"],
+    [[76, 50], "20-a-mata-no-espelho", "A mata no espelho"]
+  ];
   const desfechos = [
     ['D1', 'Liderança em IA', [20, 24, 82]],
     ['D2', 'Dependência digital', [5, 26, 83]],
@@ -173,6 +195,11 @@
     }
     for (const [numeros, destino, titulo] of decisoes) {
       if (numeros.includes(c.id)) link('ponte','../diarreia/#'+destino,titulo);
+    }
+    for (const [numeros, id, titulo] of chargesIA) {
+      if (numeros.includes(c.id)) {
+        link('ponte','../diarreia/#charge-'+id,'Charge · '+titulo);
+      }
     }
     for (const [sigla, titulo, fichasLigadas] of desfechos) {
       if (fichasLigadas.includes(c.id)) {

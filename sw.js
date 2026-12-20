@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v113-medo-da-ia';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v114-propostas-ia';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -128,6 +128,7 @@ const EXTRAS = [
   'paradoxos/diarreia/medo-ia/19-corredor-de-espelhos-480.webp',
   'paradoxos/diarreia/medo-ia/20-a-mata-no-espelho-480.webp',
   'paradoxos/diarreia/decisoes.json',
+  'paradoxos/diarreia/investigacao-ia.json',
   'paradoxos/diarreia/pautas/bolsonaro-absorventes.txt',
   'paradoxos/diarreia/pautas/kim-jong-un.txt',
   'paradoxos/diarreia/pautas/modi-indo.txt',

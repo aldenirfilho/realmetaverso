@@ -196,3 +196,71 @@
     display: none;
   }
 }
+
+/* Conexões e fichas da rodada de investigação. */
+.liga-charge {
+  margin-top: .85rem;
+  gap: .25rem .8rem;
+}
+
+.liga-charge a,
+.proposta-corpo .rotas a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.proposta-ia {
+  border: 1px solid var(--tinta2);
+  border-radius: 4px;
+  margin: .7rem 0;
+  background: var(--painel);
+  overflow-wrap: anywhere;
+}
+
+.proposta-ia > summary {
+  cursor: pointer;
+  color: var(--ciano);
+  padding: .8rem 1rem;
+}
+
+.proposta-ia > summary span {
+  color: var(--tinta);
+  display: block;
+}
+
+.proposta-ia[open] > summary {
+  border-bottom: 1px solid var(--tinta2);
+}
+
+.proposta-corpo {
+  padding: clamp(.9rem, 2.5vw, 1.65rem);
+}
+
+.proposta-corpo :is(h4, dt) {
+  font-weight: bold;
+  margin: 1rem 0 .25rem;
+}
+
+.proposta-corpo > :first-child,
+.proposta-corpo p,
+.proposta-corpo dd {
+  margin: 0;
+}
+
+.proposta-corpo .rotas {
+  gap: .25rem .95rem;
+  margin-top: 1rem;
+}
+
+.proposta-corpo ol {
+  padding-inline-start: 1.4em;
+}
+
+.proposta-corpo li + li {
+  margin-top: .55rem;
+}
+
+.propostas-ia .series-links {
+  display: flex;
+}
