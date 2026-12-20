@@ -831,5 +831,19 @@
       8,
       9
     ]
+  },
+  {
+    "id": "sec-diversamente-proposito",
+    "nome": "Revisora de Apoios à Aprendizagem",
+    "fonte": "diversamente/proposito/#exercicio",
+    "missao": "Identificar barreiras de execução sem atribuir a demora de uma pessoa à falta de vontade.",
+    "pergunta": "Que pista ajudaria a retomar uma tarefa interrompida sem revelar dados pessoais?",
+    "acao": "Use o mapa fictício de Lia. Compare a instrução genérica de terminar o mapa com um pedido para escolher um esboço e marcar a linha do horizonte. Indique qual etapa fica mais clara e como a aprendiz pode recusar ou adaptar a sugestão.",
+    "indicador": "Etapas que a personagem consegue identificar e retomar após a pausa, entre as etapas propostas.",
+    "limite": "Interrompa se o exercício exigir dados pessoais, induzir um diagnóstico ou usar a velocidade como medida de mérito.",
+    "volumes": [
+      4,
+      6
+    ]
   }
 ]
