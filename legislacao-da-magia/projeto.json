@@ -8,7 +8,7 @@
     "Códice da Magia Branca 360X",
     "Projeto Magistral 360X"
   ],
-  "atualizado_em": "2026-12-18",
+  "atualizado_em": "2026-12-20",
   "estado": "CONCLUÍDO — integração editorial",
   "objetivo": "Conectar a memória fundadora e os módulos da Legislação da Magia aos textos atuais do Realmetaverso, com rastreabilidade e sem duplicar XP.",
   "escopo": "Obra de ficção, filosofia e construção de universo. Normas, diplomas e carteiras só valem no cenário.",
@@ -525,5 +525,51 @@
     "criador": "Aldenir Rocha de Oliveira Filho · Projeto 360X",
     "integracao_editorial": "ChatGPT, a pedido do autor",
     "acesso": "gratuito; respeitar autoria e direitos dos materiais"
+  },
+  "edicao_ilustrada": {
+    "data_integracao_original": "2026-12-18",
+    "data_revisao": "2026-12-20",
+    "percurso": "https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/#cenas",
+    "cenas": [
+      {
+        "titulo": "Uma regra para ser consultada",
+        "url": "https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/#arte-viva-leis-constituicao"
+      },
+      {
+        "titulo": "A formação no pátio dos Guardiões",
+        "url": "https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/#arte-viva-leis-universidade"
+      },
+      {
+        "titulo": "Carteiras Arcanas",
+        "url": "https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/#arte-viva-leis-carteiras"
+      },
+      {
+        "titulo": "A edição de origem",
+        "url": "https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/#arte-viva-leis-memoria"
+      }
+    ],
+    "oficina": {
+      "nome": "Oficina do Arquivista",
+      "url": "https://aldenirfilho.github.io/realmetaverso/legislacao-da-magia/#oficina",
+      "decisoes": 3,
+      "tema": "Consentimento e direito de recusa no Ato 60",
+      "perfil": "https://aldenirfilho.github.io/realmetaverso/agentes/#sec-legislacao",
+      "xp": 0
+    },
+    "conexoes": [
+      {
+        "titulo": "O silêncio do Acaraú",
+        "url": "https://aldenirfilho.github.io/realmetaverso/preservacao-360x/#missao"
+      },
+      {
+        "titulo": "O mapa de Lia",
+        "url": "https://aldenirfilho.github.io/realmetaverso/diversamente/proposito/#lia"
+      },
+      {
+        "titulo": "Astrolábio das Essências",
+        "url": "https://aldenirfilho.github.io/realmetaverso/essencias/#trilhas"
+      }
+    ],
+    "natureza": "Revisão editorial. Mantém o Ato 97, o calendário narrativo e a pontuação dos 46 axiomas da série AMB."
   }
 }
