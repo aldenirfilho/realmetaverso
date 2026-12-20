@@ -108,8 +108,8 @@
   dialog.className = 'uv-dialog';
   dialog.setAttribute('aria-labelledby','uv-pair-title');
   dialog.innerHTML = '<header><h2 id="uv-pair-title"></h2><button class="btn" autofocus type="button"></button></header>' +
-    '<div class="uv-pair"><figure><figcaption></figcaption><img width="1280" height="720"></figure>' +
-    '<figure><figcaption></figcaption><img width="1672" height="941"></figure></div>' +
+    '<div class="uv-pair"><figure><figcaption></figcaption><img alt="" width="1280" height="720"></figure>' +
+    '<figure><figcaption></figcaption><img alt="" width="1672" height="941"></figure></div>' +
     '<footer><p></p><a download></a></footer>';
   const close = dialog.querySelector('button');
   close.textContent = text('Fechar ×','Close ×');

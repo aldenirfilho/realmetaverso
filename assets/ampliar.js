@@ -6,7 +6,7 @@
   const dialog = document.createElement('dialog');
   dialog.className = 'rmv-ampliador';
   dialog.setAttribute('aria-labelledby', 'rmv-ampliador-titulo');
-  dialog.innerHTML = '<div><strong id="rmv-ampliador-titulo"></strong><a></a><button type="button" autofocus></button></div><img>';
+  dialog.innerHTML = '<div><strong id="rmv-ampliador-titulo"></strong><a></a><button type="button" autofocus></button></div><img alt="">';
   const title = dialog.querySelector('strong');
   const image = dialog.querySelector('img');
   const original = dialog.querySelector('a');
