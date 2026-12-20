@@ -1,0 +1,54 @@
+/* Ilustrações editoriais das seções do Realmetaverso. */
+.rmv-cenas {
+  margin-block: clamp(1.25rem, 4vw, 2.5rem);
+}
+.rmv-cenas-grade {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.8rem, 2.5vw, 1.6rem);
+  margin-block: 1rem;
+}
+.rmv-cena-editorial {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  max-inline-size: 52rem;
+  margin: 1.2rem auto;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, currentColor 24%, transparent);
+  border-radius: 0.75rem;
+}
+.rmv-cenas-grade .rmv-cena-editorial {
+  inline-size: 100%;
+  margin: 0;
+}
+.rmv-cena-editorial > a {
+  display: block;
+}
+.rmv-cena-editorial > a:focus-visible {
+  outline-offset: -4px;
+}
+.rmv-cena-editorial img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+.rmv-cena-editorial figcaption {
+  padding: 0.7rem 0.9rem 0.85rem;
+  overflow-wrap: anywhere;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.rmv-cena-editorial figcaption strong {
+  display: block;
+  margin-block-end: 0.2em;
+}
+@media (max-width: 650px) {
+  .rmv-cenas-grade {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media print {
+  .rmv-cena-editorial {
+    break-inside: avoid;
+  }
+}

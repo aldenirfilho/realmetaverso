@@ -229,7 +229,13 @@
     atual=p; lente=novo;
     if (p.n) ultimo=p.id;
     consulta='';
-    $('mesa').innerHTML=apresentar(p);
+    const mesa = $('mesa');
+    mesa.innerHTML = apresentar(p);
+    const cena = $('cena-caso-' + p.n);
+    if (cena) {
+      const ensaio = mesa.querySelector('.ensaio');
+      ensaio.before(cena.content.cloneNode(true));
+    }
     seguinte();
     $('lista').querySelectorAll('a').forEach(a=>{
       if (a.hash==='#'+p.id) a.setAttribute('aria-current','true');

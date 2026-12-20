@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v111-piloto-sobral';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v112-cenas-dos-capitulos';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'assets/cenas-dos-capitulos.css',
   // Simulador, ensaio e leitor. Os arquivos de download ficam sob demanda.
   'legado-360/',
   'legado-360/espiral/',
@@ -82,6 +83,26 @@ const ESSENCIAIS = [
 
 /* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As pranchas de 800 px ficam disponíveis offline. As ampliações são guardadas ao abrir. */
 const EXTRAS = [
+  'codice/assets/rmv-viva-sobral-memoria-800.webp',
+  'codice/assets/rmv-viva-sobral-copia-800.webp',
+  'codice/assets/rmv-viva-sobral-acesso-800.webp',
+  'codice/assets/rmv-viva-sobral-expansao-800.webp',
+  'codice/assets/rmv-viva-legado-projetos-800.webp',
+  'codice/assets/rmv-viva-legado-orcamento-800.webp',
+  'codice/assets/rmv-viva-legado-continuidade-800.webp',
+  'codice/assets/rmv-viva-legado-contas-800.webp',
+  'codice/assets/rmv-viva-essencias-constelacoes-800.webp',
+  'codice/assets/rmv-viva-essencias-caminhos-800.webp',
+  'codice/assets/rmv-viva-essencias-casas-800.webp',
+  'codice/assets/rmv-viva-essencias-travessia-800.webp',
+  'codice/assets/rmv-viva-leis-constituicao-800.webp',
+  'codice/assets/rmv-viva-leis-universidade-800.webp',
+  'codice/assets/rmv-viva-leis-carteiras-800.webp',
+  'codice/assets/rmv-viva-leis-memoria-800.webp',
+  'codice/assets/rmv-viva-conselho-refeicoes-800.webp',
+  'codice/assets/rmv-viva-conselho-media-800.webp',
+  'codice/assets/rmv-viva-conselho-fila-800.webp',
+  'codice/assets/rmv-viva-conselho-energia-800.webp',
   'assets/sobral-acarau.webp',
   'paradoxos/diarreia/',
   'paradoxos/diarreia/jornal.css',
@@ -524,9 +545,9 @@ self.addEventListener('fetch', e => {
     return;
   }
   const k = chave(p.url, false);
-  if (/\/codice\/assets\/rmv-[a-z0-9-]+-(480|1672)\.webp$/.test(url.pathname)) {
+  if (/\/codice\/assets\/rmv-[a-z0-9-]+-(480|1536|1672)\.webp$/.test(url.pathname)) {
     e.respondWith(copiaPrimeiro(e, p, k, true).catch(async () =>
-      (await daCopia(new URL(url.pathname.replace(/-(480|1672)\.webp$/, '-800.webp'), RAIZ).href)) || Response.error()));
+      (await daCopia(new URL(url.pathname.replace(/-(480|1536|1672)\.webp$/, '-800.webp'), RAIZ).href)) || Response.error()));
     return;
   }
   e.respondWith(eArte(url) ? copiaPrimeiro(e, p, k, true) : redePrimeiro(e, p, k).then(r => r || Response.error()));
