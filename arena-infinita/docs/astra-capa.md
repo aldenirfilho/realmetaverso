@@ -1,0 +1,11 @@
+# Abertura do Circuito Astra
+
+Arte original criada com IA para a edição Astra. Referências de continuidade visual em `dist/assets/` — maia-retrato-small.webp, iria-retrato-small.webp, nara-retrato-small.webp e hero-small.webp.
+
+## Direção da imagem
+
+A breathtaking, highly accomplished wide cinematic 16:9 landscape key visual for the ASTRA season of an original mythic athletics saga. NEW scene using the three individual portrait references for faces/hair/sporting outfits, and reference 4 only as a design bible for this arena's ancient basalt, patinated bronze and orbital architecture. No text of any kind. ONE single nuanced naturalistic film still with depth and a dramatic narrative. Compose ALL THREE adult female protagonists clustered entirely on the RIGHT half of the frame, filling most of its height from head to mid thigh, standing side by side along the curve of a stadium balcony, eyes fixed up toward the distant opening flare before a big race. Maia in deep scarlet Grecian runner's sportswear and braided topknot closest, warm golden sunlight catching her face in confident three-quarter profile at x=67%, head near y=28%; Íria in a muted pine green cloak to her immediate left at x=54%, and short-haired Nara in a navy/cyan pilot uniform just behind to her right x=85%. All three important, faces separately readable, strong athletic poses, no one looking into camera. Leave LEFT 43% lower contrast and mostly dark midnight blue for editorial overlay to be added later, with atmospheric amphitheatre seating and a winding curved running track picked out in tiny distant amber lights, preserving organic detail. Background sweeping bronze arc over volcanic mountain peaks above clouds, a magnificent crescent blue planet with atmospheric rim high in a rich midnight sky, and ONE delicate golden streak like a shooting star near the horizon. Intimate human moment against mythic scale, wind in the fabric, subtle depth of field, immaculate character fidelity, tactile weave, rich restrained contrast, rim lighting, premium cinematic photography, 35mm look. No split screens, no collage, no weapons, no nudity, no helmets, no brand marks, no titles, no letters, no Olympic logo, no UI.
+
+## Distribuição
+
+Versões WebP de 1600 × 900 e 800 × 450 pixels. O título e as ações são elementos HTML independentes.

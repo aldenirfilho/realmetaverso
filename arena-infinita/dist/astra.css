@@ -1,0 +1,157 @@
+/* Edição Astra */
+:root {
+  --paper:#0a101b; --panel:#141e2b; --panel-2:#1d293a; --line:#303b4b;
+  --ink:#faf4e8; --muted:#b8c3d1; --bronze:#e5ba75; --gold:#ffdb98;
+}
+html {scroll-padding-top:78px}
+.site-header {background:#090f19f7;min-height:76px;padding-block:12px;border-color:#bfb39730}
+.brand {letter-spacing:.13em;font-size:.96rem}
+.brand svg {stroke-width:1.4}
+.desktop-nav {gap:clamp(16px,1.8vw,30px)}
+.desktop-nav a {color:#e3e6ec;white-space:nowrap}
+.button {border-radius:4px;color:#171511}
+.button.outline {background:#09111c88;border-color:#ffffff61}
+.button.outline:hover {background:#233042}
+.header-cta {display:inline-flex;background:transparent;color:var(--gold);border-color:#d6ad6e7a}
+.header-cta:hover {color:var(--paper)}
+.mobile-nav {top:76px;max-height:calc(100dvh - 76px);background:#101928}
+.hero {background:var(--paper);min-height:0;border-bottom:1px solid #dcb37036}
+.hero-inner {min-height:clamp(540px,43vw,738px);padding-block:54px 57px}
+.hero-copy {max-width:min(47%,590px)}
+.hero-image {object-position:50% 0%}
+.hero-shade {background:linear-gradient(90deg,#060d19f7 0%,#070e1be0 14%,#07112191 34%,#07112212 52%,transparent 65%),linear-gradient(0deg,#080f1bd1,transparent 23%)}
+.hero-kicker {display:flex;align-items:center;gap:15px;font-size:.74rem;letter-spacing:.21em;color:var(--gold);margin:0 0 21px}
+.hero-kicker span {display:block;height:1px;width:48px;background:var(--bronze);position:relative}
+.hero-kicker span::after {content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg);position:absolute;top:-2.5px;right:0}
+.hero h1 {font:normal clamp(5rem,7.1vw,8rem)/.91 Georgia,"Times New Roman",serif;letter-spacing:-.045em;margin:0 0 22px -4px;color:#fff9ee}
+.hero h1 em {font-size:1.13em;color:#f6cd83}
+.hero-description {font-size:clamp(1rem,1.22vw,1.17rem);max-width:435px;line-height:1.63;color:#e0e5ee;margin-bottom:28px;text-wrap:pretty}
+.hero-actions {gap:14px}
+.hero-actions .button {padding:14px 21px;font-size:.96rem}
+.hero-actions .button:first-child {background:linear-gradient(110deg,#f0d090,#e4b068);border-color:#f0c685}
+.hero-actions .button:first-child:hover {background:var(--gold)}
+.hero-actions svg,.hero-expand svg,.athlete-info svg,.gallery-expand svg {display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}
+.hero-expand {display:flex;align-items:center;gap:9px;bottom:24px;background:#080e18a8;border-color:#ffffff4d;padding:9px 13px;min-height:42px}
+.hero-expand svg,.gallery-expand svg {width:17px;height:17px}
+.hero-expand:hover {color:var(--gold);border-color:var(--bronze)}
+#personagens {padding-block:clamp(46px,4.3vw,72px) clamp(56px,5vw,82px)}
+.cast-top,.cast-tail,.gallery-meta,.art-pager,.gallery-type {display:flex;align-items:center;gap:18px;justify-content:space-between;flex-wrap:wrap}
+.cast-top {margin-bottom:28px;align-items:flex-end}
+.cast-top .eyebrow {margin-bottom:9px;font-size:.75rem}
+.cast-top h2 {font-size:clamp(2rem,3.1vw,3rem)}
+.cast-tail {margin-top:18px;color:var(--muted);font-size:.92rem;gap:10px}
+.character-filters {display:flex;gap:9px;margin:0;flex-wrap:wrap}
+.character-filters button {border-radius:4px;color:var(--muted);font-size:.94rem;padding:10px 22px;line-height:1.4}
+.character-filters button[aria-pressed=true] {background:#e5ba7515;color:var(--gold);border-color:var(--bronze)}
+.character-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(13px,1.45vw,24px)}
+.athlete-card {position:relative;overflow:hidden;background:#121c2a;border:1px solid var(--line);border-radius:5px;transition:border-color .2s}
+.athlete-image {overflow:hidden}
+.athlete-image img {width:100%;height:auto;aspect-ratio:1.58;object-fit:cover;display:block;transition:transform .4s ease}
+.athlete-info {padding:19px 37px 19px 19px;position:static}
+.athlete-info h3 {font:400 clamp(1.34rem,1.86vw,1.75rem)/1.2 Georgia,serif;margin:0 0 6px;letter-spacing:-.02em}
+.athlete-info button {font:inherit;color:inherit;letter-spacing:inherit;text-align:left;padding:0;border:none;background:none}
+.athlete-info button::after {position:absolute;inset:0;content:""}
+.athlete-info svg {position:absolute;bottom:28px;right:13px;color:var(--bronze);pointer-events:none}
+.athlete-info p {margin:0;color:var(--muted);font-size:.88rem;line-height:1.4}
+.athlete-card:is(:hover,:focus-within) {border-color:var(--bronze)}
+.athlete-card:is(:hover,:focus-within) img {transform:scale(1.045)}
+.athlete-card:focus-within {outline:2px solid var(--gold);outline-offset:3px}
+#season-title em,.astra-ink {color:var(--gold)}
+#gallery-type {min-height:46px;border:1px solid var(--line);background:var(--panel);padding:10px 12px;color:var(--ink);font:inherit;border-radius:4px}
+.gallery-type,.gallery-meta {font-size:.92rem;color:var(--muted)}
+.gallery-meta {margin:0 0 20px;gap:6px 18px}
+.gallery-meta p {margin:0}
+#gallery-more {display:flex;margin:32px auto 0}
+.art-pager {padding:9px 24px;justify-content:center;border-block:1px solid var(--line);gap:18px;color:var(--muted)}
+.art-pager button {min-height:41px;background:transparent;color:var(--gold);border:1px solid #daba863e;padding:7px 16px;font-size:.92rem;border-radius:4px}
+.art-pager button:hover {border-color:var(--bronze)}
+#art-position {min-width:66px;text-align:center;font-variant-numeric:tabular-nums;font-size:.9rem}
+.art-dialog>img {max-height:calc(95dvh - 268px);min-height:160px;background:#070c14}
+.follow-cta {margin-bottom:25px}
+@media(max-width:1220px) {
+  .reading-toggle span {display:none}
+  .site-header {gap:14px}
+  .header-actions {gap:9px}
+  .hero-description {max-width:390px}
+}
+@media (max-width:1065px) {
+  .desktop-nav {display:none}
+  .menu-toggle {display:flex}
+  .hero-copy {max-width:50%}
+  .hero-actions .button {padding:12px 15px;font-size:.9rem}
+  .hero-actions {gap:10px}
+  .hero-inner {min-height:520px}
+  .hero-image {object-position:56% 0}
+  .hero-shade {background:linear-gradient(90deg,#050d1bfd 0%,#08111fe8 22%,#08111f42 52%,transparent 69%),linear-gradient(0deg,#081220ab,transparent 35%)}
+}
+@media (max-width:930px) {
+  .character-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .hero-description {max-width:348px}
+  .hero h1 {font-size:4.7rem}
+  .hero-actions .button {padding-inline:11px}
+  .hero-description {text-shadow:0 1px 3px #040912}
+  .hero-shade {background:linear-gradient(90deg,#050d1bfd 0%,#08111fe8 22%,#08111f33 52%,transparent 69%),radial-gradient(ellipse at 26% 65%,#08111fab,transparent 44%),linear-gradient(0deg,#081220ab,transparent 35%)}
+  .hero-kicker {font-size:.69rem}
+  .hero-kicker span {width:30px}
+  .cast-top {align-items:flex-start;flex-direction:column}
+}
+@media (max-width:760px) {
+  .site-header {min-height:68px;padding-block:10px}
+  .mobile-nav {top:68px;max-height:calc(100dvh - 68px)}
+  html {scroll-padding-top:68px}
+  .hero {--art-h:clamp(265px,74vw,466px)}
+  .hero-inner {min-height:0;padding-block:calc(var(--art-h) - 28px) 36px}
+  .hero-image {height:var(--art-h);object-position:88% top}
+  .hero-shade {height:var(--art-h);background:linear-gradient(0deg,var(--paper),#0a101b99 13%,transparent 41%)}
+  .hero-copy {width:100%;max-width:600px}
+  .hero h1 {font-size:clamp(2.85rem,12.4vw,4.8rem);line-height:1.05;margin:0 0 15px -2px;max-width:none}
+  .hero h1 br {display:none}
+  .hero h1 em {font-size:1.04em;margin-left:.2em}
+  .hero-kicker {margin-bottom:12px;font-size:clamp(.68rem,2.9vw,.76rem);gap:10px;letter-spacing:.15em}
+  .hero-expand {left:0;right:auto;top:14px;bottom:auto;font-size:0;gap:0;min-height:42px;padding:11px}
+  .hero-description {max-width:500px;font-size:1rem;line-height:1.5;margin-bottom:22px}
+  .hero-actions .button {font-size:.89rem;min-height:49px;padding:12px 13px;gap:7px}
+  .hero-actions svg {width:17px;height:17px}
+  .cast-top {margin-bottom:20px}
+  #personagens {padding-block:33px 41px}
+  .cast-top .eyebrow {font-size:.68rem}
+  .character-filters button {padding:9px 17px}
+  .athlete-info {padding:15px}
+  .athlete-info svg {display:none}
+  .art-pager {gap:8px;padding:8px 12px}
+  .art-pager button {padding-inline:10px}
+  .art-dialog>img {max-height:65dvh;min-height:0}
+  .gallery-type {gap:10px}
+}
+@media (max-width:560px) {
+  .header-cta {display:none}
+  .brand {font-size:.83rem}
+  .character-grid {gap:12px}
+  .athlete-image img {aspect-ratio:1.18}
+  .athlete-info {padding:13px 11px}
+  .athlete-info h3 {font-size:1.2rem}
+  .athlete-info p {font-size:.875rem}
+  .character-filters {width:100%;gap:7px}
+  .character-filters button {flex:1;padding:10px 8px}
+  .cast-top h2 {font-size:clamp(1.77rem,8vw,2.2rem)}
+  .cast-tail {font-size:.875rem}
+  .cast-tail .text-link {margin:0}
+  .hero-actions .button {flex-grow:1}
+}
+@media(max-width:378px) {
+  .hero-actions .button {width:100%}
+  .hero-kicker {letter-spacing:.15em}
+  .character-grid {grid-template-columns:1fr}
+  .athlete-image img {aspect-ratio:1.77}
+}
+.reading-mode .hero-actions {flex-wrap:wrap}
+.reading-mode .hero-copy {max-width:550px}
+@media(min-width:761px) and (max-width:1140px) {
+  .reading-mode .hero-copy {max-width:49%}
+  .reading-mode .hero-image {object-position:60% 0}
+}
+@media(max-width:1065px) and (min-width:1001px) {
+  .desktop-nav {display:flex;gap:14px;font-size:.82rem}
+  .menu-toggle {display:none}
+  .header-cta {display:none}
+}
