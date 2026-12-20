@@ -32,7 +32,23 @@
         "nome": "AIE · World Energy Outlook 2026, figura 1.36",
         "url": "https://www.iea.org/reports/world-energy-outlook-2026"
       }
-    ]
+    ],
+    "rodada_propostas": {
+      "data": "2026-12-20",
+      "resumo": "Em novembro de 2026, o AI100 registrou concentração do desenvolvimento de modelos de fronteira nos EUA e na China, com vantagem americana nos proprietários mais potentes e aproximação dos chineses de pesos abertos. Em 10 de dezembro, o MGI apresentou um assistente para consulta de oportunidades e cadastro de MEIs no Contrata+Brasil pelo WhatsApp.",
+      "status": "Panorama de desempenho e serviço apresentado",
+      "limite": "O panorama registra a situação de 2026. Para avaliar a liderança de 2030/2031 e a qualidade do assistente, serão úteis séries comparáveis de desempenho, custo, taxa de conclusão e erros.",
+      "fontes": [
+        {
+          "nome": "Stanford HAI · Panorama do relatório AI100, 10/11/2026",
+          "url": "https://hai.stanford.edu/news/the-world-has-changed-insights-from-the-new-ai100-report"
+        },
+        {
+          "nome": "MGI · Medidas de governo digital, 10/12/2026",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/mgi-apresenta-novas-medidas-que-ampliam-o-alcance-da-estrategia-digital-e-reforcam-a-soberania-nacional"
+        }
+      ]
+    }
   },
   {
     "id": "D2",
@@ -71,7 +87,23 @@
         "nome": "UFRN · Perspectivas do PAX, 2026",
         "url": "https://www.ufrn.br/imprensa/noticias/109109/ufrn-e-pax-avaliam-acoes"
       }
-    ]
+    ],
+    "rodada_propostas": {
+      "data": "2026-12-20",
+      "resumo": "O Brasil publicou em 10 de dezembro de 2026 sua política federal de governança de dados. O Decreto nº 13.201, datado de 9 de dezembro, prevê regras para compartilhar e fazer circular dados entre sistemas públicos federais.",
+      "status": "Norma publicada",
+      "limite": "A política estabelece regras internas. Para avaliar a previsão de dois sistemas internacionais incompatíveis em 2031, ainda é preciso testar a transferência de dados e serviços entre fornecedores dos dois ecossistemas e registrar perdas e custos.",
+      "fontes": [
+        {
+          "nome": "MGI · Política federal de governança de dados, 10/12/2026",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-estabelece-politica-de-governanca-de-dados-na-administracao-publica-federal/"
+        },
+        {
+          "nome": "Governo Digital · Decreto nº 13.201/2026 e aplicação",
+          "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/pagina-decreto"
+        }
+      ]
+    }
   },
   {
     "id": "D3",
@@ -110,7 +142,23 @@
         "nome": "Comissão Reguladora Nuclear dos EUA · Revisão da retomada, 2025",
         "url": "https://www.nrc.gov/facilities-safety/facility-finder/reactors/ccec"
       }
-    ]
+    ],
+    "rodada_propostas": {
+      "data": "2026-12-20",
+      "resumo": "Em 25 de setembro de 2026, a comissão reguladora dos EUA publicou a avaliação ambiental do pedido de retomada da usina civil Crane, antiga Three Mile Island 1. Em dezembro, a operadora divulgou testes simulados previstos e manteve 2027 como expectativa de entrada em serviço.",
+      "status": "Etapas regulatórias e testes previstos",
+      "limite": "O marco que permite avaliar o prazo do Mapa é a primeira entrega de eletricidade à rede, acompanhada da autorização de operação. A avaliação ambiental e o cronograma da operadora registram etapas preparatórias.",
+      "fontes": [
+        {
+          "nome": "Federal Register · Avaliação ambiental da NRC, 25/09/2026",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-25/html/2026-19603.htm"
+        },
+        {
+          "nome": "Constellation · Cronograma e atividades públicas da usina Crane",
+          "url": "https://www.constellationenergy.com/about/locations/crane-clean-energy-center.html"
+        }
+      ]
+    }
   },
   {
     "id": "D4",
@@ -149,7 +197,23 @@
         "nome": "Presidência da República · Tratado do Espaço, artigo VI, Decreto 64.362 de 1969",
         "url": "https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d64362.htm"
       }
-    ]
+    ],
+    "rodada_propostas": {
+      "data": "2026-12-20",
+      "resumo": "Em 15 de dezembro de 2026, a Assembleia Geral da ONU reuniu governos, pesquisadores, empresas e sociedade civil em plenária informal sobre IA responsável. Supervisão humana, testes e registro de incidentes estavam entre os temas propostos.",
+      "status": "Debate internacional realizado",
+      "limite": "A reunião documenta cooperação diplomática sobre governança. A adoção de salvaguardas concretas exige atos públicos próprios; a hipótese de lacuna em acordos até 2036 segue em aberto.",
+      "fontes": [
+        {
+          "nome": "Assembleia Geral da ONU · Sessão informal sobre IA responsável, 15/12/2026",
+          "url": "https://www.un.org/pga/81/meetings-and-events/responsible-ai-15-december-2026/"
+        },
+        {
+          "nome": "UN Web TV · Gravação da plenária, 15/12/2026",
+          "url": "https://webtv.un.org/en/asset/k1y/k1y5ub73s9"
+        }
+      ]
+    }
   },
   {
     "id": "D5",
@@ -188,7 +252,23 @@
         "nome": "TSE · Deepfakes na propaganda eleitoral, 2026",
         "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Setembro/tse-fixa-tese-sobre-deepfake-e-delimita-regra-para-as-eleicoes-2026"
       }
-    ]
+    ],
+    "rodada_propostas": {
+      "data": "2026-12-20",
+      "resumo": "Em 18 de dezembro de 2026, a ANPD publicou o novo Regimento Interno, aprovado pela Resolução CD/ANPD nº 36. Ele organiza as atribuições da agência, incluindo as ligadas à proteção de crianças e adolescentes em ambientes digitais.",
+      "status": "Regimento publicado",
+      "limite": "O ato brasileiro documenta uma mudança institucional. Fiscalizações, reclamações resolvidas e regras adotadas em outras jurisdições serão necessárias para avaliar resultados e a previsão de fragmentação internacional.",
+      "fontes": [
+        {
+          "nome": "ANPD · Publicação do Regimento Interno, 18/12/2026",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-atualiza-regimento-interno-com-a-nova-organizacao-e-funcionamento-da-agencia"
+        },
+        {
+          "nome": "DOU · Resolução CD/ANPD nº 36/2026, página 323",
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=18%2F12%2F2026&jornal=515&pagina=323#page=1"
+        }
+      ]
+    }
   },
   {
     "id": "D6",
@@ -231,6 +311,22 @@
         "nome": "Banco Mundial · Acesso à energia, junho de 2026",
         "url": "https://www.worldbank.org/en/news/press-release/2026/06/16/accelerating-universal-energy-access"
       }
-    ]
+    ],
+    "rodada_propostas": {
+      "data": "2026-12-20",
+      "resumo": "No boletim de dezembro, a UIT retomou a estimativa de novembro de que cerca de 2 bilhões de pessoas estavam fora da internet em 2026. Estimou 93% de uso da internet em países de renda alta e 32% nos de renda baixa.",
+      "status": "Estimativa de conectividade publicada",
+      "limite": "Os números medem uso da internet. Para saber se aparelho, dados móveis ou eletricidade serão o principal obstáculo até 2031, é preciso acompanhar essas três barreiras nas mesmas populações.",
+      "fontes": [
+        {
+          "nome": "UIT · Boletim estatístico de dezembro de 2026",
+          "url": "https://www.itu.int/en/ITU-D/Statistics/Pages/StatisticsUpdate/December2026.aspx"
+        },
+        {
+          "nome": "UIT · Facts and Figures 2026, divulgado em 03/11/2026",
+          "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx"
+        }
+      ]
+    }
   }
 ]

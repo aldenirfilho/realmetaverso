@@ -37,3 +37,19 @@
 @media(max-width:900px){.escolhas{grid-template-columns:repeat(2,minmax(0,1fr))}.estantes,.piloto{grid-template-columns:1fr}.estantes aside{border:0;padding:0}.atlas{max-width:840px}}
 @media(max-width:620px){.mundos{grid-template-columns:1fr}.escolhas a{font-size:.83rem;padding:.65rem;gap:.45rem;display:grid;align-content:start}.desfecho .retorno{display:grid;gap:.1rem}.faixa{gap:.5rem 1rem}.desfecho .piloto{gap:1.2rem}}
 @media print{.escolhas,.retorno,.abertura .atalhos{display:none}.desfecho[hidden]{display:block!important}.desfecho{break-before:page;font-size:10pt}.piloto,.mundos article{break-inside:avoid}.atlas{padding:0}.estantes,.piloto{grid-template-columns:1fr 1fr;gap:1.2rem}.desfecho .roteiro>ul{display:block}.abertura img{max-width:100%}}
+
+.atualizacao-propostas {
+  margin: 1rem 0 1.4rem;
+  padding: clamp(.85rem, 2vw, 1.35rem);
+  background: var(--painel);
+  border-left: 3px solid var(--ciano);
+  overflow-wrap: anywhere;
+}
+
+.atualizacao-propostas ul {
+  padding-inline-start: 1.35em;
+}
+
+.atualizacao-propostas li + li {
+  margin-top: .4rem;
+}
