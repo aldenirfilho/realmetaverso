@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v115-painel-propostas360';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v116-fichas-ilustradas';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -83,6 +83,26 @@ const ESSENCIAIS = [
 
 /* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As pranchas de 800 px ficam disponíveis offline. As ampliações são guardadas ao abrir. */
 const EXTRAS = [
+  'codice/assets/rmv-ficha-p01-patrimonio-800.webp',
+  'codice/assets/rmv-ficha-p02-prazo-do-credito-800.webp',
+  'codice/assets/rmv-ficha-p03-valor-concentrado-800.webp',
+  'codice/assets/rmv-ficha-p06-enfermagem-e-tempo-800.webp',
+  'codice/assets/rmv-ficha-p08-poupador-e-tesouro-800.webp',
+  'codice/assets/rmv-ficha-p12-estimativa-e-arrecadacao-800.webp',
+  'codice/assets/rmv-ficha-p14-populacao-de-referencia-800.webp',
+  'codice/assets/rmv-ficha-p19-estoque-e-continuidade-800.webp',
+  'codice/assets/rmv-ficha-p23-custo-da-obra-800.webp',
+  'codice/assets/rmv-ficha-p25-formar-e-permanecer-800.webp',
+  'codice/assets/rmv-ficha-p27-primeira-visita-800.webp',
+  'codice/assets/rmv-ficha-p28-caminho-dos-alimentos-800.webp',
+  'codice/assets/rmv-ficha-p35-atendimento-presencial-800.webp',
+  'codice/assets/rmv-ficha-p42-escutar-a-saudacao-800.webp',
+  'codice/assets/rmv-ficha-p47-ajuda-que-chega-800.webp',
+  'codice/assets/rmv-ficha-p60-conversa-depois-da-pausa-800.webp',
+  'codice/assets/rmv-ficha-p62-as-duas-margens-800.webp',
+  'codice/assets/rmv-ficha-p63-fala-e-escuta-800.webp',
+  'codice/assets/rmv-ficha-p71-fatia-e-total-800.webp',
+  'codice/assets/rmv-ficha-p81-cobertura-e-acesso-800.webp',
   'codice/assets/rmv-viva-sobral-memoria-800.webp',
   'codice/assets/rmv-viva-sobral-copia-800.webp',
   'codice/assets/rmv-viva-sobral-acesso-800.webp',
