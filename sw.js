@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v122-oficina-arquivista';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v123-fichas-ilustradas';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -87,6 +87,26 @@ const ESSENCIAIS = [
 
 /* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As pranchas de 800 px ficam disponíveis offline. As ampliações são guardadas ao abrir. */
 const EXTRAS = [
+  'codice/assets/rmv-ficha-p04-abrir-e-manter-800.webp',
+  'codice/assets/rmv-ficha-p09-bolsa-e-empregos-800.webp',
+  'codice/assets/rmv-ficha-p10-contas-com-periodos-800.webp',
+  'codice/assets/rmv-ficha-p11-obrigacoes-recorrentes-800.webp',
+  'codice/assets/rmv-ficha-p15-mentoria-no-interior-800.webp',
+  'codice/assets/rmv-ficha-p17-repasse-confirmado-800.webp',
+  'codice/assets/rmv-ficha-p22-combinado-de-retorno-800.webp',
+  'codice/assets/rmv-ficha-p29-cozinhas-em-rede-800.webp',
+  'codice/assets/rmv-ficha-p34-duas-series-no-tempo-800.webp',
+  'codice/assets/rmv-ficha-p43-prova-da-recuperacao-800.webp',
+  'codice/assets/rmv-ficha-p54-duas-narrativas-800.webp',
+  'codice/assets/rmv-ficha-p55-proposta-execucao-e-oferta-800.webp',
+  'codice/assets/rmv-ficha-p61-funcao-recuperada-800.webp',
+  'codice/assets/rmv-ficha-p64-entregas-dia-a-dia-800.webp',
+  'codice/assets/rmv-ficha-p65-destino-do-credito-800.webp',
+  'codice/assets/rmv-ficha-p67-origem-da-cesta-800.webp',
+  'codice/assets/rmv-ficha-p68-pauta-dos-moradores-800.webp',
+  'codice/assets/rmv-ficha-p70-origem-de-cada-lote-800.webp',
+  'codice/assets/rmv-ficha-p72-paises-e-total-800.webp',
+  'codice/assets/rmv-ficha-p75-doacao-em-uso-800.webp',
   'codice/assets/rmv-ficha-p01-patrimonio-800.webp',
   'codice/assets/rmv-ficha-p02-prazo-do-credito-800.webp',
   'codice/assets/rmv-ficha-p03-valor-concentrado-800.webp',
