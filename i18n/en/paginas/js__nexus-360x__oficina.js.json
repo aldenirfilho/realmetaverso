@@ -1,0 +1,15 @@
+{
+"use strict": "",
+" áreas": " areas",
+" pedidos por mês": " orders per month",
+"Déficit de ": "Shortfall of ",
+"Os pedidos ultrapassam as 100 horas disponíveis. Para ensinar, será preciso rever os prazos ou ampliar a equipe.": "The orders exceed the 100 available hours. To teach, deadlines will have to be revisited or the team expanded.",
+"Os pedidos ocupam todas as horas. É preciso reservar tempo na agenda para formar alguém.": "The orders take up all the hours. Time needs to be set aside in the schedule to train someone.",
+"Há tempo disponível, mas nenhuma hora foi destinada à mentoria. Experimente aumentar a parcela para ensino.": "There is time available, but no hours were set aside for mentoring. Try raising the share for teaching.",
+"Joaquim pode dedicar ": "Joaquim can devote ",
+" ao aprendiz neste mês sem adiar pedidos. O restante pode financiar outra atividade ou reduzir a jornada.": " to the apprentice this month without delaying orders. The rest can fund another activity or shorten the workday.",
+"pt-BR": "en-US",
+" livres": " free",
+" livre": " free",
+" de ": " of "
+}

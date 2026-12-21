@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="en" data-language-peer="/realmetaverso/agentes/" data-pele="pergaminho" data-fonte="dys">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Council of Paradoxes · Realmetaverso</title>
+<meta name="description" content="Explore 81 paradoxes, the Ark's six fronts and the Realmetaverso's test proposals. Build a team of agents and compare results.">
+<meta property="og:title" content="Council of Paradoxes · Realmetaverso">
+<meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/codice/assets/rmv-constituicao-arcana-1672.webp">
+<link rel="icon" href="../../assets/brasao-oraculo.svg">
+<link rel="manifest" href="../../manifest.webmanifest" data-app-escopo="/realmetaverso/">
+<link rel="stylesheet" href="../../agentes/conselho.css">
+<link rel="stylesheet" href="../../assets/leitura.css" data-rmv-bilingual>
+<script defer src="../../assets/leitura.js"></script>
+<script defer src="../../paradoxos/equilibrio/dados.en.js"></script>
+<script defer src="../../agentes/motor.en.js"></script>
+<script defer src="../../agentes/conselho.en.js"></script>
+<script defer src="../../codice/assets/aplicativo.js"></script>
+<link rel="stylesheet" href="/realmetaverso/assets/cenas-dos-capitulos.css">
+<link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/en/agentes/">
+<link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/realmetaverso/agentes/"><link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/realmetaverso/en/agentes/"><link rel="alternate" hreflang="x-default" href="https://aldenirfilho.github.io/realmetaverso/agentes/">
+</head>
+<body>
+<a class="pular" href="#mesa">Skip to the open case</a>
+<header><nav class="largura" aria-label="Realmetaverso">
+  <a class="marca" href="../"><img src="../../codice/assets/brasao.svg" width="33" height="42" alt="">Realmetaverso</a>
+  <a href="../paradoxos/">Paradoxes</a><a href="../paradoxos/equilibrio/">Restoration Network</a><a href="../arca/#arca">Ark</a><a href="../atos/">Acts</a><a href="../../codice-360x/#agente">Códice 360X</a>
+</nav></header>
+<main class="largura">
+  <section class="abertura">
+    <div>
+      <p class="rubrica">Projeto 360X · Idea laboratory</p>
+      <h1>Council of Paradoxes</h1>
+      <p>The Realmetaverso looks for ways out of real-world problems. Choose one of the 81 paradoxes and see how to test a small change, who can make it and when to stop.</p>
+      <div class="acoes"><a class="primario" href="#p-32">Start with hunger and access</a><a href="#catalogo">Search agents</a><a href="#metodo">How it works</a></div>
+    </div>
+    <a href="../arca/#arca" class="gravura"><img width="800" height="450" fetchpriority="high" src="../../codice/assets/rmv-constituicao-arcana-800.webp" srcset="../../codice/assets/rmv-constituicao-arcana-480.webp 480w, ../../codice/assets/rmv-constituicao-arcana-800.webp 800w, ../../codice/assets/rmv-constituicao-arcana-1672.webp 1672w" sizes="(max-width:760px) 92vw, (max-width:1210px) 43vw, 540px" alt="Representatives gathered around a round table. Meet the Ark's six fronts."></a>
+  </section>
+  <nav class="trilhas" aria-label="Cases to start with"><b>Explore</b><a href="#p-14">ICU beds</a><a href="#p-26">Teleconsultation</a><a href="#p-32">Food</a><a href="#p-58">Peace agreements</a><a href="#p-73">Research and access</a><a href="#p-82">A misleading average</a><a href="#p-83">The queue without a system</a><a href="#p-84">Energy at school</a></nav>
+  <p id="carga" role="status">Preparing the sources and scripts…</p>
+  <noscript>The Council uses JavaScript to compare the data. You can also open the <a href="../paradoxos/#percursos">nine reading scripts</a>.</noscript>
+  <div class="painel" id="painel" hidden>
+    <aside aria-label="Agent catalog" id="catalogo">
+      <div class="ferramentas">
+        <h2>Agents</h2>
+        <label for="q">Search by topic or number</label>
+        <div class="busca"><input id="q" type="search" placeholder="Water, #32" autocomplete="off"><button type="button" id="limpar">Clear</button></div>
+        <label for="grupo">Agent family</label><select id="grupo"></select>
+        <div id="filtros">
+          <label for="volume">Códice</label><select id="volume"></select>
+          <label for="frente">Ark front</label><select id="frente"></select>
+        </div>
+        <p id="contador" role="status"></p>
+      </div>
+      <div class="lista" id="lista" aria-label="Search results" role="navigation"></div>
+      <button type="button" id="mais" hidden>More results</button>
+    </aside>
+    <article id="mesa" tabindex="-1" aria-labelledby="titulo"></article>
+  </div>
+  <template id="cena-caso-32">
+<figure class="rmv-cena-editorial" id="arte-viva-conselho-refeicoes">
+  <a href="/realmetaverso/codice/assets/rmv-viva-conselho-refeicoes-1536.webp" aria-label="Enlarge Picking up meals in the neighborhood">
+    <img src="/realmetaverso/codice/assets/rmv-viva-conselho-refeicoes-800.webp" srcset="/realmetaverso/codice/assets/rmv-viva-conselho-refeicoes-480.webp 480w, /realmetaverso/codice/assets/rmv-viva-conselho-refeicoes-800.webp 800w, /realmetaverso/codice/assets/rmv-viva-conselho-refeicoes-1536.webp 1536w" sizes="(max-width: 900px) 92vw, 832px" width="1536" height="1024" loading="lazy" decoding="async" alt="A community kitchen hands out meals at a covered counter.">
+  </a>
+  <figcaption><strong>Picking up meals in the neighborhood</strong>A fictional scene for discussing distance, opening hours and welcome.</figcaption>
+</figure>
+  </template>
+  <template id="cena-caso-82">
+<figure class="rmv-cena-editorial" id="arte-viva-conselho-media">
+  <a href="/realmetaverso/codice/assets/rmv-viva-conselho-media-1536.webp" aria-label="Enlarge The effect of group composition">
+    <img src="/realmetaverso/codice/assets/rmv-viva-conselho-media-800.webp" srcset="/realmetaverso/codice/assets/rmv-viva-conselho-media-480.webp 480w, /realmetaverso/codice/assets/rmv-viva-conselho-media-800.webp 800w, /realmetaverso/codice/assets/rmv-viva-conselho-media-1536.webp 1536w" sizes="(max-width: 900px) 92vw, 832px" width="1536" height="1024" loading="lazy" decoding="async" alt="Pieces of two colors appear on wooden trays.">
+  </a>
+  <figcaption><strong>The effect of group composition</strong>The weights of each group can change the aggregate average.</figcaption>
+</figure>
+  </template>
+  <template id="cena-caso-83">
+<figure class="rmv-cena-editorial" id="arte-viva-conselho-fila">
+  <a href="/realmetaverso/codice/assets/rmv-viva-conselho-fila-1536.webp" aria-label="Enlarge Checking the queue on paper">
+    <img src="/realmetaverso/codice/assets/rmv-viva-conselho-fila-800.webp" srcset="/realmetaverso/codice/assets/rmv-viva-conselho-fila-480.webp 480w, /realmetaverso/codice/assets/rmv-viva-conselho-fila-800.webp 800w, /realmetaverso/codice/assets/rmv-viva-conselho-fila-1536.webp 1536w" sizes="(max-width: 900px) 92vw, 832px" width="1536" height="1024" loading="lazy" decoding="async" alt="Two people check paper slips next to a switched-off computer.">
+  </a>
+  <figcaption><strong>Checking the queue on paper</strong>A fictional contingency exercise, paying attention to lost requests.</figcaption>
+</figure>
+  </template>
+  <template id="cena-caso-84">
+<figure class="rmv-cena-editorial" id="arte-viva-conselho-energia">
+  <a href="/realmetaverso/codice/assets/rmv-viva-conselho-energia-1536.webp" aria-label="Enlarge Lighting for the night shift">
+    <img src="/realmetaverso/codice/assets/rmv-viva-conselho-energia-800.webp" srcset="/realmetaverso/codice/assets/rmv-viva-conselho-energia-480.webp 480w, /realmetaverso/codice/assets/rmv-viva-conselho-energia-800.webp 800w, /realmetaverso/codice/assets/rmv-viva-conselho-energia-1536.webp 1536w" sizes="(max-width: 900px) 92vw, 832px" width="1536" height="1024" loading="lazy" decoding="async" alt="A class studies under lamps in a community room at dusk.">
+  </a>
+  <figcaption><strong>Lighting for the night shift</strong>The trial compares power, hours of use and daily consumption.</figcaption>
+</figure>
+  </template>
+  <template id="cena-caso-1">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p01">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p01-patrimonio-1536.webp" aria-label="Enlarge The treasury separates assets, debts and cash">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p01-patrimonio-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p01-patrimonio-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p01-patrimonio-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p01-patrimonio-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Volunteers organize a key, a ledger and a cash box in separate spaces.">
+      </a>
+      <figcaption><strong>The treasury separates assets, debts and cash</strong>A workshop separates assets, obligations and available balance before deciding what it can pay today.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-2">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p02">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p02-prazo-do-credito-1536.webp" aria-label="Enlarge Money has an arrival date">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p02-prazo-do-credito-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p02-prazo-do-credito-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p02-prazo-do-credito-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p02-prazo-do-credito-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A craftswoman compares a receipt with a desk calendar in her workshop.">
+      </a>
+      <figcaption><strong>Money has an arrival date</strong>The sale and the money reaching the till can fall on different days.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-3">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p03">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p03-valor-concentrado-1536.webp" aria-label="Enlarge The market seen by size">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p03-valor-concentrado-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p03-valor-concentrado-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p03-valor-concentrado-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p03-valor-concentrado-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Pieces of different sizes are divided on a market model.">
+      </a>
+      <figcaption><strong>The market seen by size</strong>The model represents a market in which a few companies hold much of the value.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-6">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p06">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p06-enfermagem-e-tempo-1536.webp" aria-label="Enlarge Who will staff the beds?">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p06-enfermagem-e-tempo-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p06-enfermagem-e-tempo-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p06-enfermagem-e-tempo-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p06-enfermagem-e-tempo-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A nursing team in training talks in a simulation center.">
+      </a>
+      <figcaption><strong>Who will staff the beds?</strong>Setting aside funds for construction and training nursing professionals require different planning.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-8">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p08">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p08-poupador-e-tesouro-1536.webp" aria-label="Enlarge The saver's two roles">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p08-poupador-e-tesouro-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p08-poupador-e-tesouro-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p08-poupador-e-tesouro-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p08-poupador-e-tesouro-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A person compares two envelopes in a financial education workshop.">
+      </a>
+      <figcaption><strong>The saver's two roles</strong>The trial asks who contributes to paying the interest and who receives it as an investor.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-12">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p12">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p12-estimativa-e-arrecadacao-1536.webp" aria-label="Enlarge Which document confirms the income?">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p12-estimativa-e-arrecadacao-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p12-estimativa-e-arrecadacao-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p12-estimativa-e-arrecadacao-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p12-estimativa-e-arrecadacao-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A teacher presents a projection and a receipt in separate folders.">
+      </a>
+      <figcaption><strong>Which document confirms the income?</strong>An estimate of tax expenditure and an amount actually collected call for different documents.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-14">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p14">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p14-populacao-de-referencia-1536.webp" aria-label="Enlarge Beds and reference population">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p14-populacao-de-referencia-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p14-populacao-de-referencia-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p14-populacao-de-referencia-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p14-populacao-de-referencia-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two people review a chart of beds and unlabeled maps.">
+      </a>
+      <figcaption><strong>Beds and reference population</strong>Compare each network's beds with its reference population before drawing conclusions from the average.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-19">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p19">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p19-estoque-e-continuidade-1536.webp" aria-label="Enlarge Checking the pantry">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p19-estoque-e-continuidade-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p19-estoque-e-continuidade-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p19-estoque-e-continuidade-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p19-estoque-e-continuidade-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Volunteers check the pantry shelves before the delivery round.">
+      </a>
+      <figcaption><strong>Checking the pantry</strong>The trial plans to check stock before delivery and record what was missing in each round.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-23">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p23">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p23-custo-da-obra-1536.webp" aria-label="Enlarge Before construction starts">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p23-custo-da-obra-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p23-custo-da-obra-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p23-custo-da-obra-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p23-custo-da-obra-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A team compares the model and materials of a community center.">
+      </a>
+      <figcaption><strong>Before construction starts</strong>The model helps distinguish the proposed building from the costs of building and maintaining it.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-25">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p25">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p25-formar-e-permanecer-1536.webp" aria-label="Enlarge Training close to the community">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p25-formar-e-permanecer-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p25-formar-e-permanecer-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p25-formar-e-permanecer-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p25-formar-e-permanecer-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="An educator welcomes professionals in training at a community center.">
+      </a>
+      <figcaption><strong>Training close to the community</strong>The trial examines the conditions for training professionals and keeping teams close to those in need.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-27">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p27">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p27-primeira-visita-1536.webp" aria-label="Enlarge The first visit to the housing service">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p27-primeira-visita-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p27-primeira-visita-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p27-primeira-visita-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p27-primeira-visita-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A person gets guidance with a printed sheet. Houses under construction appear in the background.">
+      </a>
+      <figcaption><strong>The first visit to the housing service</strong>A list of documents can save return trips if it also shows alternatives for those who lack one of them.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-28">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p28">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p28-caminho-dos-alimentos-1536.webp" aria-label="Enlarge The food's route to its destination">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p28-caminho-dos-alimentos-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p28-caminho-dos-alimentos-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p28-caminho-dos-alimentos-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p28-caminho-dos-alimentos-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Workers organize boxes of food in a warehouse near a rural road.">
+      </a>
+      <figcaption><strong>The food's route to its destination</strong>The scene brings the delivery chain to the foreground, from the warehouse to those who need to receive it.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-35">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p35">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p35-atendimento-presencial-1536.webp" aria-label="Enlarge Guidance without depending on the internet">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p35-atendimento-presencial-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p35-atendimento-presencial-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p35-atendimento-presencial-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p35-atendimento-presencial-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A service worker and an older woman talk at a help point with a landline phone.">
+      </a>
+      <figcaption><strong>Guidance without depending on the internet</strong>The trial compares ways of finding free guidance, including by phone or in person.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-42">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p42">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p42-escutar-a-saudacao-1536.webp" aria-label="Enlarge The meaning of a greeting">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p42-escutar-a-saudacao-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p42-escutar-a-saudacao-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p42-escutar-a-saudacao-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p42-escutar-a-saudacao-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two people talk in a courtyard while a mediator supports the listening.">
+      </a>
+      <figcaption><strong>The meaning of a greeting</strong>The exercise asks each person to confirm what they heard before answering.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-47">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p47">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p47-ajuda-que-chega-1536.webp" aria-label="Enlarge Aid needs to reach its destination">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p47-ajuda-que-chega-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p47-ajuda-que-chega-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p47-ajuda-que-chega-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p47-ajuda-que-chega-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A group checks the cargo near a community delivery point.">
+      </a>
+      <figcaption><strong>Aid needs to reach its destination</strong>The trial follows receipt with the community to record what arrived and what was missing.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-60">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p60">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p60-conversa-depois-da-pausa-1536.webp" aria-label="Enlarge Setting the next conversation">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p60-conversa-depois-da-pausa-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p60-conversa-depois-da-pausa-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p60-conversa-depois-da-pausa-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p60-conversa-depois-da-pausa-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two people arrange a new meeting at a table by a winter window.">
+      </a>
+      <figcaption><strong>Setting the next conversation</strong>Before ending a pause, the pair can agree on when to resume the conversation.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-62">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p62">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p62-as-duas-margens-1536.webp" aria-label="Enlarge Both riverbanks go on the route">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p62-as-duas-margens-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p62-as-duas-margens-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p62-as-duas-margens-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p62-as-duas-margens-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Residents check pickup points on a hand-drawn map of a river.">
+      </a>
+      <figcaption><strong>Both riverbanks go on the route</strong>The exercise uses the map to detect underserved points on one of the banks.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-63">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p63">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p63-fala-e-escuta-1536.webp" aria-label="Enlarge What did the other person understand?">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p63-fala-e-escuta-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p63-fala-e-escuta-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p63-fala-e-escuta-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p63-fala-e-escuta-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two people talk, supported by blank cards on a table.">
+      </a>
+      <figcaption><strong>What did the other person understand?</strong>The closeness of two languages helps the conversation. The exercise tests what each person actually understood.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-71">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p71">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p71-fatia-e-total-1536.webp" aria-label="Enlarge A slice and the size of the whole">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p71-fatia-e-total-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p71-fatia-e-total-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p71-fatia-e-total-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p71-fatia-e-total-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Participants compare circles of different sizes in a reading workshop.">
+      </a>
+      <figcaption><strong>A slice and the size of the whole</strong>A slice can represent the same proportion of two totals and have different absolute values.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-81">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p81">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p81-cobertura-e-acesso-1536.webp" aria-label="Enlarge Spending and coverage are different questions">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p81-cobertura-e-acesso-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p81-cobertura-e-acesso-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p81-cobertura-e-acesso-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p81-cobertura-e-acesso-1536.webp 1536w"
+             sizes="(max-width: 760px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="People compare routes to health care in a study room.">
+      </a>
+      <figcaption><strong>Spending and coverage are different questions</strong>The trial checks separately how much is spent and how many people are covered.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-4">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p04">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p04-abrir-e-manter-1536.webp" aria-label="Enlarge From construction to operation">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p04-abrir-e-manter-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p04-abrir-e-manter-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p04-abrir-e-manter-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p04-abrir-e-manter-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two people examine the model and floor plan of a health unit. There are cards and a folder on the table.">
+      </a>
+      <figcaption><strong>From construction to operation</strong>Planning the opening of a unit involves the building, the team and each month's expenses.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-9">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p09">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p09-bolsa-e-empregos-1536.webp" aria-label="Enlarge Sectors and jobs in two readings">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p09-bolsa-e-empregos-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p09-bolsa-e-empregos-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p09-bolsa-e-empregos-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p09-bolsa-e-empregos-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A workshop arranges cards about economic activities on two separate boards.">
+      </a>
+      <figcaption><strong>Sectors and jobs in two readings</strong>Compare a sector's weight on the stock exchange with its share of local employment.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-10">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p10">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p10-contas-com-periodos-1536.webp" aria-label="Enlarge The accounts need the same scope">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p10-contas-com-periodos-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p10-contas-com-periodos-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p10-contas-com-periodos-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p10-contas-com-periodos-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A group compares folders and calendars on a work table.">
+      </a>
+      <figcaption><strong>The accounts need the same scope</strong>Before comparing expenses, check the period and level of government of each account.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-11">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p11">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p11-obrigacoes-recorrentes-1536.webp" aria-label="Enlarge What is already committed in the budget">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p11-obrigacoes-recorrentes-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p11-obrigacoes-recorrentes-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p11-obrigacoes-recorrentes-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p11-obrigacoes-recorrentes-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="On the table, a blue envelope sits apart from three rows of paper envelopes.">
+      </a>
+      <figcaption><strong>What is already committed in the budget</strong>The trial separates expenses already committed from the balance available for new purchases.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-15">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p15">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p15-mentoria-no-interior-1536.webp" aria-label="Enlarge A second person for mentoring">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p15-mentoria-no-interior-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p15-mentoria-no-interior-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p15-mentoria-no-interior-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p15-mentoria-no-interior-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Educators and professionals in training talk in a room in the countryside.">
+      </a>
+      <figcaption><strong>A second person for mentoring</strong>The trial tests whether a second mentor helps keep meetings going when something unexpected happens.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-17">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p17">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p17-repasse-confirmado-1536.webp" aria-label="Enlarge The scholarship depends on the transfer">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p17-repasse-confirmado-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p17-repasse-confirmado-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p17-repasse-confirmado-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p17-repasse-confirmado-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A person checks a receipt next to books and study envelopes.">
+      </a>
+      <figcaption><strong>The scholarship depends on the transfer</strong>A rise in the value of assets does not prove that a scholarship was paid.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-22">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p22">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p22-combinado-de-retorno-1536.webp" aria-label="Enlarge A commitment with a follow-up date">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p22-combinado-de-retorno-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p22-combinado-de-retorno-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p22-combinado-de-retorno-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p22-combinado-de-retorno-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="People responsible for a community action plan the next meeting.">
+      </a>
+      <figcaption><strong>A commitment with a follow-up date</strong>The proposal links each commitment of help to a contact and a follow-up date.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-29">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p29">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p29-cozinhas-em-rede-1536.webp" aria-label="Enlarge When two kitchens share the demand">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p29-cozinhas-em-rede-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p29-cozinhas-em-rede-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p29-cozinhas-em-rede-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p29-cozinhas-em-rede-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Teams from two kitchens check stock at a shared table.">
+      </a>
+      <figcaption><strong>When two kitchens share the demand</strong>The trial checks when one kitchen can support the other without running short for its own people.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-34">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p34">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p34-duas-series-no-tempo-1536.webp" aria-label="Enlarge Two series, different periods">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p34-duas-series-no-tempo-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p34-duas-series-no-tempo-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p34-duas-series-no-tempo-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p34-duas-series-no-tempo-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A researcher compares marker tapes on two independent timelines.">
+      </a>
+      <figcaption><strong>Two series, different periods</strong>Two changes in the same period are not enough to show that one caused the other.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-43">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p43">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p43-prova-da-recuperacao-1536.webp" aria-label="Enlarge What is the evidence of recovery?">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p43-prova-da-recuperacao-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p43-prova-da-recuperacao-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p43-prova-da-recuperacao-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p43-prova-da-recuperacao-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Residents and a researcher watch a canal and check field records.">
+      </a>
+      <figcaption><strong>What is the evidence of recovery?</strong>The exercise asks for dated evidence to separate environmental recovery from a promise.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-54">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p54">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p54-duas-narrativas-1536.webp" aria-label="Enlarge One origin, two narratives">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p54-duas-narrativas-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p54-duas-narrativas-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p54-duas-narrativas-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p54-duas-narrativas-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two people consult different books in a reading room.">
+      </a>
+      <figcaption><strong>One origin, two narratives</strong>The exercise identifies the authorship of each narrative to distinguish shared origins from distinct political institutions.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-55">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p55">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p55-proposta-execucao-e-oferta-1536.webp" aria-label="Enlarge From proposal to documented service">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p55-proposta-execucao-e-oferta-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p55-proposta-execucao-e-oferta-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p55-proposta-execucao-e-oferta-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p55-proposta-execucao-e-oferta-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="An analyst separates budget folders and service records on a table.">
+      </a>
+      <figcaption><strong>From proposal to documented service</strong>The exercise distinguishes a proposed cut, budget execution and the service offered.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-61">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p61">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p61-funcao-recuperada-1536.webp" aria-label="Enlarge What does the renovation give back to the community?">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p61-funcao-recuperada-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p61-funcao-recuperada-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p61-funcao-recuperada-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p61-funcao-recuperada-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A team assesses a model of a library with an accessible entrance.">
+      </a>
+      <figcaption><strong>What does the renovation give back to the community?</strong>The trial compares the cost of the renovation with the service the building offers again.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-64">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p64">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p64-entregas-dia-a-dia-1536.webp" aria-label="Enlarge What was missing on each school day?">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p64-entregas-dia-a-dia-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p64-entregas-dia-a-dia-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p64-entregas-dia-a-dia-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p64-entregas-dia-a-dia-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A cook checks a tray and the school meal records.">
+      </a>
+      <figcaption><strong>What was missing on each school day?</strong>See whether the weekly total hid school days when the restock did not arrive.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-65">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p65">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p65-destino-do-credito-1536.webp" aria-label="Enlarge Follow where the credit goes">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p65-destino-do-credito-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p65-destino-do-credito-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p65-destino-do-credito-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p65-destino-do-credito-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A team checks the purpose of a loan in separate folders.">
+      </a>
+      <figcaption><strong>Follow where the credit goes</strong>The trial asks for a document proving the purpose of the credit before attributing the expense to the program.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-67">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p67">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p67-origem-da-cesta-1536.webp" aria-label="Enlarge When several purchases depend on the same place">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p67-origem-da-cesta-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p67-origem-da-cesta-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p67-origem-da-cesta-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p67-origem-da-cesta-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A food basket sits in front of a map of where the purchases come from.">
+      </a>
+      <figcaption><strong>When several purchases depend on the same place</strong>Record the region the food comes from to notice when different suppliers depend on the same area.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-68">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p68">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p68-pauta-dos-moradores-1536.webp" aria-label="Enlarge The place of residents' proposals">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p68-pauta-dos-moradores-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p68-pauta-dos-moradores-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p68-pauta-dos-moradores-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p68-pauta-dos-moradores-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Residents place proposals in a space separate from the main agenda.">
+      </a>
+      <figcaption><strong>The place of residents' proposals</strong>The trial checks whether community proposals stay visible after a change of coordination.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-70">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p70">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p70-origem-de-cada-lote-1536.webp" aria-label="Enlarge One record for each batch">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p70-origem-de-cada-lote-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p70-origem-de-cada-lote-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p70-origem-de-cada-lote-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p70-origem-de-cada-lote-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A team cross-checks origin cards with separate mineral samples.">
+      </a>
+      <figcaption><strong>One record for each batch</strong>The exercise asks for a separate documentary source to prove the origin of each batch.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-72">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p72">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p72-paises-e-total-1536.webp" aria-label="Enlarge See the whole and the separate cases">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p72-paises-e-total-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p72-paises-e-total-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p72-paises-e-total-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p72-paises-e-total-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two people compare pieces on small trays and on a larger tray.">
+      </a>
+      <figcaption><strong>See the whole and the separate cases</strong>The exercise keeps each country visible so the sum does not hide the differences between them.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-75">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p75">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p75-doacao-em-uso-1536.webp" aria-label="Enlarge The equipment needs to reach the study">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p75-doacao-em-uso-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p75-doacao-em-uso-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p75-doacao-em-uso-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p75-doacao-em-uso-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two people prepare computers for lending in a reading room.">
+      </a>
+      <figcaption><strong>The equipment needs to reach the study</strong>The proposal includes time to set up and lend the equipment after the donation.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-16">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p16">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-1536.webp" aria-label="Enlarge Listen before reacting">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A mediator leads a discussion circle by the fence of a sports court.">
+      </a>
+      <figcaption><strong>Listen before reacting</strong>The trial asks each person to check what they understood of the other's concern before deciding how to act.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-18">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p18">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p18-aviso-da-fila-1536.webp" aria-label="Enlarge Kitchen and support at the same time">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p18-aviso-da-fila-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p18-aviso-da-fila-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p18-aviso-da-fila-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p18-aviso-da-fila-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A person passes a slip to the kitchen team, where there are reserve portions.">
+      </a>
+      <figcaption><strong>Kitchen and support at the same time</strong>The trial measures whether early notice of the queue helps release the extra portions already planned.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-21">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p21">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p21-resumo-na-recepcao-1536.webp" aria-label="Enlarge A slip goes with the request">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p21-resumo-na-recepcao-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p21-resumo-na-recepcao-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p21-resumo-na-recepcao-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p21-resumo-na-recepcao-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A paper slip passes from one service desk to another.">
+      </a>
+      <figcaption><strong>A slip goes with the request</strong>The trial assesses whether a short summary saves the person from repeating the request at every desk.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-30">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p30">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p30-janela-da-feira-1536.webp" aria-label="Enlarge Arranging pickup before the market closes">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p30-janela-da-feira-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p30-janela-da-feira-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p30-janela-da-feira-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p30-janela-da-feira-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two people talk next to a box of vegetables at an open-air market.">
+      </a>
+      <figcaption><strong>Arranging pickup before the market closes</strong>The proposal tests whether an agreed window keeps reserved food from going uncollected.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-31">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p31">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p31-fim-do-turno-1536.webp" aria-label="Enlarge Preparing the counter for the shift change">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p31-fim-do-turno-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p31-fim-do-turno-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p31-fim-do-turno-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p31-fim-do-turno-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A canteen counter receives more plates as workers approach.">
+      </a>
+      <figcaption><strong>Preparing the counter for the shift change</strong>The trial investigates whether reinforcing the counter at the end of the shift helps serve the last orders.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-37">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p37">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p37-cronologia-e-fontes-1536.webp" aria-label="Enlarge A source for each fact in the timeline">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p37-cronologia-e-fontes-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p37-cronologia-e-fontes-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p37-cronologia-e-fontes-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p37-cronologia-e-fontes-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A librarian compares index cards with clippings at a reference table.">
+      </a>
+      <figcaption><strong>A source for each fact in the timeline</strong>The exercise uses dated sources to separate the sequence of events from interpretations.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-38">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p38">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p38-estimativa-e-entrega-1536.webp" aria-label="Enlarge Estimate, projection and meal delivered">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p38-estimativa-e-entrega-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p38-estimativa-e-entrega-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p38-estimativa-e-entrega-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p38-estimativa-e-entrega-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Planning folders sit apart from a kitchen's delivery slips.">
+      </a>
+      <figcaption><strong>Estimate, projection and meal delivered</strong>The exercise asks the reader to distinguish estimated values from meals whose delivery was verified.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-40">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p40">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p40-entregas-sem-cobertura-1536.webp" aria-label="Enlarge Which commitments are left uncovered?">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p40-entregas-sem-cobertura-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p40-entregas-sem-cobertura-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p40-entregas-sem-cobertura-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p40-entregas-sem-cobertura-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two volunteers review order slips in front of boxes set aside for delivery.">
+      </a>
+      <figcaption><strong>Which commitments are left uncovered?</strong>The exercise checks stock and commitments before simulating a drop in donations.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-44">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p44">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p44-avaliar-sem-o-cargo-1536.webp" aria-label="Enlarge A proposal read without the author's title">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p44-avaliar-sem-o-cargo-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p44-avaliar-sem-o-cargo-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p44-avaliar-sem-o-cargo-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p44-avaliar-sem-o-cargo-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A mediator hands out identical envelopes at a neighborhood meeting.">
+      </a>
+      <figcaption><strong>A proposal read without the author's title</strong>The exercise compares how the same proposal is received with and without the position of the person presenting it.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-48">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p48">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p48-clausulas-e-calendario-1536.webp" aria-label="Enlarge A deadline next to each agreement">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p48-clausulas-e-calendario-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p48-clausulas-e-calendario-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p48-clausulas-e-calendario-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p48-clausulas-e-calendario-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two people use papers and calendar tabs to plan the renewal of an agreement.">
+      </a>
+      <figcaption><strong>A deadline next to each agreement</strong>The exercise tests whether recording the term helps the group decide before it expires.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-49">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p49">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p49-funcao-de-cada-canal-1536.webp" aria-label="Enlarge The right channel for each question">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p49-funcao-de-cada-canal-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p49-funcao-de-cada-canal-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p49-funcao-de-cada-canal-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p49-funcao-de-cada-canal-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A librarian sorts educational materials into trays at a counter.">
+      </a>
+      <figcaption><strong>The right channel for each question</strong>The trial checks whether explaining what each channel is for makes it easier to find educational material.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-51">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p51">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p51-consequencias-para-familias-1536.webp" aria-label="Enlarge Who is left without the service?">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p51-consequencias-para-familias-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p51-consequencias-para-familias-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p51-consequencias-para-familias-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p51-consequencias-para-familias-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Empty chairs and closed books make up a quiet community room.">
+      </a>
+      <figcaption><strong>Who is left without the service?</strong>The illustration accompanies a question in the trial about the effects of service interruptions on families' lives.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-52">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p52">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p52-quem-tomou-a-decisao-1536.webp" aria-label="Enlarge To whom can the decision be attributed?">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p52-quem-tomou-a-decisao-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p52-quem-tomou-a-decisao-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p52-quem-tomou-a-decisao-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p52-quem-tomou-a-decisao-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A teacher and adults sort cards into different groups in a reading workshop.">
+      </a>
+      <figcaption><strong>To whom can the decision be attributed?</strong>The exercise asks the reader to identify who made the decision before attributing it to a whole community.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-53">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p53">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p53-territorio-habitado-1536.webp" aria-label="Enlarge What a map can leave out">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p53-territorio-habitado-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p53-territorio-habitado-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p53-territorio-habitado-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p53-territorio-habitado-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A group looks at a model of a territory with a river, paths and farmed areas.">
+      </a>
+      <figcaption><strong>What a map can leave out</strong>The trial compares what is perceived about a region when the map includes habitats and community uses.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-56">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p56">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p56-limites-da-contagem-1536.webp" aria-label="Enlarge A record has limits">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p56-limites-da-contagem-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p56-limites-da-contagem-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p56-limites-da-contagem-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p56-limites-da-contagem-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="On the table there is a closed card file, incomplete sheets and a magnifying glass.">
+      </a>
+      <figcaption><strong>A record has limits</strong>The exercise explains how the records were counted before interpreting the total.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-57">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p57">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p57-recusa-na-campanha-1536.webp" aria-label="Enlarge Before publicizing, offer a choice">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p57-recusa-na-campanha-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p57-recusa-na-campanha-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p57-recusa-na-campanha-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p57-recusa-na-campanha-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="An adult team reviews fictional posters with space reserved for the image.">
+      </a>
+      <figcaption><strong>Before publicizing, offer a choice</strong>The exercise asks about the possibility of refusal before releasing a campaign that could identify a child.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-69">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p69">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p69-pedido-promessa-recebimento-1536.webp" aria-label="Enlarge How much actually arrived?">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p69-pedido-promessa-recebimento-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p69-pedido-promessa-recebimento-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p69-pedido-promessa-recebimento-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p69-pedido-promessa-recebimento-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Three trays with different amounts of slips sit on a table.">
+      </a>
+      <figcaption><strong>How much actually arrived?</strong>The exercise shows the outstanding balance next to the request, the pledges and the resources received.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-74">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p74">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p74-trajeto-da-entrega-1536.webp" aria-label="Enlarge From collection to reception">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p74-trajeto-da-entrega-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p74-trajeto-da-entrega-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p74-trajeto-da-entrega-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p74-trajeto-da-entrega-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Hands move slips of three colors on a fictional delivery map.">
+      </a>
+      <figcaption><strong>From collection to reception</strong>The exercise compares ordering requests by arrival with coordinating collection, transport and reception by time slot.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-79">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p79">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p79-cobertura-de-turno-1536.webp" aria-label="Enlarge Who answers when someone leaves?">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p79-cobertura-de-turno-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p79-cobertura-de-turno-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p79-cobertura-de-turno-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p79-cobertura-de-turno-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="Two people adjust a service roster beside neighboring tables.">
+      </a>
+      <figcaption><strong>Who answers when someone leaves?</strong>The trial checks whether naming a substitute keeps the queue from stopping when someone leaves the roster.</figcaption>
+    </figure>
+  </template>
+  <template id="cena-caso-80">
+    <figure class="rmv-cena-editorial" id="arte-ficha-p80">
+      <a href="/realmetaverso/codice/assets/rmv-ficha-p80-um-evento-no-registro-1536.webp" aria-label="Enlarge Count each expense once">
+        <img src="/realmetaverso/codice/assets/rmv-ficha-p80-um-evento-no-registro-800.webp"
+             srcset="/realmetaverso/codice/assets/rmv-ficha-p80-um-evento-no-registro-480.webp 480w, /realmetaverso/codice/assets/rmv-ficha-p80-um-evento-no-registro-800.webp 800w, /realmetaverso/codice/assets/rmv-ficha-p80-um-evento-no-registro-1536.webp 1536w"
+             sizes="(max-width: 870px) 92vw, (max-width: 1180px) 61vw, 800px" width="1536" height="1024"
+             loading="lazy" decoding="async" alt="A person compares blue slips in front of two piles of papers.">
+      </a>
+      <figcaption><strong>Count each expense once</strong>The exercise cross-checks event, stage and payer to identify repeated entries.</figcaption>
+    </figure>
+  </template>
+  <section class="metodo" id="metodo">
+    <h2>What do the agents do?</h2>
+    <p id="resumo"></p>
+    <div class="acoes"><a class="primario" href="../../agentes/perfis.zip" download>Download all profiles (.zip, Portuguese)</a><a href="https://github.com/aldenirfilho/realmetaverso/blob/main/docs/CONTRAPROVAS.md">See three annotated simulations</a></div>
+    <p>Each agent brings together a source, a task and a review criterion. The site combines these scripts using local rules. It does not send your counts to an AI. To go deeper into a case, copy the script or download the profile for Codex. The agent profiles and the essays are in Portuguese for now.</p>
+    <p>The links between paradoxes, Acts and Ark fronts are editorial proposals. The selection prioritizes the four case studies. In the other cards, the volume and shared words may point to another section. Discard analogies that do not help the case.</p>
+    <p>In volumes I to V, we use the order of the items to form the sequence 1 to 33. Volume VI starts at no. 34. Nos. 32 and 48 refer to their respective summary plates.</p>
+    <p>The kingdom is fictional. An analogy suggests a question and the PDFs record the author's argument. To act outside the project, check independent sources, listen to the people affected and get the professional review you need. The essays are educational proposals. No measure on this page guides individual clinical care.</p>
+    <p><a href="../paradoxos/#fontes">Códice method</a> · <a href="https://github.com/aldenirfilho/realmetaverso/blob/main/docs/CONSELHO.md">How to maintain and check the agents</a></p>
+  </section>
+</main>
+<footer class="largura">Realmetaverso · Aldenir Rocha de Oliveira Filho · Projeto 360X<br>AI-assisted illustration and proposals · Human review required</footer>
+</body></html>

@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v131-ajustes-revisao-20261221';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v137-ingles-e-ajustes-20261221';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -53,8 +53,10 @@ const ESSENCIAIS = [
   'legado-360/assets/realmetaverso.css',
   'legado-360/assets/referencias.js',
   'legado-360/assets/simbolo.svg',
-  'legado-360/assets/site.js',
+  'legado-360/assets/site.js', 'legado-360/assets/site.en.js', 'legado-360/assets/referencias.en.js', 'legado-360/assets/modelo.en.js',
   'legado-360/espiral/assets/app.js',
+  'legado-360/espiral/assets/app.en.js',
+  'legado-360/espiral/assets/content.en.js',
   'legado-360/espiral/assets/content.js',
   'legado-360/espiral/assets/destino-livro.png',
   'legado-360/espiral/assets/espiral-capa.png',
@@ -89,6 +91,21 @@ const ESSENCIAIS = [
 
 /* Buscados depois, um a um, sem travar nada: fontes, artes e Manifesto. As pranchas de 800 px ficam disponíveis offline. As ampliações são guardadas ao abrir. */
 const EXTRAS = [
+  // Versões em inglês (PR versoes-em-ingles), geradas por scripts/traduzir_pagina.py
+  'en/preservacao-360x/', 'preservacao-360x/missao.en.js', 'en/legado-360/', 'en/diversamente/proposito/', 'diversamente/proposito/ensaio.en.js',
+  'en/paradoxos/equilibrio/', 'paradoxos/equilibrio/dados.en.js', 'paradoxos/equilibrio/rede.en.js', 'en/essencias/', 'essencias/essencias.en.js',
+  'en/arena-infinita/dist/', 'en/nexus-360x/', 'nexus-360x/oficina.en.js',
+  'en/agentes/',
+  'agentes/conselho.en.js',
+  'agentes/motor.en.js',
+  'en/paradoxos/crises-tecnologicas/',
+  'en/paradoxos/desfechos/',
+  'paradoxos/desfechos/balanco.en.js',
+  'en/paradoxos/diarreia/',
+  'paradoxos/diarreia/jornal.en.js',
+  'en/legado-360/espiral/',
+  'en/orion/codice/',
+  'en/legislacao-da-magia/', 'en/agentes-360x/',
   'codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-800.webp',
   'codice/assets/rmv-ficha-p18-aviso-da-fila-800.webp',
   'codice/assets/rmv-ficha-p21-resumo-na-recepcao-800.webp',

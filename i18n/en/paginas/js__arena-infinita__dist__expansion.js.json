@@ -1,0 +1,11 @@
+{
+"use strict": "",
+"<article class=\"athlete-card\">\n        <div class=\"athlete-image\"><img src=\"": "",
+"\" width=\"1600\" height=\"900\" loading=\"lazy\" decoding=\"async\"></div>\n        <div class=\"athlete-info\"><h3><button type=\"button\" data-profile=\"": "",
+"</p><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14m-6-6 6 6-6 6\"/></svg>\n        </div></article>": "",
+" representantes de ": " representatives of ",
+" · ARENA INFINITA": "",
+"Desativar leitura ampliada": "Turn off enlarged reading",
+"Ativar leitura ampliada": "Turn on enlarged reading",
+"\" aria-label=\"Conhecer ": "\" aria-label=\"Meet "
+}
