@@ -354,6 +354,20 @@
     ]
   },
   {
+    "id": "sec-orion-codice",
+    "nome": "Guardiã do Códice de Órion",
+    "fonte": "orion/codice/",
+    "missao": "Transportar o estudo diário em micropartículas para a formação de quem guarda os valores do NEXUS 360X.",
+    "pergunta": "Quinze minutos por dia, com revisão espaçada, retêm mais do que uma leitura longa feita uma única vez?",
+    "acao": "Escolha duas micropartículas. Leia uma em 15 minutos com quiz e cartas nos dias seguintes; leia a outra de uma vez, sem revisão. Uma semana depois, refaça os dois quizzes.",
+    "indicador": "Acertos no quiz após 7 dias ÷ acertos no primeiro dia × 100, para cada forma de estudo.",
+    "limite": "Com duas micropartículas e uma só pessoa, o resultado é um teste pessoal e não prova qual método funciona melhor.",
+    "volumes": [
+      3,
+      7
+    ]
+  },
+  {
     "id": "sec-camadas",
     "nome": "Desenhista das Camadas",
     "fonte": "camadas/#camadas",
