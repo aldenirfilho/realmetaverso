@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v126-auditoria-20261220';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v127-primeira-vaga-20261220';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,8 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'nexus-360x/', 'nexus-360x/oficina.css', 'nexus-360x/oficina.js',
+  'nexus-360x/soleira-960.webp', 'nexus-360x/soleira-1942.webp',
   'preservacao-360x/', 'preservacao-360x/rio.css', 'preservacao-360x/missao.js',
   'preservacao-360x/acarau-760.webp', 'preservacao-360x/acarau.webp',
   'diversamente/proposito/', 'diversamente/proposito/ensaio.css', 'diversamente/proposito/ensaio.js',

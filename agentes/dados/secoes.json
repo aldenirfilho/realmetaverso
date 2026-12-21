@@ -872,5 +872,20 @@
       1,
       4
     ]
+  },
+  {
+    "id": "sec-nexus-360x",
+    "nome": "Guardião da primeira vaga",
+    "fonte": "nexus-360x/",
+    "missao": "Verificar quem consegue a primeira vaga e quem aprende a resolver um problema novo sem depender de um assistente de IA.",
+    "pergunta": "Se toda vaga exigir experiência, onde alguém poderá aprender o ofício?",
+    "acao": "Na oficina de Joaquim e Lia, compare duas turmas fictícias de iniciantes com o mesmo número de vagas. Uma seleção usa o histórico profissional. A outra oferece uma prova curta e remunerada, com revisão humana e mentoria para quem ingressa. Após 30 dias, proponha às duas turmas uma tarefa nova, sem assistente de IA, com os mesmos critérios de avaliação. Compare a experiência prévia das turmas. Como a seleção e o apoio mudaram juntos, essa comparação não isola o efeito da mentoria. Na ficha 6, discuta por que abrir leitos de terapia intensiva exige também formar profissionais de enfermagem.",
+    "indicador": "Em cada turma, divida o número de aprovados na tarefa aos 30 dias pelo total de ingressantes, incluindo quem não concluiu. Meça à parte quantos ingressaram entre todos os inscritos sem histórico profissional. Registre recusas, desistências e perdas de acompanhamento separadamente. Se o denominador for zero, informe que a taxa não pode ser calculada.",
+    "limite": "Pause se houver exclusão automática sem direito a recurso, trabalho real sem remuneração ou dano a qualquer participante. Solicite revisão humana antes de retomar.",
+    "volumes": [
+      1,
+      3,
+      4
+    ]
   }
 ]
