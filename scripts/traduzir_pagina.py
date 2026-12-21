@@ -229,11 +229,19 @@ def js_strings(path, src=None):
     return src, out
 
 
-def js_build(path, D, base=None):
-    """base: prefixo para caminhos relativos 'assets/' (a página EN fica em outra pasta)."""
+def js_build(path, D, base=None, pasta='assets/'):
+    """base: prefixo para caminhos relativos a `pasta` (a página EN fica em outra pasta)."""
     src = js_translate(open(path, encoding='utf-8').read(), D)
     if base:
-        src = re.sub(r'(?<=["\'`\s,])assets/', base + 'assets/', src)
+        src = re.sub(r'(?<=["\'`\s,])' + re.escape(pasta), base + pasta, src)
+    # Ajustes de código que o dicionário não alcança (ex.: rótulo traduzido de uma chave de dados).
+    # Arquivo opcional ao lado do dicionário: js__<arquivo>.pos.json = [[trecho_original, trecho_novo], ...]
+    pos = os.path.join(ROOT, 'i18n/en/paginas', 'js__' + os.path.relpath(path, ROOT).replace(os.sep, '__') + '.pos.json')
+    if os.path.exists(pos):
+        for velho, novo in json.load(open(pos, encoding='utf-8')):
+            if velho not in src:
+                raise SystemExit('pos.json: trecho não encontrado: ' + velho[:60])
+            src = src.replace(velho, novo)
     out = path[:-3] + '.en.js'
     open(out, 'w', encoding='utf-8').write(src)
     return out
@@ -278,7 +286,8 @@ if __name__ == '__main__' and sys.argv[1] in ('extractjs', 'buildjs'):
         print(len(d), 'strings ->', j)
     else:
         base = sys.argv[3] if len(sys.argv) > 3 else None  # ex.: ../../../arena-infinita/dist/
-        print(js_build(path, json.load(open(j)), base))
+        pasta = sys.argv[4] if len(sys.argv) > 4 else 'assets/'  # ex.: dados/
+        print(js_build(path, json.load(open(j)), base, pasta))
 
 
 if __name__ == '__main__' and sys.argv[1] in ('extract','build'):

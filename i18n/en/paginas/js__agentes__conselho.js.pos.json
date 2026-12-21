@@ -1,0 +1,6 @@
+[
+ [
+  "grupos.map(g=>opt(g,g+' · '",
+  "grupos.map(g=>opt(g,({\"Paradoxos\": \"Paradoxes\", \"Contraprovas\": \"Counterproofs\", \"Oficinas\": \"Workshops\", \"Frentes da Arca\": \"Ark fronts\", \"Seções\": \"Sections\", \"Rede de Restauração\": \"Restoration Network\", \"Atos\": \"Acts\", \"Códice\": \"Codex\", \"Livros\": \"Books\", \"Magia Branca\": \"White Magic\", \"Tribunal\": \"Tribunal\", \"Incisos\": \"Clauses\", \"Eixos\": \"Axes\", \"Axiomas\": \"Axioms\", \"Juízo\": \"Judgement\", \"Legislação\": \"Legislation\", \"Autoria\": \"Authorship\", \"Carta Arcana\": \"Arcane Card\", \"Eras\": \"Eras\", \"Casas\": \"Houses\", \"Debates\": \"Debates\", \"Revisão\": \"Review\", \"Glossário\": \"Glossary\", \"Ofícios\": \"Crafts\", \"Guildas\": \"Guilds\", \"Módulos\": \"Modules\", \"Temas\": \"Themes\", \"Provas\": \"Proofs\", \"Mundos\": \"Worlds\", \"Essências\": \"Essences\", \"Extra\": \"Extra\"}[g]||g)+' · '"
+ ]
+]
