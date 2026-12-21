@@ -1,6 +1,11 @@
 """Gera completude/index.html (Edição do Reino da obra Completude do Complexo, 2021).
 Usa o <head>/<style> de justica/index.html como casca. Rodar da raiz do repo."""
-import html, re, sys
+import html, re, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    import esquemas as ESQ
+except ImportError:
+    import completude_esquemas as ESQ
 R = sys.argv[1] if len(sys.argv) > 1 else '.'
 base = open(f'{R}/justica/index.html', encoding='utf-8').read()
 head = base[:base.find('</style>')]
@@ -37,6 +42,10 @@ CSS_EXTRA = '''
 .sec ul.lista li{margin:3px 0}
 .pass{max-width:76ch;margin:0 0 14px}
 .indice .n{width:1.7em}
+.esq{margin:6px 0 20px;max-width:82ch;padding:10px;border:1px solid var(--linha2);border-radius:14px;background:color-mix(in srgb,var(--painel) 55%,transparent)}
+.esq{overflow-x:auto}\n.esq svg{width:100%;min-width:540px;height:auto;display:block}
+.esq figcaption{font-size:.86rem;color:var(--tinta2);margin:6px 4px 0}
+.resumo-l{max-width:76ch}
 .gax{font-family:var(--f-display);color:var(--ouro);font-size:1.05rem;margin:22px 0 4px}
 '''
 
@@ -70,7 +79,7 @@ ATOS = [
   '“Olha aquele pássaro” e, por trás, a facada. Sempre pergunte: o que mais mudou na conta hoje?'),
  ('Embaralhar as ordens', 'Saldo negativo, tarifas e margens que ninguém explica. A dúvida cresce e a pessoa, cansada, para de olhar.',
   'Toda tarifa tem nome e motivo. Exija o extrato explicado, item por item, e guarde tudo.'),
- ('Mentir, enrolar, iludir até você se entregar', 'Respostas vagas, promessas de recuperação e “calma, vai voltar”. O tempo trabalha contra quem não entende.',
+ ('Mentir, enrolar, iludir até você se entregar', 'Respostas vagas, promessas de recuperação e um pedido: “espere seis meses”. O tempo trabalha contra quem não entende.',
   'Prazo sem resposta clara é sinal. Leve o caso a uma segunda opinião independente, sem conflito de interesse.'),
  ('Abusar e usurpar de tudo', 'O perfil de investidor muda de conservador para agressivo “só para vender umas coisas”. A porta de segurança é aberta por dentro.',
   'Seu perfil é seu. A regra de adequação ao perfil (suitability) existe para proteger você: mudança de perfil se faz por você, ciente, e nunca a pedido de quem vende.'),
@@ -160,6 +169,7 @@ def axp_html():
         out.append(f'<h3 class="gax">{g}</h3><ol class="arts">'+''.join(lis)+'</ol>')
     return ''.join(out), n
 
+
 PONTES = [
  ('Julgar pelo todo, nunca pela parte; “justiça justa”', '<a href="../justica/">Ato nº 94 · Da Justiça Justa</a> (17/12/2026): sem peso em quem julga, raiz de todo ato, V da Honra.'),
  ('A parte do todo vira mentira da verdade', '<a href="../codice/#incisos--inc-X">Inciso X · Do refluxo julgamental</a>: julgamento sem prova volta para quem julgou.'),
@@ -174,9 +184,9 @@ def ponte_tab():
     rows = ''.join(f'<tr><td data-l="Em 2021">{a}</td><td data-l="No Reino, em 2026">{b}</td></tr>' for a,b in PONTES)
     return f'<div class="tw pilha"><table><thead><tr><th>Em 2021</th><th>No Reino, em 2026</th></tr></thead><tbody>{rows}</tbody></table></div>'
 
-IDX = [('palavra','🗣️','Palavra do autor'),('mapa','🗺️','Mapa da obra'),('historia','🐦','O menino Pisá'),
+IDX = [('resumo','🧾','Resumo da obra'),('palavra','🗣️','Palavra do autor'),('mapa','🗺️','Mapa da obra'),('historia','🐦','O menino Pisá'),
        ('mente','🧠','A mente diversa'),('conceitos','📖','Dicionário e axiomas'),('axiomas','📐','Axiomas possíveis'),('maquinario','⚙️','Maquinário Maquiavélico'),
-       ('conclusao','🕊️','Conclusão'),('geradores','⚡','Geradores e Gerenciadores'),('pontes','🌉','Pontes com o Reino'),
+       ('propostas','📋','O que a obra pede'),('conclusao','🕊️','Conclusão'),('geradores','⚡','Geradores e Gerenciadores'),('pontes','🌉','Pontes com o Reino'),
        ('linha','⏳','Linha do tempo'),('curiosidades','🤓','Curiosidades'),('ponte','🧭','Ponte com o mundo real'),('edicao','✍️','Sobre esta edição')]
 indice = ('<aside class="indice"><details id="indice" open><summary>Índice da obra</summary><nav aria-label="Índice">'
           + ''.join(f'<a href="#{i}"><span class="n">{em}</span>{t}</a>' for i,em,t in IDX) + '</nav></details></aside>')
@@ -187,7 +197,33 @@ def sec(id, em, t, body):
 def q(t, c='O autor, em 18/10/2021 (ortografia ajustada)'):
     return f'<blockquote class="palavra"><p>“{t}”</p><cite>{c}</cite></blockquote>'
 
+RESUMO = (
+ '<p class="pass resumo-l"><b>O que é.</b> Escrita em 18 de outubro de 2021, a <i>Completude do Complexo</i> é ao mesmo tempo <b>petição, desabafo e peça de defesa</b> dirigida a um juiz. Junta três fios: a trajetória pessoal do autor, a defesa de quem tem uma mente neurodivergente e a denúncia de práticas abusivas no mercado financeiro. E termina propondo uma nova forma de organizar a sociedade.</p>'
+ + gestos([
+  ('🐦','<b>A trajetória.</b> Uma infância difícil, a alfabetização tardia e a descoberta do <b>hiperfoco</b>: aprendeu a ler pelos quadrinhos de que gostava. Entrou em Medicina na UFC aos 17 anos. Na pandemia, foi voluntário nas UTIs de covid, morou quase seis meses nos hospitais e somou <b>7.792 horas de plantão</b> para construir a casa e a reserva de emergência.'),
+  ('🧠','<b>A mente diversa.</b> A dupla excepcionalidade (2e): processamento muito rápido, mas desgaste enorme na troca de foco. Por isso a mente precisa de hiperfoco e de <b>simplificar o complexo</b> para funcionar, e por isso é alvo fácil de quem manipula.'),
+  ('⚙️','<b>O mecanismo.</b> A reserva foi confiada a uma consultoria com um pedido claro: perfil conservador, cerca de 90% em renda fixa com liquidez diária. Vieram termos de operações estruturadas sem explicação, a troca do perfil para agressivo, saldo negativo, tarifas e a perda total. A obra chama isso de <b>Maquinário Maquiavélico</b> e o descreve em nove atos.'),
+  ('⚖️','<b>O pedido.</b> Uma <b>justiça justa</b>: reparação do que foi perdido e do dano sofrido, mudança na forma de confirmar ordens de corretagem e uma lei que proteja pessoas em desvantagem contra quem se aproveita delas.'),
+  ('⚡','<b>A tese.</b> A humanidade tem <b>geradores</b>, uma minoria criativa e cheia de energia, e <b>gerenciadores</b>, que organizam, arquivam e mantêm. A sociedade de hoje explora os geradores em vez de educá-los, protegê-los e gerenciá-los, e assim desperdiça o próprio potencial.')])
+ + '<p class="pass"><b>Os quatro esquemas</b> abaixo resumem a obra em imagens: a estrutura, o mecanismo do golpe, as propostas e a teoria de sociedade.</p>'
+ + ESQ.estrutura().replace('</svg></figure>','</svg><figcaption>Esquema 1 · A estrutura: seis movimentos, da pessoa ao mecanismo e à saída.</figcaption></figure>')
+ + ESQ.mecanismo().replace('</svg></figure>','</svg><figcaption>Esquema 2 · O mecanismo: a cada ato a confiança e o patrimônio encolhem; cada escudo desarma um ato (<a href="#maquinario">ver os nove atos</a>).</figcaption></figure>')
+ + ESQ.propostas().replace('</svg></figure>','</svg><figcaption>Esquema 3 · As propostas: quatro mudanças simples em volta da Justiça Justa (<a href="#propostas">ver o que a obra pede</a>).</figcaption></figure>')
+ + ESQ.geradores().replace('</svg></figure>','</svg><figcaption>Esquema 4 · Geradores e Gerenciadores: a obra passa de um para o outro e volta como educação e proteção (<a href="#geradores">ver a teoria</a>).</figcaption></figure>')
+)
+PROP = (
+ '<p class="pass">Depois de contar o que viveu, o autor deixa de falar só por si: “Não é só por mim, é por todos os outros que sofreram algo parecido.” São quatro pedidos, simples e quase sem custo.</p>'
+ + gestos([
+  ('📋','<b>Check-list obrigatório.</b> Todo acordo entre corretora, consultoria e cliente com uma lista do que a pessoa está aceitando, item por item.'),
+  ('🅰️','<b>Riscos em destaque.</b> Os riscos principais em <b>negrito</b> e em CAIXA ALTA, antes de qualquer “ok”, e não em letras miúdas no fim de várias páginas.'),
+  ('🧩','<b>Contratos adaptados.</b> A justiça e os acordos ajustados a cada tipo de condição de quem assina, para que ninguém perca tudo por um clique.'),
+  ('📜','<b>Lei protetiva.</b> Uma legislação própria contra quem se aproveita de pessoas inocentes ou com condições que as colocam em desvantagem.')])
+ + q('Temos que alterar algumas normas na hora de confirmar ordens, porque só dar um ok para você perder tudo é uma covardia muito grande. As modificações são simples e sem custos: é só mudar a forma de confirmar as ordens.')
+ + '<div class="caixa t-ciano"><h4>🌍 No mundo real</h4><p>Parte disso já existe em norma, como o dever de verificar o perfil do investidor (suitability). A proposta da obra vai além: tornar a explicação do risco visível e obrigatória no momento do clique, e adaptada a quem clica.</p></div>'
+)
+
 body = []
+body.append(sec('resumo','🧾','Resumo da obra', RESUMO))
 body.append(sec('palavra','🗣️','Palavra do autor',
   q('A única coisa que peço, excelentíssimo juiz, é que leia esta obra por completo, pois só o todo, completo e detalhado, mostrará a verdade mais verdadeira. Peço humildemente que não se deixe enganar pelas ilusões das partes do todo.')
   + q('Nunca se aproveite da inocência de uma pessoa. Traia a minha confiança uma vez, e você nunca mais a terá. Cada coisa com o seu devido nome.', 'As três epígrafes da obra, 18/10/2021')
@@ -234,6 +270,8 @@ body.append(sec('maquinario','⚙️','IV · Maquinário Maquiavélico: nove ato
   + atos_html()
   + '<div class="caixa t-ambar"><h4>⚖️ Por que sem nomes</h4><p>Esta edição não acusa pessoas nem empresas: mostra o mecanismo. O registro completo, com conversas e documentos, segue com o autor, para os caminhos próprios do mundo real.</p></div>'))
 
+body.append(sec('propostas','📋','O que a obra pede ao mundo', PROP))
+
 body.append(sec('conclusao','🕊️','V · Conclusão',
   q('Durante toda a minha vida eu vivi sob extrema pressão, e quando finalmente alcancei a minha paz, essa paz de espírito me foi tirada. Não me considero superdotado nem especial: me considero com uma condição complexa. Muitos já foram injustiçados por não conseguirem simplificar o complexo; estou aqui em nome de todos esses, por uma justiça complexa, mas que seja justa.')
   + q('Eu quero respeito! Só isso, custa muito? Eu exijo o direito de poder acreditar no ser humano!')
@@ -242,7 +280,7 @@ body.append(sec('conclusao','🕊️','V · Conclusão',
 GER = [('⚡','<b>Geradores</b> são a minoria que cria, enfrenta e abre caminho. Criar gasta muito mais energia do que copiar e editar; por isso a evolução produziu dois tipos interdependentes.'),
        ('🗂️','<b>Gerenciadores</b> guardam, organizam, reproduzem, orientam e controlam. Sem eles, a obra do gerador morre com ele.'),
        ('🎒','<b>Identificar cedo.</b> A criança que não se adapta à escola, excluídas outras causas, merece educação individualizada e exposição a muitas atividades até descobrir o que gosta.'),
-       ('🏃','<b>Energia tem destino.</b> Quem tem energia física de sobra pode ser um grande atleta; antes, seria a defesa da tribo. Quem gera ideias vira o “cérebro” que resolve problemas.'),
+       ('🏃','<b>Energia tem destino.</b> Quem tem energia física de sobra pode ser um grande atleta; antes, seria a defesa da tribo. Quem gera ideias vira o “cérebro” que resolve problemas. Pela estimativa do autor, sem fonte científica, menos de 5% da população teria a condição de TDAH, e 0,5% a dupla excepcionalidade.'),
        ('🔄','<b>Nada de casta.</b> O ofício é livre, pode mudar a qualquer tempo e pode ser acumulado. “Nada de absolutismo: o que eu busco é um regime justo, flexível e próspero para todos.”'),
        ('🤲','<b>Um só time.</b> O melhor para você é o melhor para todos. Toda religião e toda instituição podem se adaptar aos geradores sem romper seus dogmas.')]
 body.append(sec('geradores','⚡','VI · Geradores e Gerenciadores',
@@ -279,11 +317,11 @@ body.append(sec('ponte','🧭','Ponte com o mundo real',
 body.append(sec('edicao','✍️','Sobre esta edição',
   '<dl class="vig larga"><dt>Palavra do autor</dt><dd>As citações entre aspas são do original de 18/10/2021, com ortografia ajustada.</dd>'
   '<dt>Redação do redator</dt><dd>Os resumos, os títulos dos movimentos, os “Escudos do Reino”, as pontes, as curiosidades e as notas foram escritos pelo redator (Claude). O autor pode ajustar ou retirar qualquer um deles.</dd>'
-  '<dt>O que ficou fora</dt><dd>Nomes de pessoas e empresas, conversas, prints, fotos, documentos pessoais e de saúde, e as hipóteses sem prova (ver a nota do movimento II). O original segue com o autor.</dd>'
+  '<dt>Resumo de abertura</dt><dd>Adaptado da síntese que o autor enviou em 21/12/2026, sem nomes, valores e dados de saúde. Os quatro esquemas são do redator.</dd><dt>O que ficou fora</dt><dd>Nomes de pessoas e empresas, conversas, prints, fotos, documentos pessoais e de saúde, e as hipóteses sem prova (ver a nota do movimento II). O original segue com o autor.</dd>'
   '<dt>Natureza</dt><dd>Obra Fundadora do acervo, não é Ato nem Diário Oficial: não cria norma nova. As normas que ela inspirou estão nas pontes acima.</dd></dl>'))
 
 page = (head + CSS_EXTRA + '</style></head>'
- '<body><a class="pular" href="#mapa">Pular para a obra</a>'
+ '<body><a class="pular" href="#resumo">Pular para o resumo</a>'
  '<div class="topo"><a class="marca" href="../">Realmetaverso<span>Obra Fundadora</span></a>'
  '<button class="btn" id="b-pele" type="button" aria-pressed="false" aria-label="Pele de pergaminho">📜 <span class="rot">Pergaminho</span></button>'
  '<button class="btn" id="b-fonte" type="button" aria-pressed="false" aria-label="Fonte de leitura">🔤 <span class="rot">Fonte de leitura</span></button>'
@@ -293,7 +331,7 @@ page = (head + CSS_EXTRA + '</style></head>'
  '<p class="ato">Edição do Reino, de 21 de dezembro de 2026</p>'
  '<p class="ementa">A defesa de quem pensa diferente: só o todo mostra a verdade mais verdadeira. Da mente que simplifica o complexo aos nove atos de um golpe, e daí à Justiça Justa e aos Geradores e Gerenciadores.</p>'
  '<p class="autor"><strong>Aldenir Rocha</strong>Médico, autor e assessor estratégico do Realmetaverso. Texto escrito em menos de 24 horas, “motivado pelo sentimento de injustiça”.</p>'
- '<div class="acoes"><a class="btn forte" href="#mapa">📖 Ler a obra</a><a class="btn" href="#maquinario">⚙️ Os nove atos</a><a class="btn" href="#pontes">🌉 Pontes com o Reino</a></div></div></header>'
+ '<div class="acoes"><a class="btn forte" href="#resumo">🧾 Resumo ilustrado</a><a class="btn" href="#mapa">📖 Ler a obra</a><a class="btn" href="#maquinario">⚙️ Os nove atos</a><a class="btn" href="#pontes">🌉 Pontes com o Reino</a></div></div></header>'
  '<div class="aviso"><p><b>Edição do Reino.</b> Esta página apresenta a obra original de 2021 de forma organizada. Nomes de pessoas e empresas, conversas, fotos e documentos pessoais ficaram fora de propósito.</p></div>'
  '<div class="corpo">' + indice + '<main id="conteudo">' + ''.join(body) + '</main></div>'
  '<footer class="rodape" id="creditos"><p><strong>ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</strong></p>'
