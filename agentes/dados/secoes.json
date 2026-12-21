@@ -520,6 +520,20 @@
     ]
   },
   {
+    "id": "sec-completude",
+    "nome": "Guardiã do Todo",
+    "fonte": "completude/#maquinario",
+    "missao": "Usar os nove atos do Maquinário Maquiavélico para reconhecer cedo um golpe financeiro, sem acusar pessoas.",
+    "pergunta": "Em quantas ordens de uma carteira fictícia a pergunta “o que é isto?” ficou sem resposta antes do “ok”?",
+    "acao": "Monte doze ordens fictícias de uma conta de reserva de emergência. Marque em cada uma se houve explicação por escrito, mudança de perfil ou tarifa sem nome, e ligue cada marca a um dos nove atos.",
+    "indicador": "Ordens aprovadas sem explicação ÷ 12 × 100, contando cada ordem uma vez.",
+    "limite": "Os casos são fictícios e servem só para treinar o olhar; não citam pessoas nem empresas reais e não substituem advogado nem órgão regulador.",
+    "volumes": [
+      2,
+      6
+    ]
+  },
+  {
     "id": "sec-justica",
     "nome": "Investigadora das Raízes",
     "fonte": "justica/#art-5",
