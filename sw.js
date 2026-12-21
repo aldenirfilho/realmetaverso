@@ -104,6 +104,7 @@ const EXTRAS = [
   'en/paradoxos/diarreia/',
   'paradoxos/diarreia/jornal.en.js',
   'en/legado-360/espiral/',
+  'en/orion/codice/',
   'en/legislacao-da-magia/', 'en/agentes-360x/',
   'codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-800.webp',
   'codice/assets/rmv-ficha-p18-aviso-da-fila-800.webp',

@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en" data-language-peer="/realmetaverso/orion/codice/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orion Codex</title>
+<meta name="claude:search" content="Aplicativo de estudo diário sobre a constelação de Órion, apresentada como protetora celeste do projeto Nexus 360 X, dividido em 22 micropartículas de leitura de 10 a 20 minutos. Traz um mapa estelar interativo de Órion, leitura com cronômetro de foco, quiz em cada lição, cartas de revisão espaçada e um simulado final. Visual de céu noturno, parecido com um curso de astronomia em pílulas ou um app de flashcards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0c22;--p:#15173a;--p2:#1d2050;--ink:#eef0ff;--mu:#aab0dc;--rg:#8fd0ff;--bt:#ff9a5c;--ac:#ff5c8a;--ok:#5fe0a8;--bd:#2c3070}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.1;margin:0 0 .4em;font-weight:700}
+h1{font-size:clamp(30px,5vw,46px)}h2{font-size:clamp(24px,3.4vw,34px)}h3{font-size:19px;color:var(--rg)}
+a{color:var(--rg)}
+header{padding:18px max(4vw,16px) 0;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:end;justify-content:space-between}
+header p{margin:0;color:var(--mu);font-size:14px}
+.brand{display:flex;gap:14px;align-items:center}.crest{width:58px;height:66px;flex:none}
+.guard{margin-top:28px;border-top:1px solid var(--bd);padding-top:24px}
+.guard>p{color:var(--mu);max-width:70ch;margin:0 0 16px}
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.gg div{background:var(--p);border-radius:14px;padding:14px;border-top:3px solid var(--c)}
+.gg b{display:block;font-family:Cinzel,serif;font-size:18px}.gg span{color:var(--rg);font-weight:600;font-size:15px}.gg small{display:block;color:var(--mu);font-size:14px;margin-top:4px}
+footer{text-align:center;color:var(--mu);font-size:14px;padding:0 16px 32px;line-height:2}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{padding:10px 14px;border-radius:999px;text-decoration:none;color:var(--mu);font-weight:600;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav a.on{background:var(--p2);color:var(--ink)}
+main{padding:18px max(4vw,16px) 48px;max-width:1240px;margin:0 auto}
+button{font:inherit;font-weight:600;min-height:44px;padding:10px 18px;border-radius:12px;border:1px solid var(--bd);background:var(--p2);color:var(--ink);cursor:pointer}
+button.pri{background:var(--ac);border-color:var(--ac);color:#1a0610}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--rg);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:stretch}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.sky{background:radial-gradient(ellipse at 45% 55%,#1b1d4d 0%,#0b0c22 70%);border:1px solid var(--bd);border-radius:20px;padding:12px;position:relative}
+.sky svg{width:100%;height:auto;display:block}
+.sky .tg{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.sky .tg span{color:var(--mu);font-size:14px}
+.info{margin-top:8px;background:var(--p);border-radius:14px;padding:12px 14px;min-height:86px;font-size:15px}
+.info b{color:var(--rg)}
+.card{background:var(--p);border:1px solid var(--bd);border-radius:20px;padding:20px}
+.today h2{margin-top:6px}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.kpi div{background:var(--p2);border-radius:14px;padding:10px 12px}
+.kpi b{display:block;font-size:28px;font-family:Cinzel,serif;color:var(--ink)}
+.kpi span{font-size:13px;color:var(--mu)}
+.bar{height:10px;background:var(--p2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--rg),var(--ac))}
+.tag{display:inline-block;font-size:13px;color:var(--mu);margin-bottom:4px}
+.mods{display:grid;gap:18px;margin-top:20px}
+.mod h3{margin-bottom:8px}
+.mod p{margin:0 0 10px;color:var(--mu);font-size:15px}
+.mps{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.mp{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--ink);background:var(--p);border:1px solid var(--bd);border-radius:14px;padding:12px;min-height:64px}
+.mp .nb{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-family:Cinzel,serif;font-weight:700;background:var(--p2)}
+.mp.ok .nb{background:var(--ok);color:#06251a}
+.mp.nx{border-color:var(--ac)}
+.mp small{display:block;color:var(--mu);font-size:13px}
+.rd{max-width:760px;margin:0 auto}
+.rd .top{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:10px}
+.timer{display:flex;gap:8px;align-items:center;font-variant-numeric:tabular-nums}
+.timer b{font-size:22px;min-width:64px}
+.sec{margin:22px 0}
+.sec p{margin:0 0 12px}
+.keys{display:grid;gap:8px;padding:0;margin:0;list-style:none}
+.keys li{background:var(--p);border-radius:12px;padding:10px 14px;border-left:4px solid var(--rg)}
+.box{background:var(--p);border-radius:16px;padding:16px 18px}
+.box.cu{border:1px solid var(--bt)}
+.box.mi{border:1px solid var(--ac)}
+.q{background:var(--p);border-radius:16px;padding:16px;margin-bottom:12px}
+.q p{font-weight:600;margin:0 0 10px}
+.opts{display:grid;gap:8px}
+.opts button{text-align:left;background:var(--p2);font-weight:500}
+.opts button.r{background:#11493a;border-color:var(--ok)}
+.opts button.w{background:#4a1630;border-color:var(--ac)}
+.ex{margin-top:8px;color:var(--mu);font-size:15px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.done{color:var(--ok);font-weight:600}
+.fc{max-width:620px;margin:0 auto;text-align:center}
+.face{background:var(--p);border:1px solid var(--bd);border-radius:22px;min-height:230px;display:grid;place-items:center;padding:26px;font-size:clamp(20px,3vw,26px);font-family:Cinzel,serif;margin:14px 0}
+.face.bk{font-family:Inter,sans-serif;font-size:20px;color:var(--rg)}
+.boxes{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.boxes span{background:var(--p2);border-radius:10px;padding:6px 10px;font-size:13px;color:var(--mu)}
+textarea{width:100%;min-height:90px;font:14px/1.4 ui-monospace,monospace;background:var(--p);color:var(--ink);border:1px solid var(--bd);border-radius:12px;padding:10px}
+details{margin-top:28px}summary{cursor:pointer;color:var(--mu);min-height:44px;display:flex;align-items:center}
+.muted{color:var(--mu);font-size:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/en/orion/codice/">
+<link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/realmetaverso/orion/codice/"><link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/realmetaverso/en/orion/codice/"><link rel="alternate" hreflang="x-default" href="https://aldenirfilho.github.io/realmetaverso/orion/codice/">
+</head>
+<body>
+<header>
+<div class="brand"><svg class="crest" viewBox="0 0 64 72" aria-hidden="true"><path d="M32 3 L60 13 V36 C60 54 46 65 32 70 C18 65 4 54 4 36 V13 Z" fill="#15173a" stroke="#8fd0ff" stroke-width="2.5"/><g fill="#eef0ff"><circle cx="22" cy="22" r="3.2" fill="#ff9a5c"/><circle cx="43" cy="24" r="2.4"/><circle cx="27" cy="37" r="1.9"/><circle cx="32" cy="35.5" r="1.9"/><circle cx="37" cy="34" r="1.9"/><circle cx="25" cy="52" r="2.2"/><circle cx="42" cy="50" r="2.9" fill="#bfe4ff"/></g><path d="M22 22 L27 37 M43 24 L37 34 M27 37 L25 52 M37 34 L42 50" stroke="#5a64b8" stroke-width="1.3"/></svg><div><h1>Orion Codex</h1><p>Celestial guardian of Nexus 360 X · daily study in 22 microparticles</p></div></div>
+<nav id="nav"><a href="#hoje" data-v="hoje">Today</a><a href="#trilha" data-v="trilha">Trail</a><a href="#cartas" data-v="cartas">Cards</a><a href="#simulado" data-v="simulado">Mock exam</a></nav>
+</header>
+<main id="app"><p>Loading the codex…</p></main>
+<footer>🛡️ Under Orion's guard · Nexus 360 X<br>Portals: <a href="https://aldenirfilho.github.io/realmetaverso/orion/">Realmetaverso · Orion 360X</a> · <a href="https://aldenirfilho.github.io/aldenirmed89/apps/">AldenirMed 360X · Apps</a></footer>
+<script>
+const MODS=[
+ {n:1,t:"Foundations",d:"Find, read and understand Orion"},
+ {n:2,t:"Stars",d:"The jewels of the constellation"},
+ {n:3,t:"Nursery",d:"Nebulae where stars are born"},
+ {n:4,t:"Physics",d:"Life and death of stars"},
+ {n:5,t:"Practice",d:"Observe, photograph, review"}];
+const MPS=[
+{n:1,m:1,t:"Who Orion is",min:12,
+cod:["<b>Orion</b> is one of the 88 official constellations of the International Astronomical Union (IAU, 1922–1930). It is 26th in area (~594 square degrees) and perhaps the most recognizable in the sky.",
+"It lies <b>on the celestial equator</b>: that is why it is visible from practically the whole planet, from the Arctic to Antarctica.",
+"It contains two of the ten brightest stars in the sky: <b>Rigel</b> (blue-white) and <b>Betelgeuse</b> (red-orange), plus the <b>Three Marias</b> (the belt) and the <b>Orion Nebula (M42)</b>, visible to the naked eye.",
+"Best season: <b>December to March</b> in the evening. In Sobral (≈3.7°S) the belt passes less than 3° from the zenith, practically right overhead."],
+ch:["88 official constellations (IAU)","Orion is on the celestial equator → visible worldwide","Rigel + Betelgeuse + Three Marias + M42","Season: Dec–Mar; in Sobral it passes almost at the zenith"],
+cu:"Mintaka, the rightmost star of the belt (seen from the north), is only 0.3° from the celestial equator: it rises exactly in the east and sets exactly in the west, anywhere on Earth. A natural compass.",
+mi:"Tonight, after 9 pm, look for three aligned, equally bright stars high in the sky. Found them? Those are the Three Marias.",
+q:[{q:"Why is Orion visible from almost the whole planet?",o:["Because it is very bright","Because it lies on the celestial equator","Because it is near the south celestial pole","Because it is the largest constellation"],a:1,e:"Constellations on the celestial equator appear in both hemispheres."},
+{q:"How many official constellations does the IAU recognize?",o:["12","48","88","110"],a:2,e:"There are 88; Ptolemy's 48 were the historical basis."},
+{q:"What is the best season to see Orion at night?",o:["June to August","December to March","September to October","All year, the same"],a:1,e:"In the early evening, Orion dominates the sky from December to March."}],
+c:[["No. of official constellations","88 (IAU)"],["Belt star that rises exactly in the east","Mintaka (δ Ori)"],["Two first-magnitude stars of Orion","Rigel and Betelgeuse"]],
+ob:"Open Stellarium (free) and set the location to Sobral; advance the time until you see Orion culminate."},
+{n:2,m:1,t:"Reading the sky with Orion",min:15,
+cod:["<b>Magnitude</b> measures apparent brightness: the <b>smaller</b> the number, the brighter. 5 magnitudes = 100 times in brightness. Rigel is ~0.1; the naked-eye limit under a dark sky is close to 6.",
+"<b>Measuring with your hand</b> (arm outstretched): little finger ≈ 1°, fist ≈ 10°, spread hand ≈ 20°. The whole belt spans ~3°.",
+"<b>Orion as a pointer</b>: follow the belt one way and you reach <b>Sirius</b>, the brightest star in the sky (Canis Major). Follow it the other way and you reach <b>Aldebaran</b> (Taurus) and the <b>Pleiades</b>.",
+"<b>Southern hemisphere</b>: from here we see Orion “upside down” compared with northern maps: Rigel is on top and Betelgeuse below. For many Brazilians, the Three Marias with the stars of the sword form a figure of their own.",
+"Rigel, Sirius, Procyon, Pollux, Capella and Aldebaran form the great <b>Hexagon</b> (in Brazil, a summer hexagon)."],
+ch:["Smaller magnitude = brighter; 5 mag = 100×","Fist ≈ 10°, finger ≈ 1°","The belt points to Sirius and to Aldebaran/Pleiades","In the south, Orion appears inverted"],
+cu:"🩺 Clinical bridge: the magnitude scale is logarithmic, like pH and the decibel. Our eye also responds roughly logarithmically to brightness (Weber-Fechner law), which is why Hipparchus, in the 2nd century BC, created a scale that already “seemed” linear.",
+mi:"Use the belt to find Sirius. Then measure with your fist how many degrees separate Rigel from Betelgeuse (≈ 18–20°).",
+q:[{q:"A magnitude 1 star compared with a magnitude 6 star is:",o:["5× brighter","10× brighter","100× brighter","1000× brighter"],a:2,e:"5 magnitudes of difference = factor of 100."},
+{q:"Following Orion's belt leads to which star, the brightest in the night sky?",o:["Canopus","Sirius","Vega","Aldebaran"],a:1,e:"Sirius, in Canis Major, “Orion's dog”."},
+{q:"Seen from Sobral, how does Orion appear compared with northern hemisphere maps?",o:["The same","Lying on its side","Inverted (Rigel on top)","It does not appear"],a:2,e:"From the southern hemisphere the figure appears rotated ~180°."}],
+c:[["A fist at arm's length measures","≈ 10°"],["Magnitude scale: a smaller number means","Greater brightness"],["Where the belt points (both ways)","Sirius and Aldebaran/Pleiades"]],
+ob:"Look up “Winter Hexagon” and the history of Pogson's scale (1856), which made the factor of 2.512 per magnitude official."},
+{n:3,m:1,t:"The Greek myth of the hunter",min:12,
+cod:["In Greek mythology, <b>Orion</b> is a giant hunter, son of Poseidon (in several versions) and able to walk on the sea.",
+"One version tells that, blinded by Oenopion, he regained his sight by walking east, toward the rays of Helios (the Sun), guided by the boy Cedalion on his shoulders.",
+"There are several versions of his death: in the most famous, Gaia sends a <b>scorpion</b> after Orion boasts that he could kill every animal. In another, Artemis strikes him with an arrow, tricked by Apollo.",
+"That is why Orion and <b>Scorpius</b> are on opposite sides of the sky: when Scorpius rises, Orion sets. The hunter is still fleeing.",
+"Around him are his dogs (<b>Canis Major</b> and <b>Canis Minor</b>), the <b>Hare</b> at his feet and the <b>Bull</b> in front of him. Homer already mentions Orion in the Iliad and the Odyssey, and Hesiod uses him as a farming calendar."],
+ch:["Giant hunter, son of Poseidon","Killed by the scorpion (or by Artemis)","Orion and Scorpius never together in the sky","Companions: dogs, hare, bull"],
+cu:"The painting “Landscape with the Blind Orion Searching for the Rising Sun”, by Nicolas Poussin (1658), is at the Metropolitan Museum in New York and shows Cedalion on the giant's shoulders.",
+mi:"On a December night, watch Orion rising in the east. Look again near dawn in August: you will see Scorpius, and no sign of the hunter.",
+q:[{q:"Which constellation lies opposite Orion in the sky, according to the myth?",o:["Taurus","Scorpius","Leo","Southern Cross"],a:1,e:"The scorpion that killed him lies on the opposite side."},
+{q:"Who guided the blind Orion toward the Sun?",o:["Hermes","Cedalion","Icarus","Prometheus"],a:1,e:"Cedalion, on his shoulders."},
+{q:"Which are Orion's dogs in the sky?",o:["Canis Major and Canis Minor","Lupus and Vulpecula","Cerberus and Orthrus","Leo Minor and Lynx"],a:0,e:"Sirius (Canis Major) and Procyon (Canis Minor)."}],
+c:[["Why Orion and Scorpius do not appear together","They are on opposite sides of the sky (scorpion myth)"],["Orion's father in several versions","Poseidon"],["Constellation at Orion's feet","Hare (Lepus)"]],
+ob:"Read the entry “Orion (mythology)” and compare the versions of Hesiod, Ovid and Hyginus."},
+{n:4,m:1,t:"Orion in other cultures",min:13,
+cod:["<b>Egypt</b>: Orion was <b>Sah</b>, associated with Osiris. One of the shafts of the Great Pyramid points to the region of the belt around 2500 BC (the “Orion correlation theory”, which says the pyramids copy the belt, <b>is not accepted</b> by archaeologists).",
+"<b>Tupi-Guarani peoples</b>: the constellation of the <b>Old Man</b> brings together Orion, the Hyades and the Pleiades. It rises in the east at nightfall in December and marks the start of summer in the south and of the rainy season in northern Brazil.",
+"<b>Brazil and Portugal</b>: the belt is the <b>Three Marias</b>. In Mexico and Spain, the <b>Three Kings</b>.",
+"<b>Maya</b>: Alnitak, Saiph and Rigel are the <b>three hearthstones</b> of creation; M42 is the smoke of the fire.",
+"<b>Arabs</b>: al-Jabbār (the giant) or al-Jawzā’. That is where names like Betelgeuse (“hand of al-Jawzā’”) and Rigel (“foot”) come from. <b>China</b>: Shen, one of the 28 lunar mansions. <b>Yolngu</b> (Australia): a canoe with three brothers."],
+ch:["Egypt: Sah/Osiris","Tupi-Guarani: Old Man (seasonal calendar)","Three Marias (BR/PT), Three Kings (ES/MX)","Maya: hearthstones; Arabs: al-Jabbār"],
+cu:"Professor Germano Bruno Afonso, a physicist and astronomer from Paraná, spent decades documenting Brazilian Indigenous astronomy, including the Old Man, whose severed leg is formed by stars of Orion.",
+mi:"Ask your mother how she learned to call them the Three Marias. Write it down: it is living cultural astronomy.",
+q:[{q:"In Tupi-Guarani astronomy, Orion is part of which constellation?",o:["Rhea","Northern Tapir","Old Man","Deer"],a:2,e:"Old Man: Orion + Hyades + Pleiades."},
+{q:"The “Orion correlation theory” with the pyramids is:",o:["Archaeological consensus","Not accepted by archaeologists","Proven by satellite","Part of the Book of the Dead"],a:1,e:"It is a popular hypothesis, but rejected by archaeology."},
+{q:"For the Maya, the Orion Nebula represented:",o:["A jaguar","The smoke of the fire of creation","The rain god","A river"],a:1,e:"The three hearthstones with the smoke (M42)."}],
+c:[["Egyptian name for Orion","Sah (associated with Osiris)"],["Approximate meaning of “Betelgeuse”","Hand of al-Jawzā’ (Arabic)"],["Indigenous constellation with Orion, Hyades and Pleiades","Old Man"]],
+ob:"Look up “Germano Afonso astronomia indígena” and the ethnoastronomy project of the Museum of Astronomy (MAST)."},
+{n:5,m:2,t:"Betelgeuse, the red giant",min:14,
+cod:["<b>Betelgeuse (α Ori)</b> is a <b>red supergiant</b> (type M1–M2), with a surface at ~3,500 K, much cooler than the Sun (~5,800 K). Hence its reddish-orange color.",
+"Distance: about <b>550 to 700 light-years</b> (estimates vary; a 2020 study arrived at ~550). Current mass: something like 15 to 20 suns.",
+"Size: its radius is hundreds of times the Sun's (estimates from ~700 to ~1,000 solar radii). In the Sun's place, it would swallow Mercury, Venus, Earth and Mars.",
+"It is a <b>semiregular variable</b>: it pulsates with a period of about 400 days and has another long cycle of ~2,100 days. Its magnitude ranges between ~0.0 and ~1.6.",
+"Despite being given the letter α, Rigel is usually brighter. Bayer, in 1603, did not order the letters by brightness alone."],
+ch:["Red supergiant, ~3,500 K","~550–700 light-years","Radius of hundreds of suns (beyond Mars's orbit)","Variable: ~400 days and ~2,100 days"],
+cu:"Betelgeuse was one of the first stars (besides the Sun) to have its disk resolved: in 1920, Michelson and Pease measured its diameter with an interferometer at Mount Wilson. Today ALMA and Hubble show spots on its surface.",
+mi:"Compare the color of Betelgeuse with that of Rigel. Slightly defocus your gaze: the color difference becomes clearer.",
+q:[{q:"Betelgeuse is classified as:",o:["White dwarf","Red supergiant","Neutron star","Blue giant"],a:1,e:"Red supergiant, spectral type M."},
+{q:"Why is Betelgeuse reddish?",o:["Because it is moving away","Because its surface is relatively cool","Because of dust on Earth","Because it is small"],a:1,e:"About 3,500 K, cooler than the Sun."},
+{q:"If Betelgeuse were in the Sun's place, how far would it reach?",o:["Mercury's orbit","Earth's orbit","Beyond Mars's orbit","Beyond Neptune"],a:2,e:"With hundreds of solar radii, it would extend past Mars's orbit."}],
+c:[["Betelgeuse's star type","Red supergiant (M1–M2)"],["Approximate temperature of Betelgeuse","~3.500 K"],["Betelgeuse's main pulsation period","~400 days"]],
+ob:"Read about the Michelson and Pease measurement (1920), the first of a stellar diameter."},
+{n:6,m:2,t:"Betelgeuse: the great dimming and the future",min:15,
+cod:["Between <b>December 2019 and February 2020</b>, Betelgeuse lost about two thirds of its brightness, in the so-called <b>Great Dimming</b>. Many people thought a supernova was imminent.",
+"The most accepted explanation (Hubble and VLT, 2020–2021): the star <b>ejected a bubble of gas</b> that cooled and became <b>dust</b>, hiding part of the disk, combined with a cooler region on the surface.",
+"In 2025, observations with the Gemini North telescope brought the best evidence of a small <b>companion</b>, predicted by the ~2,100-day cycle. It was nicknamed <b>Siwarha</b> (“her bracelet”). Definitive confirmation still depends on new observations.",
+"<b>Future</b>: Betelgeuse should explode as a <b>supernova</b>, probably within the next ~100,000 years (it could be tomorrow or much later). It would shine close to the brightness of the Moon for weeks and be visible in daytime.",
+"There is no danger to Earth: supernovae only threaten the biosphere within ~50 light-years."],
+ch:["Great Dimming 2019–2020 = ejected dust","Companion Siwarha: strong evidence in 2025","Supernova within the next ~100,000 years","No risk to Earth (>50 light-years)"],
+cu:"If Betelgeuse explodes, neutrino detectors (the SNEWS network) should detect the collapse hours before the light increases, giving astronomers time to point their telescopes.",
+mi:"Today, note Betelgeuse's brightness compared with Aldebaran and Rigel (brighter, equal or fainter?). Repeat in a month: you are doing visual photometry.",
+q:[{q:"What caused Betelgeuse's Great Dimming?",o:["A failed supernova","Dust from gas ejected by the star","A planet passing in front","A telescope error"],a:1,e:"A dust cloud formed from ejected material, plus a cool region."},
+{q:"What is the nickname of Betelgeuse's companion?",o:["Siwarha","Sirius B","Proxima","Algol"],a:0,e:"Siwarha, “her bracelet”, proposed in 2025."},
+{q:"Would a Betelgeuse supernova be dangerous for Earth?",o:["Yes, mass extinction","Yes, it would destroy the ozone","No, it is too far away","Only for satellites"],a:2,e:"The risk exists only within ~50 light-years."}],
+c:[["When the Great Dimming happened","Dec 2019 – Feb 2020"],["Nickname of Betelgeuse's companion (2025)","Siwarha"],["Minimum dangerous distance from a supernova","~50 light-years"]],
+ob:"Read the NOIRLab 2523 release (2025) on the companion and the paper by Montargès et al. (Nature, 2021) on the dimming."},
+{n:7,m:2,t:"Rigel, the blue foot",min:12,
+cod:["<b>Rigel (β Ori)</b> is a <b>blue-white supergiant</b> (type B8 Ia), with a surface at ~12,000 K.",
+"It lies about <b>860 light-years</b> away and emits tens of thousands of times the Sun's light (estimates from ~60,000 to ~120,000). It has about 20 solar masses.",
+"At magnitude ~0.1, it is usually the <b>brightest star in Orion</b> and the 7th brightest in the night sky.",
+"It is not alone: Rigel is part of a <b>multiple system</b>, with a companion visible in telescopes (Rigel B, which is also double).",
+"The name comes from the Arabic <i>rijl al-jawzā’</i>, “the foot of al-Jawzā’”. In Sobral, being farther south, Rigel appears <b>above</b> Betelgeuse."],
+ch:["Blue supergiant B8, ~12,000 K","~860 light-years","Brightest in Orion (mag ~0.1)","Multiple system; name = “foot”"],
+cu:"Rigel and Betelgeuse are a perfect teaching pair: same constellation, opposite colors. A star's color is a thermometer — blue is hot, red is cool, the opposite of taps.",
+mi:"Photograph Orion with your phone and compare the colors of Rigel and Betelgeuse in the image. The camera tends to exaggerate the difference.",
+q:[{q:"What color is Rigel and what does it indicate?",o:["Red, cool","Blue-white, hot","Yellow, like the Sun","Green, rare"],a:1,e:"Blue-white: ~12,000 K."},
+{q:"The name Rigel means:",o:["Shoulder","Head","Foot","Sword"],a:2,e:"From rijl, “foot” in Arabic."},
+{q:"Usually, the brightest star in Orion is:",o:["Betelgeuse","Rigel","Bellatrix","Alnilam"],a:1,e:"Rigel, magnitude ~0.1."}],
+c:[["Rigel's spectral type","B8 Ia (blue supergiant)"],["Approximate distance of Rigel","~860 light-years"],["Star color rule","Blue = hot; red = cool"]],
+ob:"Look up Wien's law and calculate the emission peak of Rigel and of Betelgeuse."},
+{n:8,m:2,t:"Bellatrix, Saiph and Meissa",min:12,
+cod:["<b>Bellatrix (γ Ori)</b>, the shoulder, is “the female warrior” in Latin. A blue B2 star ~250 light-years away, it is the closest of Orion's great stars. Magnitude 1.6.",
+"<b>Saiph (κ Ori)</b>, the other foot (knee), comes from the Arabic for “sword”. A blue B0.5 supergiant ~650 light-years away. It emits strongly in the ultraviolet, so it looks fainter than Rigel even though it is very luminous.",
+"<b>Meissa (λ Ori)</b>, the head, is a hot type O star ~1,100 light-years away. It sits at the center of a small cluster (Collinder 69) and of a huge <b>ring of gas and dust</b>, the Lambda Orionis Ring, probably sculpted by an ancient supernova.",
+"Together with Betelgeuse and Rigel, these stars form the “rectangle” of the hunter's body."],
+ch:["Bellatrix = guerreira, ombro, ~250 a.l.","Saiph = sword, foot, ~650 ly, strong in UV","Meissa = head, type O, Lambda Orionis ring","Four corners + Meissa = Orion's body"],
+cu:"Bellatrix is so “close” (~250 light-years) that it does not belong to the same group as Orion's other blue stars: the stars of the figure are at very different distances and only look close together from Earth.",
+mi:"Locate the 4 stars of the rectangle and Meissa. Draw the figure on paper with the orientation you see from Sobral.",
+q:[{q:"Which star represents Orion's head?",o:["Saiph","Meissa","Bellatrix","Mintaka"],a:1,e:"Meissa, λ Ori."},
+{q:"Why does Saiph look fainter than Rigel, even though it is very luminous?",o:["It is closer","Much of its light comes out in the ultraviolet","It is a dwarf","It is covered by clouds"],a:1,e:"Very hot: much of its energy comes out in the UV, invisible."},
+{q:"“Bellatrix” means:",o:["Beautiful star","Warrior","Small","Shoulder"],a:1,e:"From Latin, female warrior."}],
+c:[["Star of Orion's head","Meissa (λ Ori)"],["Meaning of Saiph","Sword (Arabic)"],["Closest of Orion's great stars","Bellatrix (~250 a.l.)"]],
+ob:"Look for H-alpha images of the Lambda Orionis Ring (Meissa Ring)."},
+{n:9,m:2,t:"The Three Marias",min:13,
+cod:["Orion's belt has three blue supergiants: <b>Alnitak</b> (ζ), <b>Alnilam</b> (ε) and <b>Mintaka</b> (δ). Arabic names: “the girdle”, “the string of pearls” and “the belt”.",
+"<b>Alnitak</b>: a multiple system with a type O star, ~1,200 light-years away, next to the Flame and Horsehead Nebulae.",
+"<b>Alnilam</b>: a B0 supergiant, the middle one, the most distant of the three (estimates from ~1,300 to ~2,000 light-years) and one of the most luminous visible to the naked eye.",
+"<b>Mintaka</b>: a multiple system ~1,200 light-years away, practically on the celestial equator.",
+"Around them is an open cluster, <b>Collinder 70</b>, beautiful in binoculars. All three belong to the stellar association <b>Ori OB1</b>, a family of young, massive stars."],
+ch:["Alnitak, Alnilam, Mintaka (girdle, string of pearls, belt)","All blue supergiants, multiple systems","Alnilam is the most distant","Collinder 70 and the Ori OB1 association"],
+cu:"The belt spans about 3° in the sky, six times the diameter of the full Moon. And the three look equally bright by coincidence: they have different distances and luminosities.",
+mi:"With binoculars (or just imagining), run along the line of the Three Marias and count the faint stars around them: that is Collinder 70.",
+q:[{q:"Which of the Three Marias is in the middle?",o:["Alnitak","Alnilam","Mintaka","Saiph"],a:1,e:"Alnilam, the “string of pearls”."},
+{q:"Which of the Three Marias is practically on the celestial equator?",o:["Alnitak","Alnilam","Mintaka","None"],a:2,e:"Mintaka, declination ≈ −0.3°."},
+{q:"What is the cluster around the belt called?",o:["Pleiades","Collinder 70","M45","Hyades"],a:1,e:"Collinder 70."}],
+c:[["The Three Marias (names)","Alnitak, Alnilam, Mintaka"],["Stellar family of the belt","Ori OB1 association"],["Angular size of the belt","~3° (6 full moons)"]],
+ob:"Look up the Ori OB1 association and its subgroups (1a, 1b, 1c, 1d) by age."},
+{n:10,m:2,t:"Sigma Orionis",min:11,
+cod:["Just below Alnitak (in the northern view) is <b>Sigma Orionis (σ Ori)</b>, a system of five or more stars ~1,150 light-years away.",
+"Around it is a <b>young cluster</b>, about 3 million years old, rich in <b>brown dwarfs</b> and free-floating planetary-mass objects.",
+"The radiation from σ Ori lights up the cloud <b>IC 434</b>, and it is against this bright background that we see the dark silhouette of the <b>Horsehead</b>.",
+"In a small telescope, σ Ori appears as a little group of stars; next to it is “Struve 761”, another trio — a scene reminiscent of a miniature chess piece."],
+ch:["Multiple system ~1,150 ly","Cluster ~3 million years old","Brown dwarfs and free-floating planets","Lights up IC 434 (Horsehead background)"],
+cu:"Brown dwarfs are “stars that did not make it”: not enough mass (less than ~8% of the Sun's) to fuse hydrogen stably. The σ Ori cluster is one of the best laboratories for studying them.",
+mi:"Find Alnitak and look, with binoculars, for a slightly fainter star a few degrees away: σ Ori.",
+q:[{q:"Sigma Orionis lights up which cloud?",o:["M42","IC 434","M78","Barnard's Loop"],a:1,e:"IC 434, the Horsehead's background."},
+{q:"The σ Ori cluster is rich in:",o:["White dwarfs","Brown dwarfs","Black holes","Pulsars"],a:1,e:"Brown dwarfs and free-floating planets."},
+{q:"Approximate age of the σ Ori cluster:",o:["3 million years","300 million years","3 billion years","30,000 years"],a:0,e:"About 3 million years: young."}],
+c:[["Mass limit for fusing hydrogen","~8% of the Sun's mass"],["What σ Ori lights up","IC 434"],["Age of the σ Ori cluster","~3 million years"]],
+ob:"Read about free-floating planetary-mass objects in the σ Ori cluster (Zapatero Osorio et al., 2000)."},
+{n:11,m:3,t:"Orion Nebula (M42)",min:15,
+cod:["In the hunter's sword there is a fuzzy “star”: it is the <b>Orion Nebula (M42)</b>, ~1,350 light-years away, ~24 light-years across and magnitude ~4. It is visible to the naked eye.",
+"It is the <b>closest region of massive star formation</b> to Earth: there are hundreds to thousands of young stars inside it.",
+"It is an <b>HII region</b>: the hydrogen is ionized by ultraviolet radiation from the Trapezium stars and, on recombining, emits the <b>H-alpha</b> line (656 nm, red) and green lines of oxygen.",
+"History: noted by Peiresc in 1610, drawn by Huygens in 1656, cataloged by Messier in 1769. In 1880, Henry Draper took the <b>first photograph of a nebula</b>: M42.",
+"It is only the illuminated “window” of a much larger cloud, the <b>Orion Molecular Cloud Complex</b>."],
+ch:["~1,350 ly, ~24 ly across, mag ~4","Closest nursery of massive stars","HII region: red H-alpha + green oxygen","1st photo of a nebula: Draper, 1880"],
+cu:"🩺 Clinical bridge: M42 glows by fluorescence, like a dye under ultraviolet light. The UV ionizes the hydrogen; the electron, on returning, emits visible light at well-defined wavelengths — the same physical principle as the Wood's lamps used in dermatology.",
+mi:"Look at Orion's sword and find the “blurry star” in the middle. With averted vision, it looks bigger: it is gas 1,350 light-years away.",
+q:[{q:"M42 glows mainly because:",o:["It reflects sunlight","Hydrogen is ionized and emits light","It is on fire","It is a galaxy"],a:1,e:"HII region: emission from ionized gas."},
+{q:"Who took the first photograph of a nebula (M42)?",o:["Galileo","Messier","Henry Draper","Hubble"],a:2,e:"Henry Draper, 1880."},
+{q:"Approximate distance of M42:",o:["135 light-years","1,350 light-years","13,500 light-years","1.3 million light-years"],a:1,e:"About 1,350 light-years."}],
+c:[["Red line of hydrogen","H-alpha, 656 nm"],["Distance of M42","~1,350 light-years"],["First photo of a nebula","M42, Henry Draper, 1880"]],
+ob:"Compare images of M42 taken by Hubble (visible) and by JWST (infrared)."},
+{n:12,m:3,t:"Trapezium and protoplanetary disks",min:14,
+cod:["At the heart of M42 is the <b>Trapezium</b> (θ¹ Ori): four young, bright stars visible in a small telescope. The most massive, <b>θ¹ Ori C</b>, has ~30 suns and produces most of the UV that lights up the nebula.",
+"In the 1990s, Hubble revealed the <b>proplyds</b> (protoplanetary disks): newborn stars wrapped in disks of gas and dust that can form planets.",
+"These disks are being <b>evaporated</b> by the Trapezium's radiation, which shows that being born near massive stars is hard on planets.",
+"In 2023, JWST detected in the disk <b>d203-506</b> the molecule <b>CH₃⁺</b> (methyl cation), important in carbon chemistry. It also announced possible pairs of Jupiter-mass objects (JuMBOs), an interpretation still under debate.",
+"Farther back is the <b>BN/KL object</b>, where an encounter between stars ~500 years ago produced an “explosion” of gas."],
+ch:["Trapezium: θ¹ Ori C ~30 suns lights up M42","Proplyds = protoplanetary disks (Hubble, 1990s)","Disks evaporated by UV","JWST 2023: CH₃⁺ in d203-506"],
+cu:"Solar System meteorites hold short-lived isotopes (such as aluminum-26) suggesting that the Sun itself may have been born in a cluster similar to Orion's.",
+mi:"Look up the Hubble image “Orion proplyds” and count how many dark disks you can see.",
+q:[{q:"Which Trapezium star is the main UV source of M42?",o:["θ¹ Ori A","θ¹ Ori C","Rigel","Alnitak"],a:1,e:"θ¹ Ori C, ~30 solar masses."},
+{q:"What are proplyds?",o:["Gas planets","Protoplanetary disks","Comets","White dwarfs"],a:1,e:"Disks of gas and dust around newborn stars."},
+{q:"Which molecule did JWST detect in the disk d203-506?",o:["H₂O","CH₃⁺","CO₂","O₃"],a:1,e:"The methyl cation."}],
+c:[["Main star of the Trapezium","θ¹ Ori C (~30 M☉)"],["Proplyd","Illuminated protoplanetary disk"],["Molecule found by JWST in d203-506","CH₃⁺ (methyl cation)"]],
+ob:"Read Berné et al. (Nature, 2023) on CH₃⁺ and the discussion about JuMBOs."},
+{n:13,m:3,t:"Horsehead and Flame",min:13,
+cod:["The <b>Horsehead Nebula (Barnard 33)</b> is a dark, dense cloud of dust ~1,375 light-years away, whose silhouette appears against the red glow of <b>IC 434</b>.",
+"It was discovered in <b>1888</b> on a Harvard photographic plate by <b>Williamina Fleming</b>, one of the observatory's “computers”.",
+"It is <b>hard to see</b> visually: it requires a dark sky, a telescope and an H-beta filter. In photographs, it shows up easily.",
+"Next to it, near Alnitak, is the <b>Flame Nebula (NGC 2024)</b>, full of dark lanes. For a long time it was thought that Alnitak lit it up; today we know that a massive star hidden by the dust inside does the work.",
+"In 2024, JWST and Euclid produced detailed images of the Horsehead's edge, where radiation “sculpts” the cloud."],
+ch:["Barnard 33: dark cloud against IC 434","Discovered by Williamina Fleming, 1888","Hard to see by eye; easy in photographs","Flame (NGC 2024): a hidden star lights it"],
+cu:"Williamina Fleming started at Harvard as Edward Pickering's housekeeper and became curator of astronomical photographs, cataloging more than 10,000 stars.",
+mi:"Look up the 2024 JWST image of the Horsehead and identify the illuminated edge (photodissociation front).",
+q:[{q:"Who discovered the Horsehead Nebula?",o:["Messier","Herschel","Williamina Fleming","Hubble"],a:2,e:"In 1888, on a Harvard plate."},
+{q:"The Horsehead is a nebula that is:",o:["Emission","Dark (absorption)","Planetary","Supernova remnant"],a:1,e:"Dense dust seen in silhouette."},
+{q:"What actually lights up the Flame Nebula?",o:["Alnitak","A massive star hidden inside","Betelgeuse","The Moon"],a:1,e:"A massive star hidden by the dust."}],
+c:[["Horsehead catalog designation","Barnard 33"],["Bright background of the Horsehead","IC 434"],["Flame Nebula","NGC 2024, next to Alnitak"]],
+ob:"Read about the “Harvard Computers” and the book “The Glass Universe” by Dava Sobel."},
+{n:14,m:3,t:"Barnard's Loop",min:12,
+cod:["<b>Barnard's Loop</b> (Sh2-276) is a huge arc of gas that wraps around part of Orion, spanning more than 10° of sky. It was photographed by <b>E. E. Barnard</b> in 1894.",
+"It is part of the <b>Orion–Eridanus Superbubble</b>, a giant cavity blown by stellar winds and by <b>supernovae</b> that exploded over the last few million years.",
+"Evidence for this: <b>runaway stars</b> such as AE Aurigae and Mu Columbae seem to have been flung out of the Orion region ~2.5 million years ago, perhaps when a companion exploded or in a stellar encounter.",
+"It cannot be seen with the naked eye; it shows up in long-exposure photos with an H-alpha filter."],
+ch:["Giant arc (Sh2-276), Barnard 1894","Part of the Orion–Eridanus Superbubble","Carved out by winds and supernovae","Runaway stars AE Aur and μ Col"],
+cu:"AE Aurigae and Mu Columbae race in opposite directions at more than 100 km/s. Running their motions back in time, they meet near the Trapezium. It is an astronomical “crime scene”.",
+mi:"Find a wide-field H-alpha photo of Orion and trace the loop with your finger, from Betelgeuse's side to the sword.",
+q:[{q:"Barnard's Loop is part of which structure?",o:["Perseus Arm","Orion–Eridanus Superbubble","Oort Cloud","Galactic bulge"],a:1,e:"A superbubble carved out by supernovae."},
+{q:"AE Aurigae and Mu Columbae are:",o:["Planets","Runaway stars","Comets","Galaxies"],a:1,e:"Stars flung out of the Orion region."},
+{q:"Is Barnard's Loop visible to the naked eye?",o:["Yes, easily","No, only in long-exposure photos","Only during eclipses","Only at full Moon"],a:1,e:"It requires long-exposure photography."}],
+c:[["Catalog designation of Barnard's Loop","Sh2-276"],["What carved out the superbubble","Stellar winds and supernovae"],["Runaway stars from Orion","AE Aurigae and Mu Columbae"]],
+ob:"Look up Adriaan Blaauw's work (1950s–60s) on runaway stars."},
+{n:15,m:3,t:"M43, M78 and the molecular cloud",min:12,
+cod:["<b>M43</b> (De Mairan's Nebula) looks like a piece separated from M42 by a lane of dust; it is lit by the star NU Ori.",
+"<b>M78</b> is the brightest <b>reflection nebula</b> in the sky: instead of emitting its own light, the dust reflects (and turns blue) the light of nearby stars, like Earth's blue sky.",
+"In 2004, amateur astronomer Jay McNeil discovered near M78 a new, variable nebula, <b>McNeil's Nebula</b>, lit by a young star that had an outburst of brightness.",
+"All of this belongs to the <b>Orion Molecular Cloud Complex</b> (Orion A and Orion B), ~1,300–1,600 light-years away, with a mass of tens to hundreds of thousands of suns. It is one of the largest laboratories of star formation."],
+ch:["M43: neighbor of M42, lit by NU Ori","M78: brightest reflection nebula","McNeil's Nebula (2004): young star in outburst","Orion A and B Molecular Cloud"],
+cu:"An emission nebula is red (ionized gas); a reflection nebula is blue (dust scattering light, like the sky); a dark nebula is black (dust blocking light). Orion has all three side by side.",
+mi:"Make a table with 3 columns — emission, reflection, dark — and put an example from Orion in each.",
+q:[{q:"M78 is a nebula of:",o:["Emission","Reflection","Planetary","Supernova"],a:1,e:"The brightest reflection nebula in the sky."},
+{q:"Why are reflection nebulae bluish?",o:["They are hot","Dust scatters blue light more","They contain oxygen","They are approaching"],a:1,e:"Same principle as the blue sky (scattering)."},
+{q:"Who discovered McNeil's Nebula in 2004?",o:["An amateur astronomer","Hubble","NASA","Messier"],a:0,e:"Jay McNeil, an amateur, with a 3-inch telescope."}],
+c:[["Brightest reflection nebula","M78"],["Three types of nebula in Orion","Emission (M42), reflection (M78), dark (B33)"],["Nebula discovered by an amateur in 2004","McNeil's Nebula"]],
+ob:"Look up the map of the Orion Molecular Cloud made by Planck or by Herschel."},
+{n:16,m:4,t:"The life cycle of stars",min:16,
+cod:["Stars are born in cold clouds (like Orion's) when gravity overcomes pressure. The core heats up to ~10 million K and begins to <b>fuse hydrogen into helium</b>.",
+"<b>Mass decides everything</b>: the Sun lives ~10 billion years; a star of 20 suns lives only ~10 million, because it burns its fuel much faster.",
+"Orion is a showcase of the phases: young type O stars (Meissa, θ¹ Ori C), <b>blue supergiants</b> (Rigel, Saiph, the belt) and a <b>red supergiant</b> near the end (Betelgeuse).",
+"In massive stars, the core fuses in layers: H → He → C → Ne → O → Si → <b>Fe</b>. Silicon burning lasts about a day.",
+"<b>Iron</b> does not release energy when fused. Without energy, the core loses its support and <b>collapses</b> in less than a second."],
+ch:["Gravity × pressure; H→He fusion","Mass sets the lifetime","Orion: young O stars, blue ones, a red one at the end","Layers up to iron → collapse"],
+cu:"The Hertzsprung–Russell diagram (c. 1910) is the stars' “lab test”: by crossing temperature and luminosity, it shows which phase each one is in. Rigel and Betelgeuse sit side by side at the top of the diagram, at opposite ends of temperature.",
+mi:"Draw a simple H-R diagram and place the Sun, Rigel, Betelgeuse and Meissa on it.",
+q:[{q:"What mainly determines a star's lifetime?",o:["Color","Mass","Distance","Age of the universe"],a:1,e:"More mass = shorter life."},
+{q:"Why does fusion stop at iron?",o:["The hydrogen runs out","Fusing iron does not release energy","Iron is radioactive","The star cools down"],a:1,e:"Iron has the highest binding energy per nucleon."},
+{q:"How long does the silicon-burning phase last in a massive star?",o:["One day","A thousand years","A million years","A billion years"],a:0,e:"About a day."}],
+c:[["Lifetime of a 20 M☉ star","~10 million years"],["Last element of stable stellar fusion","Iron"],["Temperature × luminosity diagram","Hertzsprung–Russell"]],
+ob:"Look up “binding energy per nucleon” and the curve that peaks at iron-56/nickel-62."},
+{n:17,m:4,t:"Supernova: the death that creates",min:15,
+cod:["When the iron core collapses, a <b>core-collapse supernova</b> (type II) occurs: the core becomes a <b>neutron star</b> or a <b>black hole</b>, and the outer layers are blasted into space.",
+"Almost all the energy comes out as <b>neutrinos</b>. In supernova SN 1987A, detectors in Japan and the US caught about two dozen of them, hours before the light.",
+"Supernovae and other stellar explosions scatter the heavy elements that form planets and living beings.",
+"In the Orion region, ancient supernovae have already sculpted Barnard's Loop and the superbubble. Betelgeuse will be the constellation's next big explosion."],
+ch:["Core collapse → neutron star or black hole","99% of the energy in neutrinos","SN 1987A: neutrinos before light","Heavy elements scattered through space"],
+cu:"🩺 Clinical bridge: the iron in hemoglobin, the calcium in bones and the iodine in your patients' thyroids were forged in stars and stellar explosions. Every blood count is, literally, a test of stardust.",
+mi:"Write in one sentence, for a curious patient, where the iron in their blood came from.",
+q:[{q:"What can remain after a core-collapse supernova?",o:["White dwarf or planet","Neutron star or black hole","Planetary nebula","Nothing"],a:1,e:"Neutron star or black hole."},
+{q:"In what form does almost all of a supernova's energy come out?",o:["Visible light","Neutrinos","X-rays","Sound"],a:1,e:"About 99% as neutrinos."},
+{q:"Which supernova had neutrinos detected in 1987?",o:["SN 1054","SN 1987A","Tycho","Kepler"],a:1,e:"SN 1987A, in the Large Magellanic Cloud."}],
+c:[["Remnants of a core-collapse supernova","Neutron star or black hole"],["Supernova with neutrinos detected","SN 1987A"],["Origin of the iron in hemoglobin","Stars and stellar explosions"]],
+ob:"Look up the SNEWS network (SuperNova Early Warning System) and the Super-Kamiokande detector."},
+{n:18,m:4,t:"Orionids, Halley's shower",min:11,
+cod:["The <b>Orionids</b> are a meteor shower that seems to come out of Orion (the <b>radiant</b> is near Betelgeuse).",
+"The meteors are <b>dust from Halley's comet</b>: Earth passes through the trail left by the comet. In May, another part of the trail produces the Eta Aquariids.",
+"Active period: from ~2 October to ~7 November, with a <b>peak around 21 October</b>, about 10 to 20 meteors per hour under a dark sky.",
+"They are <b>fast</b>: they enter at ~66 km/s, leaving persistent trails. The best time is after midnight, until dawn."],
+ch:["Radiant near Betelgeuse","Dust from Halley's comet","Peak ~21 October, 10–20/h","~66 km/s; best after midnight"],
+cu:"Halley only returns in 2061, but you “touch” it twice a year: in the Orionids (October) and the Eta Aquariids (May).",
+mi:"Mark it on the calendar: 21 October, after midnight, watch for 30 minutes and count the meteors.",
+q:[{q:"The Orionids are the remains of which comet?",o:["Hale-Bopp","Halley","Tempel-Tuttle","Swift-Tuttle"],a:1,e:"Comet 1P/Halley."},
+{q:"When is the Orionids' peak?",o:["~21 October","~12 August","~14 December","~3 January"],a:0,e:"Around 21 October."},
+{q:"What is the best time to watch?",o:["Right after sunset","After midnight","Noon","It makes no difference"],a:1,e:"When the radiant is high, after midnight."}],
+c:[["Comet of the Orionids","Halley (1P)"],["Peak of the Orionids","~21 October"],["Another Halley shower","Eta Aquariids (May)"]],
+ob:"Check the International Meteor Organization (IMO) meteor shower calendar."},
+{n:19,m:5,t:"Observing Orion with the naked eye in Sobral",min:14,
+cod:["<b>When</b>: Orion culminates (is highest) around 11 pm at the end of December, 9 pm at the end of January and 7 pm at the end of February. From Sobral, it is almost at the zenith.",
+"<b>Dark adaptation</b>: 20 to 30 minutes away from screens and lamps. Use a <b>red</b> flashlight.",
+"<b>Peripheral vision</b>: to see M42 better, look slightly to one side of it.",
+"<b>Measuring light pollution</b>: count the stars inside Orion's rectangle. Few (fewer than 5) = urban sky; more than 15 = good sky. This method is used by the Globe at Night citizen science campaign.",
+"<b>Location</b>: get away from city lights (for example, the countryside or the hills), and prefer moonless nights."],
+ch:["Culminates ~11 pm (Dec), ~9 pm (Jan), ~7 pm (Feb)","20–30 min of adaptation; red light","Peripheral vision for faint objects","Counting stars = measuring sky quality"],
+cu:"🩺 Clinical bridge: dark adaptation is the regeneration of rhodopsin in the rods (dependent on vitamin A). Rods are denser outside the fovea — which is why peripheral vision sees faint objects better. Red light spares rhodopsin.",
+mi:"Do the Globe at Night count today and record the number in their app or on their website.",
+q:[{q:"Why use a red flashlight when observing?",o:["It looks nicer","It preserves dark adaptation","It attracts fewer insects","It warms your hands"],a:1,e:"Red light has little effect on the rods' rhodopsin."},
+{q:"How long do the eyes take to adapt to the dark?",o:["1 minute","20–30 minutes","3 hours","There is no adaptation"],a:1,e:"20 to 30 minutes."},
+{q:"Why does looking “to the side” help you see M42?",o:["Optical illusion","The rods are outside the fovea","It reduces the glare","It corrects myopia"],a:1,e:"Peripheral vision uses the rods, which are more sensitive."}],
+c:[["Orion's culmination time at the end of January","~21h"],["Night vision pigment","Rhodopsin (rods)"],["Star-counting campaign using Orion","Globe at Night"]],
+ob:"Go to globeatnight.org and submit your first measurement from Sobral."},
+{n:20,m:5,t:"Binoculars and astrophotography",min:15,
+cod:["<b>7×50 or 10×50 binoculars</b>: show the shape of M42, the belt cluster (Collinder 70), σ Ori, the cluster NGC 1981 and the region of the Running Man Nebula (NGC 1977).",
+"Rest the binoculars (on a wall or tripod) to reduce shaking.",
+"<b>Phone</b>: use a tripod, night or manual mode, 10 to 30 s exposure, ISO 800–3200, focus at infinity and a 2–3 s timer.",
+"<b>The 500 rule</b> (for cameras on a fixed tripod): maximum time in seconds ≈ 500 ÷ equivalent focal length. At 24 mm, about 20 s before the stars become trails.",
+"Stacking several photos reduces noise and reveals the nebula."],
+ch:["7×50/10×50 binoculars, supported","Targets: M42, Collinder 70, σ Ori, NGC 1981","Phone: tripod, 10–30 s, ISO 800–3200","500 rule and stacking"],
+cu:"M42 is the most photographed nebula in the sky: with a modern phone on a tripod, it already appears pink in a single exposure.",
+mi:"Take 10 photos of 10 s each of Orion with your phone on a tripod and try a stacking app.",
+q:[{q:"By the 500 rule, what is the maximum time with a 50 mm lens?",o:["5 s","10 s","50 s","500 s"],a:1,e:"500 ÷ 50 = 10 s."},
+{q:"Which binoculars are good for beginner astronomy?",o:["4×20","7×50 or 10×50","30×20","1×10"],a:1,e:"Good aperture and moderate magnification."},
+{q:"What is stacking photos for?",o:["Zooming in","Reducing noise","Changing the color","Using up battery"],a:1,e:"Averaging several images reduces noise."}],
+c:[["The 500 rule","Max time ≈ 500 ÷ equivalent focal length"],["Ideal binoculars for beginners","7×50 or 10×50"],["Belt cluster","Collinder 70"]],
+ob:"Try astrophotography apps and Siril (free) to stack images."},
+{n:21,m:5,t:"Orion in culture and in space",min:12,
+cod:["NASA named its crewed spacecraft <b>Orion</b>. It flew uncrewed on Artemis I (2022) and, in <b>April 2026</b>, carried four astronauts around the Moon on <b>Artemis II</b>, the first crewed flight beyond low orbit since Apollo 17.",
+"We live in the <b>Orion Arm</b> (or Orion Spur) of the Milky Way: a minor arm between the Sagittarius and Perseus arms.",
+"In music, “Orion” is an instrumental track by Metallica (1986). In painting, Poussin. In literature, Orion appears from Homer to science fiction.",
+"<b>Flag of Brazil</b>: it shows the sky over Rio on the morning of 15 November 1889. Orion is not on it, but his dog, <b>Sirius</b> (Canis Major), is."],
+ch:["Orion spacecraft: Artemis I (2022) and II (Apr 2026)","We live in the Orion Arm of the Milky Way","Metallica, Poussin, Homer","Sirius, Orion's dog, is on the flag"],
+cu:"The Orion Arm got its name because, looking in that direction, we see many of its young stars and clouds — including the Orion Nebula itself.",
+mi:"Find Sirius on the flag of Brazil (on paper or an image) and then in the real sky.",
+q:[{q:"On which mission did the Orion spacecraft carry astronauts around the Moon in 2026?",o:["Artemis I","Artemis II","Apollo 18","Gemini"],a:1,e:"Artemis II, April 2026."},
+{q:"In which arm of the Milky Way is the Sun?",o:["Perseus","Sagittarius","Orion","Centaurus"],a:2,e:"The Orion Arm (or Spur)."},
+{q:"Which star linked to Orion appears on the flag of Brazil?",o:["Betelgeuse","Rigel","Sirius","Mintaka"],a:2,e:"Sirius, of Canis Major, Orion's dog."}],
+c:[["Crewed mission of the Orion spacecraft in 2026","Artemis II (April)"],["Arm of the Milky Way where we live","Orion Arm"],["Orion's dog on the flag of Brazil","Sirius (Canis Major)"]],
+ob:"Look up the list of stars on the flag of Brazil and what each one represents."},
+{n:22,m:5,t:"Final review and mock exam",min:20,
+cod:["<b>Journey map</b>: Foundations (finding and reading) → Stars (Betelgeuse, Rigel, Bellatrix, Saiph, Meissa, belt, σ Ori) → Nursery (M42, Trapezium, Horsehead, Loop, M43/M78) → Physics (life cycle, supernova, Orionids) → Practice.",
+"<b>Common thread</b>: Orion is a family of young, massive stars being born from a cloud ~1,300–1,600 light-years away. We see at once the birth (M42), youth (the blue stars), old age (Betelgeuse) and the traces of deaths (Barnard's Loop).",
+"Today: take the <b>Mock exam</b> in its own tab (15 questions drawn from the 22 MPs) and review overdue cards.",
+"Goal: get 80% or more right. Below that, go back to the MPs of the questions you got wrong."],
+ch:["Birth → youth → old age → death, all in Orion","Mock exam: 15 questions, goal 80%","Review overdue cards","Reread the MPs of your mistakes"],
+cu:"If M42's light took ~1,350 years to arrive, the light you see today left there around the 7th century — roughly when Islam was emerging and long before Cabral.",
+mi:"Open the Mock exam tab now. Then teach Orion to someone in 5 minutes: teaching is the best review.",
+q:[{q:"Which object in Orion represents stellar “birth”?",o:["Betelgeuse","M42","Barnard's Loop","Rigel"],a:1,e:"M42 is a nursery."},
+{q:"Which one represents “old age”?",o:["Meissa","Betelgeuse","Trapezium","Proplyds"],a:1,e:"A red supergiant near the end."},
+{q:"Which one represents traces of stellar deaths?",o:["Barnard's Loop","M78","Sirius","Collinder 70"],a:0,e:"Carved out by supernovae."}],
+c:[["Orion's common thread","Stellar birth, youth, old age and death visible together"],["Mock exam goal","≥ 80%"],["When the M42 light we see today left","~7th century"]],
+ob:"Next step: study another star-forming region (Carina or the Pleiades) using the same method."}
+];
+
+</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const ds=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const today=()=>ds(new Date());
+const addD=(s,k)=>{const [y,m,d]=s.split("-").map(Number);return ds(new Date(y,m-1,d+k))};
+const KEY="codice-orion-v1";
+let S;
+try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){S={}}
+S.done=S.done||{};S.box=S.box||{};S.quiz=S.quiz||{};S.streak=S.streak||0;S.sim=S.sim||[];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const nextMP=()=>MPS.find(m=>!S.done[m.n]);
+const nDone=()=>Object.keys(S.done).length;
+const streakNow=()=>S.last===today()||S.last===addD(today(),-1)?S.streak:0;
+const allCards=()=>MPS.flatMap(m=>m.c.map((c,i)=>({id:m.n+"-"+i,mp:m.n,f:c[0],b:c[1]})));
+const pool=()=>{const d=allCards().filter(c=>S.done[c.mp]);return d.length?d:allCards().filter(c=>c.mp===1)};
+const due=()=>pool().filter(c=>!S.box[c.id]||S.box[c.id].due<=today());
+
+/* ---- céu ---- */
+const ST=[
+["Betelgeuse",5.919,7.41,.5,"#ffb27a","α Ori · red supergiant · ~550–700 light-years · the hunter's shoulder",5],
+["Rigel",5.242,-8.2,.13,"#bfe4ff","β Ori · blue supergiant · ~860 light-years · the foot",7],
+["Bellatrix",5.419,6.35,1.64,"#cfe6ff","γ Ori · blue · ~250 light-years · the female warrior",8],
+["Saiph",5.796,-9.67,2.07,"#cfe6ff","κ Ori · blue supergiant · ~650 light-years · the sword",8],
+["Alnitak",5.679,-1.94,1.77,"#d6ecff","ζ Ori · Three Marias · ~1,200 light-years",9],
+["Alnilam",5.604,-1.2,1.69,"#d6ecff","ε Ori · Three Marias (middle) · the most distant of the three",9],
+["Mintaka",5.533,-.3,2.23,"#d6ecff","δ Ori · Three Marias · on the celestial equator",9],
+["Meissa",5.585,9.93,3.39,"#d6ecff","λ Ori · the head · center of the Lambda Orionis Ring",8],
+["ι Ori",5.59,-5.91,2.77,"#d6ecff","Hatysa · tip of the sword",11],
+["σ Ori",5.645,-2.6,3.8,"#d6ecff","Sigma Orionis · multiple system · lights up IC 434",10],
+["π³",4.83,6.96,3.19,"#fff3d6","π³ Ori · star of the shield",3],
+["π²",4.843,8.9,4.36,"#fff",'π² Ori · shield',3],["π¹",4.906,10.15,4.65,"#fff","π¹ Ori · shield",3],
+["π⁴",4.853,5.61,3.69,"#fff","π⁴ Ori · shield",3],["π⁵",4.904,2.44,3.72,"#fff","π⁵ Ori · shield",3],["π⁶",4.976,1.71,4.47,"#fff","π⁶ Ori · shield",3],
+["μ",6.04,9.65,4.12,"#fff","μ Ori · arm of the club",3],["ν",6.126,14.77,4.42,"#fff","ν Ori · club",3],["ξ",6.199,14.21,4.45,"#fff","ξ Ori · club",3],
+["χ¹",5.906,20.28,4.39,"#fff","χ¹ Ori · top of the club",3],["χ²",6.065,20.14,4.63,"#fff","χ² Ori · top of the club",3]];
+const LN=[[7,0],[7,2],[0,4],[2,6],[4,5],[5,6],[4,3],[6,1],[0,16],[16,17],[17,18],[17,19],[19,20],[2,10],[11,12],[11,10],[10,13],[13,14],[14,15]];
+let south=true;
+const GU={0:["Redemption","The giant that transforms: to err, repair and be reborn greater.","#ff9a5c"],1:["Truthfulness","The hunter's clearest light: say what is, with a source.","#bfe4ff"],2:["Integrity","The warrior: steadfastness when no one is watching.","#cfe6ff"],3:["Justice","The sword: weigh facts by the outcome, never by rumor.","#cfe6ff"],4:["People","Three stars united in the belt: no one shines alone.","#8fd0ff"],7:["Governance","The head: decide clearly and be accountable.","#d6ecff"],m42:["Merit and creation","The nursery: where honest work brings forth the new.","#ff5c8a"]};
+GU[5]=GU[4];GU[6]=GU[4];
+function sky(){
+ const W=520,H=560,c=Math.cos(2*Math.PI/180);
+ const P=ST.map(s=>{let x=-(s[1]-5.6)*15*c,y=-(s[2]-5);if(south){x=-x;y=-y}return[W/2+x*16.5,H/2+y*16.5]});
+ const m42=(()=>{let x=-(5.588-5.6)*15*c,y=-(-5.39-5);if(south){x=-x;y=-y}return[W/2+x*16.5,H/2+y*16.5]})();
+ let g=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of the constellation of Orion">`+
+ `<defs><radialGradient id="neb"><stop offset="0" stop-color="#ff7aa8" stop-opacity=".9"/><stop offset="1" stop-color="#ff5c8a" stop-opacity="0"/></radialGradient>`+
+ `<radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>`;
+ for(let i=0;i<70;i++){const x=(i*137.5)%W,y=(i*89.3+i*i*.7)%H;g+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(i%3)*.35+.4}" fill="#c9cdf5" opacity=".35"/>`}
+ g+=LN.map(([a,b])=>`<line x1="${P[a][0]}" y1="${P[a][1]}" x2="${P[b][0]}" y2="${P[b][1]}" stroke="#5a64b8" stroke-width="1.4" opacity=".8"/>`).join("");
+ g+=`<ellipse cx="${m42[0]}" cy="${m42[1]}" rx="22" ry="17" fill="url(#neb)" data-i="m42" style="cursor:pointer"/>`;
+ g+=ST.map((s,i)=>{const r=Math.max(1.6,4.8-s[3]*.95);const big=s[3]<2.4;
+  return `<g data-i="${i}" style="cursor:pointer" tabindex="0">${big?`<circle cx="${P[i][0]}" cy="${P[i][1]}" r="${r*3.2}" fill="url(#glow)"/>`:""}<circle cx="${P[i][0]}" cy="${P[i][1]}" r="${r}" fill="${s[4]}"/><circle cx="${P[i][0]}" cy="${P[i][1]}" r="14" fill="transparent"/>${big||i===8?`<text x="${i===5?P[i][0]-r-6:P[i][0]+r+6}" y="${P[i][1]+5}" text-anchor="${i===5?"end":"start"}" fill="#dfe3ff" font-size="15" font-family="Inter,sans-serif">${s[0]}</text>`:""}</g>`}).join("");
+ g+=`<text x="${m42[0]-28}" y="${m42[1]+(south?-22:34)}" fill="#ffb3c9" font-size="14" font-family="Inter,sans-serif">M42</text></svg>`;
+ return g;
+}
+function showInfo(i){
+ const el=$("#info");if(!el)return;
+ if(i==="m42"){el.innerHTML=`<b>Orion Nebula (M42)</b><br>Star nursery ~1,350 light-years away, visible to the naked eye in the sword.<br>🛡️ Nexus guard: <b>${GU.m42[0]}</b> <a href="#mp-11">Open MP11 →</a>`;return}
+ const s=ST[+i];el.innerHTML=`<b>${s[0]}</b> · magnitude ${s[3]}<br>${s[5]}<br>${GU[+i]?`🛡️ Nexus guard: <b>${GU[+i][0]}</b> · `:""}<a href="#mp-${s[6]}">Open MP${pad(s[6])} →</a>`;
+}
+function bindSky(){
+ const w=$("#skyw");if(!w)return;
+ w.querySelectorAll("[data-i]").forEach(n=>{n.onclick=()=>showInfo(n.dataset.i);n.onkeydown=e=>{if(e.key==="Enter")showInfo(n.dataset.i)}});
+ $("#flip").onclick=()=>{south=!south;w.innerHTML=sky();bindSky();$("#flip").textContent=south?"See as on northern maps":"See as in Sobral (south)";$("#ori").textContent=south?"View from Sobral: Rigel on top":"View from northern maps: Betelgeuse on top"};
+}
+
+/* ---- views ---- */
+function vHoje(){
+ const m=nextMP(),d=due().length,pct=Math.round(nDone()/22*100);
+ return `<section class="hero">
+ <div class="sky"><div class="tg"><span id="ori">View from Sobral: Rigel on top</span><button id="flip">See as on northern maps</button></div>
+ <div id="skyw">${sky()}</div><div class="info" id="info">Tap a star or the nebula to see what it is and open the matching microparticle.</div></div>
+ <div class="card today">${m?`<span class="tag">Microparticle of the day · Module ${m.m}: ${MODS[m.m-1].t}</span>
+ <h2>MP${pad(m.n)} · ${m.t}</h2><p class="muted">≈ ${m.min} minutes of reading, a 3-question quiz and ${m.c.length} new cards.</p>
+ <div class="row"><a href="#mp-${m.n}"><button class="pri">Open today's reading</button></a></div>`
+ :`<span class="tag">Codex complete</span><h2>All 22 MPs are done</h2><p class="muted">Now the study is maintenance: today's cards and the mock exam.</p><div class="row"><a href="#simulado"><button class="pri">Take a mock exam</button></a></div>`}
+ <div class="kpi"><div><b>${nDone()}/22</b><span>MPs completed</span></div><div><b>${streakNow()}</b><span>days in a row</span></div><div><b>${d}</b><span>cards for today</span></div></div>
+ <div class="bar"><i style="width:${pct}%"></i></div><p class="muted">${pct}% of the codex</p>
+ ${d?`<a href="#cartas"><button>Review ${d} cards</button></a>`:""}
+ <h3 style="margin-top:18px">ADHD plan in 3 steps</h3>
+ <ol class="muted" style="padding-left:20px;margin:0"><li>Open the MP and start the 15-min timer.</li><li>Take the quiz without looking anything up.</li><li>Review the cards (2–5 min).</li></ol></div>
+ </section>
+ <section class="guard"><h2>Orion, celestial protector of Nexus 360 X</h2>
+ <p>The hunter who crosses the sky of both hemispheres watches over Nexus 360 X. Each star guards a value of the project; tap them on the map to see which.</p>
+ <div class="gg">${[[1,"Rigel"],[0,"Betelgeuse"],[2,"Bellatrix"],[3,"Saiph"],[4,"Three Marias"],[7,"Meissa"],["m42","M42"]].map(([k,n])=>`<div style="--c:${GU[k][2]}"><b>${n}</b><span>${GU[k][0]}</span><small>${GU[k][1]}</small></div>`).join("")}</div></section>`;
+}
+function vTrilha(){
+ const nx=nextMP();
+ return `<h2>Trail of 22 microparticles</h2><p class="muted">One a day, 10 to 20 minutes. Green = done; pink border = next.</p>
+ <div class="mods">${MODS.map(md=>`<div class="mod"><h3>Module ${md.n} · ${md.t}</h3><p>${md.d}</p><div class="mps">${MPS.filter(m=>m.m===md.n).map(m=>`<a class="mp ${S.done[m.n]?"ok":""} ${nx&&nx.n===m.n?"nx":""}" href="#mp-${m.n}"><span class="nb">${S.done[m.n]?"✓":m.n}</span><span>${m.t}<small>${m.min} min${S.quiz[m.n]!=null?` · quiz ${S.quiz[m.n]}/3`:""}</small></span></a>`).join("")}</div></div>`).join("")}</div>
+ <details><summary>Progress backup (copy or restore)</summary>
+ <p class="muted">Progress is saved in this browser. To take it to another device, copy the code and paste it there.</p>
+ <textarea id="bk" aria-label="Backup code">${esc(btoa(unescape(encodeURIComponent(JSON.stringify(S)))))}</textarea>
+ <div class="row"><button id="bkc">Copy code</button><button id="bkr">Restore from pasted code</button><span id="bkm" class="muted"></span></div></details>`;
+}
+let tm=null,left=900;
+function vMP(n){
+ const m=MPS.find(x=>x.n===n);if(!m)return vTrilha();
+ const prev=MPS.find(x=>x.n===n-1),next=MPS.find(x=>x.n===n+1);
+ return `<article class="rd">
+ <div class="top"><span class="tag">Module ${m.m} · ${MODS[m.m-1].t} · ≈ ${m.min} min</span>
+ <div class="timer"><b id="tt">15:00</b><button id="tgo">Start focus</button><button id="trs" aria-label="Restart timer">↺</button></div></div>
+ <h2>MP${pad(m.n)} · ${m.t}</h2>
+ <div class="sec"><h3>📜 Codex</h3>${m.cod.map(p=>`<p>${p}</p>`).join("")}</div>
+ <div class="sec"><h3>🗝️ Keys</h3><ul class="keys">${m.ch.map(k=>`<li>${k}</li>`).join("")}</ul></div>
+ <div class="sec box cu"><h3>🤓 Fun fact</h3><p style="margin:0">${m.cu}</p></div>
+ <div class="sec box mi"><h3>⚔️ Mission</h3><p style="margin:0">${m.mi}</p></div>
+ <div class="sec"><h3>🧠 Quiz</h3>${m.q.map((q,i)=>`<div class="q" data-q="${i}"><p>${i+1}. ${q.q}</p><div class="opts">${q.o.map((o,j)=>`<button data-j="${j}">${o}</button>`).join("")}</div><div class="ex"></div></div>`).join("")}</div>
+ <div class="sec box"><h3>🔭 Observatory</h3><p style="margin:0">${m.ob}</p></div>
+ <div class="sec row">${S.done[m.n]?`<span class="done">✓ Completed on ${S.done[m.n].split("-").reverse().join("/")}</span>`:`<button class="pri" id="fin">Complete MP${pad(m.n)} and unlock ${m.c.length} cartas</button>`}</div>
+ <div class="row" style="justify-content:space-between">${prev?`<a href="#mp-${prev.n}"><button>← MP${pad(prev.n)}</button></a>`:"<span></span>"}${next?`<a href="#mp-${next.n}"><button>MP${pad(next.n)} →</button></a>`:`<a href="#simulado"><button>Mock exam →</button></a>`}</div>
+ </article>`;
+}
+function bindMP(n){
+ const m=MPS.find(x=>x.n===n);if(!m)return;
+ const sc=[];
+ document.querySelectorAll(".q").forEach(el=>{const qi=+el.dataset.q,q=m.q[qi];
+  el.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(sc[qi]!=null)return;const j=+b.dataset.j;sc[qi]=j===q.a?1:0;
+   el.querySelectorAll("button").forEach(x=>{x.disabled=true;if(+x.dataset.j===q.a)x.classList.add("r")});if(j!==q.a)b.classList.add("w");
+   el.querySelector(".ex").textContent=(j===q.a?"✓ Correct. ":"✗ No. ")+q.e;
+   if(sc.filter(x=>x!=null).length===m.q.length){S.quiz[n]=sc.reduce((a,b)=>a+b,0);save()}})});
+ const fin=$("#fin");if(fin)fin.onclick=()=>{const t=today();if(S.last!==t){S.streak=S.last===addD(t,-1)?S.streak+1:1;S.last=t}S.done[n]=t;save();render()};
+ left=900;clearInterval(tm);tm=null;
+ const show=()=>{const t=$("#tt");if(t)t.textContent=pad(Math.floor(left/60))+":"+pad(left%60)};
+ $("#tgo").onclick=()=>{if(tm){clearInterval(tm);tm=null;$("#tgo").textContent="Continue"}else{tm=setInterval(()=>{left=Math.max(0,left-1);show();if(!left){clearInterval(tm);tm=null;$("#tgo").textContent="Time's up! Take the quiz";}},1000);$("#tgo").textContent="Pause"}};
+ $("#trs").onclick=()=>{clearInterval(tm);tm=null;left=900;show();$("#tgo").textContent="Start focus"};
+}
+let fq=[],fi=0,fb=false;
+function vCartas(){
+ fq=due().sort(()=>Math.random()-.5);fi=0;fb=false;
+ return `<div class="fc"><h2>Review cards</h2><p class="muted">Spaced repetition in 5 boxes (1, 3, 7, 14 and 30 days). Cards are unlocked as you complete each MP${nDone()?"":"; for now, those from MP01"}.</p><div id="fcw"></div>
+ <div class="boxes">${[1,2,3,4,5].map(b=>`<span>Box ${b}: ${pool().filter(c=>(S.box[c.id]?.b||0)===b).length}</span>`).join("")}<span>New: ${pool().filter(c=>!S.box[c.id]).length}</span></div></div>`;
+}
+function drawCard(){
+ const w=$("#fcw");if(!w)return;
+ if(fi>=fq.length){w.innerHTML=`<div class="face">No cards due today ✨</div><a href="#hoje"><button>Back to today</button></a>`;return}
+ const c=fq[fi];
+ w.innerHTML=`<p class="muted">${fi+1} of ${fq.length} · MP${pad(c.mp)}</p><div class="face ${fb?"bk":""}">${esc(fb?c.b:c.f)}</div>`+
+ (fb?`<div class="row" style="justify-content:center"><button id="c0">Wrong</button><button id="c1">Hard</button><button class="pri" id="c2">Got it</button></div>`:`<button class="pri" id="cv">Show answer</button>`);
+ if(!fb)$("#cv").onclick=()=>{fb=true;drawCard()};
+ else[0,1,2].forEach(k=>$("#c"+k).onclick=()=>{const o=S.box[c.id]||{b:0};let b=k===0?1:k===1?Math.max(1,o.b):Math.min(5,o.b+1);
+  S.box[c.id]={b,due:k===0?today():addD(today(),[0,1,3,7,14,30][b])};save();if(k===0)fq.push(c);fi++;fb=false;drawCard()});
+}
+let sq=[],si=0,ss=0;
+function vSim(){
+ const only=S.simOnly!==false&&nDone()>=3;
+ const src=MPS.filter(m=>!only||S.done[m.n]).flatMap(m=>m.q.map(q=>({...q,mp:m.n})));
+ sq=src.sort(()=>Math.random()-.5).slice(0,15);si=0;ss=0;
+ const hist=S.sim.slice(-5).reverse();
+ return `<div class="rd"><h2>Mock exam</h2><p class="muted">${sq.length} questions drawn ${only?"from the completed MPs":"from the whole codex"}. Goal: 80%.</p><div id="sw"></div>
+ ${hist.length?`<h3 style="margin-top:24px">Recent mock exams</h3>${hist.map(h=>`<div class="row" style="margin:6px 0"><span class="muted" style="width:92px">${h.d.split("-").reverse().join("/")}</span><div class="bar" style="flex:1"><i style="width:${h.p}%"></i></div><b>${h.p}%</b></div>`).join("")}`:""}</div>`;
+}
+function drawSim(){
+ const w=$("#sw");if(!w)return;
+ if(si>=sq.length){const p=Math.round(ss/sq.length*100);S.sim.push({d:today(),p});save();
+  w.innerHTML=`<div class="card"><h2>${ss}/${sq.length} · ${p}%</h2><p>${p>=80?"Goal reached. Orion is yours. 🏆":"Below the goal: reread the MPs of the questions you got wrong."}</p><button class="pri" id="sr">New mock exam</button></div>`;
+  $("#sr").onclick=()=>render();return}
+ const q=sq[si];
+ w.innerHTML=`<div class="q"><span class="tag">Question ${si+1} of ${sq.length} · MP${pad(q.mp)}</span><p>${q.q}</p><div class="opts">${q.o.map((o,j)=>`<button data-j="${j}">${o}</button>`).join("")}</div><div class="ex"></div></div><button id="sn" disabled>Next →</button>`;
+ w.querySelectorAll(".opts button").forEach(b=>b.onclick=()=>{const j=+b.dataset.j;if(j===q.a)ss++;
+  w.querySelectorAll(".opts button").forEach(x=>{x.disabled=true;if(+x.dataset.j===q.a)x.classList.add("r")});if(j!==q.a)b.classList.add("w");
+  w.querySelector(".ex").textContent=(j===q.a?"✓ ":"✗ ")+q.e;$("#sn").disabled=false});
+ $("#sn").onclick=()=>{si++;drawSim()};
+}
+function render(){
+ const h=(location.hash||"#hoje").slice(1);let v=h,html;
+ if(/^mp-\d+$/.test(h)){html=vMP(+h.slice(3));v="trilha"}
+ else if(h==="trilha")html=vTrilha();else if(h==="cartas")html=vCartas();else if(h==="simulado")html=vSim();else{v="hoje";html=vHoje()}
+ $("#app").innerHTML=html;
+ document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.dataset.v===v));
+ if(v==="hoje")bindSky();
+ if(/^mp-\d+$/.test(h)){bindMP(+h.slice(3));window.scrollTo(0,0)}
+ if(h==="cartas")drawCard();
+ if(h==="simulado")drawSim();
+ if(h==="trilha"){
+  $("#bkc").onclick=async()=>{try{await navigator.clipboard.writeText($("#bk").value);$("#bkm").textContent="Copied."}catch(e){$("#bk").select();$("#bkm").textContent="Select and copy manually."}};
+  $("#bkr").onclick=()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($("#bk").value.trim()))));if(!o||typeof o!=="object"||!o.done)throw 0;S=Object.assign({done:{},box:{},quiz:{},streak:0,sim:[]},o);save();render();}catch(e){$("#bkm").textContent="Invalid code."}};
+ }
+}
+addEventListener("hashchange",render);
+render();
+}
+</script>
+<a class="rm-lang-pill" href="/realmetaverso/orion/codice/" lang="pt-BR" hreflang="pt-BR" style="position:fixed;right:12px;bottom:12px;z-index:9999;padding:6px 12px;border-radius:999px;background:#111c;color:#fff;font:600 13px/1.2 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px #0005">🌐 Português</a>
+</body>
+</html>
