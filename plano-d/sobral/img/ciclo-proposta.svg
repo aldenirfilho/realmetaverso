@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 940" width="1100" height="940" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Ciclo da Proposta do 360 X SOBRAL–CEARÁ</title><desc id="d">Oito etapas em círculo: observar, entender, escutar, propor, testar, medir, ajustar e compartilhar.</desc>
+<style>
+  .bg{fill:#F7F3EC}
+  .surface{fill:#FFFFFF}
+  .border{stroke:#DED6C8}
+  .tx{fill:#1F2A2E}
+  .mu{fill:#55666C}
+  .teal-f{fill:#DDEFEE} .teal-s{stroke:#0E6B6B} .teal-t{fill:#0E6B6B}
+  .och-f{fill:#F5EBD5} .och-s{stroke:#8A6414} .och-t{fill:#8A6414}
+  .ter-f{fill:#F5E3D8} .ter-s{stroke:#B85F36} .ter-t{fill:#B85F36}
+  .arrow{fill:#0E6B6B}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0F1B1E}
+    .surface{fill:#17262A}
+    .border{stroke:#2C3E43}
+    .tx{fill:#ECEAE4}
+    .mu{fill:#A9B6BA}
+    .teal-f{fill:#143A3C} .teal-s{stroke:#5CC2C2} .teal-t{fill:#5CC2C2}
+    .och-f{fill:#3A3016} .och-s{stroke:#D9B45F} .och-t{fill:#D9B45F}
+    .ter-f{fill:#3A2A22} .ter-s{stroke:#E39A74} .ter-t{fill:#E39A74}
+    .arrow{fill:#5CC2C2}
+  }
+
+  .node{stroke-width:4}</style>
+<rect class="bg" width="1100" height="940" rx="18"/>
+<defs><marker id="ah" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 z" class="arrow"/></marker></defs><text x="550.0" y="66" class="tx" font-size="34" font-weight="700" text-anchor="middle">Ciclo da Proposta</text><text x="550.0" y="100" class="mu" font-size="21" text-anchor="middle">Propostas são hipóteses: testar, medir, ajustar e contar o que aprendemos.</text><path d="M613.4 245.8 A 262 262 0 0 1 684.9 275.4" fill="none" class="teal-s" stroke-width="3" marker-end="url(#ah)" opacity="0.85"/><path d="M774.6 365.1 A 262 262 0 0 1 804.2 436.6" fill="none" class="teal-s" stroke-width="3" marker-end="url(#ah)" opacity="0.85"/><path d="M804.2 563.4 A 262 262 0 0 1 774.6 634.9" fill="none" class="teal-s" stroke-width="3" marker-end="url(#ah)" opacity="0.85"/><path d="M684.9 724.6 A 262 262 0 0 1 613.4 754.2" fill="none" class="teal-s" stroke-width="3" marker-end="url(#ah)" opacity="0.85"/><path d="M486.6 754.2 A 262 262 0 0 1 415.1 724.6" fill="none" class="teal-s" stroke-width="3" marker-end="url(#ah)" opacity="0.85"/><path d="M325.4 634.9 A 262 262 0 0 1 295.8 563.4" fill="none" class="teal-s" stroke-width="3" marker-end="url(#ah)" opacity="0.85"/><path d="M295.8 436.6 A 262 262 0 0 1 325.4 365.1" fill="none" class="teal-s" stroke-width="3" marker-end="url(#ah)" opacity="0.85"/><path d="M415.1 275.4 A 262 262 0 0 1 486.6 245.8" fill="none" class="teal-s" stroke-width="3" marker-end="url(#ah)" opacity="0.85"/><circle cx="550.0" cy="238.0" r="52" class="teal-f teal-s node"/><text x="550.0" y="252.0" class="teal-t" font-size="40" font-weight="700" text-anchor="middle">1</text><text x="550.0" y="152.0" class="tx" font-size="29" font-weight="600" text-anchor="middle">Observar</text><circle cx="735.3" cy="314.7" r="52" class="teal-f teal-s node"/><text x="735.3" y="328.7" class="teal-t" font-size="40" font-weight="700" text-anchor="middle">2</text><text x="784.8" y="275.2" class="tx" font-size="29" font-weight="600" text-anchor="start">Entender</text><circle cx="812.0" cy="500.0" r="52" class="teal-f teal-s node"/><text x="812.0" y="514.0" class="teal-t" font-size="40" font-weight="700" text-anchor="middle">3</text><text x="882.0" y="510.0" class="tx" font-size="29" font-weight="600" text-anchor="start">Escutar</text><circle cx="735.3" cy="685.3" r="52" class="teal-f teal-s node"/><text x="735.3" y="699.3" class="teal-t" font-size="40" font-weight="700" text-anchor="middle">4</text><text x="784.8" y="744.8" class="tx" font-size="29" font-weight="600" text-anchor="start">Propor</text><circle cx="550.0" cy="762.0" r="52" class="teal-f teal-s node"/><text x="550.0" y="776.0" class="teal-t" font-size="40" font-weight="700" text-anchor="middle">5</text><text x="550.0" y="856.0" class="tx" font-size="29" font-weight="600" text-anchor="middle">Testar</text><circle cx="364.7" cy="685.3" r="52" class="teal-f teal-s node"/><text x="364.7" y="699.3" class="teal-t" font-size="40" font-weight="700" text-anchor="middle">6</text><text x="315.2" y="744.8" class="tx" font-size="29" font-weight="600" text-anchor="end">Medir</text><circle cx="288.0" cy="500.0" r="52" class="teal-f teal-s node"/><text x="288.0" y="514.0" class="teal-t" font-size="40" font-weight="700" text-anchor="middle">7</text><text x="218.0" y="510.0" class="tx" font-size="29" font-weight="600" text-anchor="end">Ajustar</text><circle cx="364.7" cy="314.7" r="52" class="teal-f teal-s node"/><text x="364.7" y="328.7" class="teal-t" font-size="40" font-weight="700" text-anchor="middle">8</text><text x="315.2" y="275.2" class="tx" font-size="29" font-weight="600" text-anchor="end">Compartilhar</text><text x="550" y="494" class="mu" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="2">MÉTODO</text><text x="550" y="530" class="mu" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="2">360 X</text><text x="550.0" y="916" class="mu" font-size="19" text-anchor="middle">Errar faz parte: o que não deu certo vira aprendizado público. Ilustração: 360 X SOBRAL–CEARÁ</text></svg>
