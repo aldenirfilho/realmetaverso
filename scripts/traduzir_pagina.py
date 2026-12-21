@@ -119,7 +119,7 @@ def fix_urls(src, rel, en_pages):
 
     def sub(m):
         attr, q, val = m.group(1), m.group(2), m.group(3)
-        if attr.lower() == 'srcset':
+        if attr.lower() in ('srcset', 'imagesrcset'):
             val = ', '.join(' '.join([fix(x.strip().split(' ')[0])] + x.strip().split(' ')[1:]) for x in val.split(','))
         else:
             val = fix(val)
@@ -129,7 +129,7 @@ def fix_urls(src, rel, en_pages):
                 if os.path.exists(cand):
                     val = val[:-3] + '.en.js'
         return f'{attr}={q}{val}{q}'
-    return re.sub(r'\b(src|href|srcset|poster|data-src|action)=(["\'])(.*?)\2', sub, src)
+    return re.sub(r'\b(src|href|srcset|imagesrcset|poster|data-src|action)=(["\'])(.*?)\2', sub, src)
 
 
 def build(rel, D, en_pages):
@@ -234,7 +234,8 @@ def js_strings(path):
     return src, out
 
 
-def js_build(path, D):
+def js_build(path, D, base=None):
+    """base: prefixo para caminhos relativos 'assets/' (a página EN fica em outra pasta)."""
     import esprima
     src = open(path, encoding='utf-8').read()
     edits = []
@@ -254,6 +255,8 @@ def js_build(path, D):
                 edits.append((tok.range[0] + a, tok.range[1] - b, D[inner].replace('`', '\\`')))
     for a, b, r in sorted(edits, reverse=True):
         src = src[:a] + r + src[b:]
+    if base:
+        src = re.sub(r'(?<=["\'`\s,])assets/', base + 'assets/', src)
     out = path[:-3] + '.en.js'
     open(out, 'w', encoding='utf-8').write(src)
     return out
@@ -267,4 +270,5 @@ if __name__ == '__main__' and sys.argv[1] in ('extractjs', 'buildjs'):
         json.dump(d, open(j, 'w'), ensure_ascii=False, indent=0)
         print(len(d), 'strings ->', j)
     else:
-        print(js_build(path, json.load(open(j))))
+        base = sys.argv[3] if len(sys.argv) > 3 else None  # ex.: ../../../arena-infinita/dist/
+        print(js_build(path, json.load(open(j)), base))
