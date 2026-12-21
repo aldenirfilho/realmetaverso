@@ -901,5 +901,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-agentes-360x",
+    "nome": "Mestre dos Agentes 360X",
+    "fonte": "agentes-360x/",
+    "missao": "Conferir se cada agente de IA do Projeto 360X aconselha com prova e deixa a decisão com o humano, como manda o Oráculo Digital.",
+    "pergunta": "Um gatilho curto, copiado do catálogo, leva a uma resposta mais conferível do que um pedido escrito do zero?",
+    "acao": "Escolha um agente do catálogo e uma pergunta fictícia. Faça o pedido duas vezes: uma com o gatilho copiado da página e outra com texto livre. Em cada resposta, marque se há fonte verificável, se a decisão final ficou com o humano e se o limite do agente foi respeitado.",
+    "indicador": "Itens atendidos (fonte, decisão humana, limite) ÷ 3 × 100, para cada forma de pedido.",
+    "limite": "Use só casos fictícios ou anonimizados. Uma pergunta e uma pessoa formam um teste pessoal; não provam qual forma de pedido funciona melhor.",
+    "volumes": [
+      1,
+      3
+    ]
   }
 ]
