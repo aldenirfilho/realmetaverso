@@ -129,7 +129,18 @@ def fix_urls(src, rel, en_pages):
                 if os.path.exists(cand):
                     val = val[:-3] + '.en.js'
         return f'{attr}={q}{val}{q}'
-    return re.sub(r'\b(src|href|srcset|imagesrcset|poster|data-src|action)=(["\'])(.*?)\2', sub, src)
+    src = re.sub(r'\b(src|href|srcset|imagesrcset|poster|data-src|action)=(["\'])(.*?)\2', sub, src)
+    # url(...) em <style> embutido e em style="": caminhos relativos também mudam de pasta
+    return re.sub(r'url\((["\']?)([^)"\']+)\1\)', lambda m: 'url(' + m.group(1) + fix(m.group(2)) + m.group(1) + ')', src)
+
+
+def busca_bilingue(s):
+    """Cartões com data-busca (texto de filtro em português) passam a aceitar também o texto traduzido."""
+    def sub(m):
+        corpo = m.group(3).split('>', 1)[1]
+        texto = H.escape(H.unescape(re.sub(r'<[^>]+>', ' ', corpo)).lower(), quote=True)
+        return m.group(1) + m.group(2) + ' ' + ' '.join(texto.split()) + m.group(3)
+    return re.sub(r'(<article\b[^>]*?\bdata-busca=")([^"]*)("[^>]*>.*?</article>)', sub, s, flags=re.S)
 
 
 def build(rel, D, en_pages):
@@ -143,8 +154,9 @@ def build(rel, D, en_pages):
         elif k == 'tag':
             out.append(tr_tag(t, D))
         else:
-            out.append(t)
+            out.append(INLINE.sub(lambda m: m.group(1) + js_translate(m.group(2), D) + m.group(3), t))
     s = ''.join(out)
+    s = busca_bilingue(s)
     s = fix_urls(s, rel, en_pages)
     pt_url = PUB + rel + '/'
     en_url = PUB + 'en/' + rel + '/'
@@ -197,27 +209,10 @@ def en_pages():
     return pages
 
 
-if __name__ == '__main__' and sys.argv[1] in ('extract','build'):
-    cmd, rel = sys.argv[1], sys.argv[2].strip('/')
-    slug = rel.replace('/', '__')
-    j = os.path.join(ROOT, 'i18n/en/paginas', slug + '.json')
-    if cmd == 'extract':
-        os.makedirs(os.path.join(ROOT, 'i18n/en/paginas'), exist_ok=True)
-        src = open(os.path.join(ROOT, rel, 'index.html'), encoding='utf-8').read()
-        d = strings(src)
-        json.dump(d, open(j, 'w'), ensure_ascii=False, indent=0)
-        print(len(d), 'strings ->', j)
-    elif cmd == 'build':
-        D = json.load(open(j))
-        ep = en_pages() | {rel} | set(sys.argv[3:])
-        dest, missing = build(rel, D, ep)
-        add_pt_alternates(rel)
-        print(dest, 'faltando:', len(missing), missing[:5])
-
-
-def js_strings(path):
+def js_strings(path, src=None):
     import esprima
-    src = open(path, encoding='utf-8').read()
+    if src is None:
+        src = open(path, encoding='utf-8').read()
     out = {}
     for tok in esprima.tokenize(src, {'range': True, 'tolerant': True}):
         if tok.type not in ('String', 'Template'):
@@ -236,8 +231,24 @@ def js_strings(path):
 
 def js_build(path, D, base=None):
     """base: prefixo para caminhos relativos 'assets/' (a página EN fica em outra pasta)."""
+    src = js_translate(open(path, encoding='utf-8').read(), D)
+    if base:
+        src = re.sub(r'(?<=["\'`\s,])assets/', base + 'assets/', src)
+    out = path[:-3] + '.en.js'
+    open(out, 'w', encoding='utf-8').write(src)
+    return out
+
+
+INLINE = re.compile(r'(<script\b(?![^>]*\bsrc=)(?![^>]*application/(?:ld\+)?json)[^>]*>)(.*?)(</script>)', re.S | re.I)
+
+
+def inline_scripts(src):
+    """Conteúdo dos <script> embutidos na página (sem src e sem JSON)."""
+    return [m.group(2) for m in INLINE.finditer(src)]
+
+
+def js_translate(src, D):
     import esprima
-    src = open(path, encoding='utf-8').read()
     edits = []
     for tok in esprima.tokenize(src, {'range': True, 'tolerant': True}):
         if tok.type == 'String':
@@ -255,11 +266,7 @@ def js_build(path, D, base=None):
                 edits.append((tok.range[0] + a, tok.range[1] - b, D[inner].replace('`', '\\`')))
     for a, b, r in sorted(edits, reverse=True):
         src = src[:a] + r + src[b:]
-    if base:
-        src = re.sub(r'(?<=["\'`\s,])assets/', base + 'assets/', src)
-    out = path[:-3] + '.en.js'
-    open(out, 'w', encoding='utf-8').write(src)
-    return out
+    return src
 
 
 if __name__ == '__main__' and sys.argv[1] in ('extractjs', 'buildjs'):
@@ -272,3 +279,24 @@ if __name__ == '__main__' and sys.argv[1] in ('extractjs', 'buildjs'):
     else:
         base = sys.argv[3] if len(sys.argv) > 3 else None  # ex.: ../../../arena-infinita/dist/
         print(js_build(path, json.load(open(j)), base))
+
+
+if __name__ == '__main__' and sys.argv[1] in ('extract','build'):
+    cmd, rel = sys.argv[1], sys.argv[2].strip('/')
+    slug = rel.replace('/', '__')
+    j = os.path.join(ROOT, 'i18n/en/paginas', slug + '.json')
+    if cmd == 'extract':
+        os.makedirs(os.path.join(ROOT, 'i18n/en/paginas'), exist_ok=True)
+        src = open(os.path.join(ROOT, rel, 'index.html'), encoding='utf-8').read()
+        d = strings(src)
+        for code in inline_scripts(src):
+            for k in js_strings(None, code)[1]:
+                d.setdefault(k, '')
+        json.dump(d, open(j, 'w'), ensure_ascii=False, indent=0)
+        print(len(d), 'strings ->', j)
+    elif cmd == 'build':
+        D = json.load(open(j))
+        ep = en_pages() | {rel} | set(sys.argv[3:])
+        dest, missing = build(rel, D, ep)
+        add_pt_alternates(rel)
+        print(dest, 'faltando:', len(missing), missing[:5])

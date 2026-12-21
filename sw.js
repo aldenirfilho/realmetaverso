@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v133-ingles-lote2-20261221';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v134-ingles-lote3-20261221';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -92,7 +92,7 @@ const EXTRAS = [
   // Versões em inglês (PR versoes-em-ingles), geradas por scripts/traduzir_pagina.py
   'en/preservacao-360x/', 'preservacao-360x/missao.en.js', 'en/legado-360/', 'en/diversamente/proposito/', 'diversamente/proposito/ensaio.en.js',
   'en/paradoxos/equilibrio/', 'paradoxos/equilibrio/dados.en.js', 'paradoxos/equilibrio/rede.en.js', 'en/essencias/', 'essencias/essencias.en.js',
-  'en/arena-infinita/dist/',
+  'en/arena-infinita/dist/', 'en/nexus-360x/', 'nexus-360x/oficina.en.js', 'en/legislacao-da-magia/', 'en/agentes-360x/',
   'codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-800.webp',
   'codice/assets/rmv-ficha-p18-aviso-da-fila-800.webp',
   'codice/assets/rmv-ficha-p21-resumo-na-recepcao-800.webp',
