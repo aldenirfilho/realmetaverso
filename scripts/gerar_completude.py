@@ -37,6 +37,7 @@ CSS_EXTRA = '''
 .sec ul.lista li{margin:3px 0}
 .pass{max-width:76ch;margin:0 0 14px}
 .indice .n{width:1.7em}
+.gax{font-family:var(--f-display);color:var(--ouro);font-size:1.05rem;margin:22px 0 4px}
 '''
 
 def e(t):  # texto com <b>/<i>/<a> já escritos à mão
@@ -111,6 +112,54 @@ AXI = [
 def gestos(items):
     return '<ul class="gestos">' + ''.join(f'<li><span>{a}</span><span>{b}</span></li>' for a,b in items) + '</ul>'
 
+
+AXP = [
+ ('🔍 Da Verdade e do Todo', [
+  ('Axioma do Todo','A verdade mais verdadeira está no todo; a parte do todo, isolada, pode ser a mentira da verdade.'),
+  ('Axioma da Parte Enganosa','A melhor forma de enganar a justiça é usar partes verdadeiras do todo para fazer a mentira parecer verdade.'),
+  ('Axioma do Nome','Cada coisa com o seu devido nome; e o nome determina o destino da coisa.'),
+  ('Axioma da Leitura Completa','Só julga com justiça quem lê a obra por completo.')]),
+ ('🤝 Da Confiança', [
+  ('Axioma da Confiança Inteira','Confia ou não confia: não existe meia confiança.'),
+  ('Axioma do Alicerce','Todo relacionamento, para existir, necessita de confiança; sem ela não há relação, seja qual for.'),
+  ('Axioma da Traição Única','Traia a confiança uma vez, e nunca mais a terá.'),
+  ('Axioma da Inocência','Nunca se aproveite da inocência de uma pessoa.'),
+  ('Axioma do Direito de Crer','Toda pessoa tem o direito de poder acreditar no ser humano; quem pune a confiança empobrece a humanidade.')]),
+ ('🧠 Da Mente Diversa', [
+  ('Axioma da Simplificação','O grau de organização não se mede pela simplicidade da ordem, mas pela capacidade de simplificar o complexo, tornando-o compreensível.'),
+  ('Axioma da Ordem da Compreensão','Ensina-se na ordem em que se compreende, não na ordem em que se arquiva.'),
+  ('Axioma da Conformação','O que cansa a mente não é pensar muito: é trocar de foco.'),
+  ('Axioma do Interesse','Com motivação e um foco só, a mente funciona; sem eles, nada entra.'),
+  ('Axioma do Pássaro','Não se julga o pássaro pela forma como nada.'),
+  ('Axioma da Condição','Ninguém deve ser punido por apresentar os sintomas de uma condição que não escolheu.'),
+  ('Axioma da Acomodação','Condição diferente pede acomodação, nunca exclusão.')]),
+ ('⚖️ Da Justiça Justa', [
+  ('Axioma da Justiça para Toda Condição','A justiça só é justa se for justa para toda e qualquer condição.'),
+  ('Axioma da Regra e da Condição','Existem condições que não seguem regras; impedir alguém de agir conforme a sua condição é opressão.'),
+  ('Axioma do Silêncio','Autorizar não é entender; quem não explicou, quando foi perguntado, responde pelo silêncio.'),
+  ('Axioma do Gerenciador','Ajudar quem precisa é gerenciar; aproveitar-se da condição alheia em benefício próprio é manipular.')]),
+ ('🛡️ Do Escudo Antigolpe', [
+  ('Axioma da Boa Impressão','Boa impressão não é prova; importa o objetivo final da boa impressão.'),
+  ('Axioma do Ok','Nenhum “ok” vale mais do que a resposta à pergunta “o que é isto?”.'),
+  ('Axioma da Memória Externa','Quem esquece guarda tudo: a memória externa é a prova de quem não decora.'),
+  ('Axioma da Paz','Tirar a paz de alguém é tirar o seu maior patrimônio.')]),
+ ('⚡ Dos Geradores e Gerenciadores', [
+  ('Axioma da Interdependência','Geradores e gerenciadores são igualmente necessários; um não sobrevive sem o outro.'),
+  ('Axioma do Arquivamento','O gerador é mortal; sua obra só sobrevive se for arquivada.'),
+  ('Axioma do Epônimo','O gerador não busca nada para si, só que o seu produto seja reconhecido como seu.'),
+  ('Axioma do Ofício Livre','Nenhum ofício é casta: pode ser escolhido, mudado e acumulado.'),
+  ('Axioma do Time','O melhor para você é o melhor para todos; a humanidade é um time.')]),
+]
+def axp_html():
+    out=[];n=0
+    for g,items in AXP:
+        lis=[]
+        for t,d in items:
+            n+=1
+            lis.append(f'<li class="art" id="cc-{n}"><div class="num">CC-{n}</div><div><h3>{t}</h3><p>{d}</p></div></li>')
+        out.append(f'<h3 class="gax">{g}</h3><ol class="arts">'+''.join(lis)+'</ol>')
+    return ''.join(out), n
+
 PONTES = [
  ('Julgar pelo todo, nunca pela parte; “justiça justa”', '<a href="../justica/">Ato nº 94 · Da Justiça Justa</a> (17/12/2026): sem peso em quem julga, raiz de todo ato, V da Honra.'),
  ('A parte do todo vira mentira da verdade', '<a href="../codice/#incisos--inc-X">Inciso X · Do refluxo julgamental</a>: julgamento sem prova volta para quem julgou.'),
@@ -126,7 +175,7 @@ def ponte_tab():
     return f'<div class="tw pilha"><table><thead><tr><th>Em 2021</th><th>No Reino, em 2026</th></tr></thead><tbody>{rows}</tbody></table></div>'
 
 IDX = [('palavra','🗣️','Palavra do autor'),('mapa','🗺️','Mapa da obra'),('historia','🐦','O menino Pisá'),
-       ('mente','🧠','A mente diversa'),('conceitos','📖','Dicionário e axiomas'),('maquinario','⚙️','Maquinário Maquiavélico'),
+       ('mente','🧠','A mente diversa'),('conceitos','📖','Dicionário e axiomas'),('axiomas','📐','Axiomas possíveis'),('maquinario','⚙️','Maquinário Maquiavélico'),
        ('conclusao','🕊️','Conclusão'),('geradores','⚡','Geradores e Gerenciadores'),('pontes','🌉','Pontes com o Reino'),
        ('linha','⏳','Linha do tempo'),('curiosidades','🤓','Curiosidades'),('ponte','🧭','Ponte com o mundo real'),('edicao','✍️','Sobre esta edição')]
 indice = ('<aside class="indice"><details id="indice" open><summary>Índice da obra</summary><nav aria-label="Índice">'
@@ -173,6 +222,12 @@ body.append(sec('conceitos','📖','III · O fracasso do sucesso: dicionário e 
   '<p class="pass">Antes de contar o golpe, o autor para e define as palavras, “pois agora irei apresentar um esquema de manipulação e falsidade que abusa da confiança de pessoas leigas”. Ler com o mesmo dicionário é o primeiro passo de uma justiça justa.</p>'
   + '<div class="caixa"><dl class="vig larga">' + ''.join(f'<dt>{a}</dt><dd>{b}</dd>' for a,b in GLOS) + '</dl></div>'
   + '<p class="pass"><b>Os seis axiomas da obra</b>, que atravessam todo o Realmetaverso:</p>' + gestos(AXI)))
+
+_axh,_axn = axp_html()
+body.append(sec('axiomas','📐','Axiomas possíveis da obra',
+  f'<p class="pass">A obra está cheia de leis escondidas. O redator extraiu <b>{_axn} axiomas possíveis</b>, cada um com raiz numa frase do original, agrupados em seis eixos. Os nomes e as redações curtas são do redator; as ideias, do autor.</p>'
+  + '<div class="caixa t-ambar"><h4>📝 Minuta, sem APROVO</h4><p>São propostas. Não entram no cânone, não somam XP e não viram axioma de autoria até um Ato do autor dizer quais ficam, com que número e com que redação.</p></div>'
+  + _axh))
 
 body.append(sec('maquinario','⚙️','IV · Maquinário Maquiavélico: nove atos de um golpe',
   '<p class="pass">Em janeiro de 2021, com o dinheiro dos plantões da pandemia, o autor abriu conta numa corretora por indicação de um colega e entregou a gestão a uma consultora. Pediu o óbvio para uma <b>reserva de emergência</b>: perfil conservador, cerca de 90% em renda fixa, liquidez diária e tranquilidade para continuar na UTI. Avisou da sua condição. Ao longo do ano, viu o patrimônio cair até a conta zerar. No meio do caminho, ainda caiu num golpe de “oportunidade” por rede profissional e perdeu um sinal de compra de imóvel. Ele organizou o que viveu, com mais de 1.500 prints guardados, em <b>atos</b>, como uma peça. Aqui eles aparecem sem nomes, como um <b>padrão</b> que qualquer pessoa pode reconhecer, cada um com o escudo que o Reino oferece.</p>'
