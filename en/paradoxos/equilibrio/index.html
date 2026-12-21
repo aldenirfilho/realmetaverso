@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en" data-language-peer="/realmetaverso/paradoxos/equilibrio/" data-pele="pergaminho" data-fonte="dys">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Restoration Network 360X · Inexorable Paradoxes</title>
+<meta name="description" content="Critical readings of the 81 paradoxes, three new cases and twelve agent profiles to propose, follow and correct small humanitarian actions.">
+<meta property="og:title" content="Restoration Network 360X · Inexorable Paradoxes">
+<meta property="og:description" content="Choose a paradox, examine the evidence and prepare an action with the people affected.">
+<meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/en/paradoxos/equilibrio/">
+<meta property="og:type" content="article"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/paradoxos/gravuras/rede-1440.webp">
+<meta property="og:image:alt" content="Residents weave a golden net linked to the city's streets.">
+<link rel="icon" href="../../../assets/brasao-oraculo.svg">
+<link rel="stylesheet" href="../../../assets/leitura.css" data-rmv-bilingual>
+<link rel="stylesheet" href="../../../paradoxos/caderno.css"><link rel="stylesheet" href="../../../paradoxos/equilibrio/rede.css">
+<script defer src="../../../assets/leitura.js" data-rmv-bilingual></script>
+<script defer src="../../../paradoxos/caderno.js"></script>
+<script defer src="../../../paradoxos/equilibrio/dados.en.js"></script><script defer src="../../../paradoxos/equilibrio/rede.en.js"></script>
+<link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/en/paradoxos/equilibrio/">
+<link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/realmetaverso/paradoxos/equilibrio/"><link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/realmetaverso/en/paradoxos/equilibrio/"><link rel="alternate" hreflang="x-default" href="https://aldenirfilho.github.io/realmetaverso/paradoxos/equilibrio/">
+</head>
+<body class="estudo">
+<a class="saltar" href="#casos">Skip to the cases</a>
+<nav class="faixa" aria-label="Restoration Network"><a href="../">← Inexorable Paradoxes</a><a href="#ensaio">Critical reading</a><a href="#agentes">The 12 agents</a><a href="#ciclo">30-day cycle</a></nav>
+<main>
+<header class="abertura">
+<div><p class="rubrica">Inexorable Paradoxes · 360X</p>
+<h1>Restoration Network</h1>
+<p class="entrada">An ICU bed shows up in the registry. A family is still waiting. What is missing between those two ends?</p>
+<div class="atalhos"><a href="#casos">Explore the 81 paradoxes</a><a href="#p82">3 new cases</a><a href="../../../agentes/">Council of Paradoxes</a><a href="../../../paradoxos/desfechos/">Six forecasts from the 360X Map</a></div>
+</div>
+<figure><a class="arte" href="../../../paradoxos/gravuras/rede-1440.webp" aria-label="Enlarge the engraving"><img src="../../../paradoxos/gravuras/rede-900.webp" srcset="../../../paradoxos/gravuras/rede-480.webp 480w, ../../../paradoxos/gravuras/rede-900.webp 900w, ../../../paradoxos/gravuras/rede-1440.webp 1440w" sizes="(max-width: 820px) 94vw, (max-width: 1240px) 49vw, 640px" width="900" height="600" alt="Three people on a riverbank mend a net of golden threads that stretch through the city's streets." fetchpriority="high"></a></figure>
+</header>
+<div class="texto">
+<section id="casos">
+<p class="rubrica">01 · Field notebook</p>
+<h2>Where does repair begin?</h2>
+<p>Titles 1 to 81 come from the plates of the nine Códices. They are the author's provocations. Each card examines what the sentence allows us to conclude and suggests a local action. Cases 82 to 84 are new exercises with fictional data.</p>
+<div id="filtros" hidden>
+<div class="campos">
+<label>Search by term or number<input id="termo" type="search" placeholder="ICU, water, truce…" autocomplete="off"></label>
+<label>Theme<select id="eixo"><option value="">All themes</option></select></label>
+<label>Source<select id="volume"><option value="">All sources</option></select></label>
+</div>
+<div class="linha"><span id="quantos" role="status"></span><button id="limpar" type="button">Clear filters</button></div>
+<label id="escolha">Choose a card<select id="lista"></select></label>
+</div>
+<p id="reserva">See the <a href="../../../paradoxos/equilibrio/leituras.md">84 cards as text</a> or <a href="../../../paradoxos/equilibrio/rede-360x.zip" download>download the set of agents and readings</a>. The interactive selection requires JavaScript.</p>
+<article id="ficha" tabindex="-1" hidden>
+<div class="linha"><span id="origem" class="rubrica"></span><a id="permalink" href="#p14">Card link</a></div>
+<h3 id="titulo"></h3>
+<p id="revisao"></p>
+<div id="simpson" hidden>
+<h4>Compare the districts with the same weights</h4>
+<label for="peso">A's share in the two weeks</label>
+<input id="peso" type="range" min="0" max="100" value="50" step="1">
+<div class="linha"><span>A · <b id="pesoA"></b></span><span>B · <b id="pesoB"></b></span></div>
+<div class="par"><span>Before</span><meter id="antes" aria-label="Served before" min="0" max="100"></meter><b id="taxaA"></b></div>
+<div class="par"><span>After</span><meter id="depois" aria-label="Served after" min="0" max="100"></meter><b id="taxaB"></b></div>
+<output id="interpretacao" for="peso"></output>
+</div>
+<h4>Possible repair</h4><p id="reparo"></p>
+<h4>How to tell if it helped</h4><p id="medida"></p>
+<div class="refs" id="fontes"></div>
+<p class="pergunta"><strong id="frente"></strong><br><span id="pergunta"></span></p>
+<p class="refs" id="ponte"></p>
+<div class="botoes"><button type="button" id="preparar">Prepare the round ↓</button><button id="anterior" type="button">← Previous</button><button id="proxima" type="button">Next →</button></div>
+</article>
+</section>
+<section id="rodada" hidden>
+<p class="rubrica">Workshop · <span id="caso"></span></p>
+<h2>What does the team already know?</h2>
+<p>Tick only what someone has checked. The guidance changes with your answers. Your ticks stay on this page until you change cards or leave. No personal data is needed.</p>
+<form id="parecer" autocomplete="off">
+<fieldset class="risco"><legend>Is there harm, pressure to take part or risk to an essential service?</legend>
+<label><input type="radio" name="risco" value="pendente" checked>We have not assessed it yet.</label>
+<label><input type="radio" name="risco" value="dano">Yes, there is risk or harm.</label>
+<label><input type="radio" name="risco" value="avaliado">We assessed it and found no risk or harm so far.</label>
+</fieldset>
+<label><input type="checkbox" name="fonte">We checked the source, the date and who was counted.</label>
+<label><input type="checkbox" name="voz">We heard from those affected, including those left out, and there is a way to decline or appeal.</label>
+<label><input type="checkbox" name="limite">There is a person in charge, a deadline, a resource limit and a safe alternative if we need to stop.</label>
+<label><input type="checkbox" name="revisao">The responsible human body reviewed the proposal and authorized the local trial.</label>
+<label><input type="checkbox" name="resultado">We compared two equivalent periods, with losses and effects by group.</label>
+<label><input type="checkbox" name="retorno">Those who received the action report improvement, with no worsening found in the groups followed.</label>
+</form>
+<div class="pergunta" role="status"><strong id="situacao"></strong><p id="passo"></p></div>
+<details class="tarefa"><summary>See the six agents' script for this case</summary><pre id="roteiro"></pre></details>
+<div class="botoes"><button id="baixar" type="button">Download the round plan</button><button id="copiar" type="button">Copy script</button><button type="button" id="zerar">Reset answers</button></div>
+<div id="aviso" role="status"></div>
+<p class="refs">The panel uses local rules. It produces a script for a human team or for AI agents run separately. The answers depend on who filled in the card. The tool does not approve projects, contact people or start anything in the background.</p>
+</section>
+<section id="ensaio">
+<p class="rubrica">02 · Critical reading of the nine Códices</p>
+<h2>From money to an open door</h2>
+<p>In the first volumes, almost everything fits in a calculation. By the end of the collection, the same calculation looks small next to what a war takes from a family. Between one end and the other, the work changes its question. How much do we have? Who decides? Who arrives in time?</p>
+<h3>I and II · Who can use what exists?</h3>
+<p>A share has a market price, a department has a budget and a hospital has registered beds. In each sentence, the verb <em>to have</em> hides a different condition. A sale needs a buyer. Funds need to reach the unit. A bed needs a team and facilities on that shift. The first task of restoration is to find the condition that failed.</p>
+<p>  <a href="#p14">Paradox 14</a> splits the population by health-plan coverage. The split draws two closed worlds. In practice, someone with a plan keeps the <a href="https://www2.camara.leg.br/legin/fed/lei/1990/lei-8080-19-setembro-1990-365093-normaatualizada-pl.html">right to the SUS</a>. And if we measure the wait only for those transferred, the family that waited longest can vanish from the statistics.</p>
+<aside class="pergunta"><strong>Opening opinion · The wait that disappears</strong>
+<p>Imagine ten requests on one shift. Among the six transferred, the average wait was two hours. Four are still waiting, at least eight hours each. Together, the ten requests have already built up at least 44 hours of waiting. That is 4 hours and 24 minutes per request so far. The final average is still unknown.</p>
+<p>On every shift, the regulation center could check operational beds, time to admission, waiting time for open requests and reasons for closing without transfer. Compare regions with similar needs and protect families' identities in small groups.</p>
+<p>A question for voluntary listening could be “Since the bed was requested, at what point was support missing?”. Offer the ombudsman too. Declining keeps one's priority. The example is fictional and families would still need to be consulted.</p>
+</aside>
+<h3>III to V · What fits in a day?</h3>
+<p>Converting billions into days of military spending makes the scale visible. But imagine two schools with the same funds. One needs new wiring. The other needs the power grid brought to the community. Splitting the cost by number of students underestimates precisely the most distant school. The <a href="#p29">continental calculation</a> can repeat that mistake.</p>
+<p>There are also two ways to reach the Códice IV budget. In billions of dollars, 20% of 2,887 is 577.4. With the book's base, withdrawing 4% from a fund equal to 5% of 157,800 would add 315.6. With the <a href="https://www.world-exchanges.org/news/articles/new-wfe-data-public-markets-post-strong-growth-2025-despite-geopolitical-instability">WFE base</a> of 151,940, it would add 303.88. The totals are <strong>893 and 881.28</strong>. Both depend on agreements and on a hypothetical fund that can shrink. <a href="../#fontes">Check the bases</a>.</p>
+<h3>VI to VIII · Where does the metaphor lose force?</h3>
+<p>The language of fear gives the work its unity. It loses precision when it becomes a diagnosis of a people. A rise in spending may reflect an earlier threat, higher prices or a political choice. Who signed the decision? Which document shows it? What consequence was observed? The question protects both the victims and the right to disagree.</p>
+<p>  <a href="#p60">The announcement of a truce</a> shows the difference. A date on the calendar tells us the stated intention. For a family, what matters is whether they could fetch water safely. That question needs another source, on another date, with care to protect those who report.</p>
+<h3>IX · Who gets the bill?</h3>
+<p>Donating a machine can expand care and, at the same time, tie the unit to one supplier of consumables. The photo of the handover leaves that question open. Come back months later. Ask how many people were treated, how many days the machine sat idle and which service lost funds to keep it running.</p>
+<blockquote>How much of today's gain is still a gain when we listen to those who paid for it?</blockquote>
+<p>That is the meaning of prosperity used here. Measuring the time given back to people, continuity of care, access to food, water and shelter and the freedom to disagree. An improvement in the average can coexist with losses in every district. <a href="#p82">See the Simpson calculation</a>.</p>
+</section>
+<section id="agentes">
+<p class="rubrica">03 · Civil cooperation network</p>
+<h2>Twelve agents, six at a time</h2>
+<p>The first five roles take part in every round. One of seven specialties joins depending on the case. The counter-check must be able to disagree with whoever proposed the action. Those who live with the problem can challenge both.</p>
+<div id="perfis"></div>
+<p><a href="../../../paradoxos/equilibrio/rede-360x.zip" download>Download the 12 profiles, the guide and the 84 cards (ZIP, Portuguese)</a> · <a href="../../../paradoxos/equilibrio/leituras.md" download>Readings only (Portuguese)</a> · <a href="../../../codice-360x/#agente">Códice query agent</a></p>
+<p class="refs">The set includes instructions in Portuguese, data in JSON and TOML profiles. For a meeting, the guide is enough. If you use AI, confirm the sources and record disagreements before accepting a proposal.</p>
+</section>
+<section id="ciclo">
+<p class="rubrica">04 · Humanitarian balance</p>
+<h2>How do we grow without losing care?</h2>
+<p>A network can welcome different ideas without growing in every direction at once. Each community chooses one problem. What unites the initiatives is the duty to listen, measure, repair and report back. Expansion stays open. Each experiment has a beginning, a limit and an end.</p>
+<h3>A 30-day cycle</h3>
+<ol>
+<li><b>Days 1 to 7.</b> Choose a barrier with the community. Count requests, services delivered, losses and harm at the usual time. Agree on the person in charge, the maximum effort and how to roll back.</li>
+<li><b>Days 8 to 21.</b> With local authorization, try a change in a single place. If there is harm, stop the change, keep the essential service going and offer redress. Only consider resuming after the correction is verified.</li>
+<li><b>Days 22 to 28.</b> Repeat the count on the same weekdays and shifts. Show numerator, denominator and missing data. Look for who got worse. Two different weeks may reflect changes in who showed up.</li>
+<li><b>Days 29 and 30.</b> Present the bad results too. Listen to those who gave up. The community can close, correct or propose a next step in just one more place, with a new assessment.</li>
+</ol>
+<p>Examples to deepen the discussion on <a href="#p83">automation failures</a> and <a href="#p84">energy use</a>. In the studies on <a href="../oxigenio/">oxygen</a>, <a href="../antibioticos/">antibiotics</a>, <a href="../alimentos/">food</a> and <a href="../conexao/">access to appointments</a>, there are plans and calculators. The material is educational. Any application in health requires review by the responsible team.</p>
+<h3>A Christian inspiration, an open door</h3>
+<p>In the parable of the good Samaritan, care includes stopping, giving aid and coming back to check on the one left on the road (Luke 10:25–37). It is an inspiration for this network. People of every faith and of none have an equal voice. No one has to pray, adopt an idea or tell their story to receive help.</p>
+<p>In the fiction of the Realmetaverso, the <a href="../../arca/#art-27">Ark</a> asks what is worth keeping. Here, the question returns to the ground. What can a person do again after the community changed something?</p>
+</section>
+</div>
+</main>
+<footer class="faixa fim"><a href="../#biblioteca">← Open the nine Códices</a><a href="#casos">Back to the cards ↑</a>
+<p class="refs">Projeto 360X · A work by Aldenir Rocha de Oliveira Filho. Editorial supplement of 12/18/2026 with AI support in the analysis and the engraving; English edition with Claude. The critical texts and suggested trials are proposals. The pages given locate the plates in the complete collection of 12/17/2026. Not every original claim has been independently verified.</p></footer>
+</body></html>
