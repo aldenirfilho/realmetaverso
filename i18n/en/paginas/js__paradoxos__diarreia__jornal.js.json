@@ -1,0 +1,15 @@
+{
+"use strict": "",
+"#conta h2": "",
+"Quanto valem ": "What is ",
+"Quanto vale ": "What is ",
+" bilhões": " billion",
+"US$ 2.887 bilhões × ": "US$ 2,887 billion × ",
+" ÷ 100.": "",
+" decisões": " decisions",
+"Nenhuma decisão encontrada. Tente outro termo ou limpe os filtros.": "No decision found. Try another term or clear the filters.",
+".jornal details:not([open]):not([hidden])": "",
+"pt-BR": "en-US",
+" de ": " of ",
+"%?": " worth?"
+}

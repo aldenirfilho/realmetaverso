@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v135-ingles-conselho-20261221';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v136-ingles-lote4-20261221';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -95,7 +95,12 @@ const EXTRAS = [
   'en/arena-infinita/dist/', 'en/nexus-360x/', 'nexus-360x/oficina.en.js',
   'en/agentes/',
   'agentes/conselho.en.js',
-  'agentes/motor.en.js', 'en/legislacao-da-magia/', 'en/agentes-360x/',
+  'agentes/motor.en.js',
+  'en/paradoxos/crises-tecnologicas/',
+  'en/paradoxos/desfechos/',
+  'paradoxos/desfechos/balanco.en.js',
+  'en/paradoxos/diarreia/',
+  'paradoxos/diarreia/jornal.en.js', 'en/legislacao-da-magia/', 'en/agentes-360x/',
   'codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-800.webp',
   'codice/assets/rmv-ficha-p18-aviso-da-fila-800.webp',
   'codice/assets/rmv-ficha-p21-resumo-na-recepcao-800.webp',

@@ -1,0 +1,10 @@
+[
+ [
+  "a.turno.toLowerCase()",
+  "({'Manhã':'Morning','Noite':'Night'}[a.turno]||a.turno).toLowerCase()"
+ ],
+ [
+  "linhas.push([r.turno,",
+  "linhas.push([({'Manhã':'Morning','Noite':'Night'}[r.turno]||r.turno),"
+ ]
+]
