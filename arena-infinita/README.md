@@ -4,7 +4,7 @@
 
 Olimpíadas Esportivas, Mágicas e Espaciais · Universo ficcional de Aldenir Rocha
 
-[Entrar na Arena Infinita](https://arena-olimpiadas-multiverso.aldenirmed.chatgpt.site/) · [Conhecer os atletas](https://arena-olimpiadas-multiverso.aldenirmed.chatgpt.site/#personagens) · [Descobrir as dez novas obras](https://arena-olimpiadas-multiverso.aldenirmed.chatgpt.site/?colecao=novas#galeria) · [Ver a galeria](https://arena-olimpiadas-multiverso.aldenirmed.chatgpt.site/#galeria)
+[Entrar na Arena Infinita](https://aldenirfilho.github.io/realmetaverso/arena-infinita/dist/) · [Conhecer os atletas](https://aldenirfilho.github.io/realmetaverso/arena-infinita/dist/#personagens) · [Descobrir as dez novas obras](https://aldenirfilho.github.io/realmetaverso/arena-infinita/dist/?colecao=novas#galeria) · [Ver a galeria](https://aldenirfilho.github.io/realmetaverso/arena-infinita/dist/#galeria)
 
 O Circuito Astra reúne os 12 atletas de Terra, Arcana e Cosmos em uma temporada simulada de seis provas. O acesso é gratuito, sem anúncios ou cadastro. As simulações acontecem no navegador.
 
