@@ -1,0 +1,28 @@
+360 X Sobral–Ceará · Plano D | Proyecto Piloto 1 del Realmetaverso
+Memória do Acaraú — guía para otras ciudades · Edición 2.0
+
+Propuesta de participación voluntaria. Cada comunidad decide si quiere empezar, cómo y cuándo.
+
+La pregunta
+¿Puede otra persona recuperar una copia sin internet y confirmar el título, la autoría y la procedencia? Usen un material ficticio o autorizado. Excluyan datos personales, domicilios privados y documentos sensibles.
+
+Prueba en pareja · 20 minutos
+5 min — Elijan un material y confirmen el permiso de uso y copia.
+10 min — Anoten el título, la autoría, la procedencia y cómo encontrar la segunda copia sin conexión.
+5 min — Intercambien los papeles. La otra persona busca la copia mediante la ficha y verifica los tres datos. Anoten las dudas.
+
+Una vez decidido el inicio
+30 días — Asignar una persona responsable, catalogar cinco materiales autorizados y probar la recuperación de uno.
+90 días — Si hay recursos y condiciones de acceso, hacer un taller de una hora con seis a diez adultos en parejas.
+365 días — Tras un máximo de cuatro ciclos, decidir si conviene ajustar, ampliar, mantener o cerrar.
+
+Ficha en blanco
+Ciudad y país ______________  Fecha __________  Etapa __________
+Parejas participantes ______  Recuperaciones correctas ______
+Tasa = recuperaciones correctas / parejas participantes × 100. Si no hay parejas, dejar en blanco. Contar un máximo de un acierto por pareja.
+Coste y moneda ______  Minutos del equipo ______
+Barreras, fallos y ajustes ________________________________________
+Próxima decisión y motivos ________________________________________
+
+Para replicar la prueba, adaptar el idioma, elegir un archivo local y revisar permisos, accesibilidad, privacidad y mantenimiento. Escuchar a los participantes y repetir la prueba antes de decidir. Compartir solo resultados agregados y modelos en blanco.
+https://aldenirfilho.github.io/realmetaverso/plano-d/sobral/

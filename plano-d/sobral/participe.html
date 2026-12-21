@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Participe · 360 X SOBRAL–CEARÁ</title>
+  <meta name="description" content="Envie sua ideia para Sobral: formulário curto, anônimo se quiser, com minimização de dados e sem ataques a pessoas.">
+  <meta name="theme-color" content="#022328">
+  <meta property="og:title" content="Participe · 360 X SOBRAL–CEARÁ">
+  <meta property="og:description" content="Envie sua ideia para Sobral: formulário curto, anônimo se quiser, com minimização de dados e sem ataques a pessoas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/plano-d/sobral/participe.html">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="img/simbolo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="sobral.css">
+  <noscript><style>.topo{position:relative}.topo .menu-btn{display:none}.topo .menu{display:block}</style></noscript>
+  <link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/plano-d/sobral/participe.html">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="wrap topo-in">
+      <a class="marca" href="./" aria-label="360 X Sobral–Ceará, início">
+        <img src="img/simbolo.png" alt="" width="48" height="48">
+        <span>360 X<strong>Sobral–Ceará</strong></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-ico" aria-hidden="true"></span> Menu</button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="propostas.html">Propostas</a></li>
+          <li><a href="debates.html">Debates</a></li>
+          <li><a href="dados.html">Dados</a></li>
+          <li><a href="metodo.html">Método</a></li>
+          <li><a href="canal.html">Canal</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="participe.html" aria-current="page">Participe</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="wrap">
+
+    <section class="hero hero-int">
+      <p class="chip">✉️ Envie sua ideia</p>
+      <h1>Você tem uma ideia melhor — ou já faz isso de outro jeito?</h1>
+      <p class="lead">Preencha os campos abaixo. O formulário monta uma <strong>Ficha de Ideia</strong> em texto, que você pode copiar e enviar. Nada é enviado automaticamente e nenhum dado fica gravado neste site. Pode ser anônimo.</p>
+    </section>
+
+    <section class="grid-2">
+      <form class="card form" id="form-ideia" novalidate>
+        <h2>Ficha de Ideia</h2>
+        <label for="i-pilar">Pilar</label>
+        <select id="i-pilar" required>
+          <option value="">Escolha…</option>
+          <option>🏥 Saúde</option><option>🎓 Educação</option><option>💼 Trabalho</option>
+          <option>🏙️ Cidade</option><option>🗳️ Cidadania</option><option>🎭 Cultura e convivência</option>
+        </select>
+
+        <label for="i-situacao">Qual é a situação hoje? <span class="mini">(o que você observa — sem nomes de pessoas)</span></label>
+        <textarea id="i-situacao" rows="3" required></textarea>
+
+        <label for="i-ideia">Sua ideia, em até 5 frases</label>
+        <textarea id="i-ideia" rows="4" required></textarea>
+
+        <label for="i-local">Bairro ou distrito <span class="mini">(opcional)</span></label>
+        <input id="i-local" type="text" autocomplete="off">
+
+        <label for="i-degrau">Custo estimado</label>
+        <select id="i-degrau">
+          <option value="0">0 · custo zero</option>
+          <option value="1">1 · melhor uso do que já existe</option>
+          <option value="2">2 · parceria sem custo público</option>
+          <option value="3">3 · recurso externo já disponível</option>
+          <option value="4">4 · gasto novo (só como opção para debate)</option>
+          <option value="?">não sei</option>
+        </select>
+
+        <label for="i-medir">Como saber se deu certo? <span class="mini">(1 a 3 sinais simples)</span></label>
+        <textarea id="i-medir" rows="2"></textarea>
+
+        <label for="i-ajuda">Quem pode ajudar? <span class="mini">(opcional — instituições, não pessoas)</span></label>
+        <input id="i-ajuda" type="text" autocomplete="off">
+
+        <label for="i-nome">Nome ou apelido <span class="mini">(opcional — pode ser anônimo)</span></label>
+        <input id="i-nome" type="text" autocomplete="off">
+
+        <label for="i-contato">Contato para devolutiva <span class="mini">(opcional; usado só para responder você)</span></label>
+        <input id="i-contato" type="text" autocomplete="off">
+
+        <label class="chk"><input id="i-regras" type="checkbox" required> Li as <a href="privacidade.html">Regras da Praça</a> e não incluí dados de terceiros nem ataques a pessoas.</label>
+        <label class="chk"><input id="i-publicar" type="checkbox" required> Autorizo a publicação da ideia, de forma anônima ou com o nome informado, após revisão.</label>
+
+        <div class="cta">
+          <button class="btn" type="submit">Gerar ficha</button>
+          <button class="btn btn-2" type="reset">Limpar</button>
+        </div>
+        <p class="mini" id="form-msg" aria-live="polite"></p>
+      </form>
+
+      <div class="card">
+        <h2>Sua ficha</h2>
+        <textarea id="saida" rows="16" readonly aria-label="Ficha gerada" placeholder="A ficha aparece aqui depois de “Gerar ficha”."></textarea>
+        <div class="cta">
+          <button class="btn" type="button" id="btn-copiar" disabled>Copiar ficha</button>
+          <a class="btn btn-2" id="btn-email" href="#" hidden>Enviar por e-mail</a>
+        </div>
+        <p class="mini" id="canal-envio"></p>
+        <h3>O que acontece depois</h3>
+        <ol class="compromissos">
+          <li>Lemos a ideia e conferimos as Regras da Praça.</li>
+          <li>Se houver dados a apurar, marcamos como <em>a apurar</em> — não inventamos.</li>
+          <li>A ideia entra no catálogo como 💡 Ideia, com crédito ao nome informado ou anônima.</li>
+          <li>Se avançar, vira Ficha Padrão e pode ser colocada à disposição de quem pode ajudar — como contribuição, sem cobrança.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="card card-suave">
+      <h2>Também participam</h2>
+      <p><strong>Servidores e gestores:</strong> podem enviar o que já funciona (“o que já existe”) e o que gostariam de testar. <strong>Instituições citadas</strong> em qualquer proposta têm espaço de manifestação publicado na íntegra. <strong>Universidades e associações:</strong> podem propor pilotos e ajudar a desenhar indicadores. Governos são parceiros, não adversários.</p>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap rodape-in">
+      <p><strong>360 X SOBRAL–CEARÁ</strong> · Entender a cidade. Conectar pessoas. Construir soluções.</p>
+      <p class="mini">Iniciativa cívica, educativa, independente, apartidária e não eleitoral. Não é órgão público, partido, candidatura, emissora nem representante de instituição. Edição com apoio de inteligência artificial. As ilustrações são conceituais. Propostas e dados dependem de revisão humana.</p>
+      <ul class="rodape-links">
+        <li><a href="./#piloto">Projeto Piloto 1</a></li>
+        <li><a href="./#expansao">Expansão mundial</a></li>
+        <li><a href="../">Plano D</a></li>
+        <li><a href="../realmetaverso/">Realmetaverso</a></li>
+        <li><a href="correcoes.html">Correções</a></li>
+        <li><a href="privacidade.html">Participação e privacidade</a></li>
+        <li><a href="aprendizados.html">O que tentamos, o que aprendemos</a></li>
+        <li><a href="https://github.com/aldenirfilho/PLANO-D-" rel="noopener">Projeto no GitHub</a></li>
+        <li><a href="https://aldenirfilho.github.io/NEXUS-BRASIL/" rel="noopener">360 X Brasil</a></li>
+      </ul>
+      <p class="mini">Edição 2.0 · 360 X Sobral–Ceará e Plano D são a mesma iniciativa.</p>
+    </div>
+  </footer>
+  <script src="site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "title": "PLANO D × Realmetaverso",
+  "updatedAt": "2026-11-27",
+  "relationship": "Ponte editorial de leitura entre projetos do mesmo idealizador. Não cria novo Ato nem altera as histórias dos cavaleiros.",
+  "source": {
+    "title": "Realmetaverso · Diário Oficial e Códice Vivo",
+    "author": "Aldenir Rocha de Oliveira Filho · Projeto 360X",
+    "publicUrl": "https://aldenirfilho.github.io/realmetaverso/",
+    "repository": "https://github.com/aldenirfilho/realmetaverso",
+    "readmeBlob": "28ab76e7fb13c74c53c338afdb7cd4f8c2452744",
+    "scope": "Somente páginas já públicas. Sem cópia do acervo privado, autenticação compartilhada ou sincronização automática."
+  },
+  "routes": [
+    {"number": "01", "title": "Códice Vivo", "label": "Explorar o universo", "description": "Um mapa para percorrer histórias, axiomas e princípios do universo de ficção do Projeto 360X.", "url": "https://aldenirfilho.github.io/realmetaverso/codice/"},
+    {"number": "02", "title": "Diário Oficial", "label": "Ler as publicações", "description": "Acompanhe os registros e Atos publicados pelo autor. As normas pertencem ao mundo ficcional.", "url": "https://aldenirfilho.github.io/realmetaverso/"},
+    {"number": "03", "title": "Concórdia das Tradições", "label": "Conhecer a Concórdia", "description": "Fé, respeito às diferenças e liberdade para crer ou não crer, sem coagir a participação.", "url": "https://aldenirfilho.github.io/realmetaverso/concordia/"},
+    {"number": "04", "title": "Mesa das Mensagens", "label": "Sentar à mesa", "description": "Um ponto de encontro no Códice para conhecer as mensagens e o blog conectado ao Realmetaverso.", "url": "https://aldenirfilho.github.io/realmetaverso/codice/#mesa"}
+  ],
+  "paths": [
+    {"id": "nexo", "name": "Nexo", "color": "#67e8f9", "theme": "Cooperar sem apagar as diferenças", "description": "A força de Nexo encontra as Casas dos Propósitos: uma missão comum pode reunir talentos distintos, preservando a escolha de cada pessoa.", "reading": "Casas dos Propósitos", "url": "https://aldenirfilho.github.io/realmetaverso/codice/#sociedade--soc-casas", "action": "Convide alguém a construir uma ideia com você. Pergunte como prefere participar e combine uma tarefa que caiba na rotina dos dois.", "actionLabel": "Encontrar um gesto possível", "localHref": "../index.html#participar"},
+    {"id": "raiz", "name": "Raiz", "color": "#86efac", "theme": "Defender a vida e seus habitats", "description": "A missão de Raiz conversa com a Liberdade Animal: o mundo imaginado abre espaço para refletir sobre conservação, dignidade animal e responsabilidade humana.", "reading": "Lei da Liberdade Animal", "url": "https://aldenirfilho.github.io/realmetaverso/codice/#leis--liberdade-animal", "action": "Conheça uma iniciativa de proteção da Caatinga, das matas ou do litoral. Respeite as orientações locais e escolha uma forma possível de apoiar.", "actionLabel": "Conhecer a Associação Caatinga", "localHref": "../index.html#instituicao-caatinga"},
+    {"id": "brasa", "name": "Brasa", "color": "#fb923c", "theme": "Partilhar com liberdade e clareza", "description": "Brasa aproxima a solidariedade da Lei da Doação. Aqui, a leitura inspira uma ajuda voluntária, com destinatário conferido e respeito aos próprios limites.", "reading": "Lei da Doação", "url": "https://aldenirfilho.github.io/realmetaverso/codice/#leis--lei-doacao", "action": "Confira os canais oficiais e a transparência da instituição. Contribua apenas se puder, sem comprometer suas necessidades. Ajudar com tempo e escuta também conta.", "actionLabel": "Explorar causas e transparência", "localHref": "../index.html#doacoes"},
+    {"id": "prisma", "name": "Prisma", "color": "#c4b5fd", "theme": "Pertencer e poder escolher", "description": "A jornada de Prisma encontra as equipes mistas e a escolha livre nas Casas dos Propósitos. Inclusão neurodivergente se constrói com autonomia, acessibilidade e participação.", "reading": "Casas dos Propósitos", "url": "https://aldenirfilho.github.io/realmetaverso/codice/#sociedade--soc-casas", "action": "Pergunte antes de adaptar. Ofereça uma explicação em texto, um lugar tranquilo e a possibilidade de pausar ou recusar. Deixe a pessoa escolher o que ajuda.", "actionLabel": "Conhecer a missão de Prisma", "localHref": "../cavaleiros/prisma.html#missao"},
+    {"id": "lumen", "name": "Lúmen", "color": "#ffd166", "theme": "Viver a fé com respeito", "description": "A fé em Deus que guia Lúmen encontra a Concórdia das Tradições. Esperança e cuidado podem aproximar pessoas, respeitando quem crê de outro modo ou não tem religião.", "reading": "Concórdia · Artigo 6º", "url": "https://aldenirfilho.github.io/realmetaverso/concordia/#art-6", "action": "Reserve um momento para sua fé ou reflexão. Depois, escute alguém com atenção. Acolhimento e ajuda não exigem adesão religiosa nem concordância com você.", "actionLabel": "Escolher uma leitura de reflexão", "localHref": "../index.html#biblioteca"}
+  ],
+  "limits": [
+    "Esta é uma conexão editorial, com links de navegação; não há integração de contas, APIs ou transferência de dados entre os projetos.",
+    "Personagens, poderes e leis do Realmetaverso são ficcionais. Não substituem leis vigentes, cuidados de saúde ou decisões profissionais.",
+    "Neurodivergência não determina valor, poderes, superioridade ou missão obrigatória. A participação respeita autonomia, diferenças e limites.",
+    "Ajuda é voluntária. Doações não geram promessa de ganho financeiro, cura ou recompensa espiritual. Instituições reais atuam de forma independente."
+  ]
+}
