@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Códice Mórmon 365</title>
+<meta name="claude:search" content="Aplicativo de estudo diário do Livro de Mórmon, de Doutrina e Convênios e da Pérola de Grande Valor em 365 dias. Cada dia traz a leitura com link para o texto oficial em português, versículo-chave, três conceitos, frase, missão, cartões, questões e nota. Visual verde com uma árvore da vida cujos frutos acendem a cada dia lido. Também funciona como plano de leitura anual, devocional e caderno de escrituras.">
+<meta name="theme-color" content="#0f3d33">
+<meta name="apple-mobile-web-app-title" content="Códice 365">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="description" content="Estudo diário do Livro de Mórmon, de Doutrina e Convênios e da Pérola de Grande Valor em 365 dias, com marca-texto, notas e revisão.">
+<link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/codice-mormon-365/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Caudex:wght@700&family=Lexend:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0a1f1a);--ink:light-dark(#12302a,#ecf5ef);--mut:light-dark(#4b665d,#a5c2b6);
+--pan:light-dark(#e9f3ec,#12322a);--ln:light-dark(#c5dbcd,#265245);--link:light-dark(#0f5c49,#8fe0c0);
+--verde:#0f3d33;--gold:#f2b632;--goldt:#2b1f00;--corpo:"Atkinson Hyperlegible",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--corpo);overflow-x:clip;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+body.lex{--corpo:Lexend,system-ui,sans-serif}body.g1{font-size:19px}body.g2{font-size:22px}
+h1,h2,h3{font-family:Caudex,Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,50px)}h2{font-size:27px}h3{font-size:20px}
+p{margin:0}a{color:var(--link)}ul{list-style:none;margin:0;padding:0}
+button,input,textarea,select{font:inherit;color:inherit}
+select{width:auto;max-width:100%}
+input,textarea,select{width:100%;font-size:max(16px,1em);background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:11px 13px;min-height:48px}
+textarea{min-height:104px;resize:vertical;display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 18px;border:1.5px solid var(--ln);border-radius:8px;background:none;color:inherit;text-decoration:none;font-weight:700;line-height:1.2;cursor:pointer;text-align:center}
+.bt.ouro{background:var(--gold);border-color:var(--gold);color:var(--goldt)}
+.bt[aria-pressed=true]{background:var(--verde);border-color:var(--verde);color:#fff}
+.bt:disabled{opacity:.45;cursor:default}
+.lin{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.w{max-width:1080px;margin:0 auto;padding-inline:max(18px,4vw)}
+.mut{color:var(--mut);font-size:.9em}
+/* capa do dia */
+.capa{background:var(--verde);color:#f2faf5}
+.capa .w{display:grid;gap:4px 40px;padding-block:10px 26px;align-items:center}
+.capa svg{display:block;width:100%;max-width:480px;height:auto;max-height:44vh;margin:0 auto}
+.capa .sem{color:#bfe0d0;font-size:.95em}.capa .sem a{color:inherit}
+.capa h1{margin:4px 0 8px}
+.capa .ref{font-size:1.15em;font-weight:700;color:#ffdf8f;margin-bottom:14px}
+.capa .bt{border-color:#5d9180}
+.capa .dois{margin-top:14px;color:#d9eee4}.capa .dois a{color:#ffdf8f;font-weight:700}
+@media(min-width:760px){.capa .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-block:28px}.capa svg{order:2;max-height:400px}}
+/* corpo do dia */
+.dia{display:grid;gap:34px;padding-block:30px}
+.dia h2{margin-bottom:14px}
+.tres{display:grid;gap:0;border-top:1.5px solid var(--ln)}
+.tres li{padding:14px 0;border-bottom:1.5px solid var(--ln)}
+.tres b{display:block;font-size:1.08em}
+@media(min-width:760px){.tres{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border:0}.tres li{border:0;border-top:3px solid var(--gold);padding-top:12px}}
+.frase{font:700 clamp(23px,3.6vw,32px)/1.25 Caudex,Georgia,serif;text-wrap:balance}
+.miss{display:grid;grid-template-columns:32px minmax(0,1fr);gap:14px;align-items:start;background:var(--pan);border-radius:12px;padding:18px;cursor:pointer}
+.miss input{width:30px;height:30px;min-height:0;margin:2px 0 0;accent-color:#1f7a5c;padding:0}
+.miss b{display:block}
+.fix{background:var(--pan);border-radius:12px;padding:18px}
+.fix .lin{margin-bottom:14px}
+.cartao{display:grid;place-content:center;width:100%;min-height:170px;padding:20px;background:var(--verde);color:#fff;border:0;border-radius:10px;text-align:center;cursor:pointer;font-size:1.12em;line-height:1.4}
+.cartao.v{background:var(--gold);color:var(--goldt)}
+.cartao small{display:block;margin-top:10px;opacity:.85;font-size:14px}
+.q{margin-bottom:22px}.q p{font-weight:700;margin-bottom:8px}
+.q button{display:block;width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:11px 14px;min-height:48px;margin-top:8px;cursor:pointer;line-height:1.35}
+.q .ok{background:#1f7a5c;border-color:#1f7a5c;color:#fff}.q .no{background:#a8322a;border-color:#a8322a;color:#fff}
+.sig{display:flex;gap:10px;margin:0 0 12px}.sig b{flex:none;width:56px;height:56px;display:grid;place-items:center;background:var(--verde);color:#ffdf8f;border-radius:50%;font:700 28px/1 Caudex,serif}
+details{border-top:1.5px solid var(--ln)}details:last-of-type{border-bottom:1.5px solid var(--ln)}
+summary{cursor:pointer;padding:14px 0;min-height:48px;font-weight:700}
+.fim{display:grid;gap:12px}.fim .ouro{min-height:58px;font-size:1.1em}
+.par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+/* marca-texto */
+.hl1{background:light-dark(#ffe89a,#665200)}.hl2{background:light-dark(#c4eccb,#1d5634)}.hl3{background:light-dark(#ffd0e6,#6b2a4c)}.hl4{background:light-dark(#c9e1ff,#20497a)}
+[data-h]{border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.tres li[class*=hl],.nt p[class*=hl]{padding-inline:10px}.frase[class*=hl]{padding:6px 10px}.miss span[class*=hl]{padding:2px 6px}
+body.pen [data-h]{cursor:pointer}
+.pens button{flex:none;width:48px;height:48px;border-radius:50%;border:2px solid var(--ln);padding:0;cursor:pointer}
+.pens button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:3px}
+.pens .p5{width:auto;border-radius:8px;padding:0 14px;background:none;font-weight:700}
+#vf input{flex:1 1 150px;width:auto}
+.vl{margin-top:12px}.vl li{display:flex;align-items:center;border-radius:8px;padding:0 12px;min-height:44px}.vl a{color:inherit;font-weight:700}
+.vl button{width:40px;height:44px;margin-right:-10px;border:0;background:none;font-size:22px;line-height:1;cursor:pointer}
+.nt p[class*=hl]{margin-top:6px;padding-block:4px}
+/* demais telas */
+.tela{padding-block:28px;display:grid;gap:22px}
+.obra{display:grid;gap:6px}.bar{height:14px;border-radius:7px;background:var(--pan);overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
+.ds a{display:grid;grid-template-columns:44px minmax(0,1fr) 26px;gap:12px;align-items:center;padding:9px 0;min-height:52px;color:inherit;text-decoration:none;border-top:1px solid var(--ln)}
+.ds .n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--pan);font-weight:700;font-size:15px}
+.ds .f .n{background:var(--gold);color:var(--goldt)}
+.ds b{display:block;line-height:1.25}.ds .f span:last-child::after{content:"✓";font-weight:700}
+.sm summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;font-weight:400}.sm summary b{display:block;line-height:1.25}
+.rts{display:grid;gap:0 36px}@media(min-width:760px){.rts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;background:var(--verde);color:#fff;border-radius:12px;padding:18px}
+.nums b{display:block;font:700 clamp(30px,8vw,46px)/1 Caudex,serif;color:#ffdf8f}.nums span{font-size:15px}
+.nt{border-top:1.5px solid var(--ln);padding:12px 0}.nt p{white-space:pre-wrap;overflow-wrap:anywhere}
+nav{position:fixed;inset:auto 0 0;z-index:9;background:var(--verde);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav div{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:640px;margin:0 auto}
+nav a{display:grid;justify-items:center;gap:3px;padding:9px 2px 8px;color:#c4dfd3;text-decoration:none;font:400 13px/1.2 "Atkinson Hyperlegible",sans-serif}
+nav a[aria-current]{color:#ffdf8f;font-weight:700}
+nav svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#aviso{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);background:var(--gold);color:var(--goldt);font-weight:700;border-radius:8px;padding:12px 18px;z-index:10;visibility:hidden}
+#aviso.on{visibility:visible}
+footer{border-top:1.5px solid var(--ln);padding-block:20px;font-size:15px;color:var(--mut)}footer p+p{margin-top:8px}
+</style>
+</head>
+<body>
+<main id="app"><div class="w tela"><h1>Códice Mórmon 365</h1><p>Abrindo o plano do ano…</p></div></main>
+<footer><div class="w">
+<p>As leituras abrem na edição oficial em português, no site de A Igreja de Jesus Cristo dos Santos dos Últimos Dias. Este códice é um projeto pessoal de estudo, sem vínculo com a Igreja.</p>
+<p>Conceitos, frases, missões e curiosidades são comentário de estudo, não escritura.</p>
+<p>Parte do <a href="https://aldenirfilho.github.io/realmetaverso/">Realmetaverso</a>, do Projeto 360X.</p>
+</div></footer>
+<nav aria-label="Seções"><div id="abas"></div></nav>
+<div id="aviso" role="status" aria-live="polite"></div>
+<script>
+{
+const SEM=[
+["Leí: sair antes da queda", "Uma família troca a casa por uma tenda e uma promessa.", "O texto situa o começo no primeiro ano de Zedequias, rei de Judá, por volta de 597 a.C. Uma crônica babilônica preservada em argila registra a tomada de Jerusalém naquele mesmo período.", 7],
+["A visão de Néfi", "Quem pergunta recebe o sonho por dentro.", "A visão da árvore ganha aqui uma chave de leitura símbolo por símbolo. Árvores sagradas são comuns na arte do antigo Oriente Próximo, e o tema aparece da Assíria ao Egito.", 7],
+["Deserto, arco e navio", "Construir o que nunca se viu, com quem não acredita.", "Eruditos do movimento associam o lugar chamado Naom (1 Néfi 16:34) a inscrições do Iêmen com as letras NHM, datadas de antes de Cristo. Outros pesquisadores consideram a ligação incerta.", 7],
+["Leí se despede", "As últimas palavras de um pai e a oração de um filho cansado.", "O discurso de 2 Néfi 2 é uma das passagens mais filosóficas do livro: oposição, arbítrio e alegria em um só argumento. O chamado Salmo de Néfi está no capítulo 4, versos 15 a 35.", 7],
+["Jacó, Isaías e a expiação", "A morte vencida, o juízo e o consolo.", "Os capítulos 12 a 24 de 2 Néfi reproduzem Isaías 2 a 14 com variações. Como a crítica bíblica data partes de Isaías em épocas diferentes, esses blocos são muito debatidos.", 7],
+["O Santo de Israel", "Isaías no coração do livro e as advertências de Néfi.", "2 Néfi 27 dialoga com Isaías 29, o livro selado. Os santos dos últimos dias ligam a passagem ao episódio de Martin Harris e do professor Charles Anthon, em 1828.", 7],
+["Porta, caminho e a coragem de Jacó", "Do batismo de Cristo à denúncia do orgulho.", "Jacó 2 condena de forma direta as muitas esposas entre os nefitas, com uma ressalva no verso 30. Esse trecho é lido até hoje ao lado de Doutrina e Convênios 132.", 7],
+["A oliveira e os guardiões do registro", "Paciência de jardineiro e memória passada de mão em mão.", "A alegoria de Jacó 5 é o capítulo mais longo do Livro de Mórmon, com 77 versos. Romanos 11 também usa a oliveira brava enxertada para falar de Israel e das nações.", 7],
+["O discurso do rei Benjamim", "Um rei que trabalha com as próprias mãos.", "Estudiosos do movimento compararam a reunião de Mosias 2 a 6 com festas israelitas como a dos Tabernáculos, por causa das tendas voltadas para o templo. É uma hipótese literária, sem consenso externo.", 7],
+["Lími, Zênife e o rei Noé", "Boas intenções, tributos e um profeta incômodo.", "A história em Mosias dá saltos no tempo: o relato de Zênife (9 a 22) é um livro dentro do livro. Montar uma linha do tempo simples ajuda muito neste trecho.", 7],
+["Abinádi, Alma e as águas de Mórmon", "Uma palavra que parecia perdida converte um homem só.", "Mosias 14 traz Isaías 53, o servo sofredor. No judaísmo a passagem costuma ser lida como figura de Israel; no cristianismo, como anúncio de Jesus.", 7],
+["Alma pai, Alma filho", "Fardos leves e um choque que acorda.", "O relato da conversão de Alma filho aparece três vezes: Mosias 27, Alma 36 e Alma 38. Alma 36 é o exemplo clássico proposto por John W. Welch de quiasmo, uma estrutura em espelho.", 7],
+["Alma: justiça, orgulho e novo nascimento", "Um juiz deixa o tribunal para cuidar de gente.", "Alma é o livro mais longo do Livro de Mórmon: 63 capítulos, quase um terço do total. Os livros de Mosias e Alma cobrem períodos parecidos com ritmos bem diferentes.", 7],
+["Amonia e a dupla inesperada", "Alma volta à cidade que o expulsou e encontra uma mesa posta.", "As unidades de prata e ouro em Alma 11 formam um sistema em que cada medida é o dobro da anterior ou a soma delas. É um dos trechos preferidos de quem gosta de números.", 7],
+["Fogo, cura e os rebanhos do rei", "Perguntas sem resposta e serviço sem discurso.", "Amon passa a maior parte da sua missão servindo antes de pregar. Só entre Alma 17 e 19, \"servo\" e \"servos\" aparecem cerca de trinta vezes no texto em inglês.", 7],
+["Irmãos de missão e um povo que enterra as armas", "Do palácio ao campo onde ninguém revida.", "Os anti-néfi-leítas enterram as espadas e se recusam a lutar. O episódio é citado em debates sobre pacifismo dentro e fora do movimento.", 7],
+["Refugiados, Corior e a semente", "Acolher, debater e experimentar.", "Alma 32 propõe um teste: plantar, observar e avaliar. Leitores com formação científica costumam notar a semelhança com um experimento, embora a hipótese aqui seja vivida e não medida.", 7],
+["Oração, misericórdia e carta aos filhos", "Orar em qualquer lugar e contar a própria queda.", "Em Alma 36 as palavras se organizam em espelho, e o centro é o nome de Jesus Cristo. Críticos do quiasmo argumentam que a simetria exige escolhas do leitor.", 7],
+["Cartas aos filhos e o estandarte", "Três filhos, três tons, e a guerra que chega.", "Alma fala mais tempo com Coriânton, o filho que errou, do que com os outros dois. São quatro capítulos de conversa, de 39 a 42.", 7],
+["Morôni e as fortificações", "Liberdade escrita num pano rasgado.", "Existem dois Morônis no livro: o capitão de Alma 43 a 63 e o profeta que encerra o registro, filho de Mórmon. São separados por cerca de 450 anos.", 7],
+["Guerra por dentro e por fora", "Quando a divisão interna faz o trabalho do inimigo.", "Os capítulos de guerra ocupam boa parte de Alma 43 a 62. Hugh Nibley, veterano da Segunda Guerra e estudioso SUD, insistia que eles descrevem a guerra sem romantizá-la.", 7],
+["Helamã e os jovens guerreiros", "Cartas do front, fome e mães que ensinaram.", "Os jovens de Helamã começam com dois mil e recebem mais sessenta. Alma 57:25 diz que todos foram feridos e nenhum morreu, algo que o próprio Helamã trata como espantoso.", 7],
+["Indignação, resposta e reconstrução", "Uma carta injusta, uma réplica generosa e o fim da guerra.", "A resposta de Paorã em Alma 61 é um dos melhores exemplos do livro de como receber uma acusação injusta. Ele tinha razão e escolheu não usar isso contra Morôni.", 7],
+["Helamã: ladrões secretos e a rocha", "O perigo que cresce em silêncio e o alicerce que não cede.", "Os ladrões de Gadiânton agem por pactos secretos. Alguns leitores ligam o tema ao antimaçonismo dos anos 1820 em Nova York; estudiosos SUD contestam essa leitura.", 7],
+["Néfi no jardim e o ciclo do orgulho", "Um crime revelado, uma fome pedida e uma lição repetida.", "Helamã 12 é um comentário do próprio editor. É ali que o chamado ciclo do orgulho, muito usado em aulas SUD, aparece descrito com mais clareza.", 7],
+["Samuel, o lamanita", "O estrangeiro no muro anuncia a luz.", "Samuel é o único profeta lamanita com um longo discurso no livro. Em 3 Néfi 23 Jesus manda acrescentar ao registro um cumprimento da profecia dele que tinha ficado de fora.", 7],
+["3 Néfi: a noite clara e a grande crise", "Do sinal do nascimento ao colapso social.", "Em 3 Néfi 1 os crentes têm data marcada para morrer se o sinal não vier. A tensão narrativa se resolve com um pôr do sol sem escuridão.", 7],
+["A luz desce em Abundância", "Das trevas ao Sermão no templo.", "O sermão de 3 Néfi 12 a 14 é paralelo a Mateus 5 a 7, com diferenças como a ausência de referências a Roma. Os críticos veem dependência da Bíblia King James; os crentes, o mesmo Mestre repetindo o ensino.", 7],
+["O Cristo entre as crianças", "Outras ovelhas, lágrimas e pão.", "3 Néfi 17 traz um detalhe raro: o texto diz que a oração de Jesus não pôde ser escrita. O silêncio do registro faz parte da cena.", 7],
+["Os três que ficaram e os dois séculos de paz", "O auge e o começo do fim.", "4 Néfi resume cerca de trezentos anos em 49 versos. Os primeiros duzentos, de paz quase total, ocupam menos da metade do texto.", 7],
+["Mórmon: amar um povo que não escuta", "Um general de dezesseis anos e a tristeza que não vira cinismo.", "Mórmon recebe a missão aos dez anos e lidera exércitos no décimo sexto ano de idade, segundo Mórmon 1 e 2. O livro leva o nome de quem o editou.", 7],
+["Morôni sozinho e o irmão de Jarede", "Quem escreve sem saber se alguém vai ler.", "O livro de Éter conta a história de outro povo, os jareditas, a partir das 24 placas achadas pelo povo de Lími. Ele aparece quase no fim, embora narre o começo.", 7],
+["Reis, segredos e a fraqueza que vira força", "Os jareditas e o maior capítulo sobre fé.", "Éter 12 responde à insegurança de Morôni sobre escrever mal. O verso 27, sobre a fraqueza que se torna força, é um dos mais citados do livro.", 7],
+["As últimas páginas de Morôni", "Do ódio que se esgota à caridade que nunca falha.", "Morôni pensava ter terminado e escreveu mais dez capítulos. Morôni 10:4, a promessa de perguntar a Deus, é o convite mais usado pelos missionários.", 7],
+["Doutrina e Convênios: a voz no século XIX", "Revelações com data, endereço e gente comum.", "Doutrina e Convênios não segue uma narrativa: são revelações, cartas e declarações, quase todas de 1828 a 1844. A seção 1 foi recebida em 1831 e colocada na abertura como prefácio.", 7],
+["Primeiros chamados e a organização", "Cartas curtas, água fria e uma igreja de seis assinaturas.", "A igreja foi organizada em 6 de abril de 1830, em Fayette, Nova York, com seis membros formais para cumprir a exigência legal da época.", 7],
+["Emma, vozes concorrentes e fronteiras", "Hinos, uma pedra e o primeiro teste de liderança.", "Emma Smith recebeu na seção 25 a tarefa de selecionar hinos. O primeiro hinário saiu datado de 1835, com 90 textos e sem partituras.", 7],
+["Mudança, lei e discernimento", "Deixar Nova York e aprender a viver junto.", "A mudança para Ohio, em 1831, foi a primeira reunião geral dos santos. Em Kirtland surgiram as experiências de partilha de bens conhecidas como lei da consagração.", 7],
+["Dons, espíritos e trabalho", "Aprender a distinguir o que edifica.", "A seção 49 trata dos shakers, comunidade celibatária que dançava no culto. Alguns missionários foram enviados até eles, e a mensagem não foi aceita.", 7],
+["Ansiosamente ocupados", "Iniciativa, descanso e perdão obrigatório.", "O verso 27 da seção 58 virou lema de iniciativa entre os santos dos últimos dias: fazer o bem sem esperar ordem para tudo.", 7],
+["O reino, as famílias e a visão", "Conselhos domésticos e um céu maior do que se imaginava.", "A seção 76, de fevereiro de 1832, foi conhecida como a Visão. Alguns membros estranharam a ideia de quase todos receberem algum grau de glória.", 7],
+["Convênios, poder e corpo", "Do juramento à pequena luz em cada coisa.", "A seção 84 usa a linguagem do juramento e convênio do sacerdócio. O trecho sobre a luz que dá vida a tudo aparece na seção 88.", 7],
+["A folha de oliveira e a sabedoria do corpo", "Luz, estudo, saúde e economia doméstica.", "A seção 88 foi chamada por Joseph Smith de folha de oliveira. A Palavra de Sabedoria (seção 89) foi dada em 1833 como conselho e só no século XX virou exigência para o templo.", 7],
+["Glória, casa e perseguição", "Inteligência, templo e a pergunta sobre revidar.", "O templo de Kirtland foi dedicado em março de 1836. A comunidade que o construiu era pequena e estava endividada.", 7],
+["Conselhos, dívidas e o acampamento", "Como decidir, dever e recomeçar.", "O Acampamento de Sião marchou cerca de 1.450 km em 1834 e não recuperou as terras. Muitos líderes posteriores saíram desse grupo.", 7],
+["O templo e o amigo ferido", "Dedicação, cura e o Senhor que toma pela mão.", "A seção 110 narra a aparição de Moisés, Elias e Elias, o profeta, em 3 de abril de 1836, dia de Páscoa e período da Páscoa judaica.", 7],
+["A cadeia de Liberty e Nauvoo", "As cartas mais ternas saem da cela mais fria.", "As seções 121 a 123 vêm de uma carta escrita na cadeia de Liberty, Missouri, em março de 1839, depois de meses de inverno num porão com teto baixo.", 7],
+["Família, eternidade e temas difíceis", "Alegria pelos mortos, matéria fina e um capítulo que divide.", "A seção 132 fundamenta o casamento eterno e trata do casamento plural. A prática foi encerrada oficialmente com o Manifesto de 1890, a Declaração Oficial 1.", 7],
+["Do martírio à redenção dos mortos", "O fim da vida de Joseph e o alcance do evangelho.", "A Declaração Oficial 2, de 1978, estendeu o sacerdócio a todos os homens dignos, sem distinção de raça. Em 2013 a igreja publicou um ensaio que rejeita as antigas justificativas raciais.", 7],
+["Pérola de Grande Valor: Moisés", "O Deus que chora e o homem que descobre quem é.", "O livro de Moisés vem da revisão da Bíblia feita por Joseph Smith a partir de 1830. A Pérola de Grande Valor saiu como panfleto em Liverpool, em 1851.", 7],
+["Enoque, Noé e Abraão", "Uma cidade de um só coração e um homem que procura paz.", "Os papiros ligados ao livro de Abraão foram em parte reencontrados em 1966 no Metropolitan Museum. Egiptólogos os identificam como textos funerários; a igreja publicou um ensaio sobre as diferentes explicações.", 7],
+["Estrelas, bosque e a última página", "Do céu de Abraão ao menino de catorze anos.", "Existem vários relatos da Primeira Visão feitos por Joseph Smith, de 1832 a 1842, com ênfases diferentes. O da Pérola de Grande Valor foi iniciado em 1838.", 7],
+["Encerramento: treze frases", "O ano termina com um resumo e um recomeço.", "As Regras de Fé vêm da carta a John Wentworth, editor de um jornal de Chicago, publicada em 1842. São treze frases curtas.", 1]
+];
+const LIV={"1N": ["1 Néfi", "bofm", "1-ne"], "2N": ["2 Néfi", "bofm", "2-ne"], "JC": ["Jacó", "bofm", "jacob"], "EN": ["Enos", "bofm", "enos"], "JR": ["Jarom", "bofm", "jarom"], "OM": ["Ômni", "bofm", "omni"], "WM": ["Palavras de Mórmon", "bofm", "w-of-m"], "MS": ["Mosias", "bofm", "mosiah"], "AL": ["Alma", "bofm", "alma"], "HE": ["Helamã", "bofm", "hel"], "3N": ["3 Néfi", "bofm", "3-ne"], "4N": ["4 Néfi", "bofm", "4-ne"], "MR": ["Mórmon", "bofm", "morm"], "ET": ["Éter", "bofm", "ether"], "MO": ["Morôni", "bofm", "moro"], "DC": ["Doutrina e Convênios", "dc-testament/dc", ""], "OD": ["Declaração Oficial", "dc-testament/od", ""], "PM": ["Moisés", "pgp", "moses"], "AB": ["Abraão", "pgp", "abr"], "JM": ["Joseph Smith—Mateus", "pgp", "js-m"], "JH": ["Joseph Smith—História", "pgp", "js-h"], "RF": ["Regras de Fé", "pgp", "a-of-f"]};
+
+const ROTAS=[
+["Comecei agora","Onze dias para conhecer o fio principal dos três livros.",[362,3,7,59,91,119,124,193,198,235,238]],
+["Quero ir direto a Jesus","Do servo sofredor ao Mestre entre as crianças.",[71,91,193,194,195,196,197,198,199,206,266,286]],
+["Estou sem energia","Ritmo, descanso e fardos que ficam mais leves.",[62,79,27,244,276,289,299,307]],
+["Estou com medo ou ansioso","Companhia no cerco, na travessia e na espera.",[35,195,224,242,260,277,323,361]],
+["Estou de luto","Perda sem pressa e esperança sem fingimento.",[29,114,129,190,216,325,341,342]],
+["Errei e quero recomeçar","Queda, conserto e perdão repetido.",[25,52,81,82,128,131,275,318]],
+["Reconhecer golpe e lábia","Lisonja, pressa, segredo e dinheiro fácil no texto.",[53,66,85,95,138,185,226,271,319]],
+["Dinheiro, dívida e partilha","Reserva, prestação de contas e limite.",[47,186,249,272,284,311,312,322,328]],
+["Família e casa","Pais, mães, filhos, irmãos e a paz de dentro.",[5,22,48,58,126,128,151,257,282,349]],
+["Preciso de coragem","O próximo passo de quem não via o caminho inteiro.",[3,15,68,147,222,258,332,350]],
+["Enfrento uma injustiça","Denúncia, documentos e recusa da vingança.",[33,40,188,218,305,308,326]],
+["Corpo e saúde","Cura, remédio, sono e limite.",[91,100,137,62,264,299,300]],
+["Fé que estuda","Perguntar, testar, aprender e guardar.",[14,30,118,243,246,297,302,333,334]],
+["Trechos difíceis, sem fugir","Violência, raça, casamento plural e mudanças oficiais.",[4,26,48,87,99,237,295,336,343]]];
+const OBRAS=[["Livro de Mórmon",1,238],["Doutrina e Convênios",239,343],["Pérola de Grande Valor",344,365]];
+const ABAS=[["hoje","Hoje",'<path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/>'],["plano","Plano",'<path d="M5 6h.01M5 12h.01M5 18h.01M10 6h10M10 12h10M10 18h10"/>'],["rotas","Rotas",'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>'],["busca","Busca",'<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/>'],["caderno","Caderno",'<path d="M4 20l1-4L16 5l3 3L8 19zM13.5 7.5l3 3"/>']];
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],app=$('#app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lim=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const CH='codice-mormon-365';
+let D=[],R={},U={g:0,lex:0},nuvem=null,estado='local',voz=null,tAv;
+/* R[n] = {f:lido, m:missão, n:nota, q:acertos, c:caixa de revisão, p:próxima revisão (dia), t:carimbo} */
+const limpo=x=>{const o={};if(!x||typeof x!=='object')return null;for(const k of['f','m','q','c','p','t'])if(Number.isFinite(x[k]))o[k]=x[k];if(typeof x.h==='string'&&/^[0-4]{5}$/.test(x.h))o.h=x.h;if(typeof x.v==='string'&&/^[\d:~|-]{0,400}$/.test(x.v))o.v=x.v;if(typeof x.n==='string')o.n=x.n.slice(0,20000);return o.t?o:null};
+const juntar=(n,x)=>{const o=limpo(x);n=+n;if(!o||!Number.isInteger(n)||n<1||n>365)return false;const l=R[n];if(l&&l.t>=o.t){R[n]={...o,...l};return false}R[n]={...l,...o};return true};
+try{const s=JSON.parse(localStorage.getItem(CH)||'{}');for(const n in s.r||{})juntar(n,s.r[n]);Object.assign(U,s.u||{})}catch(e){}
+const gravar=()=>{try{localStorage.setItem(CH,JSON.stringify({r:R,u:U}));return true}catch(e){return false}};
+const avisar=t=>{const a=$('#aviso');a.textContent=t;a.classList.add('on');clearTimeout(tAv);tAv=setTimeout(()=>a.classList.remove('on'),2600)};
+const fila=new Map();
+const enviar=n=>{if(!nuvem)return;const antes=fila.get(n)||Promise.resolve();const p=antes.then(()=>nuvem.doc('d'+n).set({...R[n]})).then(()=>{estado='nuvem'},()=>{estado='erro'}).then(pintarEstado);fila.set(n,p)};
+const mudar=(n,o)=>{R[n]={...R[n],...o,t:Math.max(Date.now(),(R[n]?.t||0)+1)};const ok=gravar();enviar(n);if(!ok&&!nuvem)avisar('Este navegador não deixou salvar. Copie sua nota antes de sair.')};
+const lido=n=>!!R[n]?.f,hoje=()=>{const i=D.findIndex((_,i)=>!lido(i+1));return i<0?365:i+1},total=()=>D.filter((_,i)=>lido(i+1)).length;
+const diaNum=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
+const url=([k,c,a,b])=>{const [,vol,sl]=LIV[k];return `https://www.churchofjesuschrist.org/study/scriptures/${vol}/${sl?sl+'/':''}${c}?lang=por`+(a?`&id=p${a}${b&&b!==a?'-p'+b:''}#p${a}`:'')};
+const SO=['EN','JR','OM','WM','JM','RF'];
+const rotulo=(t,a,b)=>LIV[t[0]][0]+' '+(SO.includes(t[0])?'':t[1]+':')+a+(b>a?'–'+b:'');
+/* versículos marcados: "índice da leitura:de-até~cor", separados por | */
+const chips=(n,tirar)=>(R[n]?.v||'').split('|').map((x,i)=>{const m=x.match(/^(\d+):(\d+)-(\d+)~([1-4])$/),t=m&&D[n-1].r[+m[1]];if(!t)return '';const r=rotulo(t,+m[2],+m[3]);return `<li class="hl${m[4]}"><a href="${url([t[0],t[1],+m[2],+m[3]])}" target="_blank" rel="noopener">${r}</a>${tirar?`<button data-x="${i}" aria-label="Remover ${r}">×</button>`:''}</li>`}).join('');
+let pena=0;
+const nomeCap=([k,c,a,b])=>{const so=SO.includes(k);return LIV[k][0]+(so?'':' '+c)+(a?`:${a}–${b}`:'')};
+/* árvore: 365 frutos em espiral, do centro para fora */
+const arvore=n=>{let f='';for(let i=0;i<365;i++){const r=Math.sqrt((i+.5)/365),t=i*2.39996,x=(200+182*r*Math.cos(t)).toFixed(1),y=(132+118*r*Math.sin(t)).toFixed(1),k=i+1;
+f+=k===n?`<circle cx="${x}" cy="${y}" r="9" fill="#f2b632" stroke="#0f3d33" stroke-width="2.5"/>`:`<circle cx="${x}" cy="${y}" r="${lido(k)?5.6:4.2}" fill="${lido(k)?'#fff':'#4c9a78'}"/>`}
+const g=total();return `<svg viewBox="0 0 400 322" role="img" aria-label="Árvore da vida com ${g} de 365 frutos acesos">
+<g fill="#1a5646"><circle cx="90" cy="142" r="78"/><circle cx="146" cy="82" r="78"/><circle cx="246" cy="78" r="76"/><circle cx="312" cy="138" r="78"/><circle cx="200" cy="162" r="96"/></g>
+<g fill="none" stroke="#c98f3c" stroke-linecap="round"><path stroke-width="20" d="M200 300C197 266 204 240 200 206"/><path stroke-width="9" d="M200 222C176 186 128 178 92 146M201 214C226 180 274 176 312 140M200 212C196 168 176 118 150 80M201 212C206 164 230 112 250 76"/></g>
+<path fill="#c98f3c" d="M150 306C180 300 188 286 190 262h21c2 24 12 38 42 44z"/>${f}
+<rect x="20" y="304" width="360" height="6" rx="3" fill="#2f6a58"/><rect x="20" y="304" width="${(360*g/365).toFixed(1)}" height="6" rx="3" fill="#f2b632"/></svg>`};
+const linha=n=>{const d=D[n-1];return `<a href="#dia-${n}" class="${lido(n)?'f':''}"><span class="n">${n}</span><span><b>${d.t}</b><span class="mut">${d.l}</span></span><span>${lido(n)?'<span hidden>lido</span>':''}</span></a>`};
+/* sorteio estável por dia */
+const sorte=s=>()=>{s=(s*16807)%2147483647;return s/2147483647};
+const mex=(a,r)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const questoes=n=>{const d=D[n-1],r=sorte(n*7919+17),ot=(k,f)=>{const s=new Set();while(s.size<k){const m=Math.floor(r()*365);if(m!==n-1&&f(D[m]))s.add(m)}return [...s].map(m=>D[m])};
+const i=Math.floor(r()*3),p=d.sab.split(' '),m=Math.ceil(p.length/2),fim=x=>{const q=x.sab.split(' ');return '… '+q.slice(Math.ceil(q.length/2)).join(' ')};
+return [[`Qual conceito de hoje é “${d.c[i][1]}”?`,d.c[i][0],[...d.c.filter((_,j)=>j!==i).map(c=>c[0]),ot(1,x=>!d.c.some(c=>c[0]===x.c[0][0]))[0].c[0][0]]],
+[`Onde se lê “${d.t}”?`,d.l,ot(3,x=>x.l!==d.l&&x.r[0][0]===d.r[0][0]||r()<.02).map(x=>x.l)],
+[`Complete a frase do dia: “${p.slice(0,m).join(' ')} …”`,fim(d),ot(3,()=>true).map(fim)]].map(([e,c,o])=>({e,c,o:mex([c,...o],r)}))};
+const INT=[1,3,7,16,35,90];
+
+function verDia(n){
+const d=D[n-1],s=SEM[d.w-1],r=R[n]||{};
+app.innerHTML=`<section class="capa"><div class="w">${arvore(n)}<div>
+<p class="sem">Dia ${n} de 365, <a href="#semana-${d.w}">semana ${d.w}</a>: ${s[0]}</p><h1>${d.t}</h1><p class="ref">${d.l}, cerca de ${d.m} min</p>
+<div class="lin">${d.r.map((x,i)=>`<a class="bt ${i?'':'ouro'}" href="${url(x)}" target="_blank" rel="noopener">${d.r.length>1?nomeCap(x):'Abrir a leitura'}</a>`).join('')}</div>
+<p class="dois">Só tem 2 minutos? Leia <a href="${url(d.kr)}" target="_blank" rel="noopener">${d.k}</a> e faça a missão. Vale como dia lido.</p></div></div></section>
+<div class="w dia">
+<section><div class="pens lin" role="group" aria-label="Marca-texto"><b>Marca-texto</b>${['amarelo','verde','rosa','azul'].map((c,i)=>`<button class="hl${i+1}" data-p="${i+1}" aria-label="Marca-texto ${c}"></button>`).join('')}<button class="p5" data-p="5">Apagar</button></div><p class="mut" id="ph" style="margin-top:8px"></p></section>
+<section><h2>Três conceitos</h2><ul class="tres">${d.c.map((c,i)=>`<li data-h="${i}" tabindex="0"><b>${c[0]}</b>${cap(c[1])}</li>`).join('')}</ul></section>
+<section><p class="frase" data-h="3" tabindex="0">${d.sab}</p><div class="lin" id="ouvir" style="margin-top:14px" hidden><button class="bt" id="falar">Ouvir o guia do dia</button></div></section>
+<section><h2>Missão do dia</h2><label class="miss"><input type="checkbox" id="missao" ${r.m?'checked':''}><span data-h="4">${d.mis}</span></label></section>
+<section><h2><label for="nota">Minha nota</label></h2><textarea id="nota" placeholder="Uma linha basta"></textarea><p class="mut" id="nst" style="margin-top:6px"></p></section>
+${d.r[0][0]==='OD'?'':`<section><h2>Versículos que marquei</h2><form id="vf" class="lin">${d.r.length>1?`<select id="vr" aria-label="Capítulo">${d.r.map((x,i)=>`<option value="${i}">${nomeCap(x)}</option>`).join('')}</select>`:''}<input id="vn" aria-label="Número do versículo" placeholder="Versículo, como 7 ou 7-9" autocomplete="off"><button class="bt">Marcar</button></form><ul id="vl" class="vl lin"></ul></section>`}
+<section><h2>Fixar</h2><div class="fix"><div class="lin" role="group" aria-label="Formas de fixar"><button class="bt" data-f="0">Cartões</button><button class="bt" data-f="1">Questões</button><button class="bt" data-f="2">Sigla</button></div><div id="fx"></div></div></section>
+<section class="fim" id="fim"></section>
+<section><details><summary>Curiosidade da semana ${d.w}</summary><p style="padding-bottom:16px">${s[2]}</p></details></section></div>`;
+const nt=$('#nota');nt.value=r.n||'';let tn;const salvaNota=()=>{clearTimeout(tn);tn=0;if((R[n]?.n||'')!==nt.value){mudar(n,{n:nt.value});$('#nst')&&($('#nst').textContent='Nota salva')}};
+nt.oninput=()=>{clearTimeout(tn);tn=setTimeout(salvaNota,500)};nt.onblur=salvaNota;sairNota=salvaNota;
+const hs=()=>(R[n]?.h||'00000').split('');
+const pintar=()=>{const h=hs();$$('[data-h]').forEach(e=>{e.className=(e.className.replace(/ ?hl\d/,'')+(+h[e.dataset.h]?' hl'+h[e.dataset.h]:'')).trim()});$$('[data-p]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.p===pena));document.body.classList.toggle('pen',!!pena);$('#ph').textContent=pena===5?'Toque em um trecho pintado para apagar a cor.':pena?'Agora toque em um conceito, na frase ou na missão. Os destaques ficam reunidos no Caderno.':'Escolha uma cor e toque no que quiser guardar.'};
+$$('[data-p]').forEach(b=>b.onclick=()=>{pena=pena===+b.dataset.p?0:+b.dataset.p;pintar()});
+const marcar=e=>{const h=hs(),c=pena===5?'0':String(pena);if(h[e.dataset.h]===c)return;h[e.dataset.h]=c;mudar(n,{h:h.join('')});pintar()};
+$$('[data-h]').forEach(e=>{e.onclick=ev=>{if(!pena||ev.target.matches('input'))return;ev.preventDefault();marcar(e)};e.onkeydown=ev=>{if(pena&&ev.target===e&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();marcar(e)}}});
+pintar();
+if($('#vf')){const verV=()=>{$('#vl').innerHTML=chips(n,1);$$('#vl button').forEach(b=>b.onclick=()=>{const a=(R[n]?.v||'').split('|');a.splice(+b.dataset.x,1);mudar(n,{v:a.join('|')});verV()})};verV();
+$('#vf').onsubmit=e=>{e.preventDefault();const m=$('#vn').value.trim().match(/^(\d{1,3})(?:\s*(?:-|–|a|e|,|\s)\s*(\d{1,3}))?$/),i=+($('#vr')?.value||0),t=d.r[i];if(!m||+m[1]<1||(m[2]&&+m[2]<+m[1])){avisar('Digite o número do versículo, como 7 ou 7-9');return}const a=+m[1],b=+(m[2]||m[1]);if(t[2]&&(a<t[2]||b>t[3])){avisar(`A leitura de hoje vai do versículo ${t[2]} ao ${t[3]}`);return}
+const l=(R[n]?.v||'').split('|').filter(Boolean),x=`${i}:${a}-${b}~${pena>0&&pena<5?pena:1}`;if(l.length>=12){avisar('Cabem 12 versículos marcados por dia');return}if(!l.some(y=>y.split('~')[0]===x.split('~')[0])){l.push(x);mudar(n,{v:l.join('|')})}$('#vn').value='';verV()}}
+$('#missao').onchange=e=>{mudar(n,{m:e.target.checked?1:0});if(e.target.checked)avisar('Missão cumprida')};
+const fim=()=>{const f=lido(n);$('#fim').innerHTML=(f?`<p><b>Dia ${n} lido.</b> ${total()} de 365 frutos acesos na árvore.</p>${n<365?`<a class="bt ouro" href="#dia-${n+1}">Ir para o dia ${n+1}</a>`:'<p class="frase">O ano se completou. Volte ao dia 1 quando quiser.</p>'}<button class="bt" id="conc">Desmarcar o dia ${n}</button>`:`<button class="bt ouro" id="conc">Concluir o dia ${n}</button>`)+`<div class="par"><a class="bt" ${n>1?`href="#dia-${n-1}"`:'hidden'}>Dia anterior</a>${f?'':`<a class="bt" ${n<365?`href="#dia-${n+1}"`:'hidden'}>Próximo dia</a>`}</div>`;
+$('#conc').onclick=()=>{const v=lido(n)?0:1;mudar(n,v?{f:1,c:R[n]?.c||0,p:R[n]?.p||diaNum()+1}:{f:0});$('.capa svg').outerHTML=arvore(n);fim();if(v)avisar(`Dia ${n} concluído`)}};fim();
+const fx=$('#fx');let k=0,v=0;
+const cs=[...d.c.map(c=>[`O que significa “${c[0]}” na leitura de hoje?`,cap(c[1])]),[`Qual é a passagem-chave de “${d.t}”?`,d.k],['Qual é a missão do dia?',d.mis]];
+const cart=()=>{fx.innerHTML=`<button class="cartao ${v?'v':''}" id="ct"><span>${cs[k][v]}</span><small>${v?'Toque para voltar':'Toque para ver a resposta'}</small></button><div class="lin" style="margin:12px 0 0;justify-content:space-between"><button class="bt" id="ca">Anterior</button><span>${k+1} de ${cs.length}</span><button class="bt" id="cp">Próximo</button></div>`;
+$('#ct').onclick=()=>{v^=1;cart();$('#ct').focus()};$('#ca').onclick=()=>{k=(k+cs.length-1)%cs.length;v=0;cart()};$('#cp').onclick=()=>{k=(k+1)%cs.length;v=0;cart()}};
+const quiz=()=>{const Q=questoes(n);let ac=0,ft=0;fx.innerHTML=Q.map((q,i)=>`<div class="q" data-i="${i}"><p>${q.e}</p>${q.o.map((o,j)=>`<button data-j="${j}">${o}</button>`).join('')}</div>`).join('')+`<p id="pl" role="status">${R[n]?.q!=null?`Último resultado: ${R[n].q} de 3`:''}</p>`;
+$$('.q',fx).forEach(el=>{const q=Q[+el.dataset.i];$$('button',el).forEach(b=>b.onclick=()=>{const c=q.o[+b.dataset.j]===q.c;$$('button',el).forEach(x=>{x.disabled=true;if(q.o[+x.dataset.j]===q.c)x.className='ok'});if(!c)b.className='no';ac+=c;if(++ft===3)mudar(n,{q:ac});$('#pl').textContent=`${ac} de ${ft} certas`})})};
+const sig=()=>{fx.innerHTML=`<div class="sig">${d.c.map(c=>`<b>${lim(c[0])[0].toUpperCase()}</b>`).join('')}</div><ul class="tres" style="display:block;border-top:1.5px solid var(--ln)">${d.c.map(c=>`<li style="border:0;border-bottom:1.5px solid var(--ln);padding:12px 0"><b>${c[0]}</b>${cap(c[1])}</li>`).join('')}</ul><p style="margin-top:14px">Imagine a cena de “${d.t}” e conte as três ideias em ordem, em voz alta, como uma história curta.</p>`};
+const aba=i=>{$$('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f==i));[cart,quiz,sig][i]()};$$('[data-f]').forEach(b=>b.onclick=()=>aba(+b.dataset.f));aba(0);ligarVoz(d)}
+let falando=false,sairNota=null;
+function ligarVoz(d){const o=$('#ouvir');if(!o||!voz||!d)return;o.hidden=false;const b=$('#falar');b.onclick=async()=>{if(falando){voz.stop();return}falando=true;b.textContent='Parar';
+try{await voz.speak([`${d.t}. Leitura: ${d.l.replace(/–/g,' a ')}.`,...d.c.map(c=>`${c[0]}: ${c[1]}.`),d.sab,`Missão do dia. ${d.mis}`].map(text=>({text,language:'pt-BR'})))}catch(e){if(e?.code==='not_granted')o.hidden=true;else if(e?.code==='rate_limited')avisar('A voz pediu uma pausa. Tente de novo em instantes.')}
+falando=false;b.textContent='Ouvir o guia do dia'}}
+
+function verPlano(w){const t=hoje();
+app.innerHTML=`<div class="w tela"><h1>Plano do ano</h1>${OBRAS.map(([o,a,b])=>{let f=0;for(let i=a;i<=b;i++)f+=lido(i);return `<div class="obra"><div class="lin" style="justify-content:space-between"><b>${o}</b><span>${f} de ${b-a+1} dias</span></div><div class="bar"><i style="width:${100*f/(b-a+1)}%"></i></div></div>`}).join('')}
+<p>Não há datas nem atraso. O próximo dia é sempre o primeiro que você ainda não leu.</p>
+<form id="ir" class="lin"><label for="irn">Ir para o dia</label><input id="irn" type="number" min="1" max="365" inputmode="numeric" style="width:110px" value="${t}"><button class="bt">Abrir</button></form>
+<div class="sm">${OBRAS.map(([o,a,b])=>`<h2 style="margin:26px 0 10px">${o}</h2>`+SEM.map((s,i)=>{const ds=D.map((d,j)=>j+1).filter(j=>D[j-1].w===i+1);if(ds[0]<a||ds[0]>b)return '';const f=ds.filter(lido).length;return `<details id="s${i+1}" ${(w||D[t-1].w)===i+1?'open':''}><summary><span><b>${i+1}. ${s[0]}</b><span class="mut">${s[1]}</span></span><span>${f}/${ds.length}</span></summary><div class="ds">${ds.map(linha).join('')}</div></details>`}).join('')).join('')}</div></div>`;
+$('#ir').onsubmit=e=>{e.preventDefault();const v=+$('#irn').value;if(v>=1&&v<=365)location.hash='dia-'+Math.round(v)};
+if(w)$('#s'+w).scrollIntoView()}
+
+function verRotas(){app.innerHTML=`<div class="w tela"><h1>Rotas</h1><p>Caminhos curtos pelo mesmo plano, para o que você está vivendo agora. Um dia lido aqui já conta no ano.</p><div class="rts sm">${ROTAS.map(([t,s,l])=>`<details><summary><span><b>${t}</b><span class="mut">${s}</span></span><span>${l.filter(lido).length}/${l.length}</span></summary><div class="ds">${l.map(linha).join('')}</div></details>`).join('')}</div></div>`}
+
+let bq='';
+function verBusca(){app.innerHTML=`<div class="w tela"><h1>Busca</h1><div><label for="bq">Tema, pessoa, livro ou capítulo</label><input id="bq" type="search" placeholder="Exemplo: perdão, Alma 32, dívida" autocomplete="off" style="margin-top:6px"></div><p id="bn" role="status"></p><div class="ds" id="bl"></div></div>`;
+const q=$('#bq');q.value=bq;const go=()=>{bq=q.value;const t=lim(bq).trim().split(/\s+/).filter(Boolean);if(!t.length){$('#bn').textContent='A busca cobre títulos, leituras, conceitos, frases, missões e suas notas.';$('#bl').innerHTML='';return}
+const ref=bq.trim().match(/^(.*\D)\s*(\d+)$/),ks=ref?Object.keys(LIV).filter(k=>lim(LIV[k][0])===lim(ref[1]).trim()||k==='DC'&&/^d ?(&|e) ?c$/.test(lim(ref[1]).trim())):[];
+const a=D.map((d,i)=>i+1).filter(n=>{const d=D[n-1];if(ks.length)return d.r.some(x=>ks.includes(x[0])&&x[1]===+ref[2]);const s=lim([d.t,d.l,d.k,d.c.flat().join(' '),d.sab,d.mis,SEM[d.w-1][0],R[n]?.n||''].join(' '));return t.every(x=>s.includes(x))});
+$('#bn').textContent=a.length?`${a.length} ${a.length>1?'dias encontrados':'dia encontrado'}`:'Nada encontrado. Tente uma palavra mais curta.';$('#bl').innerHTML=a.map(linha).join('')};q.oninput=go;go()}
+
+const txtEstado=()=>estado==='nuvem'?'Progresso e notas salvos na sua conta. Aparecem em todo aparelho em que você abrir este códice.':estado==='erro'?'Salvo neste aparelho. O envio para a sua conta falhou e será refeito quando você reabrir.':'Progresso e notas salvos neste aparelho.';
+const pintarEstado=()=>{const e=$('#est');if(e)e.textContent=txtEstado()};
+function verCaderno(){const ns=D.map((_,i)=>i+1),dq=ns.filter(n=>/[1-4]/.test(R[n]?.h||'')||R[n]?.v),dv=ns.filter(n=>lido(n)&&(R[n].p||0)<=diaNum()),nt=ns.filter(n=>R[n]?.n?.trim());
+app.innerHTML=`<div class="w tela"><h1>Caderno</h1><div class="nums"><div><b>${total()}</b><span>dias lidos</span></div><div><b>${ns.filter(n=>R[n]?.m).length}</b><span>missões cumpridas</span></div><div><b>${nt.length}</b><span>notas</span></div></div>
+<section><h2 style="margin-bottom:12px">Revisar</h2><div id="rv"></div></section>
+<section><h2 style="margin-bottom:12px">Meus destaques</h2>${dq.map(n=>{const d=D[n-1];return `<div class="nt"><a href="#dia-${n}"><b>Dia ${n}: ${d.t}</b></a>${[...(R[n].h||'')].map((c,i)=>+c?`<p class="hl${c}">${i<3?`<b>${d.c[i][0]}</b>: ${d.c[i][1]}`:i===3?d.sab:d.mis}</p>`:'').join('')}<ul class="vl lin">${chips(n)}</ul></div>`}).join('')||'<p>Em qualquer dia, escolha uma cor do marca-texto e toque no que quiser guardar. Os versículos que você marcar também aparecem aqui.</p>'}</section>
+<section><h2 style="margin-bottom:12px">Minhas notas</h2>${nt.map(n=>`<div class="nt"><a href="#dia-${n}"><b>Dia ${n}: ${D[n-1].t}</b></a><p>${esc(R[n].n)}</p></div>`).join('')||'<p>As notas que você escrever em cada dia ficam reunidas aqui.</p>'}</section>
+<section><h2 style="margin-bottom:12px">Leitura confortável</h2><div class="lin" id="aj"><button class="bt" data-g="0">Letra normal</button><button class="bt" data-g="1">Maior</button><button class="bt" data-g="2">Bem maior</button><button class="bt" id="lx">Fonte Lexend</button></div></section>
+<section><h2 style="margin-bottom:12px">Cópia de segurança</h2><p id="est">${txtEstado()}</p><div class="lin" style="margin:12px 0"><button class="bt" id="cop">Copiar tudo</button></div><label for="col">Para restaurar, cole a cópia aqui</label><textarea id="col" style="margin:6px 0 10px"></textarea><button class="bt" id="res">Restaurar</button></section></div>`;
+let i=0;const rv=$('#rv');const pas=(v)=>{if(!total()){rv.innerHTML='<p>Conclua um dia e os conceitos dele voltam aqui amanhã, depois em intervalos cada vez maiores.</p>';return}if(i>=dv.length){const px=ns.filter(n=>lido(n)&&R[n].p>diaNum()).map(n=>R[n].p-diaNum());const m=Math.min(...px);rv.innerHTML=`<p>Revisão em dia. A próxima chega ${m===1?'amanhã':`em ${m} dias`}.</p>`;return}
+const n=dv[i],d=D[n-1];rv.innerHTML=`<p style="margin-bottom:10px">${dv.length-i} para revisar hoje</p><div class="cartao ${v?'v':''}"><span>${v?d.c.map(c=>`<b>${c[0]}</b>: ${c[1]}`).join('<br>'):`Dia ${n}, “${d.t}”: quais eram os três conceitos?`}</span></div><div class="lin" style="margin-top:12px">${v?'<button class="bt" id="err">Ainda não lembro</button><button class="bt ouro" id="lem">Lembrei</button>':'<button class="bt ouro" id="mos">Ver resposta</button>'}</div>`;
+if(!v)$('#mos').onclick=()=>pas(1);else{const r=ok=>{const c=ok?Math.min((R[n].c||0)+1,INT.length-1):0;mudar(n,{c,p:diaNum()+INT[c]});i++;pas(0)};$('#lem').onclick=()=>r(1);$('#err').onclick=()=>r(0)}};pas(0);
+const aj=()=>{$$('[data-g]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.g===U.g));$('#lx').setAttribute('aria-pressed',!!U.lex)};aj();
+$$('[data-g]').forEach(b=>b.onclick=()=>{U.g=+b.dataset.g;gravar();pref();aj()});$('#lx').onclick=()=>{U.lex=U.lex?0:1;gravar();pref();aj()};
+$('#cop').onclick=async()=>{const t=JSON.stringify({codice:365,r:R});try{await navigator.clipboard.writeText(t);avisar('Cópia pronta. Cole em uma nota sua.')}catch(e){$('#col').value=t;$('#col').select();avisar('Selecione e copie o texto abaixo')}};
+$('#res').onclick=()=>{let q=0;try{const x=JSON.parse($('#col').value);if(x.codice!==365)throw 0;for(const n in x.r)if(juntar(n,x.r[n])){q++;enviar(+n)}gravar();verCaderno();avisar(q?`${q} dias restaurados`:'Tudo já estava atualizado')}catch(e){avisar('Este texto não é uma cópia do códice. Cole o texto inteiro.')}}}
+
+const pref=()=>{document.body.className=(U.lex?'lex ':'')+(U.g?'g'+U.g:'')};
+function rota(sobe){if(sairNota){const f=sairNota;sairNota=null;f()}if(falando&&voz)voz.stop();const h=location.hash.slice(1),m=h.match(/^(dia|semana)-(\d+)$/),v=m?+m[2]:0;let a='hoje';
+if(m&&m[1]==='dia'&&v>=1&&v<=365)verDia(v),a=v===hoje()?'hoje':'plano';else if(m&&m[1]==='semana'&&v>=1&&v<=53)verPlano(v),a='plano';else if(h==='plano')verPlano(),a=h;else if(h==='rotas')verRotas(),a=h;else if(h==='busca')verBusca(),a=h;else if(h==='caderno')verCaderno(),a=h;else verDia(hoje());
+$('#abas').innerHTML=ABAS.map(([i,t,p])=>`<a href="#${i}" ${i===a?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>${t}</a>`).join('');if(sobe&&!(m&&m[1]==='semana'))scrollTo(0,0)}
+addEventListener('hashchange',()=>rota(1));
+addEventListener('pagehide',()=>sairNota&&sairNota());
+addEventListener('claude:export',e=>{const l=$('.sm,.ds');if(l&&location.hash==='#plano')e.detail.setRows('.sm',D.map((d,i)=>({Dia:i+1,Título:d.t,Leitura:d.l,'Passagem-chave':d.k,Lido:lido(i+1)?'sim':'não'})))});
+
+async function ligarConta(){const c=window.claude;if(!c?.use)return;
+c.use('tts').then(t=>{if(t){voz=t;const m=location.hash.match(/^#dia-(\d+)$/);if($('#ouvir'))ligarVoz(D[(m?+m[1]:hoje())-1])}}).catch(()=>{});
+try{const [db,us]=await Promise.all([c.use('db'),c.use('user')]);if(!db||!us)return;const id=await us.id();if(!id)return;const col=db.collection('data/users/'+id);let pri=true;
+col.onSnapshot(s=>{let mud=false;const la={};s.docs.forEach(x=>{const n=+String(x.id).slice(1);const o=x.data();la[n]=o?.t||0;if(juntar(n,o))mud=true});
+if(pri&&!s.metadata?.fromCache){pri=false;nuvem=col;estado='nuvem';for(const n in R)if(R[n].t>(la[n]||0))enviar(+n)}
+if(mud){gravar();if(!document.activeElement?.matches('textarea,input'))rota(0)}pintarEstado()},()=>{estado='erro';pintarEstado()})}catch(e){}}
+
+pref();
+fetch('dias.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;rota(0);ligarConta()}).catch(()=>{app.innerHTML='<div class="w tela"><h1>O plano não abriu</h1><p>Verifique a internet e tente de novo. Suas notas continuam guardadas.</p><p><button class="bt ouro" id="dn">Tentar de novo</button></p></div>';$('#dn').onclick=()=>location.reload()});
+}
+</script>
+</body>
+</html>
