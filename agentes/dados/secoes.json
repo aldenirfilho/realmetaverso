@@ -272,19 +272,6 @@
     ]
   },
   {
-    "id": "sec-codice-mormon-365",
-    "nome": "Guardiã da Árvore",
-    "fonte": "codice-mormon-365/",
-    "missao": "Aplicar o ritmo sem atraso do Códice Mórmon 365 a um hábito de leitura que resista a dias perdidos.",
-    "pergunta": "Um plano de leitura que nunca marca atraso mantém mais pessoas lendo depois de uma semana difícil?",
-    "acao": "Leia o dia atual por nove minutos, pinte um conceito com o marca-texto e escreva uma linha de nota. No dia seguinte, tente lembrar o conceito antes de abrir o Caderno.",
-    "indicador": "Conceitos lembrados no dia seguinte ÷ conceitos destacados, de 0 a 3.",
-    "limite": "Interrompa se a leitura virar cobrança. Os conceitos e as missões do app são comentário de estudo, não escritura.",
-    "volumes": [
-      5
-    ]
-  },
-  {
     "id": "sec-cifra",
     "nome": "Guia do Foco",
     "fonte": "cifra/#oficina",
