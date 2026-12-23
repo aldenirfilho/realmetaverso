@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v147-honra-acima-do-poder-20261223';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v148-prosperidade-honrada-20261223';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,8 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'nexus-360x/liga-nacional-do-merito/', 'en/nexus-360x/liga-nacional-do-merito/',
+  'nexus-360x/liga-nacional-do-merito/liga.css', 'nexus-360x/liga-nacional-do-merito/simulador.html',
   'nexus-360x/', 'nexus-360x/oficina.css', 'nexus-360x/oficina.js',
   'nexus-360x/soleira-960.webp', 'nexus-360x/soleira-1942.webp',
   'nexus-360x/fe-e-discernimento/',
@@ -417,6 +419,7 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'nexus-360x/liga-nacional-do-merito/Liga-Merito-360X-Brasil.pdf',
   'paradoxos/diarreia/o-medo-da-ia.pdf',
   'paradoxos/diarreia/duas-charges.pdf', 'paradoxos/diarreia/album.pdf',
   'legado-360/espiral/downloads/livro-360x.pdf',

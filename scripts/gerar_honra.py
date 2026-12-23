@@ -42,6 +42,7 @@ PT = dict(
                         ('mesquinhez', '🤲', 'A mesquinhez e a grandeza de espírito'),
                         ('mesquinhez-civilizatoria', '⚖️', 'A Mesquinhez Civilizatória'),
                         ('corolario-ii', '🌱', 'II · Riqueza e responsabilidade moral'),
+                        ('prosperidade-honrada', '🏅', 'Axioma da Prosperidade Honrada'),
                         ('projetos', '🧭', 'Aplicação nos projetos'), ('raizes', '🌳', 'Raízes no Códice'),
                         ('curiosidades', '🤓', 'Curiosidades'), ('natureza', '✍️', 'Sobre este axioma')],
     axioma=['Enquanto os seres humanos fizerem da disputa por bens materiais, dinheiro e poder o propósito central de sua existência, as desigualdades tenderão a se perpetuar e aumentar.',
@@ -81,6 +82,11 @@ PT = dict(
 <p>A maior contradição da prosperidade humana ocorre quando um indivíduo enriquece materialmente enquanto empobrece moralmente.</p>
 <p class="maxima">Quanto mais um homem possuir, maior deverá ser sua grandeza de espírito. Que sua honra cresça mais rapidamente que sua fortuna, sua humanidade mais rapidamente que seu poder e sua generosidade mais rapidamente que sua capacidade de acumular.</p>
 <p>Na tradição cristã, Lucas 12,48 associa o que recebemos à responsabilidade que assumimos.</p>''',
+    prosperidade=(
+        'Quanto maior for a capacidade econômica, intelectual, tecnológica e produtiva de uma organização, maior deverá ser sua responsabilidade perante a humanidade.',
+        'O mérito de uma empresa será reconhecido pela excelência de suas realizações, pela dignidade proporcionada aos seus trabalhadores, pelos benefícios entregues à sociedade e pela preservação da vida.',
+        'A maior honra de um campeão será também contribuir para que os demais se tornem melhores.',
+    ),
     intro_apl='O autor propõe o axioma como princípio transversal a seis projetos. Cada um recebe uma pergunta para usar na prática.',
     apl=[('🛰️ Radar 360X', None, 'Reflexão ética ao final dos boletins, separada das notícias.', 'Quem ganha e quem perde com a notícia de hoje?'),
          ('🏰 Realmetaverso', 'sete-livros/#art-6', 'Fundamento do Código de Honra.', 'Eu manteria esta decisão se ela me custasse poder?'),
@@ -115,6 +121,7 @@ EN = dict(
                           ('mesquinhez', '🤲', 'Pettiness and generosity of spirit'),
                           ('mesquinhez-civilizatoria', '⚖️', 'Pettiness on a Civilizational Scale'),
                           ('corolario-ii', '🌱', 'II · Wealth and moral responsibility'),
+                          ('prosperidade-honrada', '🏅', 'Axiom of Honorable Prosperity'),
                           ('projetos', '🧭', 'In the projects'), ('raizes', '🌳', 'Roots in the Codex'),
                           ('curiosidades', '🤓', 'Curiosities'), ('natureza', '✍️', 'About this axiom')],
     axioma=['As long as human beings make the contest for material goods, money and power the central purpose of their existence, inequalities will tend to persist and grow.',
@@ -154,6 +161,11 @@ EN = dict(
 <p>The deepest contradiction of prosperity arises when a person grows materially richer while becoming morally poorer.</p>
 <p class="maxima">The more we own, the more generous in spirit we should become. May our honor grow faster than our fortune, our humanity faster than our power and our generosity faster than our capacity to accumulate wealth.</p>
 <p>In the Christian tradition, Luke 12:48 connects what we receive with the responsibility we bear.</p>''',
+    prosperidade=(
+        'The greater an organization’s economic, intellectual, technological and productive capacity, the greater its responsibility to humanity should be.',
+        'A company will earn recognition for the excellence of its work, the dignity it affords its workers, the benefits it brings to society and its protection of life.',
+        'A champion’s greatest honor will also be to help others become better.',
+    ),
     intro_apl='The author proposes the axiom as a principle shared by six projects. Each one receives a question to use in practice.',
     apl=[('🛰️ Radar 360X', None, 'An ethical reflection at the end of each bulletin, kept apart from the news.', 'Who gains and who loses from today’s news?'),
          ('🏰 Realmetaverso', 'sete-livros/#art-6', 'Foundation of the Code of Honor.', 'Would I keep this decision if it cost me power?'),
@@ -233,6 +245,17 @@ def pagina(t):
     bolsa = 'Bolsa de Ajuda 360° · Article 21 (Portuguese)' if en else 'Bolsa de Ajuda 360° · Artigo 21'
     corpo += S('corolario-ii', t['segundo'] + f'<div class="caixa"><p>{link(oficina, caso)}</p>'
                + f'<p>{link("constituicao-arcana/#art-21", bolsa)}</p></div>')
+    liga = ('en/' if en else '') + 'nexus-360x/liga-nacional-do-merito/'
+    chamada_liga = '360X National Merit League' if en else 'Liga Nacional do Mérito 360X'
+    credito = 'Project 360X · December 23, 2026' if en else 'Projeto 360X · 23 de dezembro de 2026'
+    exemplo = ('The second corollary addresses personal wealth. This axiom applies that responsibility to organizations. '
+               'How does a team share what it has learned with another team?' if en else
+               'O segundo corolário trata da riqueza pessoal. Este axioma estende a responsabilidade às organizações. '
+               'Como uma equipe pode compartilhar o que aprendeu com outra?')
+    corpo += S('prosperidade-honrada', '<blockquote class="palavra">'
+               + ''.join(f'<p>{p}</p>' for p in t['prosperidade'])
+               + f'<cite>{credito}</cite></blockquote><div class="caixa"><p>{exemplo}</p>'
+               + f'<p>NEXUS 360X · {link(liga, chamada_liga)}</p></div>')
     corpo += S('projetos', f'<p>{t["intro_apl"]}</p><ul class="apl">' + ''.join(
         f'<li><h3>{link(u, n) if u else n}</h3><p>{d}</p><p class="perg">{"“" + q + "”"}</p></li>' for n, u, d, q in t['apl']) + '</ul>')
     corpo += S('raizes', '<ul class="gestos">' + ''.join(f'<li><span aria-hidden="true">📜</span><span><b>{link(u, n)}</b>: {d}</span></li>' for u, n, d in t['raizes']) + '</ul>')
