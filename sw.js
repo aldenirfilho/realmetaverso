@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v143-retira-codice-mormon-20261222';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v144-nexus-fe-e-discernimento-20261222';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -34,6 +34,12 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 const ESSENCIAIS = [
   'nexus-360x/', 'nexus-360x/oficina.css', 'nexus-360x/oficina.js',
   'nexus-360x/soleira-960.webp', 'nexus-360x/soleira-1942.webp',
+  'nexus-360x/fe-e-discernimento/',
+  'nexus-360x/fe-e-discernimento/01-vocacao.webp',
+  'nexus-360x/fe-e-discernimento/02-limites.webp',
+  'nexus-360x/fe-e-discernimento/03-discernimento.webp',
+  'nexus-360x/fe-e-discernimento/04-cuidado.webp',
+  'nexus-360x/fe-e-discernimento/05-comunidade.webp',
   'preservacao-360x/', 'preservacao-360x/rio.css', 'preservacao-360x/missao.js',
   'preservacao-360x/acarau-760.webp', 'preservacao-360x/acarau.webp',
   'diversamente/proposito/', 'diversamente/proposito/ensaio.css', 'diversamente/proposito/ensaio.js',
@@ -413,6 +419,7 @@ const PDFS = [
   'paradoxos/diarreia/o-medo-da-ia.pdf',
   'paradoxos/diarreia/duas-charges.pdf', 'paradoxos/diarreia/album.pdf',
   'legado-360/espiral/downloads/livro-360x.pdf',
+  'nexus-360x/fe-e-discernimento/fe-e-discernimento.pdf',
   'biblioteca/acervo/primeiras-edicoes/COMPENDIO_INTEGRAL_REAMETAVERSO_360X_2026.pdf',
   'biblioteca/acervo/diarios/001_Diario_Oficial_Realmetaverso_N001_2026-11-14.pdf',
   'biblioteca/acervo/diarios/002_Diario_Oficial_Realmetaverso_N002_2026-11-14.pdf',

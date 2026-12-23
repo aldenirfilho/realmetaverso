@@ -917,6 +917,20 @@
     ]
   },
   {
+    "id": "sec-nexus-fe-e-discernimento",
+    "nome": "Guardião da escuta e do cuidado",
+    "fonte": "nexus-360x/fe-e-discernimento/",
+    "missao": "Ajudar uma dupla a respeitar a escolha de quem recebe uma oferta de apoio e a conferir o resultado.",
+    "pergunta": "Quem recebeu a oferta pode recusar, mudar de ideia ou dizer que a ajuda não foi útil?",
+    "acao": "Em um caso fictício, uma pessoa pede companhia. Ofereça opções, como uma ligação ou uma visita. Peça à dupla que confirme a preferência, a tarefa, o responsável e o prazo. Simule uma recusa e uma mudança de ideia. No sétimo dia, se houver permissão, pergunte o que ajudou.",
+    "indicador": "Entre os gestos combinados, conte os realizados com consentimento. Registre separadamente recusas, mudanças de ideia e ausência de retorno. Apenas quem recebeu a ajuda pode dizer se foi útil.",
+    "limite": "Pare diante de uma recusa. Preserve a privacidade, dispense qualquer declaração de fé e evite atribuir diagnósticos ou intenções a partir de sinais espirituais.",
+    "volumes": [
+      1,
+      3
+    ]
+  },
+  {
     "id": "sec-agentes-360x",
     "nome": "Mestre dos Agentes 360X",
     "fonte": "agentes-360x/",
