@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v143-retira-codice-mormon-20261222';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v144-soberania-produtiva-20261222';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,10 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'soberania-produtiva/', 'soberania-produtiva/tela.css',
+  'soberania-produtiva/modelo.js', 'soberania-produtiva/oficina.js',
+  'soberania-produtiva/cena1.webp', 'soberania-produtiva/cena2.webp',
+  'soberania-produtiva/cena3.webp', 'soberania-produtiva/cena4.webp', 'soberania-produtiva/cena5.webp',
   'nexus-360x/', 'nexus-360x/oficina.css', 'nexus-360x/oficina.js',
   'nexus-360x/soleira-960.webp', 'nexus-360x/soleira-1942.webp',
   'preservacao-360x/', 'preservacao-360x/rio.css', 'preservacao-360x/missao.js',
@@ -410,6 +414,7 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'soberania-produtiva/Soberania-Produtiva-360X.pdf',
   'paradoxos/diarreia/o-medo-da-ia.pdf',
   'paradoxos/diarreia/duas-charges.pdf', 'paradoxos/diarreia/album.pdf',
   'legado-360/espiral/downloads/livro-360x.pdf',

@@ -929,5 +929,18 @@
       1,
       3
     ]
+  },
+  {
+    "id": "sec-soberania-produtiva",
+    "nome": "Revisora das rotas de Sobral",
+    "fonte": "soberania-produtiva/#teste",
+    "missao": "Verificar se duas opções de reposição podem falhar pelo mesmo motivo.",
+    "pergunta": "Quando a fábrica habitual ou uma rota crítica para, quantas das três peças ainda chegam antes de acabar o estoque?",
+    "acao": "Use o exemplo fictício da oficina. Confira a origem do sensor e compare a folga da correia sem atraso e com mais três dias. Registre qual peça ficou sem alternativa.",
+    "indicador": "Peças com opção independente, adequada, cotada e com folga positiva entre as três peças acompanhadas.",
+    "limite": "Mantenha a revisão pendente se faltar evidência da origem, do prazo ou da qualidade. Não transforme simulações em economia observada.",
+    "volumes": [
+      8
+    ]
   }
 ]
