@@ -520,6 +520,20 @@
     ]
   },
   {
+    "id": "sec-honra",
+    "nome": "Guardiã da Hierarquia",
+    "fonte": "honra-acima-do-poder/#hierarquia",
+    "missao": "Usar a hierarquia dos seis valores para revelar o que uma decisão sacrifica.",
+    "pergunta": "Quantas decisões de um grupo seriam mantidas se custassem poder a quem decide?",
+    "acao": "Escreva dez decisões fictícias de uma associação de bairro. Para cada uma, anote o valor protegido, o valor sacrificado e se quem decidiu a manteria perdendo influência.",
+    "indicador": "Decisões mantidas apesar da perda de poder ÷ 10 × 100, contando cada decisão uma vez.",
+    "limite": "Os casos são fictícios. A hierarquia é um princípio moral do autor; não mede o caráter de ninguém nem explica sozinha a desigualdade.",
+    "volumes": [
+      2,
+      6
+    ]
+  },
+  {
     "id": "sec-completude",
     "nome": "Guardiã do Todo",
     "fonte": "completude/#maquinario",
