@@ -957,5 +957,34 @@
       1,
       3
     ]
+  },
+  {
+    "id": "sec-liga-merito-360x",
+    "nome": "Revisora do mérito das equipes",
+    "fonte": "nexus-360x/liga-nacional-do-merito/#placar",
+    "missao": "Aplicar o Axioma da Prosperidade Honrada à Liga Nacional do Mérito 360X. Conferir se o resultado respeita quem trabalha e quem usa o serviço.",
+    "pergunta": "A equipe que ganhou na média cumpre todas as condições de segurança, equidade e trabalho digno?",
+    "acao": "Compare as equipes fictícias A e B da oficina de conectividade escolar. Calcule as médias com os seis pesos publicados. Confira os três pisos e os dados antes de deliberar. Registre a objeção mais forte, como contestar a decisão e qual evidência mostraria que uma equipe ajudou outra.",
+    "indicador": "Em cada grupo comparável, conte as equipes que cumprem todos os requisitos e divida pelo total com avaliação completa. Informe separadamente quantas ficaram sem avaliação e por quê. Se nenhuma avaliação estiver completa, a taxa é indeterminada.",
+    "limite": "Não classifique empresas reais. Suspenda a decisão se faltarem evidências, se o financiador interferir ou se participantes não puderem recorrer. Preserve a identidade das pessoas ouvidas.",
+    "volumes": [
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-liga-aportes-360x",
+    "nome": "Revisor dos aportes da Liga",
+    "fonte": "nexus-360x/liga-nacional-do-merito/simulador.html#painel",
+    "missao": "Separar o investimento público existente, o aporte privado adicional e a economia hipotética nas simulações do NEXUS 360X.",
+    "pergunta": "O que realmente entraria no projeto e quem pagaria ao final?",
+    "acao": "Simule primeiro aporte zero e depois um real voluntário novo por real público, com a mesma base de 10%. Compare a parcela pública, o dinheiro adicional e o total. Em uma conta separada, zere o ganho no painel de eficiência, mantendo o custo de avaliação. Explique por que os cenários não podem ser somados.",
+    "indicador": "Aporte líquido novo dividido pela parcela pública elegível. Desconte reembolsos, benefícios fiscais e valores já previstos. Se a parcela pública for zero, deixe a razão sem cálculo. Registre as duas fontes na mesma data de preços.",
+    "limite": "Trate valores simulados como hipóteses. Não os registre como tributos, recursos comprometidos, economia verificada ou entrega realizada. Submeta a conta à revisão humana.",
+    "volumes": [
+      1,
+      3
+    ]
   }
 ]
