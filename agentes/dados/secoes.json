@@ -986,5 +986,34 @@
       1,
       3
     ]
+  },
+  {
+    "id": "sec-preco-do-medo",
+    "nome": "Revisora do custo da violência",
+    "fonte": "nexus-360x/preco-do-medo/",
+    "missao": "Distinguir os gastos públicos e privados com segurança das perdas econômicas da violência. Examinar quem perde acesso a serviços por medo.",
+    "pergunta": "Quando uma família deixa de ir à escola ou ao posto de saúde, que parte do prejuízo aparece no orçamento?",
+    "acao": "Em um bairro fictício, registre uma despesa pública, um gasto de uma família e um dia de trabalho perdido. Identifique quem arca com cada custo. Confira a unidade, o período e os itens já incluídos no total antes de somar. Compare duas áreas e escute as famílias sobre trajetos evitados.",
+    "indicador": "Entre as pessoas consultadas em cada área, conte quantas deixaram de usar um serviço por medo no período. Divida pelo total de respostas válidas. Informe separadamente recusas e dados ausentes. Sem respostas válidas, deixe a taxa em aberto.",
+    "limite": "Uma mudança de rotina pode ocorrer sem perda de atendimento. Não equipare os dois indicadores nem converta danos econômicos em caixa público. Preserve a identidade, o endereço e os trajetos das pessoas.",
+    "volumes": [
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-simulador-medo",
+    "nome": "Revisor da economia com proteção",
+    "fonte": "nexus-360x/preco-do-medo/simulador.html#painel",
+    "missao": "Verificar se a economia administrativa proposta poderia financiar serviços sociais sem enfraquecer a segurança pública.",
+    "pergunta": "O que acontece se os custos de implantação absorverem a economia ou se a resposta às emergências piorar em um bairro?",
+    "acao": "Compare o cenário de referência com um caso sem economia líquida e outro com piora no atendimento. Confira as despesas administrativas livres de vinculação, os custos de implantação, a autorização orçamentária e as evidências de qualidade por território. Verifique se as 16 parcelas sociais respeitam o limite disponível.",
+    "indicador": "Calcule a economia líquida comprovada após os custos adicionais. Compare os tempos de resposta e a continuidade da proteção às vítimas no mesmo período e em áreas comparáveis. Registre também os chamados sem atendimento.",
+    "limite": "Suspenda a proposta se faltarem provas ou autorização, ou se houver piora na segurança. Preserve a investigação, a proteção às vítimas, a inteligência, o patrulhamento e a resposta a emergências. Valores simulados não comprovam saldo disponível.",
+    "volumes": [
+      1,
+      3
+    ]
   }
 ]
