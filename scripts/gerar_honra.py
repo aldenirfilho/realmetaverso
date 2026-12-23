@@ -41,6 +41,7 @@ PT = dict(
     ind='Índice', secs=[('axioma', '⚖️', 'O axioma'), ('hierarquia', '🏛️', 'Hierarquia de valores'), ('maxima', '💎', 'Máxima central'),
                         ('mesquinhez', '🤲', 'A mesquinhez e a grandeza de espírito'),
                         ('mesquinhez-civilizatoria', '⚖️', 'A Mesquinhez Civilizatória'),
+                        ('corolario-ii', '🌱', 'II · Riqueza e responsabilidade moral'),
                         ('projetos', '🧭', 'Aplicação nos projetos'), ('raizes', '🌳', 'Raízes no Códice'),
                         ('curiosidades', '🤓', 'Curiosidades'), ('natureza', '✍️', 'Sobre este axioma')],
     axioma=['Enquanto os seres humanos fizerem da disputa por bens materiais, dinheiro e poder o propósito central de sua existência, as desigualdades tenderão a se perpetuar e aumentar.',
@@ -68,13 +69,25 @@ PT = dict(
         'Pois quanto maior o poder concedido a um indivíduo, maior deverá ser a grandeza de espírito exigida dele.',
     ),
     principios=['Honra acima do poder.', 'Competência acima da influência.', 'Integridade acima da riqueza.', 'Responsabilidade acima dos privilégios.', 'Humanidade acima dos interesses individuais.'],
+    segundo='''<p><strong>Corolário II · A Proporcionalidade da Grandeza de Espírito</strong></p>
+<p>Quanto maior a riqueza de um indivíduo, maior deverá ser a sua grandeza de espírito, sua humanidade, sua generosidade e seu compromisso com a honra.</p>
+<p>Quanto maior sua capacidade de transformar a realidade, maior deverá ser sua responsabilidade perante aqueles que compartilham essa realidade.</p>
+<p>A prosperidade individual é legítima e desejável. Entretanto, a evolução patrimonial deveria ser acompanhada de uma evolução moral proporcional.</p>
+<p>Que nenhum indivíduo se torne tão rico materialmente a ponto de se tornar miserável espiritualmente.</p>
+<h3>Cinco princípios da prosperidade honrada</h3>
+<ul><li>Quanto maior a riqueza, maior a generosidade.</li><li>Quanto maior o poder, maior a responsabilidade.</li><li>Quanto maior a influência, maior a integridade.</li><li>Quanto maior o conhecimento, maior a humildade.</li><li>Quanto maior a capacidade de transformação, maior o compromisso com a humanidade.</li></ul>
+<p>Esse princípio preserva a liberdade de prosperar, a propriedade privada e o cuidado com a família. Cada pessoa decide como contribuir sem comprometer o próprio sustento. O valor de uma doação jamais mede a dignidade de alguém.</p>
+<h3>O paradoxo da riqueza e da pobreza espiritual</h3>
+<p>A maior contradição da prosperidade humana ocorre quando um indivíduo enriquece materialmente enquanto empobrece moralmente.</p>
+<p class="maxima">Quanto mais um homem possuir, maior deverá ser sua grandeza de espírito. Que sua honra cresça mais rapidamente que sua fortuna, sua humanidade mais rapidamente que seu poder e sua generosidade mais rapidamente que sua capacidade de acumular.</p>
+<p>Na tradição cristã, Lucas 12,48 associa o que recebemos à responsabilidade que assumimos.</p>''',
     intro_apl='O autor propõe o axioma como princípio transversal a seis projetos. Cada um recebe uma pergunta para usar na prática.',
     apl=[('🛰️ Radar 360X', None, 'Reflexão ética ao final dos boletins, separada das notícias.', 'Quem ganha e quem perde com a notícia de hoje?'),
          ('🏰 Realmetaverso', 'sete-livros/#art-6', 'Fundamento do Código de Honra.', 'Eu manteria esta decisão se ela me custasse poder?'),
          ('🤖 NEXUS 360X', 'nexus-360x/', 'Tecnologia a serviço da humanidade.', 'Quem se beneficia desta tecnologia, e quem pode contestar o que ela decide?'),
          ('⚖️ Paradoxos Inexoráveis', 'paradoxos/#acumulacao', 'Paradoxo da acumulação de riqueza e poder.', 'Como uma sociedade enriquece enquanto parte dela perde oportunidades?'),
          ('🌍 SENTINELA 360X', None, 'Avaliação dos impactos humanos do progresso tecnológico.', 'Que dano o indicador de eficiência deixou de fora?'),
-         ('🤝 Bolsa de Ajuda 360°', None, 'Solidariedade e responsabilidade social.', 'A prestação de contas preserva a dignidade de quem recebeu?')],
+         ('🤝 Bolsa de Ajuda 360°', 'constituicao-arcana/#art-21', 'Solidariedade e responsabilidade social.', 'A prestação de contas preserva a dignidade de quem recebeu?')],
     raizes=[('sete-livros/#art-6', 'Ato nº 97, Dez Pilares da Honra', 'o quinto pilar, Humanidade, já dizia “humanidade antes do poder”.'),
             ('sete-livros/#art-5', 'Ato nº 97, axiomas fundadores', '“O poder só é legítimo quando exercido com responsabilidade e em benefício da humanidade.”'),
             ('constituicao/', 'Ato nº 95, Constituição Ética', 'os Sete Pilares e o Juramento do Guardião.'),
@@ -83,7 +96,7 @@ PT = dict(
          '<b>Mateus 6:24</b> trata do mesmo conflito: ninguém pode servir a dois senhores, a Deus e às riquezas.',
          '<b>O índice de Gini</b> mede a desigualdade de renda: 0 é igualdade total e 1 é tudo nas mãos de uma só pessoa. Ele não mede honra, e por isso o axioma não se prova com ele.'],
     nat=[('Palavra do autor', 'O axioma, a hierarquia, a máxima e a coluna de aplicações são de Aldenir Rocha, 23/12/2026.'),
-         ('Redação do redator', 'A reflexão sobre a mesquinhez, o corolário, as perguntas dos projetos, as raízes no Códice e as curiosidades foram escritas com apoio de IA (ChatGPT e Claude). O autor pode ajustar ou retirar qualquer uma.'),
+         ('Redação do redator', 'A reflexão sobre a mesquinhez, os dois corolários, as perguntas dos projetos, as raízes no Códice e as curiosidades foram escritas com apoio de IA (ChatGPT e Claude). O autor pode ajustar ou retirar qualquer uma.'),
          ('Natureza', 'Não é Ato nem Diário Oficial. Não cria norma, não dá XP e não altera a Carta das Pétreas.')],
     rodape='Obra de ficção, filosofia e worldbuilding. Em nome de Jesus Cristo, amém.', equipe='Edição: Equipe 360X, com Claude. Sobral, Ceará, 23 de dezembro de 2026.')
 
@@ -101,6 +114,7 @@ EN = dict(
     ind='Contents', secs=[('axioma', '⚖️', 'The axiom'), ('hierarquia', '🏛️', 'Hierarchy of values'), ('maxima', '💎', 'Central maxim'),
                           ('mesquinhez', '🤲', 'Pettiness and generosity of spirit'),
                           ('mesquinhez-civilizatoria', '⚖️', 'Pettiness on a Civilizational Scale'),
+                          ('corolario-ii', '🌱', 'II · Wealth and moral responsibility'),
                           ('projetos', '🧭', 'In the projects'), ('raizes', '🌳', 'Roots in the Codex'),
                           ('curiosidades', '🤓', 'Curiosities'), ('natureza', '✍️', 'About this axiom')],
     axioma=['As long as human beings make the contest for material goods, money and power the central purpose of their existence, inequalities will tend to persist and grow.',
@@ -128,13 +142,25 @@ EN = dict(
         'The more power we entrust to a person, the greater the generosity of spirit we should expect of them.',
     ),
     principios=['Honor above power.', 'Competence above influence.', 'Integrity above wealth.', 'Responsibility above privilege.', 'Humanity above self-interest.'],
+    segundo='''<p><strong>Corollary II · How generosity of spirit should grow with wealth</strong></p>
+<p>The greater a person’s wealth, the greater their generosity of spirit, humanity, willingness to give and commitment to honor should be.</p>
+<p>The more power we have to change the world, the more responsibility we bear toward those who share it with us.</p>
+<p>Personal prosperity is legitimate and desirable. Our moral growth should keep pace with the growth of our assets.</p>
+<p>May none of us become so materially rich that we find ourselves spiritually impoverished.</p>
+<h3>Five principles of honorable prosperity</h3>
+<ul><li>Greater wealth calls for greater generosity.</li><li>Greater power calls for greater responsibility.</li><li>Greater influence calls for greater integrity.</li><li>Greater knowledge calls for greater humility.</li><li>Greater ability to bring about change calls for greater commitment to humanity.</li></ul>
+<p>This principle respects private property, the freedom to prosper and the duty to care for one’s family. Each person decides how to help while protecting their livelihood. The size of a gift can never measure a person’s worth.</p>
+<h3>The paradox of wealth and spiritual poverty</h3>
+<p>The deepest contradiction of prosperity arises when a person grows materially richer while becoming morally poorer.</p>
+<p class="maxima">The more we own, the more generous in spirit we should become. May our honor grow faster than our fortune, our humanity faster than our power and our generosity faster than our capacity to accumulate wealth.</p>
+<p>In the Christian tradition, Luke 12:48 connects what we receive with the responsibility we bear.</p>''',
     intro_apl='The author proposes the axiom as a principle shared by six projects. Each one receives a question to use in practice.',
     apl=[('🛰️ Radar 360X', None, 'An ethical reflection at the end of each bulletin, kept apart from the news.', 'Who gains and who loses from today’s news?'),
          ('🏰 Realmetaverso', 'sete-livros/#art-6', 'Foundation of the Code of Honor.', 'Would I keep this decision if it cost me power?'),
          ('🤖 NEXUS 360X', 'en/nexus-360x/', 'Technology in the service of humanity.', 'Who benefits from this technology, and who can challenge what it decides?'),
          ('⚖️ Inexorable Paradoxes', 'en/paradoxos/#acumulacao', 'The paradox of accumulating wealth and power.', 'How does a society grow richer while part of it loses opportunities?'),
          ('🌍 SENTINELA 360X', None, 'Assessing the human impact of technological progress.', 'What harm did the efficiency indicator leave out?'),
-         ('🤝 Bolsa de Ajuda 360°', None, 'Solidarity and social responsibility.', 'Does the accounting preserve the dignity of those who were helped?')],
+         ('🤝 Bolsa de Ajuda 360°', 'constituicao-arcana/#art-21', 'Solidarity and social responsibility.', 'Does the accounting preserve the dignity of those who were helped?')],
     raizes=[('sete-livros/#art-6', 'Act No. 97, Ten Pillars of Honor', 'the fifth pillar, Humanity, already said “humanity before power”.'),
             ('sete-livros/#art-5', 'Act No. 97, founding axioms', '“Power is legitimate only when exercised responsibly and for the benefit of humanity.”'),
             ('constituicao/', 'Act No. 95, Ethical Constitution', 'the Seven Pillars and the Guardian’s Oath.'),
@@ -143,7 +169,7 @@ EN = dict(
          '<b>Matthew 6:24</b> addresses the same conflict: no one can serve two masters, God and riches.',
          '<b>The Gini index</b> measures income inequality: 0 is complete equality and 1 is everything in one person’s hands. It does not measure honor, so it cannot prove the axiom.'],
     nat=[('The author’s words', 'The axiom, the hierarchy, the maxim and the list of applications are by Aldenir Rocha, December 23, 2026.'),
-         ('Editor’s text', 'The reflection on pettiness, the corollary, the project questions, the roots in the Codex and the curiosities were written with AI support (ChatGPT and Claude). The author may adjust or remove any of them.'),
+         ('Editor’s text', 'The reflection on pettiness, both corollaries, the project questions, the roots in the Codex and the curiosities were written with AI support (ChatGPT and Claude). The author may adjust or remove any of them.'),
          ('Nature', 'It is neither an Act nor an Official Gazette. It creates no rule, grants no XP and does not alter the Charter of Entrenched Clauses.')],
     rodape='A work of fiction, philosophy and worldbuilding. In the name of Jesus Christ, amen.', equipe='Edited by Equipe 360X, with Claude. Sobral, Ceará, December 23, 2026.')
 
@@ -202,6 +228,11 @@ def pagina(t):
                + f'<p class="maxima">{t["corolario"][-1]}</p><h3>{subtitulo}</h3><ul>'
                + ''.join(f'<li>{p}</li>' for p in t['principios'])
                + f'</ul><div class="caixa"><p>{link(destino_nexus, chamada)}</p></div>')
+    oficina = ('en/' if en else '') + 'nexus-360x/#riqueza-e-responsabilidade'
+    caso = 'NEXUS 360X · Who chooses the apprentices?' if en else 'NEXUS 360X · Quem escolhe os aprendizes?'
+    bolsa = 'Bolsa de Ajuda 360° · Article 21 (Portuguese)' if en else 'Bolsa de Ajuda 360° · Artigo 21'
+    corpo += S('corolario-ii', t['segundo'] + f'<div class="caixa"><p>{link(oficina, caso)}</p>'
+               + f'<p>{link("constituicao-arcana/#art-21", bolsa)}</p></div>')
     corpo += S('projetos', f'<p>{t["intro_apl"]}</p><ul class="apl">' + ''.join(
         f'<li><h3>{link(u, n) if u else n}</h3><p>{d}</p><p class="perg">{"“" + q + "”"}</p></li>' for n, u, d, q in t['apl']) + '</ul>')
     corpo += S('raizes', '<ul class="gestos">' + ''.join(f'<li><span aria-hidden="true">📜</span><span><b>{link(u, n)}</b>: {d}</span></li>' for u, n, d in t['raizes']) + '</ul>')
