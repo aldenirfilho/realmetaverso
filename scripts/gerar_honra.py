@@ -39,6 +39,7 @@ PT = dict(
     cargo='Médico, autor e assessor estratégico do Realmetaverso.',
     b1='⚖️ Ler o axioma', b2='🏛️ Os seis valores', b3='🧭 Nos projetos',
     ind='Índice', secs=[('axioma', '⚖️', 'O axioma'), ('hierarquia', '🏛️', 'Hierarquia de valores'), ('maxima', '💎', 'Máxima central'),
+                        ('mesquinhez', '🤲', 'A mesquinhez e a grandeza de espírito'),
                         ('projetos', '🧭', 'Aplicação nos projetos'), ('raizes', '🌳', 'Raízes no Códice'),
                         ('curiosidades', '🤓', 'Curiosidades'), ('natureza', '✍️', 'Sobre este axioma')],
     axioma=['Enquanto os seres humanos fizerem da disputa por bens materiais, dinheiro e poder o propósito central de sua existência, as desigualdades tenderão a se perpetuar e aumentar.',
@@ -53,6 +54,12 @@ PT = dict(
     leitura='Quando dois valores entram em conflito, a lista ajuda a perguntar qual deles está sendo sacrificado. A divisão em dois grupos é leitura do redator.',
     maxima='Que o dinheiro seja um recurso, o poder uma responsabilidade, a honra um princípio, o amor uma prioridade e a humanidade um propósito.',
     lema4='Prosperar sem explorar. Liderar sem oprimir. Conquistar sem destruir. Evoluir sem perder a humanidade.',
+    reflexao=(
+        'A mesquinhez é a pobreza de espírito que pode habitar até mesmo os homens mais ricos. A verdadeira grandeza humana revela-se na capacidade de prosperar sem desejar a escassez do próximo, de crescer sem impedir o crescimento alheio e de possuir sem perder a capacidade de compartilhar.',
+        'Às vezes, o que custa dividir é o mérito. Quem apresenta o trabalho de uma equipe tem o poder de omitir um nome. A honra se manifesta quando essa pessoa faz questão de dizer de quem partiu a ideia, sobretudo se o colega está ausente.',
+        'A generosidade também exige discernimento. É possível recusar um pedido, proteger o sustento da família e ainda tratar com respeito quem pediu ajuda.',
+        'Quando tenho o poder de abrir uma porta para alguém, o que me faz hesitar?',
+    ),
     intro_apl='O autor propõe o axioma como princípio transversal a seis projetos. Cada um recebe uma pergunta para usar na prática.',
     apl=[('🛰️ Radar 360X', None, 'Reflexão ética ao final dos boletins, separada das notícias.', 'Quem ganha e quem perde com a notícia de hoje?'),
          ('🏰 Realmetaverso', 'sete-livros/#art-6', 'Fundamento do Código de Honra.', 'Eu manteria esta decisão se ela me custasse poder?'),
@@ -68,7 +75,7 @@ PT = dict(
          '<b>Mateus 6:24</b> trata do mesmo conflito: ninguém pode servir a dois senhores, a Deus e às riquezas.',
          '<b>O índice de Gini</b> mede a desigualdade de renda: 0 é igualdade total e 1 é tudo nas mãos de uma só pessoa. Ele não mede honra, e por isso o axioma não se prova com ele.'],
     nat=[('Palavra do autor', 'O axioma, a hierarquia, a máxima e a coluna de aplicações são de Aldenir Rocha, 23/12/2026.'),
-         ('Redação do redator', 'As perguntas dos projetos, as raízes no Códice e as curiosidades foram escritas com apoio de IA (ChatGPT e Claude). O autor pode ajustar ou retirar qualquer uma.'),
+         ('Redação do redator', 'A reflexão sobre a mesquinhez, as perguntas dos projetos, as raízes no Códice e as curiosidades foram escritas com apoio de IA (ChatGPT e Claude). O autor pode ajustar ou retirar qualquer uma.'),
          ('Natureza', 'Não é Ato nem Diário Oficial. Não cria norma, não dá XP e não altera a Carta das Pétreas.')],
     rodape='Obra de ficção, filosofia e worldbuilding. Em nome de Jesus Cristo, amém.', equipe='Edição: Equipe 360X, com Claude. Sobral, Ceará, 23 de dezembro de 2026.')
 
@@ -84,6 +91,7 @@ EN = dict(
     cargo='Physician, author and strategic adviser to the Realmetaverso.',
     b1='⚖️ Read the axiom', b2='🏛️ The six values', b3='🧭 In the projects',
     ind='Contents', secs=[('axioma', '⚖️', 'The axiom'), ('hierarquia', '🏛️', 'Hierarchy of values'), ('maxima', '💎', 'Central maxim'),
+                          ('mesquinhez', '🤲', 'Pettiness and generosity of spirit'),
                           ('projetos', '🧭', 'In the projects'), ('raizes', '🌳', 'Roots in the Codex'),
                           ('curiosidades', '🤓', 'Curiosities'), ('natureza', '✍️', 'About this axiom')],
     axioma=['As long as human beings make the contest for material goods, money and power the central purpose of their existence, inequalities will tend to persist and grow.',
@@ -98,6 +106,12 @@ EN = dict(
     leitura='When two values conflict, the list helps us ask which one is being sacrificed. The split into two groups is the editor’s reading.',
     maxima='May money be a resource, power a responsibility, honor a principle, love a priority and humanity a purpose.',
     lema4='Prosper without exploiting. Lead without oppressing. Achieve without destroying. Evolve without losing our humanity.',
+    reflexao=(
+        'Even the wealthiest among us can be poor in spirit. True greatness lies in prospering without wishing others to go without, in growing while leaving room for others to grow, and in owning things without losing the ability to share.',
+        'Sometimes the hardest thing to share is credit. Whoever presents a team’s work has the power to leave out a name. Honor means making a point of saying whose idea it was, especially when that colleague is absent.',
+        'Generosity also calls for discernment. We can decline a request, protect our family’s livelihood and still treat the person asking for help with respect.',
+        'When I have the power to open a door for someone, what makes me hesitate?',
+    ),
     intro_apl='The author proposes the axiom as a principle shared by six projects. Each one receives a question to use in practice.',
     apl=[('🛰️ Radar 360X', None, 'An ethical reflection at the end of each bulletin, kept apart from the news.', 'Who gains and who loses from today’s news?'),
          ('🏰 Realmetaverso', 'sete-livros/#art-6', 'Foundation of the Code of Honor.', 'Would I keep this decision if it cost me power?'),
@@ -113,7 +127,7 @@ EN = dict(
          '<b>Matthew 6:24</b> addresses the same conflict: no one can serve two masters, God and riches.',
          '<b>The Gini index</b> measures income inequality: 0 is complete equality and 1 is everything in one person’s hands. It does not measure honor, so it cannot prove the axiom.'],
     nat=[('The author’s words', 'The axiom, the hierarchy, the maxim and the list of applications are by Aldenir Rocha, December 23, 2026.'),
-         ('Editor’s text', 'The project questions, the roots in the Codex and the curiosities were written with AI support (ChatGPT and Claude). The author may adjust or remove any of them.'),
+         ('Editor’s text', 'The reflection on pettiness, the project questions, the roots in the Codex and the curiosities were written with AI support (ChatGPT and Claude). The author may adjust or remove any of them.'),
          ('Nature', 'It is neither an Act nor an Official Gazette. It creates no rule, grants no XP and does not alter the Charter of Entrenched Clauses.')],
     rodape='A work of fiction, philosophy and worldbuilding. In the name of Jesus Christ, amen.', equipe='Edited by Equipe 360X, with Claude. Sobral, Ceará, December 23, 2026.')
 
@@ -159,6 +173,9 @@ def pagina(t):
     corpo = S('axioma', '<blockquote class="palavra">' + '<br><br>'.join(t['axioma']).join(('<p>', '</p>')) + f'<cite>{t["cite"]}</cite></blockquote><div class="caixa"><p>{t["limite"]}</p></div>')
     corpo += S('hierarquia', f'<ul class="hier">{itens}</ul><p>{t["leitura"]}</p>')
     corpo += S('maxima', f'<p class="maxima">{t["maxima"]}</p><p>{t["lema4"]}</p>')
+    maxima, exemplo, limite, pergunta = t['reflexao']
+    corpo += S('mesquinhez', f'<p class="maxima">{maxima}</p><p>{exemplo}</p>'
+               f'<p>{limite}</p><div class="caixa"><p>{pergunta}</p></div>')
     corpo += S('projetos', f'<p>{t["intro_apl"]}</p><ul class="apl">' + ''.join(
         f'<li><h3>{link(u, n) if u else n}</h3><p>{d}</p><p class="perg">{"“" + q + "”"}</p></li>' for n, u, d, q in t['apl']) + '</ul>')
     corpo += S('raizes', '<ul class="gestos">' + ''.join(f'<li><span aria-hidden="true">📜</span><span><b>{link(u, n)}</b>: {d}</span></li>' for u, n, d in t['raizes']) + '</ul>')
