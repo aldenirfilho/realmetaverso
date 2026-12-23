@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v145-nexus-quatro-leituras-20261222';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v146-link-escolhidos-20261223';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
