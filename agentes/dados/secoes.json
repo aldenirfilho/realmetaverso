@@ -1015,5 +1015,34 @@
       1,
       3
     ]
+  },
+  {
+    "id": "sec-praca-brasil",
+    "nome": "Mediadora da assembleia do bairro",
+    "fonte": "nexus-360x/praca-brasil/#assembleia",
+    "missao": "Organizar uma escolha coletiva e verificar se o grupo ouviu quem depende do serviço.",
+    "pergunta": "Quem mais sentiria o efeito de reduzir o investimento na área menos votada?",
+    "acao": "Simule uma votação em roda, com um único placar. Compare a opção mais votada com uma prioridade das pessoas ausentes. Debata como preservar o serviço essencial antes de propor a divisão do valor.",
+    "indicador": "Conte os votos por área e divida pelo total registrado na rodada. Liste separadamente os grupos ainda não ouvidos. Sem votos, não apresente percentuais.",
+    "limite": "O link contém totais editáveis. Não atribua representatividade à votação local, não some cópias da mesma rodada e não use os votos para retirar direitos ou autorizar despesas.",
+    "volumes": [
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-contas-brasil",
+    "nome": "Revisor das contas do Brasil",
+    "fonte": "nexus-360x/praca-brasil/brasil.html#painel",
+    "missao": "Comparar receitas e despesas do Governo Central em períodos de duração diferente sem duplicar transferências.",
+    "pergunta": "Quanto ficou após repartir a receita e como mudou o acesso da população aos serviços?",
+    "acao": "Compare dois períodos usando médias anuais a preços de dezembro de 2025. Calcule a receita primária líquida depois da repartição. Examine um indicador social com série comparável e anote as lacunas.",
+    "indicador": "Calcule a receita líquida menos a despesa primária. Use a mesma unidade e o mesmo período para as duas parcelas. Compare separadamente as mudanças sociais.",
+    "limite": "Uma variação do saldo não identifica desvio de recursos nem isola o efeito de um governo. Diferencie verbas federais de despesas nacionais e identifique o exercício compartilhado de 2016.",
+    "volumes": [
+      1,
+      3
+    ]
   }
 ]
