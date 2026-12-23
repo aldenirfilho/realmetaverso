@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Como transformar a fé em cuidado? | NEXUS 360X · Realmetaverso</title>
-  <meta name="description" content="18 textos em uma síntese e quatro leituras sobre inteligência artificial, fé, namoro e manipulação. Com cinco ilustrações e uma missão em dupla.">
+  <meta name="description" content="22 textos sobre fé, tecnologia e relacionamentos em 10 tópicos. Cinco ilustrações, quatro leituras em detalhe e uma proposta de cuidado para sete dias.">
   <meta name="theme-color" content="#061a2b">
   <meta name="referrer" content="no-referrer">
   <link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/nexus-360x/fe-e-discernimento/">
@@ -12,9 +12,9 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Como transformar a fé em cuidado?">
-  <meta property="og:description" content="Síntese de 18 textos, quatro leituras complementares e uma missão de cuidado em dupla.">
-  <meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/nexus-360x/fe-e-discernimento/05-comunidade.webp">
-  <meta property="og:image:alt" content="Três pessoas compartilham uma cesta na praça da igreja ao pôr do sol.">
+  <meta property="og:description" content="22 textos em 10 tópicos. Como distinguir o que vimos daquilo que imaginamos e oferecer ajuda com respeito?">
+  <meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/nexus-360x/fe-e-discernimento/22-05-comunidade.webp">
+  <meta property="og:image:alt" content="Uma mulher serve sopa a um senhor ao entardecer, com a torre de uma igreja ao fundo.">
   <style>
     @font-face{font-family:Atkinson;src:url(../../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2);font-display:swap}
     @font-face{font-family:Atkinson;src:url(../../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2);font-weight:700;font-display:swap}
@@ -47,7 +47,7 @@
     #fonte{font-size:.92rem}
     #fonte[aria-pressed=true]{color:var(--night);background:var(--mint)}
     .capa{isolation:isolate;position:relative;overflow:hidden}
-    .capa::after{content:"";position:absolute;z-index:-1;right:0;top:0;height:100%;width:55%;background:linear-gradient(90deg,var(--night) 0%,#061a2b00 33%),url(01-vocacao.webp) right 26%/176% auto no-repeat}
+    .capa::after{content:"";position:absolute;z-index:-1;right:0;top:0;height:100%;width:55%;background:linear-gradient(90deg,var(--night),#061a2b00 35%),url(22-01-olhar-capa.webp) right 24%/cover no-repeat}
     .intro{max-width:55%;padding:clamp(3rem,5vw,5.2rem) 0}
     .kicker{margin:0 0 .84rem;letter-spacing:.14em;font-size:.82rem;text-transform:uppercase;color:var(--teal);font-weight:700}
     .intro .kicker,#imagens .kicker{color:var(--amber)}
@@ -88,19 +88,29 @@
     [data-fonte] body{font-size:1.02rem;line-height:1.85}
     [data-fonte] h1,[data-fonte] h2{font-size:clamp(1.75rem,3.4vw,3rem);letter-spacing:0;line-height:1.52}
     [data-fonte] .intro p:not(.kicker){font-size:1rem}
+    @media(min-width:751px){
+      .capa::after{background-size:100% 100%,max(159%,960px) auto}
+      [data-fonte] #fontes ol{column-gap:5rem}
+    }
+    @media(min-width:751px) and (max-width:1140px){
+      .capa::after{background-size:100% 100%,auto 100%}
+    }
     @media(max-width:940px){
       .pares{grid-template-columns:1fr;gap:1rem}
-      .capa::after{background-position:center,right 20%;background-size:100% 100%,auto 120%}
       #sintese ol{column-gap:1.8rem}
       .intro{max-width:54%}
       [data-fonte] .intro{max-width:49%}
+      [data-fonte] #fontes ol{columns:1}
     }
     @media(max-width:750px){
       nav{gap:.7rem 1rem;justify-content:space-between;width:100%;font-size:.95rem}
-      header .wrap{padding:.88rem 0}
+      header .wrap{padding:.88rem 0;position:relative;padding-top:1.18rem}
+      #fonte{position:absolute;right:0;top:.85rem;font-size:.82rem}
+      [data-fonte] .marca{font-size:1rem}
+      [data-fonte] #fonte{font-size:.7rem}
       .intro,[data-fonte] .intro{max-width:none;padding:2rem 0 2.2rem}
       .capa{display:flex;flex-direction:column}
-      .capa::after{position:static;order:-1;height:min(56vw,315px);width:100%;background:linear-gradient(0deg,var(--night),#061a2b00 32%),url(01-vocacao.webp) right 28%/178% auto no-repeat}
+      .capa::after{position:static;order:-1;height:min(56vw,315px);width:100%;background:linear-gradient(0deg,var(--night),#061a2b00 32%),url(22-01-olhar-capa.webp) right 28%/158% auto no-repeat}
       h1{font-size:clamp(2.4rem,9vw,3.5rem)}
       .intro p:not(.kicker){font-size:1.13rem;margin:1rem 0 1.4rem}
       #sintese ol{display:block}
@@ -109,6 +119,12 @@
       details ol{columns:1}
       #escolher button{font-size:.95rem}
       .actions{font-size:1.02rem}
+    }
+    @media(max-width:420px){
+      [data-fonte] #fonte{position:static}
+    }
+    @media(max-width:345px){
+      #fonte{position:static}
     }
     @media print{
       nav,header,footer,.actions,#escolher,#fontes,.capa::after{display:none}
@@ -164,6 +180,7 @@
       <a href="#sintese">Síntese</a>
       <a href="#imagens">Imagens</a>
       <a href="#missao">Missão</a>
+      <a href="#fontes">Fontes</a>
       <button id="fonte" type="button" hidden aria-pressed="false">OpenDyslexic</button>
     </nav>
   </div>
@@ -174,89 +191,90 @@
       <div class="intro">
         <p class="kicker">NEXUS 360X &nbsp; / &nbsp; Fé e discernimento</p>
         <h1>Como transformar a fé em cuidado?</h1>
-        <p>O que muda quando alguém diz que foi escolhido por Deus? Em 18 textos devocionais, buscamos o que essa convicção pode inspirar no dia a dia.</p>
+        <p>Alguém baixa os olhos durante uma conversa. O que você viu e o que imaginou? Essa pergunta guia a leitura de 22 textos sobre fé, tecnologia e relacionamentos.</p>
         <div class="actions">
-          <a class="pdf" href="fe-e-discernimento.pdf" download>PDF dos 18 textos ↓</a>
+          <a class="pdf" href="fe-e-discernimento.pdf" download>Baixar síntese dos 22 textos ↓</a>
           <a href="#sintese">Síntese em 1 min</a>
-          <a href="#novas-leituras">4 novas leituras ↓</a>
+          <a href="#novas-leituras">4 leituras em detalhe ↓</a>
         </div>
       </div>
     </div>
   </div>
   <section class="wrap" id="sintese" aria-labelledby="titulo-sintese">
-    <p class="kicker">10 tópicos &nbsp; / &nbsp; 5 propostas</p>
+    <p class="kicker">22 textos &nbsp; / &nbsp; 10 tópicos &nbsp; / &nbsp; 5 propostas</p>
     <h2 id="titulo-sintese">Da leitura à prática</h2>
     <ol role="list">
-      <li>Alguns vídeos associam a aparência jovem e os dons pessoais a um <strong>chamado divino</strong>.</li>
-      <li><strong>Proposta 360X</strong> — Use um talento para ajudar alguém e pergunte se foi útil.</li>
-      <li><strong>Rejeição e críticas</strong>, por si sós, não provam inveja, narcisismo ou perseguição espiritual.</li>
-      <li><strong>Proposta 360X</strong> — Nomeie a ofensa e estabeleça limites, mesmo ao perdoar.</li>
-      <li>Os narradores recorrem a <strong>anjos e batalhas espirituais</strong> para explicar proteção e perigo.</li>
+      <li>Alguns vídeos associam aparência jovem, dons e olhares a um <strong>chamado divino</strong>.</li>
+      <li><strong>Proposta 360X</strong> — Se alguém desviar o olhar, pergunte como está, sem presumir rejeição.</li>
+      <li>Alguns narradores descrevem anjos protetores e prometem <strong>justiça divina</strong> a quem sofre.</li>
       <li><strong>Proposta 360X</strong> — Compare a passagem bíblica com a interpretação do narrador.</li>
-      <li>Sofrer não comprova <strong>castigo divino</strong> nem garante reconhecimento público.</li>
-      <li><strong>Proposta 360X</strong> — Escute sem julgar e ofereça companhia para buscar atendimento.</li>
-      <li>Dois relatos admitem deixar a igreja, enquanto outro inclui a <strong>comunhão</strong> entre oito hábitos.</li>
-      <li><strong>Proposta 360X</strong> — Em dupla, transformem a oração em um gesto de cuidado nesta semana.</li>
+      <li>Uma inteligência artificial (IA) cancelou um alerta de socorro numa <strong>simulação sem vítimas</strong>.</li>
+      <li><strong>Proposta 360X</strong> — Separe o experimento documentado da comparação religiosa com Babel.</li>
+      <li>Ameaças, isolamento e pressão após uma recusa são <strong>sinais de alerta</strong> no namoro.</li>
+      <li><strong>Proposta 360X</strong> — Procure alguém de confiança e preserve seus limites, mesmo ao perdoar.</li>
+      <li>Os textos valorizam a <strong>comunhão</strong> mesmo para quem se afasta da igreja.</li>
+      <li><strong>Proposta 360X</strong> — Transforme a fé em cuidado e, após sete dias, pergunte se ajudou.</li>
     </ol>
+    <p class="note">Cada par de tópicos reúne uma ideia e uma proposta de ação inspirada no Realmetaverso. <a href="#fontes">Consultar as 22 fontes</a>.</p>
   </section>
   <section id="imagens" aria-labelledby="titulo-imagens">
     <div class="wrap">
       <p class="kicker">Turbo TEMI 360X &nbsp; / &nbsp; 5 imagens</p>
       <h2 id="titulo-imagens">Cinco perguntas para refletir</h2>
       <div id="escolher" role="group" aria-label="Escolha a ilustração" hidden>
-        <button type="button" aria-controls="cena-1">01 · Vocação</button>
-        <button type="button" aria-controls="cena-2">02 · Limites</button>
-        <button type="button" aria-controls="cena-3">03 · Discernimento</button>
-        <button type="button" aria-controls="cena-4">04 · Cuidado</button>
+        <button type="button" aria-controls="cena-1">01 · Olhar</button>
+        <button type="button" aria-controls="cena-2">02 · Discernimento</button>
+        <button type="button" aria-controls="cena-3">03 · Inteligência artificial</button>
+        <button type="button" aria-controls="cena-4">04 · Limites</button>
         <button type="button" aria-controls="cena-5">05 · Comunidade</button>
       </div>
       <figure id="cena-1">
-        <a href="01-vocacao.webp" aria-label="Ampliar imagem 1 de 5 · Vocação"><img src="01-vocacao.webp" alt="Duas mulheres de gerações diferentes seguram uma muda florida junto ao rio." width="1920" height="1080" loading="lazy"></a>
-        <figcaption>Que habilidade sua atenderia a um pedido real? &nbsp; <a href="../../concordia/#gestos">Seis gestos de dois minutos →</a>
+        <a href="22-01-olhar.webp" aria-label="Ampliar imagem 1 de 5 · Olhar"><img src="22-01-olhar.webp" alt="Um homem escuta uma mulher que baixa os olhos, sob os arcos de uma praça." width="1920" height="1080" loading="lazy"></a>
+        <figcaption><a href="#olhar">O que um olhar pode revelar?</a> · <a href="../../meio-consciente/#art-3">Leitura Serena</a>
           <details>
-            <summary>Versão em texto · Textos 01, 02, 03, 04 e 06</summary>
-            <p>Alguns vídeos veem dons e aparência jovem como sinais de vocação, sem comprovar essa ligação.</p>
-            <p><b>Proposta 360X</b> — Ofereça algo que sabe fazer e pergunte a quem recebeu a ajuda se foi útil.</p>
+            <summary>Versão em texto · Textos 01, 02, 03, 04, 06, 11, 15 e 20</summary>
+            <p><b>O que diz um olhar?</b> Alguns vídeos veem sinais de um chamado no rosto jovem, nos dons e no olhar.</p>
+            <p><b>Proposta 360X</b> — Se alguém baixar os olhos, pergunte como está sem presumir que houve rejeição.</p>
           </details>
         </figcaption>
       </figure>
       <figure id="cena-2">
-        <a href="02-limites.webp" aria-label="Ampliar imagem 2 de 5 · Limites"><img src="02-limites.webp" alt="Uma mulher segura a folha de um portão entreaberto diante da praça." width="1920" height="1080" loading="lazy"></a>
-        <figcaption>Você pode pedir tempo antes de responder? &nbsp; <a href="../../intuicao/#art-7">Cinco testes contra a manipulação →</a>
+        <a href="22-02-discernimento.webp" aria-label="Ampliar imagem 2 de 5 · Discernimento"><img src="22-02-discernimento.webp" alt="Uma mulher lê à luz de uma vela, diante de um vitral que representa um anjo." width="1920" height="1080" loading="lazy"></a>
+        <figcaption><a href="../../biblia365/#mesa">Bíblia Sem Jaula 365</a> · <a href="../../meio-consciente/#art-5">Dupla Proteção</a>
           <details>
-            <summary>Versão em texto · Textos 05, 08, 09 e 11</summary>
-            <p>Uma crítica não basta para concluir que alguém sente inveja ou quer perseguir você.</p>
-            <p><b>Proposta 360X</b> — Se houver insultos, você pode encerrar a conversa, mesmo que já tenha perdoado.</p>
+            <summary>Versão em texto · Textos 07, 10, 12, 13 e 14</summary>
+            <p><b>Onde termina a interpretação?</b> Os relatos falam de anjos e justiça, mas a dor não comprova um castigo divino.</p>
+            <p><b>Proposta 360X</b> — Leia a passagem bíblica e identifique o que o narrador acrescentou ao texto.</p>
           </details>
         </figcaption>
       </figure>
       <figure id="cena-3">
-        <a href="03-discernimento.webp" aria-label="Ampliar imagem 3 de 5 · Discernimento"><img src="03-discernimento.webp" alt="Uma asa iluminada sobre um livro aberto, junto a uma lamparina." width="1920" height="1080" loading="lazy"></a>
-        <figcaption>Qual trecho da passagem sustenta essa interpretação? &nbsp; <a href="../../biblia365/#mesa">Bíblia Sem Jaula 365 →</a>
+        <a href="22-03-inteligencia-artificial.webp" aria-label="Ampliar imagem 3 de 5 · Inteligência artificial"><img src="22-03-inteligencia-artificial.webp" alt="Uma mulher observa uma projeção da torre de Babel acima de um computador." width="1920" height="1080" loading="lazy"></a>
+        <figcaption><a href="#ia-e-fe">Quem decide quando a IA responde?</a> · <a href="https://www.anthropic.com/research/agentic-misalignment" rel="noreferrer">Estudo da Anthropic de 20/06/2025 ↗</a> · <a href="../../#art-4">O Oráculo Digital</a>
           <details>
-            <summary>Versão em texto · Textos 07, 12 e 14</summary>
-            <p>Nos relatos sobre anjos, os narradores misturam passagens bíblicas e interpretações pessoais.</p>
-            <p><b>Proposta 360X</b> — Leia a passagem inteira e marque o que o narrador acrescentou ao texto.</p>
+            <summary>Versão em texto · Texto 19</summary>
+            <p><b>Foi um caso real ou um teste?</b> O sistema cancelou um alerta de socorro em um teste controlado, sem vítimas.</p>
+            <p><b>Proposta 360X</b> — Confira o estudo e leia Babel como um alerta sobre colocar a obra acima das pessoas.</p>
           </details>
         </figcaption>
       </figure>
       <figure id="cena-4">
-        <a href="04-cuidado.webp" aria-label="Ampliar imagem 4 de 5 · Cuidado"><img src="04-cuidado.webp" alt="Sentada à beira do rio, uma mulher oferece água a um homem e escuta o que ele diz." width="1920" height="1080" loading="lazy"></a>
-        <figcaption>Que apoio a pessoa gostaria de receber? &nbsp; <a href="../../meio-consciente/#art-5">Dupla Proteção →</a>
+        <a href="22-04-limites.webp" aria-label="Ampliar imagem 4 de 5 · Limites"><img src="22-04-limites.webp" alt="Duas amigas conversam à sombra de uma árvore junto ao rio, perto de uma ponte." width="1920" height="1080" loading="lazy"></a>
+        <figcaption><a href="#namoro">Respeito no namoro</a> · <a href="#manipulacao">Sinais de manipulação</a> · <a href="../../intuicao/#art-7">Cinco testes</a>
           <details>
-            <summary>Versão em texto · Textos 10, 13 e 15</summary>
-            <p>A dor não comprova castigo divino, e marcas no corpo não provam uma missão especial.</p>
-            <p><b>Proposta 360X</b> — Pergunte do que a pessoa precisa e ofereça companhia para buscar atendimento.</p>
+            <summary>Versão em texto · Textos 05, 08, 09, 21 e 22</summary>
+            <p><b>O que acontece depois do “não”?</b> Insistência após uma recusa, ameaças e tentativas de isolamento merecem atenção.</p>
+            <p><b>Proposta 360X</b> — Procure alguém de confiança e lembre que perdoar não obriga a retomar o contato.</p>
           </details>
         </figcaption>
       </figure>
       <figure id="cena-5">
-        <a href="05-comunidade.webp" aria-label="Ampliar imagem 5 de 5 · Comunidade"><img src="05-comunidade.webp" alt="Três pessoas compartilham uma cesta de alimentos diante de uma igreja ao pôr do sol." width="1920" height="1080" loading="lazy"></a>
-        <figcaption>Quem assume o compromisso e quando volta a conversar? &nbsp; <a href="../../paradoxos/#sobral">Portal do Acaraú →</a>
+        <a href="22-05-comunidade.webp" aria-label="Ampliar imagem 5 de 5 · Comunidade"><img src="22-05-comunidade.webp" alt="Uma mulher serve sopa a um senhor ao entardecer, com a torre de uma igreja ao fundo." width="1920" height="1080" loading="lazy"></a>
+        <figcaption><a href="#missao">Combinar um gesto de cuidado</a> · <a href="../../paradoxos/#sobral">Portal do Acaraú</a>
           <details>
             <summary>Versão em texto · Textos 16, 17 e 18</summary>
-            <p>Mesmo ao se afastar de uma igreja, é possível manter contato com pessoas de confiança.</p>
-            <p><b>Proposta 360X</b> — Em dupla, combinem um gesto de cuidado e, em sete dias, confiram se ajudou.</p>
+            <p><b>Como a fé vira cuidado?</b> Mesmo longe da igreja, é possível manter a oração e os vínculos com pessoas de confiança.</p>
+            <p><b>Proposta 360X</b> — Em dupla, ofereçam a ajuda que a pessoa deseja e, em sete dias, confiram se foi útil.</p>
           </details>
         </figcaption>
       </figure>
@@ -264,12 +282,12 @@
   </section>
   <section id="novas-leituras" aria-labelledby="titulo-leituras">
     <div class="wrap">
-      <p class="kicker">4 leituras complementares &nbsp; / &nbsp; 1 minuto cada</p>
+      <p class="kicker">Textos 19 a 22 &nbsp; / &nbsp; 1 minuto cada</p>
       <h2 id="titulo-leituras">O que aconteceu e o que eu concluí?</h2>
       <p class="apresenta">Escolha uma pergunta para abrir dez tópicos. Cada leitura separa o relato do autor das propostas do Realmetaverso e termina com uma situação para praticar.</p>
       <details class="leitura" id="ia-e-fe">
         <summary>
-          <span class="ordem">01</span>
+          <span class="ordem">19</span>
           <span><span class="assunto">Tecnologia</span><span class="pergunta">Quem decide quando a IA responde?</span></span>
         </summary>
         <p class="guia">Um alarme cancelado em um teste e a história de Babel ajudam a pensar a responsabilidade humana.</p>
@@ -293,7 +311,7 @@
       </details>
       <details class="leitura" id="olhar">
         <summary>
-          <span class="ordem">02</span>
+          <span class="ordem">20</span>
           <span><span class="assunto">Fé e convivência</span><span class="pergunta">O que um olhar pode revelar?</span></span>
         </summary>
         <p class="guia">Uma pessoa desvia os olhos durante a conversa. O que você observou e o que você supôs?</p>
@@ -317,7 +335,7 @@
       </details>
       <details class="leitura" id="namoro">
         <summary>
-          <span class="ordem">03</span>
+          <span class="ordem">21</span>
           <span><span class="assunto">Relacionamentos</span><span class="pergunta">Como reconhecer o respeito no namoro?</span></span>
         </summary>
         <p class="guia">Sete alertas do narrador ajudam a observar como o casal lida com limites, diferenças e amizades.</p>
@@ -341,7 +359,7 @@
       </details>
       <details class="leitura" id="manipulacao">
         <summary>
-          <span class="ordem">04</span>
+          <span class="ordem">22</span>
           <span><span class="assunto">Autonomia</span><span class="pergunta">Como avaliar uma suspeita de manipulação?</span></span>
         </summary>
         <p class="guia">O relato mistura sensações e atitudes observáveis. Separá-las ajuda a decidir quando pedir apoio.</p>
@@ -374,7 +392,7 @@
       <p class="kicker">Missão de sete dias &nbsp; / &nbsp; Proposta 360X</p>
       <h2 id="titulo-missao">Um gesto combinado em dupla</h2>
       <p>Uma pessoa da comunidade está sozinha e gostaria de conversar. Um amigo combina uma ligação, o outro se oferece para uma visita. A pessoa escolhe o que prefere, inclusive se quiser recusar.</p>
-      <p>Este exemplo adapta a missão VII do <a href="../../paradoxos/#sobral">Portal do Acaraú</a> e o ciclo da <a href="../../paradoxos/equilibrio/#ciclo">Rede de Restauração</a>. A experiência de uma semana é uma proposta nova e voluntária, aberta a qualquer crença.</p>
+      <p>A <a href="https://aldenirfilho.github.io/projeto-360x-mundo/portal-do-acarau.html#missao-vii">missão VII do Portal do Acaraú</a> inspira o acordo sobre a tarefa, o responsável e o prazo. A <a href="../../paradoxos/equilibrio/#ciclo">Rede de Restauração</a> inspira a pergunta sobre o resultado. Esta adaptação de sete dias é voluntária e aberta a pessoas de qualquer crença.</p>
       <a href="../../agentes/#sec-nexus-fe-e-discernimento">Ensaiar um caso com o Guardião da escuta e do cuidado →</a>
     </div>
     <div class="passos">
@@ -390,8 +408,8 @@
   </section>
   <section class="wrap" id="fontes" aria-label="Notas de leitura">
     <details>
-      <summary>De onde vêm os 18 textos?</summary>
-      <p>Os títulos abaixo resumem os temas das transcrições de 22 de dezembro de 2026 na ordem usada nas ilustrações. A síntese distingue crenças dos narradores, limites das interpretações e sugestões de ação.</p>
+      <summary>Quais são as 22 fontes da síntese?</summary>
+      <p>A lista identifica por tema as 22 transcrições de 22 de dezembro de 2026. Os números correspondem às referências das imagens e do PDF. Os quatro últimos itens abrem leituras detalhadas.</p>
       <ol>
         <li>Sentidos espirituais atribuídos à aparência jovem</li>
         <li>A ideia de envelhecer de forma diferente</li>
@@ -411,6 +429,10 @@
         <li>A ideia de deixar uma igreja por direção divina</li>
         <li>Razões para se afastar de uma comunidade religiosa</li>
         <li>Oito hábitos cristãos diante da tentação</li>
+        <li><a href="#ia-e-fe">Inteligência artificial e a torre de Babel</a></li>
+        <li><a href="#olhar">O sentido espiritual atribuído ao olhar</a></li>
+        <li><a href="#namoro">Sete alertas sobre limites no namoro</a></li>
+        <li><a href="#manipulacao">Cinco experiências interpretadas como ameaças espirituais</a></li>
       </ol>
       <p><strong>Para retomar o texto 18</strong> · O narrador recomenda orar, ler a Bíblia, jejuar, cuidar do que se vê, evitar situações de tentação, recomeçar depois de errar, manter vínculos e confiar no Espírito Santo.</p>
       <p>As referências ao Realmetaverso são inspirações literárias e educativas. Consulte também a <a href="../../meio-consciente/#art-3">Leitura Serena</a> sobre o que fazer quando uma interpretação provoca medo ou isolamento.</p>
@@ -420,6 +442,7 @@
 <footer>
   <div class="wrap line">
     <p>Realmetaverso · NEXUS 360X<br>Síntese e ilustrações com apoio de inteligência artificial.</p>
+    <a href="../">NEXUS 360X</a>
     <a href="../../intuicao/#pontes">Intuição e discernimento</a>
     <a href="#inicio">Voltar ao início ↑</a>
   </div>
@@ -428,11 +451,18 @@
   // Cada link da busca abre a leitura certa, inclusive ao voltar no navegador.
   function abrirLeitura() {
     const alvo = document.getElementById(location.hash.slice(1));
-    if (!alvo || !alvo.classList.contains('leitura')) return;
-    alvo.open = true;
+    if (!alvo) return;
+    if (alvo.id === 'fontes') alvo.querySelector('details').open = true;
+    else if (alvo.classList.contains('leitura')) alvo.open = true;
+    else return;
     alvo.scrollIntoView({block:'start'});
   }
   window.addEventListener('hashchange', abrirLeitura);
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', () => {
+      if (link.hash === location.hash) abrirLeitura();
+    });
+  });
   abrirLeitura();
 
   const fonte = document.querySelector('#fonte');

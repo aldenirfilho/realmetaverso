@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v145-nexus-quatro-leituras-20261222';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v146-nexus-fe-22-textos-20261222';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -35,11 +35,12 @@ const ESSENCIAIS = [
   'nexus-360x/', 'nexus-360x/oficina.css', 'nexus-360x/oficina.js',
   'nexus-360x/soleira-960.webp', 'nexus-360x/soleira-1942.webp',
   'nexus-360x/fe-e-discernimento/',
-  'nexus-360x/fe-e-discernimento/01-vocacao.webp',
-  'nexus-360x/fe-e-discernimento/02-limites.webp',
-  'nexus-360x/fe-e-discernimento/03-discernimento.webp',
-  'nexus-360x/fe-e-discernimento/04-cuidado.webp',
-  'nexus-360x/fe-e-discernimento/05-comunidade.webp',
+  'nexus-360x/fe-e-discernimento/22-01-olhar-capa.webp',
+  'nexus-360x/fe-e-discernimento/22-01-olhar.webp',
+  'nexus-360x/fe-e-discernimento/22-02-discernimento.webp',
+  'nexus-360x/fe-e-discernimento/22-03-inteligencia-artificial.webp',
+  'nexus-360x/fe-e-discernimento/22-04-limites.webp',
+  'nexus-360x/fe-e-discernimento/22-05-comunidade.webp',
   'preservacao-360x/', 'preservacao-360x/rio.css', 'preservacao-360x/missao.js',
   'preservacao-360x/acarau-760.webp', 'preservacao-360x/acarau.webp',
   'diversamente/proposito/', 'diversamente/proposito/ensaio.css', 'diversamente/proposito/ensaio.js',
