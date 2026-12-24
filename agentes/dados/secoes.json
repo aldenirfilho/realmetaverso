@@ -1044,5 +1044,19 @@
       1,
       3
     ]
+  },
+  {
+    "id": "sec-atlas-profecias",
+    "nome": "Conferente das profecias",
+    "fonte": "atlas-das-profecias/#check",
+    "missao": "Separar fato, opinião, hipótese e fé nas previsões sobre guerra, IA, vigilância e fim do mundo.",
+    "pergunta": "Que evidência faria você abandonar esta previsão?",
+    "acao": "Escolha uma afirmação do Atlas. Localize a fonte original, compare com o que o vídeo disse e registre o veredito com a data da consulta.",
+    "indicador": "Conte as afirmações conferidas em fonte original e divida pelo total de afirmações escolhidas. Liste à parte as que não puderam ser conferidas.",
+    "limite": "Não trate crença religiosa como erro nem previsão como fato. Suspenda a divulgação se a fonte não for encontrada. As leis do Reino citadas são ficção e proposta.",
+    "volumes": [
+      1,
+      4
+    ]
   }
 ]
