@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v146-link-escolhidos-20261223';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v151-link-escolhidos-20261224';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,14 +32,21 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'nexus-360x/praca-brasil/praca.css', 'nexus-360x/praca-brasil/praca.js', 'nexus-360x/praca-brasil/dados.js', 'nexus-360x/praca-brasil/praca.webp', 'nexus-360x/praca-brasil/quadrinhos.webp', 'nexus-360x/praca-brasil/brasil.html',
+  'nexus-360x/praca-brasil/', 'en/nexus-360x/praca-brasil/',
+  'nexus-360x/preco-do-medo/', 'en/nexus-360x/preco-do-medo/',
+  'nexus-360x/preco-do-medo/simulador.html',
+  'nexus-360x/liga-nacional-do-merito/', 'en/nexus-360x/liga-nacional-do-merito/',
+  'nexus-360x/liga-nacional-do-merito/liga.css', 'nexus-360x/liga-nacional-do-merito/simulador.html',
   'nexus-360x/', 'nexus-360x/oficina.css', 'nexus-360x/oficina.js',
   'nexus-360x/soleira-960.webp', 'nexus-360x/soleira-1942.webp',
   'nexus-360x/fe-e-discernimento/',
-  'nexus-360x/fe-e-discernimento/01-vocacao.webp',
-  'nexus-360x/fe-e-discernimento/02-limites.webp',
-  'nexus-360x/fe-e-discernimento/03-discernimento.webp',
-  'nexus-360x/fe-e-discernimento/04-cuidado.webp',
-  'nexus-360x/fe-e-discernimento/05-comunidade.webp',
+  'nexus-360x/fe-e-discernimento/22-01-olhar-capa.webp',
+  'nexus-360x/fe-e-discernimento/22-01-olhar.webp',
+  'nexus-360x/fe-e-discernimento/22-02-discernimento.webp',
+  'nexus-360x/fe-e-discernimento/22-03-inteligencia-artificial.webp',
+  'nexus-360x/fe-e-discernimento/22-04-limites.webp',
+  'nexus-360x/fe-e-discernimento/22-05-comunidade.webp',
   'preservacao-360x/', 'preservacao-360x/rio.css', 'preservacao-360x/missao.js',
   'preservacao-360x/acarau-760.webp', 'preservacao-360x/acarau.webp',
   'diversamente/proposito/', 'diversamente/proposito/ensaio.css', 'diversamente/proposito/ensaio.js',
@@ -88,7 +95,7 @@ const ESSENCIAIS = [
   'assets/ilustracoes.css', 'assets/ampliar.js', 'assets/pranchas.js', 'busca/busca.js',
   'assets/uni-verso.css', 'assets/uni-verso.js',
   'en/biblioteca/', 'patrimonio-vivo/', 'brasil-2040/', 'pocus/',
-  './', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'agentes-360x/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'justica/', 'completude/', 'constituicao/', 'constituicao-arcana/', 'sete-livros/', 'legislacao-da-magia/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'orion/codice/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
+  './', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'agentes-360x/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'justica/', 'completude/', 'honra-acima-do-poder/', 'constituicao/', 'constituicao-arcana/', 'sete-livros/', 'legislacao-da-magia/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'orion/codice/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
   'codice/assets/aplicativo.js', 'assets/leitura.css', 'assets/leitura.js', 'assets/barra-360x/barra-360x.js', 'manifest-en.webmanifest',
   'en/', 'en/comece/', 'en/atos/', 'en/busca/', 'en/busca/indice.json', 'en/livro/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
@@ -111,7 +118,7 @@ const EXTRAS = [
   'paradoxos/diarreia/jornal.en.js',
   'en/legado-360/espiral/',
   'en/orion/codice/',
-  'en/legislacao-da-magia/', 'en/agentes-360x/',
+  'en/honra-acima-do-poder/', 'en/legislacao-da-magia/', 'en/agentes-360x/',
   'codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-800.webp',
   'codice/assets/rmv-ficha-p18-aviso-da-fila-800.webp',
   'codice/assets/rmv-ficha-p21-resumo-na-recepcao-800.webp',
@@ -416,6 +423,9 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'nexus-360x/praca-brasil/Brasil-360X-2006-2025.pdf',
+  'nexus-360x/preco-do-medo/Preco-do-Medo-360X.pdf',
+  'nexus-360x/liga-nacional-do-merito/Liga-Merito-360X-Brasil.pdf',
   'paradoxos/diarreia/o-medo-da-ia.pdf',
   'paradoxos/diarreia/duas-charges.pdf', 'paradoxos/diarreia/album.pdf',
   'legado-360/espiral/downloads/livro-360x.pdf',

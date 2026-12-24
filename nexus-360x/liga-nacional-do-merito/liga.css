@@ -1,0 +1,44 @@
+.frente{background:radial-gradient(circle at 77% 48%,#184344 0,transparent 37%),var(--deep);border-bottom:4px solid #bd8846}
+.abertura-liga,.ensaio{display:grid;gap:clamp(2rem,6vw,6rem);align-items:center;grid-template-columns:1.5fr 1fr;padding-block:clamp(3rem,6vw,6rem)}
+.abertura-liga h1{font-size:clamp(2.6rem,6vw,5.8rem);letter-spacing:-.045em}
+.convite{font-size:clamp(1.2rem,2vw,1.45rem);line-height:1.4;max-width:39ch;margin-top:1.45rem}
+.escuro .botao{background:var(--gold);color:var(--deep)}
+.escuro .botao:hover{background:#ffebc9;color:var(--deep)}
+.insignia{margin:auto;position:relative;width:min(95%,315px);aspect-ratio:1;border:1px solid #bd985e;outline:1px solid #b59258;outline-offset:9px;box-shadow:0 0 0 26px #dcba6d08,inset 0 0 45px #04141588;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.55rem;color:var(--gold);font:700 clamp(.7rem,1vw,.88rem)/1.3 Cinzel,serif;letter-spacing:.11em;border-radius:50%}
+.insignia img{width:49%;height:auto;max-height:55%;filter:drop-shadow(0 5px 9px #0005)}
+.principio,.bloco{padding-block:clamp(2.5rem,5.2vw,5rem)}
+.principio h2{font:700 1rem/1.35 var(--text);letter-spacing:.045em;max-width:100%}
+.principio blockquote{font:italic clamp(1.7rem,3.25vw,2.8rem)/1.2 var(--title);max-width:43ch;margin:.65em 0}
+.ensaio{grid-template-columns:1fr 1.2fr;align-items:start}
+.ensaio>*{min-width:0}
+.ensaio table{border-collapse:collapse;width:100%;font:1rem/1.4 var(--text);text-align:right;font-variant-numeric:tabular-nums;display:table}
+.ensaio th,.ensaio td{padding:.63rem .55rem;text-align:right;white-space:normal;min-width:0;border:0;border-bottom:1px solid #cec6b2}
+.ensaio th:first-child{text-align:left}
+.ensaio caption{text-align:left;color:var(--soft);font-size:1rem;margin-bottom:.7rem}
+.ensaio thead,.ensaio thead th,.ensaio tfoot,.ensaio tfoot td,.ensaio tfoot th{background:var(--deep);color:#fff9eb}
+.ensaio tfoot td{font-weight:bold;color:var(--gold)}
+.ensaio details{margin-top:1rem}
+.ensaio summary{color:#844317}
+.bloco .nota,footer p{margin-top:2.4rem}
+footer p{font-size:.95rem;color:#d1dfdc;max-width:78ch}
+:root[data-fonte] .abertura-liga h1{font-size:clamp(1.65rem,4vw,3.25rem);line-height:1.4;letter-spacing:0}
+:root[data-fonte] .principio blockquote{font:1.3rem/1.65 var(--text)}
+@media(max-width:800px){
+ .ensaio,.abertura-liga{grid-template-columns:1fr}
+ .insignia{display:none}
+ .abertura-liga h1{font-size:clamp(2.2rem,10.4vw,4.5rem)}
+ .controle{gap:1rem}
+ .ensaio th,.ensaio td{padding:.6rem .3rem}
+ .ensaio table{font-size:.94rem}
+ :root[data-fonte] .ensaio table{font-size:.8rem}
+}
+@media print{.insignia,.controle{display:none}.abertura-liga,.ensaio{display:block}.abertura-liga,.principio,.ensaio,.bloco{padding-block:1rem}.ensaio table{break-inside:avoid;margin-top:1rem}}
+.ensaio thead{position:static;clip-path:none;display:table-header-group;height:auto;width:auto;overflow:visible}
+.ensaio tbody{display:table-row-group;width:auto}
+.ensaio tr{display:table-row;width:auto}
+.ensaio td,.ensaio th{display:table-cell;width:auto}
+.ensaio tr th:first-child{width:51%}
+.ensaio tbody th:first-child{background:transparent;font-size:inherit;color:inherit}
+.ensaio td::before{display:none}
+@media(max-width:480px){.ensaio tr th:first-child{width:45%}}
+.abertura-liga .rubrica{text-wrap:balance}.abertura-liga h1 em{font-weight:400}
