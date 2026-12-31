@@ -1,0 +1,48 @@
+const {test} = require('node:test');
+const assert = require('node:assert/strict');
+const {readFileSync} = require('node:fs');
+const {join} = require('node:path');
+const {calcular} = require('../dignitas-360x/simulador.js');
+
+function exemplo(idioma) {
+  const pagina = readFileSync(join(__dirname, '..', idioma, 'dignitas-360x/index.html'), 'utf8');
+  const linhas = pagina.matchAll(/value="(\d+)" data-inicial="(\d+)" data-proposto="(\d+)"/g);
+  return Array.from(linhas, ([, n, base, meta]) => ({n: +n, base: +base, meta: +meta}));
+}
+
+const equipe = exemplo('');
+test('As duas páginas usam os mesmos cinco cargos e reproduzem o exemplo', () => {
+  assert.equal(equipe.length, 5);
+  assert.deepEqual(equipe, exemplo('en'));
+  assert.deepEqual(calcular(equipe, 10000, 100), {
+    pessoas: 21, inicial: 107000, final: 159000, aumento: 52000, porUnidade: 5.2,
+    razaoInicial: 50000 / 1500, razaoFinal: 50000 / 3500
+  });
+});
+
+test('A parcela incide sobre a diferença e o volume afeta só o rateio', () => {
+  for (const parte of [0, 25, 50, 75, 100]) {
+    const r = calcular(equipe, 20000, parte);
+    assert.equal(r.aumento, 520 * parte);
+    assert.equal(r.porUnidade, 520 * parte / 20000);
+    assert.equal(r.razaoFinal, 50000 / (1500 + 20 * parte));
+  }
+});
+
+test('Um único cargo ocupado tem razão 1, mesmo com outras funções previstas', () => {
+  const r = calcular(equipe.map((c, i) => ({...c, n: i === 1 ? 2 : 0})), 1, 100);
+  assert.equal(r.razaoInicial, 1);
+  assert.equal(r.razaoFinal, 1);
+  assert.equal(r.aumento, 5000);
+});
+
+test('Campos vazios, fracionários e fora dos limites não geram indicadores', () => {
+  for (const n of [-1, 0.5, NaN, Infinity, 1000001]) {
+    assert.equal(calcular([{...equipe[0], n}], 1, 100), null);
+  }
+  for (const volume of [NaN, 0, -1, 0.5, 1000000001]) {
+    assert.equal(calcular(equipe, volume, 100), null);
+  }
+  assert.equal(calcular(equipe, 1, 120), null);
+  assert.equal(calcular(equipe.map(c => ({...c, n: 0})), 1, 100), null);
+});

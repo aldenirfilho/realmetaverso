@@ -40,6 +40,19 @@ CSS = '''
 .etapas li{margin:0 0 6px;break-inside:avoid}
 .nota{font-size:.92rem;color:var(--tinta2);max-width:76ch}
 .fontes a{overflow-wrap:anywhere}
+.corolarios{padding-left:1.8em;max-width:70ch}
+.corolarios li{padding:0 0 12px 6px;break-inside:avoid}
+.corolarios li::marker{color:var(--ouro2);font-weight:700}
+.folha{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:12px;margin:14px 0 18px}
+.folha label{display:flex;flex-direction:column;justify-content:space-between;gap:4px;font-size:.94rem}
+.folha input,.folha select{color:var(--tinta);font:inherit;font-size:1rem;font-variant-numeric:tabular-nums;background:var(--fundo);border:1px solid var(--ouro);border-radius:7px;min-height:44px;min-width:0;width:100%;padding:7px}
+.folha input:invalid{border-color:var(--ambar);border-width:2px}
+#calculo .btn{align-self:end;min-height:44px}
+#calculo .nums{grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr))}
+#calculo .nums strong{font-size:1.15rem;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;margin-top:5px}
+#calculo .nums li:last-child{border-color:var(--ciano)}
+#calculo .nums li:last-child strong{color:var(--ciano)}
+#calculo [hidden]{display:none}
 @media (max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.etapas{columns:1}}
 @media (max-width:640px){.tw table{font-size:.86rem}.tw th,.tw td{padding:8px}}
 @media (max-width:520px){.lin{grid-template-columns:minmax(0,1fr)}}
@@ -52,9 +65,11 @@ CSS = '''
 '''
 
 # ---------- dados: (texto PT, texto EN) ----------
-SECS = [('axioma', '⚖️', 'O axioma', 'The axiom'), ('pilares', '🏛️', 'Os sete pilares', 'The seven pillars'),
-        ('salarios', '📊', 'Elevar a base', 'Raising the floor'), ('escada', '🧬', 'A escada das profissões', 'The career ladder'),
+SECS = [('axioma', '⚖️', 'O axioma', 'The axiom'), ('corolarios', '🧭', 'Os sete corolários', 'The seven corollaries'),
+        ('pilares', '🏛️', 'Os sete pilares', 'The seven pillars'), ('salarios', '📊', 'Elevar a base', 'Raising the floor'),
+        ('simulador', '🧮', 'Simular a folha salarial', 'Simulate payroll'), ('escada', '🧬', 'A escada das profissões', 'The career ladder'),
         ('projeto', '🏅', 'Projeto Dignitas 360X', 'Project Dignitas 360X'),
+        ('piloto', '🛠️', 'Piloto de 90 dias', '90-day pilot'),
         ('iphone', '📱', 'Radiografia de um iPhone', 'Inside the making of an iPhone'),
         ('galaxy', '📲', 'Radiografia de um Galaxy', 'Inside the making of a Galaxy'),
         ('comparativo', '🔍', 'Apple e Samsung lado a lado', 'Apple and Samsung side by side'),
@@ -69,6 +84,41 @@ PILARES = [('⚖️', 'Equidade remuneratória', 'Reduzir disparidades salariais
            ('🤖', 'Inteligência artificial', 'Utilizar a tecnologia para capacitar pessoas e aumentar a produtividade.', 'Artificial intelligence', 'Use technology to train people and raise productivity.'),
            ('🛡️', 'Dignidade humana', 'Garantir condições adequadas de trabalho, segurança e descanso.', 'Human dignity', 'Guarantee decent working conditions, safety and rest.'),
            ('🏆', 'Meritocracia responsável', 'Reconhecer competência, esforço e responsabilidade sem abandonar os mais vulneráveis.', 'Responsible meritocracy', 'Recognize skill, effort and responsibility without abandoning the most vulnerable.')]
+
+DESDOBRAMENTOS = [
+    ('Elevação da base', 'Quem recebe menos deve participar dos ganhos de produtividade com aumento do poder de compra por hora trabalhada.',
+     'Raising the floor', 'Productivity gains should increase the purchasing power of each hour of work for the lowest earners.'),
+    ('Tempo para aprender', 'Quem vive do próprio trabalho deve poder aprender durante a jornada, com tempo remunerado, orientação e material acessível.',
+     'Time to learn', 'People who depend on their wages need paid time, guidance and suitable materials to take part in training.'),
+    ('Progressão justa', 'Cada pessoa deve saber o que precisa aprender, como demonstrar a competência, quanto passará a receber e a quem poderá recorrer.',
+     'Fair advancement', 'Everyone should know what to learn, how to demonstrate a skill, what the new pay will be and how to appeal a decision.'),
+    ('Trabalho com propósito', 'Cada novo cargo deve resolver uma necessidade real. Dividir a mesma vaga em contratos mais frágeis diminui a segurança de quem trabalha.',
+     'Meaningful work', 'Each new role should meet a real need. Splitting one job into less secure contracts puts workers at risk.'),
+    ('Tecnologia a serviço de quem trabalha', 'Quem realiza uma tarefa deve participar das decisões sobre automação e ter acesso à requalificação antes de mudar de função.',
+     'A voice in technology', 'People doing the work should help decide what to automate and have access to retraining before changing roles.'),
+    ('Dignidade em todos os níveis', 'A responsabilidade pode crescer com a experiência. O respeito, a segurança e o descanso são devidos desde o primeiro dia.',
+     'Dignity at every level', 'Responsibility may grow with experience. Respect, safety and rest are due from the first day.'),
+]
+
+PILOTO = [
+    ('Dias 1 a 30 · Ouvir e medir', 'A equipe e a gestão escolhem uma tarefa que precisa de gente. Registram vagas ocupadas, salários por hora e horas extras. Publicam a faixa salarial, os critérios de promoção e o orçamento disponível.',
+     'Days 1–30 · Listen and measure', 'Workers and managers identify a task that needs staffing. They record filled positions, hourly pay and overtime, then share the pay range, promotion criteria and available budget.'),
+    ('Dias 31 a 60 · Ensinar na jornada', 'Uma mentora demonstra como conferir lotes de componentes. Em tempo remunerado, o aprendiz compara etiquetas com o pedido, registra divergências e pede revisão. A supervisão responde pela liberação do lote.',
+     'Days 31–60 · Learn on paid time', 'A mentor demonstrates how to check component batches. On paid time, the apprentice matches labels to the order, records discrepancies and requests a review. The supervisor remains responsible for releasing the batch.'),
+    ('Dias 61 a 90 · Avaliar e decidir', 'Em três lotes simulados, o aprendiz deve identificar todas as divergências previstas e encaminhá-las corretamente. Dois avaliadores dão retorno por escrito. Cabe revisão por outra pessoa e nova tentativa com tutoria.',
+     'Days 61–90 · Assess and decide', 'Across three mock batches, the apprentice must flag and refer every planned discrepancy correctly. Two reviewers give written feedback. A different reviewer can hear appeals, and learners may retry with coaching.'),
+]
+
+INDICADORES = [
+    ('Salário real por hora', 'Compare o salário-base por hora das mesmas pessoas no início e no fim, corrigido pela inflação do período. Mostre separadamente a evolução do grupo que recebia menos.',
+     'Real hourly pay', 'Compare each person’s starting and ending hourly base pay in constant prices. Report the change for the initially lowest-paid group separately.'),
+    ('Emprego líquido', 'Conte os postos ocupados no fim e desconte os ocupados no início. Inclua terceirizados nas duas contagens e confira as horas contratadas. Uma promoção interna, sozinha, cria zero vagas adicionais.',
+     'Net employment', 'Subtract starting from ending filled positions, including contractors within the same scope. Check contracted hours as well. An internal promotion alone adds zero jobs.'),
+    ('Formação e ascensão', 'Entre todos que começaram, conte separadamente quem concluiu, quem foi aprovado e quem assumiu a nova função com aumento real por hora. Mostre cada contagem sobre o total inicial.',
+     'Learning and advancement', 'Of all starters, count those who finished, those who passed and those who took up the new role with a real hourly raise. Show each count against the original cohort.'),
+    ('Segurança e permanência', 'Ouça relatos confidenciais, confira pausas, incidentes e horas extras. Após mais 90 dias, verifique quantas pessoas promovidas permanecem na nova função ou avançaram.',
+     'Safety and retention', 'Invite confidential feedback and review breaks, incidents and overtime. After another 90 days, check how many promoted workers remain in the new role or have progressed further.'),
+]
 
 MODELO = [('Auxiliar', 'Assistant', 1500, 3500), ('Operador', 'Operator', 2500, 5000), ('Técnico', 'Technician', 4000, 8000),
           ('Especialista', 'Specialist', 15000, 20000), ('Diretor', 'Director', 50000, 50000)]
@@ -264,6 +314,34 @@ def cabeca(en, titulo, desc, saida, par):
     return h + CSS + '</style></head>'
 
 
+def simulador(T):
+    equipe = (10, 6, 3, 1, 1)
+    campos = ''.join(
+        f'<label>{T(a, b)}<input type="number" inputmode="numeric" min="0" max="1000000" step="1" required '
+        f'value="{n}" data-inicial="{x}" data-proposto="{y}"></label>\n'
+        for (a, b, x, y), n in zip(MODELO, equipe, strict=True))
+    medidas = [
+        ('Pessoas na equipe', 'Team size'), ('Folha inicial', 'Initial payroll'),
+        ('Folha simulada', 'Simulated payroll'), ('Acréscimo mensal', 'Monthly increase'),
+        ('Maior ÷ menor salário', 'Highest ÷ lowest pay'), ('Acréscimo por aparelho', 'Increase per device'),
+    ]
+    resultados = ''.join(f'<li>{T(a, b)}<strong>—</strong></li>' for a, b in medidas)
+    return f'''<p>{T("Quanto custaria aplicar os aumentos do gráfico? Experimente com uma equipe fictícia de 21 pessoas. Mude as quantidades por função, a produção mensal e a parcela de cada aumento.", "What would the raises in the chart cost? Try a fictional team of 21. Change the number of people in each role, the monthly output and the share of each raise.")}</p>
+<div class="caixa t-ciano" id="calculo" hidden>
+<p>{T("Use números inteiros. Indique zero para funções ausentes. Os cálculos ficam neste aparelho.", "Use whole numbers. Enter zero for roles not present. Calculations stay on this device.")}</p>
+<div class="folha">
+{campos}<label>{T("Aparelhos por mês", "Devices per month")}<input id="volume" type="number" inputmode="numeric" min="1" max="1000000000" step="1" required value="10000"></label>
+<label>{T("Parcela do aumento", "Share of each raise")}<select id="parcela"><option value="100">100%</option><option value="75">75%</option><option value="50">50%</option><option value="25">25%</option><option value="0">0%</option></select></label>
+<button type="button" class="btn">{T("Restaurar exemplo", "Reset example")}</button>
+</div>
+<div role="status" aria-atomic="true">
+<p id="erro-folha" hidden>{T("Confira os campos. Use de 0 a 1 milhão de pessoas por função, ao menos uma na equipe e de 1 a 1 bilhão de aparelhos por mês.", "Check the fields. Use 0 to 1 million people per role, at least one person overall and 1 to 1 billion devices per month.")}</p>
+<ul class="nums" id="totais">{resultados}</ul>
+</div></div>
+<p class="nota">{T("Exemplo completo com 10 auxiliares, 6 operadores, 3 técnicos, 1 especialista e 1 diretor. A folha mensal passa de R$ 107.000 para R$ 159.000. Com 10.000 aparelhos, dividir o acréscimo de R$ 52.000 pela produção dá R$ 5,20 por aparelho.", "Full example with 10 assistants, 6 operators, 3 technicians, 1 specialist and 1 director. Monthly payroll rises from R$107,000 to R$159,000. Dividing the extra R$52,000 by 10,000 devices gives R$5.20 per device.")}</p>
+<p class="nota">{T("A conta mantém a equipe e a jornada iguais nos dois cenários. Com 50%, cada pessoa recebe metade da diferença entre os dois salários do gráfico. A razão usa apenas funções ocupadas. O cálculo distribui o salário-base adicional por toda a produção e exclui encargos, benefícios e formação. O resultado não prevê o preço de venda nem representa custos da Apple ou da Samsung.", "Both scenarios use the same staff and hours. At 50%, each person gets half the difference between the two salaries in the chart. The ratio uses filled roles only. This divides extra base pay across all output and excludes payroll taxes, benefits and training. It does not predict retail prices or represent Apple or Samsung costs.")}</p>'''
+
+
 def pagina(en):
     T = lambda pt, ing: ing if en else pt
     s = '../../' if en else '../'
@@ -282,10 +360,11 @@ def pagina(en):
     def S(i, corpo):
         return f'<section class="sec" id="{i}"><h2><span aria-hidden="true">{sec[i][0]}</span>{sec[i][1]}</h2>\n{corpo}</section>\n'
 
-    def tab(cab, linhas, num=()):
+    def tab(cab, linhas, num=(), pilha=False):
         c = ''.join(f'<th scope="col"{" class=num" if k in num else ""}>{x}</th>' for k, x in enumerate(cab))
         l = ''.join('<tr>' + ''.join(f'<td data-l="{cab[k]}"{" class=num" if k in num else ""}>{x}</td>' for k, x in enumerate(r)) + '</tr>\n' for r in linhas)
-        return f'<div class="tw"><table><thead><tr>{c}</tr></thead><tbody>\n{l}</tbody></table></div>\n'
+        classe = 'tw pilha' if pilha else 'tw'
+        return f'<div class="{classe}"><table><thead><tr>{c}</tr></thead><tbody>\n{l}</tbody></table></div>\n'
 
     def barras(tit, sub, linhas, fmt, legenda=None):
         teto = max(v for _, vs in linhas for v in vs)
@@ -311,19 +390,38 @@ def pagina(en):
           'A truly advanced civilization is not one that concentrates wealth, knowledge and opportunity in the hands of a few, but one that continually widens the possibilities of work, learning, prosperity and a dignified life for every human being.')}</p><cite>{T('Axioma da Dignidade e da Oportunidade Universal · Aldenir Rocha, 31/12/2026', 'Axiom of Dignity and Universal Opportunity · Aldenir Rocha, December 31, 2026 (translated from Portuguese)')}</cite></blockquote>
 <p>{T('O objetivo é estreitar a distância entre os salários, dar condições mais dignas a todos e abrir mais degraus nas profissões, para que mais pessoas possam entrar, aprender e subir.', 'The goal is to narrow the distance between wages, give everyone more dignified conditions and add more steps to each profession, so that more people can enter, learn and rise.')} {T('Ele complementa', 'It complements')} {link('honra-acima-do-poder/', T('A honra acima do poder', 'Honor above power'))}.</p>
 <div class="caixa"><p>{T('<b>É um princípio moral e socioeconômico, não uma lei econômica comprovada.</b> As duas radiografias abaixo mostram o tamanho do desafio com dados de cadeias reais.', '<b>This is a moral and socioeconomic principle, not a proven economic law.</b> The two case studies below show the size of the challenge with data from real supply chains.')}</p></div>''')
+    def passos(dados):
+        return '<ol class="corolarios">' + ''.join(
+            f'<li><b>{T(a, x)}</b><br>{T(b, y)}</li>\n' for a, b, x, y in dados) + '</ol>'
+
+    c += S('corolarios',
+           f'<h3 id="prosperidade-coletiva">{T("Corolário da prosperidade coletiva", "Corollary of collective prosperity")}</h3><p>{T("O verdadeiro progresso não deve ser medido apenas pela riqueza acumulada pelos indivíduos mais prósperos, mas também pelas oportunidades de desenvolvimento oferecidas àqueles que ainda não tiveram condições de prosperar.", "True progress should be measured not only by the wealth of the most prosperous, but also by the opportunities offered to those who have not yet had the conditions to prosper.")}</p>'
+           + f'<h3>{T("Seis corolários propostos para aplicar o axioma", "Six proposed corollaries for putting the axiom into practice")}</h3>'
+           + passos(DESDOBRAMENTOS)
+           + f'<p><a href="#piloto">{T("Como testar esses princípios em 90 dias", "How to test these principles in 90 days")} →</a></p>')
     c += S('pilares', '<ul class="gestos">' + ''.join(f'<li><span aria-hidden="true">{e}</span><span><b>{T(a, x)}</b><br>{T(b, y)}</span></li>' for e, a, b, x, y in PILARES) + '</ul>')
     c += S('salarios', f'<p>{T("O objetivo não é necessariamente reduzir a remuneração de quem prosperou, mas elevar a base da pirâmide, respeitando a viabilidade financeira e produtiva das empresas.", "The goal is not necessarily to cut the pay of those who have prospered, but to raise the base of the pyramid while respecting what each company can sustain.")}</p>'
            + barras(T('Exemplo hipotético de salários mensais', 'Hypothetical monthly salaries'), T('Simulação conceitual, em reais. Não é tabela salarial do Realmetaverso.', 'A conceptual simulation, in Brazilian reais. Not a Realmetaverso pay scale.'),
                     [(T(a, b), (x, y)) for a, b, x, y in MODELO], reais, (T('Modelo inicial', 'Initial model'), T('Modelo proposto', 'Proposed model')))
            + f'<p>{T("A distância entre o diretor e o auxiliar cai de <b>33,3 vezes</b> para <b>14,3 vezes</b>, sem mexer no salário do diretor.", "The distance between director and assistant falls from <b>33.3 times</b> to <b>14.3 times</b> without touching the director’s salary.")}</p>')
+    c += S('simulador', simulador(T))
     c += S('escada', '<ol class="escada">' + ''.join(f'<li><b>{T("Nível", "Level")} {n}</b> · {T(a, b)}</li>' for n, a, b in NIVEIS) + '</ol>'
            + f'<p>{T("A progressão é permanente, por competência, experiência e formação. Nenhum nível é condição social definitiva nem hierarquia de dignidade humana.", "Progression never closes: it follows skill, experience and training. No level is a permanent social condition or a ranking of human dignity.")}</p>'
+           + f'<p class="nota">{T("Os seis níveis orientam a formação. Os cinco cargos da simulação são um exemplo salarial independente.", "These six levels guide training. The five roles in the simulation are a separate pay example.")}</p>'
            + f'<div class="caixa t-ambar"><p>{T("<b>Limite.</b> Criar degraus não pode servir para precarizar empregos, fragmentar funções artificialmente ou comprometer a segurança de serviços especializados.", "<b>Limit.</b> Adding steps must never be a way to make jobs precarious, split roles artificially or compromise the safety of specialized services.")}</p></div>')
     c += S('projeto', f'<p>{T("<b>Programa Universal de Dignidade, Empregabilidade e Ascensão Profissional.</b> É a frente do Ecossistema 360X que leva o axioma à prática.", "<b>Universal Program for Dignity, Employability and Professional Advancement.</b> It is the front of the 360X Ecosystem that puts the axiom into practice.")}</p>'
            + tab([T('Frente', 'Front'), T('Papel', 'Role')], [(link(u, n) if u else n, T(a, b)) for n, a, b, u in FRENTES])
            + f'<p class="maxima">{T("Elevar a base, multiplicar as oportunidades e preservar a dignidade.", "Raise the floor, multiply opportunities and preserve dignity.")}</p>'
-           + f'<h3>{T("Corolário da prosperidade coletiva", "Corollary of collective prosperity")}</h3><p>{T("O verdadeiro progresso não deve ser medido apenas pela riqueza acumulada pelos indivíduos mais prósperos, mas também pelas oportunidades de desenvolvimento oferecidas àqueles que ainda não tiveram condições de prosperar.", "True progress should be measured not only by the wealth of the most prosperous, but also by the opportunities offered to those who have not yet had the conditions to prosper.")}</p>'
+           + f'<p><a href="#corolarios">{T("Rever os sete corolários", "Review the seven corollaries")}</a></p>'
            + f'<h3>{T("Raízes no Códice", "Roots in the Codex")}</h3><ul class="lista"><li>{link("guildas/#ato63", T("Ato nº 63, Guildas Encantadas", "Act No. 63, Enchanted Guilds"))}: {T("a guilda ganha honra quando ajuda uma pessoa a subir de Faixa.", "a guild earns honor when it helps a person rise a Band.")}</li><li>{link("codice/#leis--ciclo-honra", T("Ato nº 16, Ciclo da Honra", "Act No. 16, Cycle of Honor"))}: {T("o trabalho justo gera salário digno, e o dinheiro tem teto.", "fair work generates a dignified salary, and money has a ceiling.")}</li></ul>')
+    c += S('piloto',
+           f'<p>{T("<b>Proposta para uma oficina fictícia de eletrônicos.</b> Como passar de aprendiz a auxiliar de conferência com segurança e ganho real por hora? Este exercício não anuncia vagas nem pressupõe parcerias.", "<b>Proposal for a fictional electronics workshop.</b> How can an apprentice safely become a receiving assistant with a real increase in hourly pay? This exercise offers no vacancies and assumes no partnerships.")}</p>'
+           + passos(PILOTO)
+           + f'<p>{T("A gestão registra cada oferta de promoção, o novo salário e a data de início. Se faltar uma vaga, o participante recebe a comprovação da competência e uma data para reavaliação. A aprovação no curso fica separada da contratação.", "Managers record each promotion offer, new pay and start date. If there is no vacancy, the learner gets proof of skill and a review date. Passing the course is recorded separately from hiring.")}</p>'
+           + f'<h3>{T("O que conferir com os trabalhadores", "What to review with workers")}</h3>'
+           + tab([T('Indicador', 'Measure'), T('Como acompanhar', 'How to track it')], [(T(a, x), T(b, y)) for a, b, x, y in INDICADORES], pilha=True)
+           + f'<div class="caixa t-ciano"><p>{T("<b>Exemplo de balanço.</b> De 12 participantes, 10 concluíram, 8 foram aprovados e 3 assumiram outra função com ganho real. Na oficina, duas admissões e uma saída resultaram em <b>um emprego líquido a mais</b>.", "<b>Example review.</b> Of 12 participants, 10 finished, 8 passed and 3 moved to a new role with a real raise. In the workshop, two hires and one departure added <b>one net job</b>.")}</p></div>'
+           + f'<p>{T("Ao fim do piloto, a equipe e a gestão decidem juntas se há orçamento e trabalho para outra turma. Divulguem apenas resultados que preservem o anonimato. Se a diferença salarial cair porque os menores salários saíram da conta, registrem as saídas e revisem a comparação. Pausem a atividade diante de risco ou sobrecarga.", "At the end of the pilot, workers and managers decide together whether there is funding and work for another cohort. Share only results that preserve anonymity. If the pay gap narrows because lower earners left the group, report those exits and revisit the comparison. Pause work if safety or workload becomes a concern.")}</p>')
     cambio = T('Valores convertidos com câmbio ilustrativo de US$ 1 = R$ 5,00, que não é a cotação do dia. Não consideram custo de vida, impostos nem jornada.', 'Converted at an illustrative rate of US$1 = R$5.00, not the current rate. Cost of living, taxes and working hours are not considered.')
     legenda = f'<p class="nota">✅ {T("conferido na fonte em 31/12/2026", "checked at the source on December 31, 2026")} · 📎 {T("do estudo do autor, sem conferência independente", "from the author’s study, not independently checked")}</p>'
     c += S('iphone', f'<p>{T("<b>Quantas pessoas fazem um iPhone?</b> A cadeia da Apple mobiliza milhões de pessoas, mas a empresa não divulga quantas trabalham só no iPhone. Os números abaixo se sobrepõem e não devem ser somados.", "<b>How many people make an iPhone?</b> Apple’s supply chain involves millions of people, but the company does not say how many work on the iPhone alone. The figures below overlap and should not be added up.")}</p>' + nums(NUM_IPHONE) + legenda
@@ -365,10 +463,12 @@ def pagina(en):
     c += S('natureza', '<dl class="vig larga">' + ''.join(f'<dt>{a}</dt><dd>{b}</dd>' for a, b in T(
         [('Palavra do autor', 'O objetivo, o axioma, os pilares, o modelo de salários, a escada e o Projeto Dignitas 360X foram enviados por Aldenir Rocha em 31/12/2026.'),
          ('Apoio de IA', 'As duas radiografias foram feitas com ChatGPT. A conferência das fontes, as correções e a edição são do Claude.'),
+         ('Aplicação do axioma', 'O corolário da prosperidade coletiva integra o texto original. Os outros seis corolários, o simulador e o piloto são propostas elaboradas com apoio do ChatGPT. Os exemplos são fictícios.'),
          ('Empresas reais', 'Apple, Samsung e as demais aparecem só com dados públicos. Esta página não dá nota, selo nem XP a empresa nenhuma, e nenhuma delas tem vínculo com o Realmetaverso.'),
          ('Natureza', 'Não é Ato nem Diário Oficial. Não cria norma, não dá XP e não altera a Carta das Pétreas.')],
         [('The author’s words', 'The goal, the axiom, the pillars, the wage model, the ladder and Project Dignitas 360X were submitted by Aldenir Rocha on December 31, 2026.'),
          ('AI support', 'Both case studies were made with ChatGPT. Claude checked the sources, made the corrections and edited the page.'),
+         ('Applying the axiom', 'The corollary of collective prosperity is part of the original text. The other six corollaries, the simulator and the pilot are proposals developed with help from ChatGPT. The examples are fictional.'),
          ('Real companies', 'Apple, Samsung and the others appear only through public data. This page gives no company a score, seal or XP, and none of them is affiliated with the Realmetaverso.'),
          ('Nature', 'It is neither an Act nor an Official Gazette. It creates no rule, grants no XP and does not alter the Charter of Entrenched Clauses.')])) + '</dl>')
 
@@ -379,12 +479,13 @@ def pagina(en):
     script = script.replace("pref('rm-pele')==='1'", "pref('rm-pele')!=='0'").replace("pref('rm-fonte')==='1'", "pref('rm-fonte')!=='0'")
     if en:
         script = script.replace(s + 'codice/assets/aplicativo.js', '../codice/assets/aplicativo.js')
+    script = f'<script defer src="{s}{CAM}simulador.js"></script>' + script
     saida, par = (('en/' + CAM, CAM) if en else (CAM, 'en/' + CAM))
     titulo = T('Dignidade e oportunidade para todos · Dignitas 360X · Realmetaverso', 'Dignity and opportunity for all · Dignitas 360X · Realmetaverso')
     desc = T('Axioma da Dignidade e da Oportunidade Universal, de Aldenir Rocha, com a radiografia de quem faz um iPhone e um Galaxy: etapas, empregos e salários.', 'The Axiom of Dignity and Universal Opportunity, by Aldenir Rocha, with a look at who makes an iPhone and a Galaxy: stages, jobs and wages.')
     ind = T('Índice', 'Contents')
     return cabeca(en, titulo, desc, saida, par) + f'''<body><a class="pular" href="#axioma">{T('Pular para o axioma', 'Skip to the axiom')}</a><div class="topo"><a class="marca" href="{s}{'en/' if en else ''}">Realmetaverso<span>Dignitas 360X</span></a><button class="btn" id="b-pele" type="button" aria-pressed="false" aria-label="{T('Pele de pergaminho', 'Parchment theme')}">📜 <span class="rot">{T('Pergaminho', 'Parchment')}</span></button><button class="btn" id="b-fonte" type="button" aria-pressed="false" aria-label="{T('Fonte de leitura', 'Reading font')}">🔤 <span class="rot">{T('Fonte de leitura', 'Reading font')}</span></button><a class="btn forte" href="{s}{par}" hreflang="{'pt-BR' if en else 'en'}">{T('English', 'Português')}</a></div>
-<header class="capa" id="inicio"><div class="emblema"><div class="brasao">{brasao}</div><p class="lema">{T('Elevar a base', 'Raise the floor')}</p></div><div><p class="edicao">{T('Axioma 360X · 31 de dezembro de 2026', '360X Axiom · December 31, 2026')}</p><h1>{T('Dignidade e oportunidade para todos', 'Dignity and opportunity for all')}</h1><p class="ato">{T('Axioma da Dignidade e da Oportunidade Universal · Projeto Dignitas 360X', 'Axiom of Dignity and Universal Opportunity · Project Dignitas 360X')}</p><p class="ementa">{T('Elevar a base, multiplicar as oportunidades e preservar a dignidade.', 'Raise the floor, multiply opportunities and preserve dignity.')}</p><p class="autor"><strong>Aldenir Rocha</strong>{T('Médico, autor e assessor estratégico do Realmetaverso.', 'Physician, author and strategic adviser to the Realmetaverso.')}</p><div class="acoes"><a class="btn forte" href="#axioma">⚖️ {T('Ler o axioma', 'Read the axiom')}</a><a class="btn" href="#iphone">📱 iPhone</a><a class="btn" href="#galaxy">📲 Galaxy</a><a class="btn" href="{s}{CAM}Dignitas-360X.pdf"{' hreflang="pt-BR"' if en else ''}>📄 PDF{' (Portuguese)' if en else ''}</a></div></div></header>
+<header class="capa" id="inicio"><div class="emblema"><div class="brasao">{brasao}</div><p class="lema">{T('Elevar a base', 'Raise the floor')}</p></div><div><p class="edicao">{T('Axioma 360X · 31 de dezembro de 2026', '360X Axiom · December 31, 2026')}</p><h1>{T('Dignidade e oportunidade para todos', 'Dignity and opportunity for all')}</h1><p class="ato">{T('Axioma da Dignidade e da Oportunidade Universal · Projeto Dignitas 360X', 'Axiom of Dignity and Universal Opportunity · Project Dignitas 360X')}</p><p class="ementa">{T('Elevar a base, multiplicar as oportunidades e preservar a dignidade.', 'Raise the floor, multiply opportunities and preserve dignity.')}</p><p class="autor"><strong>Aldenir Rocha</strong>{T('Médico, autor e assessor estratégico do Realmetaverso.', 'Physician, author and strategic adviser to the Realmetaverso.')}</p><div class="acoes"><a class="btn forte" href="#axioma">⚖️ {T('Ler o axioma', 'Read the axiom')}</a><a class="btn" href="#corolarios">{T('Corolários', 'Corollaries')}</a><a class="btn" href="#simulador">{T('Simular custos', 'Simulate costs')}</a><a class="btn" href="#iphone">📱 iPhone</a><a class="btn" href="#galaxy">📲 Galaxy</a><a class="btn" href="{s}{CAM}Dignitas-360X.pdf"{' hreflang="pt-BR"' if en else ''}>📄 {T('PDF do estudo original', 'Original study PDF (Portuguese)')}</a></div></div></header>
 <div class="corpo"><aside class="indice"><details id="indice" open><summary>{ind}</summary><nav aria-label="{ind}">{indice}</nav></details></aside><main id="conteudo">
 {c}</main></div><footer class="rodape" id="creditos"><p><strong>ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</strong></p><p>{T('Edição: Equipe 360X, com Claude. Sobral, Ceará, 31 de dezembro de 2026.', 'Edited by Equipe 360X, with Claude. Sobral, Ceará, December 31, 2026.')}</p><p>{T('Obra de ficção, filosofia e worldbuilding, com dados públicos de empresas reais nas duas radiografias. Em nome de Jesus Cristo, amém.', 'A work of fiction, philosophy and worldbuilding, with public data on real companies in the two case studies. In the name of Jesus Christ, amen.')}</p></footer>{script}'''
 
