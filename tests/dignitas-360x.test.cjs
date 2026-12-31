@@ -61,3 +61,13 @@ test('O preço com salário digno é o mesmo nas duas edições e fecha com a co
     assert.ok(en.includes('<b>US$' + v + '</b>'));
   }
 });
+
+test('Os impostos do iPhone no Brasil fecham com o preço de loja', () => {
+  const p = 11999, icms = p * 0.2, ipi = p * 0.15 / 1.15;
+  const total = icms + ipi + (p - icms - ipi) * 0.0925 + p * 0.35 * 0.16;
+  const comSalario = p + 43.644444 * 5.6768 / (1 - total / p);
+  const pt = readFileSync(join(__dirname, '../dignitas-360x/index.html'), 'utf8');
+  for (const v of [total, p - total, comSalario]) {
+    assert.ok(pt.includes('R$ ' + Math.round(v).toLocaleString('pt-BR')), String(v));
+  }
+});

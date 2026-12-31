@@ -75,6 +75,7 @@ SECS = [('axioma', '⚖️', 'O axioma', 'The axiom'), ('corolarios', '🧭', 'O
         ('comparativo', '🔍', 'Apple e Samsung lado a lado', 'Apple and Samsung side by side'),
         ('desigualdade', '🌍', 'A distância entre os salários', 'The distance between wages'),
         ('preco-digno', '💵', 'O preço com salário digno', 'The price with living wages'),
+        ('preco-brasil', '🇧🇷', 'O preço no Brasil e os impostos', 'The price in Brazil and its taxes'),
         ('reflexao', '🤲', 'O que isso pede de nós', 'What this asks of us'),
         ('conferencia', '🧾', 'O que foi conferido', 'What was checked'), ('natureza', '✍️', 'Sobre esta página', 'About this page')]
 
@@ -322,7 +323,40 @@ def preco_digno():
     return saida
 
 
-FONTES += [('Global Living Wage Coalition, salário digno em Zhengzhou, 2025', 'Global Living Wage Coalition, living wage in Zhengzhou, 2025', 'https://globallivingwage.org/living-wage-benchmarks/living-wage-for-zhengzhou-china/'),
+PTAX = 5.6768  # Banco Central, 30/12/2026
+PRECO_BR = {'iphone': 11999, 'galaxy': 11499}  # preços de lançamento no Brasil, 256 GB
+TRIB_GALAXY = .40  # estimativa publicada para smartphone nacional
+
+
+GASTOS = [('Aposentadorias, pensões e assistência', 'Pensions and social assistance', 36.1), ('Juros da dívida pública', 'Public debt interest', 18.1), ('Educação', 'Education', 11.1), ('Saúde', 'Health', 11.0),
+          ('Segurança e justiça', 'Public order and justice', 6.5), ('Administração e demais serviços gerais', 'Administration and other general services', 6.1), ('Economia, transporte e energia', 'Economy, transport and energy', 4.9),
+          ('Habitação, defesa, ambiente e cultura', 'Housing, defense, environment and culture', 6.2)]
+
+
+def impostos_iphone(preco=PRECO_BR['iphone'], icms=.20, aduana=.35):
+    """Estimativa em R$: ICMS por dentro (Ceará), IPI de 15%, PIS/Cofins de 9,25% e importação de 16% sobre a parcela aduaneira."""
+    i, ipi, imp = preco * icms, preco * .15 / 1.15, preco * aduana * .16
+    return {'icms': i, 'ipi': ipi, 'pis': (preco - i - ipi) * .0925, 'imp': imp}
+
+
+def repartir(t):
+    """Primeira repartição constitucional: estados, municípios, União e fundos regionais, em R$."""
+    # IPI: 21,5% FPE + 25,5% FPM + 3% fundos regionais + 10% aos estados exportadores, que repassam 25% aos municípios
+    return {'est': t['icms'] * .75 + t['ipi'] * (.215 + .075), 'mun': t['icms'] * .25 + t['ipi'] * (.255 + .025),
+            'uni': t['ipi'] * .40 + t['pis'] + t['imp'], 'fun': t['ipi'] * .03}
+
+
+FONTES += [('Apple Brasil, preço do iPhone 18 Pro', 'Apple Brazil, iPhone 18 Pro price', 'https://www.apple.com/br/shop/buy-iphone/iphone-18-pro'),
+           ('Canaltech, preços oficiais da linha Galaxy S26 no Brasil', 'Canaltech, official Galaxy S26 prices in Brazil', 'https://canaltech.com.br/smartphone/galaxy-s26-e-s26-plus-e-s26-ultra-veja-os-precos-oficiais-no-brasil/'),
+           ('A Crítica, Ptax de fechamento de 2026', 'A Crítica, 2026 closing Ptax rate', 'https://acritica.net/economia/dolar-ptax-termina-2026-alta-3-17-no-ano/'),
+           ('Agência Brasil, imposto de importação de smartphones, fev/2026', 'Agência Brasil, smartphone import duty, Feb 2026', 'https://agenciabrasil.ebc.com.br/economia/noticia/2026-02/governo-derruba-alta-de-imposto-para-smartphones-e-eletronicos'),
+           ('FECAP, efeito cascata dos impostos sobre celulares', 'FECAP, cascading taxes on phones', 'https://www.fecap.br/2026/02/25/aumento-do-imposto-de-importacao-ja-eleva-precos-dos-celulares-no-brasil/'),
+           ('Quanto Custaria, impostos estimados no iPhone 18 Pro', 'Quanto Custaria, estimated taxes on the iPhone 18 Pro', 'https://quantocustaria.com.br/produtos/iphone-18-pro/'),
+           ('Numerando, impostos em smartphone nacional', 'Numerando, taxes on a Brazilian-made smartphone', 'https://www.numerando.com.br/anatomia-preco/smartphone'),
+           ('SimTax, ICMS no Ceará em 2026', 'SimTax, ICMS in Ceará in 2026', 'https://simtax.com.br/tabela-de-icms-ceara-2026-aliquotas-e-regras/'),
+           ('Trilhante, repartição constitucional do ICMS e do IPI', 'Trilhante, constitutional sharing of ICMS and IPI', 'https://trilhante.com.br/trilha/direito-tributario/curso/reparticao-de-receitas-tributarias-2/aula/quadro-resumo-2?viewtype=pdf'),
+           ('Ministério do Planejamento, despesa por função do governo geral, 2024', 'Ministry of Planning, general government spending by function, 2024', 'https://www.gov.br/planejamento/pt-br/assuntos/orcamento/publicaoes-sobre-orcamento/classificacao-das-funcoes-de-governo-cofog/arquivos/boletim_cofog_2024.pdf/@@display-file/file'),
+           ('Global Living Wage Coalition, salário digno em Zhengzhou, 2025', 'Global Living Wage Coalition, living wage in Zhengzhou, 2025', 'https://globallivingwage.org/living-wage-benchmarks/living-wage-for-zhengzhou-china/'),
            ('Global Living Wage Coalition, salário digno na Região 1 do Vietnã, 2025', 'Global Living Wage Coalition, living wage in Vietnam’s Region 1, 2025', 'https://www.globallivingwage.org/living-wage-benchmarks/living-wage-for-minimum-wage-region-1-vietnam/'),
            ('Nhan Dan, salário mínimo do Vietnã em 2026', 'Nhan Dan, Vietnam’s 2026 minimum wage', 'https://en.nhandan.vn/regional-minimum-wages-to-increase-from-january-1-2026-post155286.html'),
            ('CNBC, na NBC Washington, custo de montar um iPhone segundo o Bank of America, 2025', 'CNBC, on NBC Washington, Bank of America on iPhone assembly cost, 2025', 'https://www.nbcwashington.com/news/business/money-report/heres-how-much-a-made-in-the-usa-iphone-would-cost/3889929/'),
@@ -504,7 +538,7 @@ def pagina(en):
         (T('Sobre o preço de loja', 'Share of store price'), *(pct(x[5] / PRECO[k]) for x in P[k])),
         (T('Preço novo, só com o custo', 'New price, cost only'), *(us(PRECO[k] + x[5]) for x in P[k])),
         (T('Preço novo, com a margem da marca por cima', 'New price, with the brand’s margin on top'), *(us(PRECO[k] + x[5] / (1 - MARGEM)) for x in P[k]))], (1, 2, 3))
-    c += S('preco-digno', f'<p>{T("<b>Quanto custaria o celular se quem ganha menos em toda a cadeia recebesse um salário digno?</b> Pela estimativa central, um iPhone 18 Pro subiria cerca de", "<b>What would a phone cost if the lowest-paid people across the chain earned a living wage?</b> In the central estimate, an iPhone 18 Pro would rise by about")} <b>{us(cen_i)}</b> ({reais(cen_i * USD)}) {T("e um Galaxy S26 Ultra, cerca de", "and a Galaxy S26 Ultra by about")} <b>{us(cen_g)}</b> ({reais(cen_g * USD)}).</p>'
+    c += S('preco-digno', f'<p>{T("<b>Quanto custaria o celular se quem ganha menos em toda a cadeia recebesse um salário digno?</b> Pela estimativa central, um iPhone 18 Pro subiria cerca de", "<b>What would a phone cost if the lowest-paid people across the chain earned a living wage?</b> In the central estimate, an iPhone 18 Pro would rise by about")} <b>{us(cen_i)}</b> ({reais(cen_i * PTAX)}) {T("e um Galaxy S26 Ultra, cerca de", "and a Galaxy S26 Ultra by about")} <b>{us(cen_g)}</b> ({reais(cen_g * PTAX)}).</p>'
            + tab([T('Aparelho, 256 GB', 'Phone, 256 GB'), T('Preço nos EUA', 'US price') + ' ✅', T('Com salário digno', 'With living wages'), T('Faixa', 'Range')], resumo, (1, 2))
            + barras(T('Custo a mais por aparelho', 'Added cost per phone'), T('Em dólares, nos três cenários.', 'In US dollars, across the three scenarios.'), [(cen[i], (P['iphone'][i][5], P['galaxy'][i][5])) for i in range(3)], us, (nome['iphone'], nome['galaxy']))
            + f'<p class="maxima">{T("Em três anos de uso, a dignidade de quem fez o iPhone custaria cerca de", "Over three years of use, dignity for the people who made the iPhone would cost about")} {us(cen_i / 36, 2)} {T("por mês.", "a month.")}</p>'
@@ -535,7 +569,48 @@ def pagina(en):
                ['<b>There is a real case.</b> Fairphone reports paying US$1.05 per phone as a living wage bonus. That covers only its own share at some factories, so it sits well below this calculation, which tries to cover the whole chain. ✅',
                 '<b>There is an upper reference.</b> Assembling and testing the iPhone in the United States at local wages would cost about US$200, or US$160 more, according to Bank of America. Even the high scenario stays below that. ✅'])) + '</ul>'
            + f'<h3>{T("Quem pagaria", "Who would pay")}</h3><p>{T("O cliente, a marca ou os dois. Se a marca absorvesse tudo no cenário central, o preço não mudaria e a conta equivaleria a", "The customer, the brand or both. If the brand absorbed it all in the central scenario, the price would not change and the bill would equal")} {pct(cen_i / PRECO["iphone"])} {T("do preço de loja do iPhone e", "of the iPhone’s store price and")} {pct(cen_g / PRECO["galaxy"])} {T("do Galaxy.", "of the Galaxy’s.")} {T("O aumento só chega ao trabalhador se for pago na folha e conferido por ele. Pagar mais à fábrica, sozinho, não garante isso.", "The raise reaches workers only if it goes into payroll and they can verify it. Paying the factory more does not guarantee that on its own.")}</p>'
-           + f'<p class="nota">✅ {T("conferido na fonte em 31/12/2026", "checked at the source on December 31, 2026")} · 🧮 {T("hipótese desta conta", "assumption of this calculation")}. {T("Reais no câmbio ilustrativo de US$ 1 = R$ 5,00. O preço no Brasil inclui impostos e não foi calculado.", "Reais at the illustrative rate of US$1 = R$5.00. Brazilian store prices include taxes and were not calculated.")}</p>')
+           + f'<p class="nota">✅ {T("conferido na fonte em 31/12/2026", "checked at the source on December 31, 2026")} · 🧮 {T("hipótese desta conta", "assumption of this calculation")}. {T("Nesta seção, reais pela Ptax de 30/12/2026, US$ 1 = R$ 5,68, sem impostos. O preço de loja no Brasil está na próxima seção.", "In this section, reais at the December 30, 2026 Ptax rate, US$1 = R$5.68, before taxes. Brazilian store prices are in the next section.")}</p>')
+    imp = impostos_iphone()
+    tot_i, tot_g = sum(imp.values()), PRECO_BR['galaxy'] * TRIB_GALAXY
+    carga = {'iphone': tot_i / PRECO_BR['iphone'], 'galaxy': TRIB_GALAXY}
+    extra = {k: [x[5] * PTAX / (1 - carga[k]) for x in P[k]] for k in P}
+    d = repartir(imp)
+    cem = lambda v: reais(v / tot_i * 100)
+    linha = lambda rot, f: (rot, reais(f('iphone')), reais(f('galaxy')))
+    c += S('preco-brasil', f'<p>{T("<b>No Brasil, o iPhone 18 Pro custa", "<b>In Brazil, the iPhone 18 Pro costs")} {reais(PRECO_BR["iphone"])}</b>{T(". Nos Estados Unidos, o mesmo aparelho sai pelo equivalente a", ". In the United States the same phone costs the equivalent of")} {reais(PRECO["iphone"] * PTAX)}{T(", antes do imposto local. Pela nossa estimativa, os impostos brasileiros explicam praticamente toda a diferença.", " before local tax. By our estimate, Brazilian taxes explain practically the whole difference.")}</p>'
+           + tab([T('Em reais, 256 GB', 'In reais, 256 GB'), 'iPhone 18 Pro', 'Galaxy S26 Ultra'], [
+               linha(T('Preço nos EUA, convertido ✅', 'US price, converted ✅'), lambda k: PRECO[k] * PTAX),
+               linha(T('Preço de lançamento no Brasil ✅', 'Launch price in Brazil ✅'), lambda k: PRECO_BR[k]),
+               linha(T('Impostos estimados dentro dele 🧮', 'Estimated taxes inside it 🧮'), lambda k: PRECO_BR[k] * carga[k]),
+               linha(T('Preço no Brasil sem os impostos', 'Price in Brazil without the taxes'), lambda k: PRECO_BR[k] * (1 - carga[k])),
+               linha(T('<b>Preço no Brasil com salário digno</b>', '<b>Price in Brazil with living wages</b>'), lambda k: PRECO_BR[k] + extra[k][1]),
+               (T('Faixa possível', 'Possible range'), *(f'{reais(PRECO_BR[k] + extra[k][0])}–{mil(PRECO_BR[k] + extra[k][2])}' for k in PRECO_BR))], (1, 2))
+           + f'<p>{T("O salário digno acrescentaria cerca de", "Living wages would add about")} <b>{reais(extra["iphone"][1])}</b> {T("ao iPhone e", "to the iPhone and")} <b>{reais(extra["galaxy"][1])}</b> {T("ao Galaxy. Quase metade desse acréscimo no iPhone também seria imposto, porque ele incide sobre o preço maior.", "to the Galaxy. Almost half of the iPhone increase would also be tax, because tax applies to the higher price.")}</p>'
+           + f'<h3>{T("Por que fica tão mais caro", "Why it costs so much more")}</h3>'
+           + tab([T('Imposto no iPhone, no Ceará', 'Tax on the iPhone, in Ceará'), T('Alíquota', 'Rate'), T('Valor estimado 🧮', 'Estimated amount 🧮')], [
+               (T('ICMS, estadual', 'ICMS, state'), '20%', reais(imp['icms'])), (T('IPI, federal', 'IPI, federal'), '15%', reais(imp['ipi'])),
+               (T('PIS e Cofins, federais', 'PIS and Cofins, federal'), dec('9.25') + '%', reais(imp['pis'])), (T('Importação, federal', 'Import duty, federal'), '16%', reais(imp['imp'])),
+               (f'<b>Total</b>', f'<b>{pct(carga["iphone"], 0)} {T("do preço", "of the price")}</b>', f'<b>{reais(tot_i)}</b>')], (1, 2))
+           + '<ul class="lista">' + ''.join(f'<li>{x}</li>' for x in T(
+               ['<b>Um imposto entra na base do outro.</b> O de importação aumenta a base do IPI e do ICMS. É o efeito cascata. ✅',
+                '<b>O preço dos EUA aparece sem imposto.</b> Lá, a taxa local é somada só no caixa. Aqui, tudo já vem na etiqueta.',
+                '<b>O dólar pesa.</b> A Ptax fechou 2026 em R$ 5,68. ✅',
+                '<b>O Galaxy é diferente.</b> A Samsung tem fábricas em Manaus e Campinas, e aparelho feito aqui não paga importação do produto pronto. Usamos 40% de carga, estimativa publicada para um celular nacional 🧮.'],
+               ['<b>One tax enters the base of another.</b> Import duty raises the base for IPI and ICMS. This is the cascade effect. ✅',
+                '<b>US prices are shown before tax.</b> There, local tax is added at checkout. In Brazil, everything is already on the label.',
+                '<b>The dollar matters.</b> The Ptax rate closed 2026 at R$5.68. ✅',
+                '<b>The Galaxy is different.</b> Samsung has factories in Manaus and Campinas, and phones made in Brazil pay no import duty on the finished product. We used a 40% burden, a published estimate for a Brazilian-made phone 🧮.'])) + '</ul>'
+           + f'<h3>{T("Para onde vai o dinheiro dos impostos", "Where the tax money goes")}</h3><p>{T("Primeiro ele é dividido entre os governos. De cada R$ 100 de imposto no iPhone, pela regra da Constituição:", "First it is split among governments. Of every R$100 in tax on the iPhone, under the Constitution’s rules:")}</p>'
+           + tab([T('Quem recebe', 'Who receives it'), T('De cada R$ 100', 'Of every R$100'), T('De onde vem', 'Where it comes from')], [
+               (T('Estados', 'States'), cem(d['est']), T('75% do ICMS e parte do IPI', '75% of ICMS and part of IPI')),
+               (T('União', 'Federal government'), cem(d['uni']), T('Importação, PIS, Cofins e 40% do IPI', 'Import duty, PIS, Cofins and 40% of IPI')),
+               (T('Municípios', 'Municipalities'), cem(d['mun']), T('25% do ICMS e parte do IPI', '25% of ICMS and part of IPI')),
+               (T('Fundos do Norte, Nordeste e Centro-Oeste', 'Funds for the North, Northeast and Center-West'), cem(d['fun']), T('3% do IPI', '3% of IPI'))], (1,))
+           + f'<p>{T("A Cofins financia a seguridade social: saúde, previdência e assistência. O PIS financia o seguro-desemprego e o abono salarial. Os demais entram no caixa geral, e a Constituição obriga estados e municípios a aplicar mínimos em saúde e educação.", "Cofins funds social security: health, pensions and assistance. PIS funds unemployment insurance and the annual wage bonus. The rest goes into general revenue, and the Constitution requires states and municipalities to spend minimum shares on health and education.")}</p>'
+           + barras(T('Em que os governos gastam, de cada R$ 100', 'What governments spend on, of every R$100') + ' ✅', T('União, estados e municípios somados, 2024, dados preliminares.', 'Federal, state and municipal combined, 2024, preliminary data.'),
+                    [(T(a, b), (v,)) for a, b, v in GASTOS], lambda v: T('R$ ', 'R$') + dec(f'{v:.1f}'))
+           + f'<p>{T("Não dá para seguir a nota de R$ 100 do seu celular até uma escola ou um hospital, porque o dinheiro se mistura no caixa. O gráfico mostra o gasto total dos governos, pago também com outros impostos e com dívida.", "You cannot trace the R$100 from your phone to a particular school or hospital, because the money is pooled. The chart shows total government spending, also paid for by other taxes and by debt.")}</p>'
+           + f'<p class="nota">✅ {T("conferido na fonte em 31/12/2026", "checked at the source on December 31, 2026")} · 🧮 {T("estimativa desta conta: valor de importação igual a 35% do preço de loja, venda direta pela marca e ICMS geral do Ceará. Outra estimativa publicada, para São Paulo, chega a 41%. As lojas podem vender abaixo do preço de lançamento. Regras de dezembro de 2026, antes da reforma tributária.", "estimate made for this page: customs value equal to 35% of the store price, direct sale by the brand and Ceará’s general ICMS rate. Another published estimate, for São Paulo, arrives at 41%. Stores may sell below launch price. December 2026 rules, before the tax reform.")}</p>')
     c += S('reflexao', f'<p>{T("Um produto extraordinário não nasce só do capital dos acionistas ou da inteligência dos engenheiros. O minerador, o operário, o engenheiro, o programador e o motorista fazem trabalhos diferentes e complementares.", "An extraordinary product does not come only from shareholders’ capital or engineers’ intelligence. The miner, the assembly worker, the engineer, the programmer and the driver do different, complementary work.")}</p>'
            + f'<p>{T("A riqueza empresarial não precisa ser combatida. Ela precisa ser acompanhada de responsabilidade moral e social, como pede o", "Business wealth does not need to be fought. It needs to come with moral and social responsibility, as asked by the")} {link("honra-acima-do-poder/#prosperidade-honrada", T("Axioma da Prosperidade Honrada", "Axiom of Honorable Prosperity"))}.</p>'
            + f'<p class="maxima">{T("Que a inteligência artificial seja um instrumento de emancipação pelo conhecimento, e que o progresso econômico esteja a serviço da humanidade.", "May artificial intelligence be an instrument of emancipation through knowledge, and may economic progress serve humanity.")}</p>'
