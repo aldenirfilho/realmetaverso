@@ -46,3 +46,18 @@ test('Campos vazios, fracionários e fora dos limites não geram indicadores', (
   assert.equal(calcular(equipe, 1, 120), null);
   assert.equal(calcular(equipe.map(c => ({...c, n: 0})), 1, 100), null);
 });
+
+test('O preço com salário digno é o mesmo nas duas edições e fecha com a conta', () => {
+  const total = (atual, reajuste, extras) => atual * reajuste + extras;
+  const alvo = [
+    total(60, 4015 * 60 / 40 / 4050 * 1.1 - 1, 5.5),
+    total(60, 9294701 / 7505000 * 1.1 - 1, 5.5)
+  ].map(x => x.toFixed(2));
+  assert.deepEqual(alvo, ['43.64', '27.24']);
+  const pt = readFileSync(join(__dirname, '../dignitas-360x/index.html'), 'utf8');
+  const en = readFileSync(join(__dirname, '../en/dignitas-360x/index.html'), 'utf8');
+  for (const v of alvo) {
+    assert.ok(pt.includes('<b>US$ ' + v.replace('.', ',') + '</b>'));
+    assert.ok(en.includes('<b>US$' + v + '</b>'));
+  }
+});

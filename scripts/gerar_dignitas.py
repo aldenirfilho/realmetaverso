@@ -58,7 +58,7 @@ CSS = '''
 @media (max-width:520px){.lin{grid-template-columns:minmax(0,1fr)}}
 @media print{@page{size:A4;margin:15mm 14mm}
  :root[data-pele]{--fundo:#fff;--painel:#fffdf6}
- body{font-size:10.5pt}.topo,.indice,.acoes,.pular{display:none!important}
+ body{font-size:10.5pt}.topo,.indice,.acoes,.pular,#calculo{display:none!important}
  .corpo{display:block;padding:0}.capa{padding:0 0 16px;grid-template-columns:120px 1fr}.capa h1{font-size:25pt}.capa .lema{display:none}
  .sec{margin:0 0 18px}h2,h3{break-after:avoid}tr,.graf,.caixa,.nums li,.palavra,.gestos li,.escada{break-inside:avoid}.sec>h2{padding-top:10px}.rodape{padding:10px 0 0}.fontes,.nota,.sec ul.lista{font-size:9.5pt}
  th,td{padding:5px 8px}a{text-decoration:none}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
@@ -74,6 +74,7 @@ SECS = [('axioma', '⚖️', 'O axioma', 'The axiom'), ('corolarios', '🧭', 'O
         ('galaxy', '📲', 'Radiografia de um Galaxy', 'Inside the making of a Galaxy'),
         ('comparativo', '🔍', 'Apple e Samsung lado a lado', 'Apple and Samsung side by side'),
         ('desigualdade', '🌍', 'A distância entre os salários', 'The distance between wages'),
+        ('preco-digno', '💵', 'O preço com salário digno', 'The price with living wages'),
         ('reflexao', '🤲', 'O que isso pede de nós', 'What this asks of us'),
         ('conferencia', '🧾', 'O que foi conferido', 'What was checked'), ('natureza', '✍️', 'Sobre esta página', 'About this page')]
 
@@ -298,6 +299,41 @@ FONTES = [('Apple, Form 10-K de 2026', 'Apple, 2026 Form 10-K', 'https://s2.q4cd
           ('Jornal de Bac Ninh, renda na Samsung Electronics Vietnam', 'Bac Ninh newspaper, income at Samsung Electronics Vietnam', 'https://en.baobacninhtv.vn/bac-ninh-provides-more-benefits-to-retain-workers-postid424762.bbg')]
 
 
+# ---------- preço com salário digno: tudo em US$ por aparelho, salvo indicação ----------
+PRECO = {'iphone': 1199.00, 'galaxy': 1299.99}  # EUA, 256 GB, sem imposto sobre a venda
+HORAS_MES = 52 / 12  # semanas por mês
+LW_CHINA, LW_VIETNA = 4015, 9294701  # Anker 2025: Zhengzhou (yuan) e Região 1 do Vietnã (dong), por mês
+RENDA_CHINA, BASE_CHINA = (3000 + 5100) / 2, 2100  # China Labor Watch 2025: renda em semanas de 60 h e menor salário-base
+RENDA_VIETNA, BASE_VIETNA = 9.7e6, 5.31e6  # renda média em Bac Ninh (2025) e salário mínimo da Região 1 (2026)
+MARGEM = .399  # margem bruta de produtos da Apple, nove meses até 27/6/2026
+FOLGA = 1.10  # hipótese: 10% a mais de horas pagas, para pausa e formação
+
+
+def preco_digno():
+    """Devolve {aparelho: [(mão de obra, reajuste, fábrica, origem, serviços, total), ...]} nos três cenários."""
+    renda_v = (RENDA_VIETNA + BASE_VIETNA) / 2
+    alta = {'iphone': (LW_CHINA / (40 * HORAS_MES)) / (RENDA_CHINA / (60 * HORAS_MES)), 'galaxy': LW_VIETNA / renda_v}
+    teto = {'iphone': LW_CHINA / BASE_CHINA, 'galaxy': LW_VIETNA / BASE_VIETNA}
+    saida = {}
+    for k, preco in PRECO.items():
+        mao = (preco * .018, 40 + 20, 40 + 40)
+        reaj = (alta[k] - 1, alta[k] * FOLGA - 1, teto[k] * FOLGA - 1)
+        saida[k] = [(m, j, m * j, o, v, m * j + o + v) for m, j, o, v in zip(mao, reaj, (.60, 2.50, 5.00), (1.50, 3.00, 6.00), strict=True)]
+    return saida
+
+
+FONTES += [('Global Living Wage Coalition, salário digno em Zhengzhou, 2025', 'Global Living Wage Coalition, living wage in Zhengzhou, 2025', 'https://globallivingwage.org/living-wage-benchmarks/living-wage-for-zhengzhou-china/'),
+           ('Global Living Wage Coalition, salário digno na Região 1 do Vietnã, 2025', 'Global Living Wage Coalition, living wage in Vietnam’s Region 1, 2025', 'https://www.globallivingwage.org/living-wage-benchmarks/living-wage-for-minimum-wage-region-1-vietnam/'),
+           ('Nhan Dan, salário mínimo do Vietnã em 2026', 'Nhan Dan, Vietnam’s 2026 minimum wage', 'https://en.nhandan.vn/regional-minimum-wages-to-increase-from-january-1-2026-post155286.html'),
+           ('CNBC, na NBC Washington, custo de montar um iPhone segundo o Bank of America, 2025', 'CNBC, on NBC Washington, Bank of America on iPhone assembly cost, 2025', 'https://www.nbcwashington.com/news/business/money-report/heres-how-much-a-made-in-the-usa-iphone-would-cost/3889929/'),
+           ('Kraemer, Linden e Dedrick, Capturing Value in Global Networks, 2011', 'Kraemer, Linden and Dedrick, Capturing Value in Global Networks, 2011', 'https://monthlyreview.org/wp-content/uploads/2015/07/10.1.1.466.3897.pdf'),
+           ('Apple, Form 10-Q do terceiro trimestre fiscal de 2026', 'Apple, Form 10-Q for the third fiscal quarter of 2026', 'https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q3/filing/10Q-Q3-2026-as-filed.pdf'),
+           ('Yellow, preços do iPhone 18 Pro e do Galaxy S26 Ultra nos EUA', 'Yellow, US prices of the iPhone 18 Pro and Galaxy S26 Ultra', 'https://yellow.com/pt-br/news/iphone-18-pro-max-enfrenta-rivais-da-samsung-e-do-google-na-mesma-faixa-de-us-1299'),
+           ('APMEX, ouro contido em um celular', 'APMEX, gold in a phone', 'https://learn.apmex.com/?p=45942'),
+           ('Fairphone, bônus de salário digno por aparelho, out/2026', 'Fairphone, living wage bonus per phone, Oct 2026', 'https://us.fairphone.com/stories/a-fair-tech-industry-isnt-impossible-it-costs-a-dollar-per-phone'),
+           ('Fairphone, guia para pagar salário digno na cadeia', 'Fairphone, guide to paying living wages in the supply chain', 'https://www.fairphone.com/resources/pdf/Fairphones-Guide-to-paying-living-wages-in-the-supply-chain.pdf')]
+
+
 def cabeca(en, titulo, desc, saida, par):
     h = base[:base.find('</style>')]
     h = re.sub(r'<title>.*?</title>', f'<title>{titulo}</title>', h, count=1)
@@ -451,12 +487,61 @@ def pagina(en):
     c += S('desigualdade', barras(T('Remuneração mensal na cadeia do iPhone', 'Monthly pay along the iPhone supply chain'), T('Em reais, câmbio ilustrativo. Dados de 2024 a 2026, de fontes diferentes.', 'In Brazilian reais, illustrative rate. Data from 2024 to 2026, from different sources.'), [(T(a, b), (v,)) for a, b, v in DIST], reais)
            + f'<p class="maxima">{T("Entre o operário da Foxconn na Índia e o engenheiro de fabricação da Apple, a diferença nominal vai de 67 a 82 vezes.", "Between the Foxconn worker in India and the Apple manufacturing design engineer, the nominal gap ranges from 67 to 82 times.")}</p>'
            + f'<p>{T("A conta usa o ponto médio das duas vagas da Apple. Não compara poder de compra, produtividade nem jornada, e mostra só o tamanho da distância nominal.", "The calculation uses the midpoint of the two Apple openings. It does not compare purchasing power, productivity or hours; it only shows the size of the nominal gap.")}</p>')
+    P = preco_digno()
+    us = lambda v, d=0: T('US$ ', 'US$') + (f'{v:,.{d}f}' if en else f'{v:,.{d}f}'.translate(str.maketrans(',.', '.,')))
+    pct = lambda v, d=1: dec(f'{v * 100:.{d}f}') + '%'
+    cen = [T('Prudente', 'Cautious'), T('Central', 'Central'), T('Alto', 'High')]
+    nome = {'iphone': 'iPhone 18 Pro', 'galaxy': 'Galaxy S26 Ultra'}
+    cen_i, cen_g = P['iphone'][1][5], P['galaxy'][1][5]
+    resumo = [(f'<b>{nome[k]}</b>', us(PRECO[k]), f'<b>{us(PRECO[k] + P[k][1][5])}</b>', f'{us(PRECO[k] + P[k][0][5])} {T("a", "to")} {us(PRECO[k] + P[k][2][5])}') for k in PRECO]
+    conta = lambda k: tab([T('Por aparelho', 'Per phone')] + cen, [
+        (T('Mão de obra de baixa renda hoje', 'Low-paid labor today'), *(us(x[0], 2) for x in P[k])),
+        (T('Reajuste até o salário digno', 'Raise to a living wage'), *('+' + pct(x[1], 0) for x in P[k])),
+        (T('Fábricas de peças e montagem', 'Parts and assembly plants'), *(us(x[2], 2) for x in P[k])),
+        (T('Mineração e reciclagem 🧮', 'Mining and recycling 🧮'), *(us(x[3], 2) for x in P[k])),
+        (T('Limpeza, transporte e loja 🧮', 'Cleaning, transport and store 🧮'), *(us(x[4], 2) for x in P[k])),
+        (T('<b>Custo a mais</b>', '<b>Added cost</b>'), *(f'<b>{us(x[5], 2)}</b>' for x in P[k])),
+        (T('Sobre o preço de loja', 'Share of store price'), *(pct(x[5] / PRECO[k]) for x in P[k])),
+        (T('Preço novo, só com o custo', 'New price, cost only'), *(us(PRECO[k] + x[5]) for x in P[k])),
+        (T('Preço novo, com a margem da marca por cima', 'New price, with the brand’s margin on top'), *(us(PRECO[k] + x[5] / (1 - MARGEM)) for x in P[k]))], (1, 2, 3))
+    c += S('preco-digno', f'<p>{T("<b>Quanto custaria o celular se quem ganha menos em toda a cadeia recebesse um salário digno?</b> Pela estimativa central, um iPhone 18 Pro subiria cerca de", "<b>What would a phone cost if the lowest-paid people across the chain earned a living wage?</b> In the central estimate, an iPhone 18 Pro would rise by about")} <b>{us(cen_i)}</b> ({reais(cen_i * USD)}) {T("e um Galaxy S26 Ultra, cerca de", "and a Galaxy S26 Ultra by about")} <b>{us(cen_g)}</b> ({reais(cen_g * USD)}).</p>'
+           + tab([T('Aparelho, 256 GB', 'Phone, 256 GB'), T('Preço nos EUA', 'US price') + ' ✅', T('Com salário digno', 'With living wages'), T('Faixa', 'Range')], resumo, (1, 2))
+           + barras(T('Custo a mais por aparelho', 'Added cost per phone'), T('Em dólares, nos três cenários.', 'In US dollars, across the three scenarios.'), [(cen[i], (P['iphone'][i][5], P['galaxy'][i][5])) for i in range(3)], us, (nome['iphone'], nome['galaxy']))
+           + f'<p class="maxima">{T("Em três anos de uso, a dignidade de quem fez o iPhone custaria cerca de", "Over three years of use, dignity for the people who made the iPhone would cost about")} {us(cen_i / 36, 2)} {T("por mês.", "a month.")}</p>'
+           + f'<div class="caixa t-ambar"><p>{T("<b>É uma estimativa, não o custo real das empresas.</b> Nenhuma das duas divulga quanto paga de mão de obra por aparelho. As linhas com 🧮 e a parte dos componentes são hipóteses desta conta. O resultado serve para mostrar a ordem de grandeza.", "<b>This is an estimate, not the companies’ actual cost.</b> Neither discloses labor cost per phone. Rows marked 🧮 and the components share are assumptions made for this calculation. The result shows the order of magnitude.")}</p></div>'
+           + f'<h3>{T("O que é salário digno aqui", "What a living wage means here")}</h3><p>{T("É o que cobre alimentação, moradia, saúde, educação e imprevistos de uma família numa semana normal de trabalho, sem depender de hora extra. As referências são da Global Living Wage Coalition.", "It covers food, housing, health, education and emergencies for a family in a normal working week, without relying on overtime. The benchmarks come from the Global Living Wage Coalition.")}</p>'
+           + tab([T('Lugar', 'Place'), T('Salário digno por mês', 'Living wage per month'), T('Situação encontrada', 'What was found')], [
+               ('🇨🇳 Zhengzhou', T('4.015 yuans', '4,015 yuan') + ' ✅', T('Salário-base a partir de 2.100 yuans. A renda de 3.000 a 5.100 aparece em semanas de cerca de 60 horas ✅', 'Base pay from 2,100 yuan. Earnings of 3,000 to 5,100 come from weeks of about 60 hours ✅')),
+               (T('🇻🇳 Vietnã, Região 1', '🇻🇳 Vietnam, Region 1'), T('9,29 milhões de dong', '9.29 million dong') + ' ✅', T('Mínimo legal de 5,31 milhões. A renda média publicada na Samsung de Bac Ninh, 9,7 milhões, já passa da referência ✅', 'Legal minimum of 5.31 million. Published average income at Samsung Bac Ninh, 9.7 million, is already above the benchmark ✅'))])
+           + f'<h3>iPhone 18 Pro</h3>' + conta('iphone') + f'<h3>Galaxy S26 Ultra</h3>' + conta('galaxy')
+           + f'<h3>{T("Como a conta foi feita", "How it was calculated")}</h3><ul class="lista">' + ''.join(f'<li>{x}</li>' for x in T(
+               ['<b>Mão de obra.</b> No cenário prudente, 1,8% do preço, a fatia do trabalho na China medida no iPhone 4 em 2010. No central, US$ 40 de montagem e testes, estimativa do Bank of America, mais US$ 20 para os componentes 🧮. No alto, US$ 40 mais US$ 40 🧮. Os mesmos valores foram aplicados ao Galaxy, por falta de dado próprio 🧮.',
+                '<b>Reajuste do iPhone.</b> Compara o ganho por hora em Zhengzhou, com 60 horas por semana, ao salário digno em 40 horas. O cenário alto parte do menor salário-base.',
+                '<b>Reajuste do Galaxy.</b> Parte do ponto médio entre a renda média em Bac Ninh e o mínimo legal da Região 1. O cenário alto parte do mínimo legal.',
+                '<b>Folga e formação.</b> Os cenários central e alto pagam 10% de horas a mais, para pausas e estudo 🧮.',
+                '<b>Origem dos materiais.</b> O ouro de um celular vale de US$ 0,60 a US$ 2,50. A conta entrega à base da mineração um valor igual a esse, e o dobro no cenário alto 🧮.',
+                '<b>Serviços.</b> Meia hora, uma hora ou duas horas de trabalho por aparelho, com US$ 3 a mais por hora 🧮.',
+                '<b>Margem.</b> A última linha soma a margem bruta de produtos da Apple, 39,9%, sobre o custo novo. Para a Samsung é a mesma taxa, por hipótese 🧮.'],
+               ['<b>Labor.</b> The cautious scenario uses 1.8% of the price, the share of labor in China measured for the iPhone 4 in 2010. The central one uses US$40 for assembly and testing, a Bank of America estimate, plus US$20 for components 🧮. The high one uses US$40 plus US$40 🧮. The same amounts were applied to the Galaxy for lack of its own data 🧮.',
+                '<b>iPhone raise.</b> It compares hourly earnings in Zhengzhou at 60 hours a week with a living wage at 40 hours. The high scenario starts from the lowest base pay.',
+                '<b>Galaxy raise.</b> It starts from the midpoint between average income in Bac Ninh and the Region 1 legal minimum. The high scenario starts from the legal minimum.',
+                '<b>Rest and training.</b> The central and high scenarios pay 10% more hours, for breaks and study 🧮.',
+                '<b>Raw materials.</b> The gold in a phone is worth US$0.60 to US$2.50. The calculation gives mining workers an equal amount, and double that in the high scenario 🧮.',
+                '<b>Services.</b> Half an hour, one hour or two hours of work per phone, at US$3 more per hour 🧮.',
+                '<b>Margin.</b> The last row adds Apple’s gross margin on products, 39.9%, on top of the new cost. Samsung uses the same rate as an assumption 🧮.'])) + '</ul>'
+           + f'<h3>{T("O resultado faz sentido?", "Does the result make sense?")}</h3><ul class="lista">' + ''.join(f'<li>{x}</li>' for x in T(
+               ['<b>Existe um caso real.</b> A Fairphone informa pagar US$ 1,05 por celular como bônus de salário digno. O valor cobre só a parte dela em algumas fábricas, por isso fica bem abaixo desta conta, que tenta cobrir a cadeia inteira. ✅',
+                '<b>Existe um limite de comparação.</b> Montar e testar o iPhone nos Estados Unidos, com salários de lá, custaria cerca de US$ 200, ou US$ 160 a mais, segundo o Bank of America. Até o cenário alto fica abaixo disso. ✅'],
+               ['<b>There is a real case.</b> Fairphone reports paying US$1.05 per phone as a living wage bonus. That covers only its own share at some factories, so it sits well below this calculation, which tries to cover the whole chain. ✅',
+                '<b>There is an upper reference.</b> Assembling and testing the iPhone in the United States at local wages would cost about US$200, or US$160 more, according to Bank of America. Even the high scenario stays below that. ✅'])) + '</ul>'
+           + f'<h3>{T("Quem pagaria", "Who would pay")}</h3><p>{T("O cliente, a marca ou os dois. Se a marca absorvesse tudo no cenário central, o preço não mudaria e a conta equivaleria a", "The customer, the brand or both. If the brand absorbed it all in the central scenario, the price would not change and the bill would equal")} {pct(cen_i / PRECO["iphone"])} {T("do preço de loja do iPhone e", "of the iPhone’s store price and")} {pct(cen_g / PRECO["galaxy"])} {T("do Galaxy.", "of the Galaxy’s.")} {T("O aumento só chega ao trabalhador se for pago na folha e conferido por ele. Pagar mais à fábrica, sozinho, não garante isso.", "The raise reaches workers only if it goes into payroll and they can verify it. Paying the factory more does not guarantee that on its own.")}</p>'
+           + f'<p class="nota">✅ {T("conferido na fonte em 31/12/2026", "checked at the source on December 31, 2026")} · 🧮 {T("hipótese desta conta", "assumption of this calculation")}. {T("Reais no câmbio ilustrativo de US$ 1 = R$ 5,00. O preço no Brasil inclui impostos e não foi calculado.", "Reais at the illustrative rate of US$1 = R$5.00. Brazilian store prices include taxes and were not calculated.")}</p>')
     c += S('reflexao', f'<p>{T("Um produto extraordinário não nasce só do capital dos acionistas ou da inteligência dos engenheiros. O minerador, o operário, o engenheiro, o programador e o motorista fazem trabalhos diferentes e complementares.", "An extraordinary product does not come only from shareholders’ capital or engineers’ intelligence. The miner, the assembly worker, the engineer, the programmer and the driver do different, complementary work.")}</p>'
            + f'<p>{T("A riqueza empresarial não precisa ser combatida. Ela precisa ser acompanhada de responsabilidade moral e social, como pede o", "Business wealth does not need to be fought. It needs to come with moral and social responsibility, as asked by the")} {link("honra-acima-do-poder/#prosperidade-honrada", T("Axioma da Prosperidade Honrada", "Axiom of Honorable Prosperity"))}.</p>'
            + f'<p class="maxima">{T("Que a inteligência artificial seja um instrumento de emancipação pelo conhecimento, e que o progresso econômico esteja a serviço da humanidade.", "May artificial intelligence be an instrument of emancipation through knowledge, and may economic progress serve humanity.")}</p>'
            + f'<h3>{T("Próximos estudos da Economia 360X", "Next studies in Economy 360X")}</h3><ul class="lista">' + ''.join(f'<li>{x}</li>' for x in T(
-               ['Quanto custaria a mais um celular se os trabalhadores de menor renda recebessem um salário digno.', 'Anatomia financeira: quanto do preço fica com a marca, fornecedores, trabalhadores, comércio e governos.', 'Quantos empregos uma cadeia brasileira de smartphones poderia gerar.', 'Índice de Justiça Remuneratória 360X, com método público e revisão jurídica antes de citar empresas.', 'Apple, Samsung e Xiaomi: empregos, salários, lucros e condições de trabalho.'],
-               ['How much more a phone would cost if the lowest-paid workers earned a living wage.', 'Financial anatomy: how much of the price goes to the brand, suppliers, workers, retailers and governments.', 'How many jobs a Brazilian smartphone supply chain could create.', 'A 360X Fair Pay Index, with a public method and legal review before naming companies.', 'Apple, Samsung and Xiaomi: jobs, wages, profits and working conditions.'])) + '</ul>')
+               ['Anatomia financeira: quanto do preço fica com a marca, fornecedores, trabalhadores, comércio e governos.', 'Quantos empregos uma cadeia brasileira de smartphones poderia gerar.', 'Índice de Justiça Remuneratória 360X, com método público e revisão jurídica antes de citar empresas.', 'Apple, Samsung e Xiaomi: empregos, salários, lucros e condições de trabalho.'],
+               ['Financial anatomy: how much of the price goes to the brand, suppliers, workers, retailers and governments.', 'How many jobs a Brazilian smartphone supply chain could create.', 'A 360X Fair Pay Index, with a public method and legal review before naming companies.', 'Apple, Samsung and Xiaomi: jobs, wages, profits and working conditions.'])) + '</ul>')
     c += S('conferencia', legenda + f'<h3>{T("Corrigido em relação ao estudo original", "Corrected from the original study")}</h3><ul class="lista">' + ''.join(f'<li>{T(a, b)}</li>' for a, b in CORRECOES) + '</ul>'
            + f'<p>{T("As linhas com 📎 vêm do estudo, e a fonte não pôde ser aberta ou não confirmou o número. Confira antes de citar.", "Rows marked 📎 come from the study; the source could not be opened or did not confirm the figure. Check before quoting.")}</p>'
            + f'<h3>{T("Fontes conferidas", "Sources checked")}</h3><ol class="fontes">' + ''.join(f'<li><a href="{u}" rel="noopener">{T(a, b)}</a></li>' for a, b, u in FONTES) + '</ol>')
@@ -464,11 +549,13 @@ def pagina(en):
         [('Palavra do autor', 'O objetivo, o axioma, os pilares, o modelo de salários, a escada e o Projeto Dignitas 360X foram enviados por Aldenir Rocha em 31/12/2026.'),
          ('Apoio de IA', 'As duas radiografias foram feitas com ChatGPT. A conferência das fontes, as correções e a edição são do Claude.'),
          ('Aplicação do axioma', 'O corolário da prosperidade coletiva integra o texto original. Os outros seis corolários, o simulador e o piloto são propostas elaboradas com apoio do ChatGPT. Os exemplos são fictícios.'),
+         ('Preço com salário digno', 'O cálculo foi pedido por Aldenir Rocha em 31/12/2026 e feito por Claude, com fontes públicas e hipóteses declaradas.'),
          ('Empresas reais', 'Apple, Samsung e as demais aparecem só com dados públicos. Esta página não dá nota, selo nem XP a empresa nenhuma, e nenhuma delas tem vínculo com o Realmetaverso.'),
          ('Natureza', 'Não é Ato nem Diário Oficial. Não cria norma, não dá XP e não altera a Carta das Pétreas.')],
         [('The author’s words', 'The goal, the axiom, the pillars, the wage model, the ladder and Project Dignitas 360X were submitted by Aldenir Rocha on December 31, 2026.'),
          ('AI support', 'Both case studies were made with ChatGPT. Claude checked the sources, made the corrections and edited the page.'),
          ('Applying the axiom', 'The corollary of collective prosperity is part of the original text. The other six corollaries, the simulator and the pilot are proposals developed with help from ChatGPT. The examples are fictional.'),
+         ('Price with living wages', 'Aldenir Rocha requested the calculation on December 31, 2026. Claude made it from public sources and stated assumptions.'),
          ('Real companies', 'Apple, Samsung and the others appear only through public data. This page gives no company a score, seal or XP, and none of them is affiliated with the Realmetaverso.'),
          ('Nature', 'It is neither an Act nor an Official Gazette. It creates no rule, grants no XP and does not alter the Charter of Entrenched Clauses.')])) + '</dl>')
 
@@ -485,7 +572,7 @@ def pagina(en):
     desc = T('Axioma da Dignidade e da Oportunidade Universal, de Aldenir Rocha, com a radiografia de quem faz um iPhone e um Galaxy: etapas, empregos e salários.', 'The Axiom of Dignity and Universal Opportunity, by Aldenir Rocha, with a look at who makes an iPhone and a Galaxy: stages, jobs and wages.')
     ind = T('Índice', 'Contents')
     return cabeca(en, titulo, desc, saida, par) + f'''<body><a class="pular" href="#axioma">{T('Pular para o axioma', 'Skip to the axiom')}</a><div class="topo"><a class="marca" href="{s}{'en/' if en else ''}">Realmetaverso<span>Dignitas 360X</span></a><button class="btn" id="b-pele" type="button" aria-pressed="false" aria-label="{T('Pele de pergaminho', 'Parchment theme')}">📜 <span class="rot">{T('Pergaminho', 'Parchment')}</span></button><button class="btn" id="b-fonte" type="button" aria-pressed="false" aria-label="{T('Fonte de leitura', 'Reading font')}">🔤 <span class="rot">{T('Fonte de leitura', 'Reading font')}</span></button><a class="btn forte" href="{s}{par}" hreflang="{'pt-BR' if en else 'en'}">{T('English', 'Português')}</a></div>
-<header class="capa" id="inicio"><div class="emblema"><div class="brasao">{brasao}</div><p class="lema">{T('Elevar a base', 'Raise the floor')}</p></div><div><p class="edicao">{T('Axioma 360X · 31 de dezembro de 2026', '360X Axiom · December 31, 2026')}</p><h1>{T('Dignidade e oportunidade para todos', 'Dignity and opportunity for all')}</h1><p class="ato">{T('Axioma da Dignidade e da Oportunidade Universal · Projeto Dignitas 360X', 'Axiom of Dignity and Universal Opportunity · Project Dignitas 360X')}</p><p class="ementa">{T('Elevar a base, multiplicar as oportunidades e preservar a dignidade.', 'Raise the floor, multiply opportunities and preserve dignity.')}</p><p class="autor"><strong>Aldenir Rocha</strong>{T('Médico, autor e assessor estratégico do Realmetaverso.', 'Physician, author and strategic adviser to the Realmetaverso.')}</p><div class="acoes"><a class="btn forte" href="#axioma">⚖️ {T('Ler o axioma', 'Read the axiom')}</a><a class="btn" href="#corolarios">{T('Corolários', 'Corollaries')}</a><a class="btn" href="#simulador">{T('Simular custos', 'Simulate costs')}</a><a class="btn" href="#iphone">📱 iPhone</a><a class="btn" href="#galaxy">📲 Galaxy</a><a class="btn" href="{s}{CAM}Dignitas-360X.pdf"{' hreflang="pt-BR"' if en else ''}>📄 {T('PDF do estudo original', 'Original study PDF (Portuguese)')}</a></div></div></header>
+<header class="capa" id="inicio"><div class="emblema"><div class="brasao">{brasao}</div><p class="lema">{T('Elevar a base', 'Raise the floor')}</p></div><div><p class="edicao">{T('Axioma 360X · 31 de dezembro de 2026', '360X Axiom · December 31, 2026')}</p><h1>{T('Dignidade e oportunidade para todos', 'Dignity and opportunity for all')}</h1><p class="ato">{T('Axioma da Dignidade e da Oportunidade Universal · Projeto Dignitas 360X', 'Axiom of Dignity and Universal Opportunity · Project Dignitas 360X')}</p><p class="ementa">{T('Elevar a base, multiplicar as oportunidades e preservar a dignidade.', 'Raise the floor, multiply opportunities and preserve dignity.')}</p><p class="autor"><strong>Aldenir Rocha</strong>{T('Médico, autor e assessor estratégico do Realmetaverso.', 'Physician, author and strategic adviser to the Realmetaverso.')}</p><div class="acoes"><a class="btn forte" href="#axioma">⚖️ {T('Ler o axioma', 'Read the axiom')}</a><a class="btn" href="#corolarios">{T('Corolários', 'Corollaries')}</a><a class="btn" href="#simulador">{T('Simular custos', 'Simulate costs')}</a><a class="btn" href="#preco-digno">💵 {T('Preço digno', 'Fair price')}</a><a class="btn" href="#iphone">📱 iPhone</a><a class="btn" href="#galaxy">📲 Galaxy</a><a class="btn" href="{s}{CAM}Dignitas-360X.pdf"{' hreflang="pt-BR"' if en else ''}>📄 {T('PDF desta página', 'PDF of this page (Portuguese)')}</a></div></div></header>
 <div class="corpo"><aside class="indice"><details id="indice" open><summary>{ind}</summary><nav aria-label="{ind}">{indice}</nav></details></aside><main id="conteudo">
 {c}</main></div><footer class="rodape" id="creditos"><p><strong>ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</strong></p><p>{T('Edição: Equipe 360X, com Claude. Sobral, Ceará, 31 de dezembro de 2026.', 'Edited by Equipe 360X, with Claude. Sobral, Ceará, December 31, 2026.')}</p><p>{T('Obra de ficção, filosofia e worldbuilding, com dados públicos de empresas reais nas duas radiografias. Em nome de Jesus Cristo, amém.', 'A work of fiction, philosophy and worldbuilding, with public data on real companies in the two case studies. In the name of Jesus Christ, amen.')}</p></footer>{script}'''
 
