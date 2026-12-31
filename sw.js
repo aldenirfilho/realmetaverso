@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v152-dignitas-360x-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v153-dignitas-corolarios-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,7 +32,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
-  'atlas-das-profecias/', 'dignitas-360x/', 'en/dignitas-360x/',
+  'atlas-das-profecias/', 'dignitas-360x/', 'en/dignitas-360x/', 'dignitas-360x/simulador.js',
   'nexus-360x/praca-brasil/praca.css', 'nexus-360x/praca-brasil/praca.js', 'nexus-360x/praca-brasil/dados.js', 'nexus-360x/praca-brasil/praca.webp', 'nexus-360x/praca-brasil/quadrinhos.webp', 'nexus-360x/praca-brasil/brasil.html',
   'nexus-360x/praca-brasil/', 'en/nexus-360x/praca-brasil/',
   'nexus-360x/preco-do-medo/', 'en/nexus-360x/preco-do-medo/',
