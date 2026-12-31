@@ -133,6 +133,7 @@ FRENTES = [('POTENCIAL 360X', 'Identificação de talentos.', 'Finding talent.',
            ('PROFISSÕES 360X', 'Organização e estratificação das profissões.', 'Organizing professions and their levels.', None),
            ('BRASIL 360X', 'Desenvolvimento econômico e produtivo.', 'Economic and productive development.', 'nexus-360x/praca-brasil/'),
            ('NEXUS 360X', 'Inteligência artificial aplicada à profissionalização.', 'Artificial intelligence applied to training.', 'nexus-360x/'),
+           ('LIBERTAS 360X', 'Dívida pública, gerações futuras e simulador de quitação.', 'Public debt, future generations and a repayment simulator.', 'libertas-360x/'),
            ('SENTINELA 360X', 'Auditoria ética das condições de trabalho.', 'Ethical audits of working conditions.', None),
            ('Realmetaverso', 'Fundamentação filosófica e moral.', 'Philosophical and moral foundation.', 'honra-acima-do-poder/')]
 

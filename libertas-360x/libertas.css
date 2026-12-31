@@ -1,0 +1,73 @@
+/* Escalas e cores acompanham as duas peles do Realmetaverso. */
+html{scroll-padding-top:88px}
+main,.corpo>*{min-width:0}
+body{overflow-wrap:anywhere}
+.capa{padding-block:clamp(28px,4vw,48px);grid-template-columns:minmax(160px,234px) minmax(0,1fr)}
+.capa .edicao{font-size:.84rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ciano)}
+.capa h1{font-size:clamp(2.15rem,6vw,4.2rem)}
+.capa .ato{font-weight:700;color:var(--ouro2);max-width:48ch}
+.capa .ementa{font-style:normal;font-size:1.03rem;margin-top:12px}
+.indice .n{width:1.6em}
+#corolarios ol{padding:0 0 0 1.9rem;margin:0;list-style-type:decimal-leading-zero}
+#corolarios li{border-bottom:1px solid var(--linha2);padding:11px 0 11px 10px;break-inside:avoid}
+#corolarios li::marker{color:var(--ciano);font-weight:bold}
+.passos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0;list-style:none}
+.passos li{border:1px solid var(--linha);border-radius:10px;background:var(--painel);padding:14px 16px;font-size:.95rem}
+.passos b{display:block;margin-bottom:4px}
+.sec h3{font-size:1.05rem;line-height:1.4;margin:24px 0 8px;color:var(--ouro2)}
+.nota,details p,figcaption{font-size:.88rem;color:var(--tinta2)}
+#simulador{font-variant-numeric:tabular-nums}
+#simulador:not(.pronto) .interativo{display:none}
+.controles{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.controles label{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 8px;font-size:.92rem;font-weight:bold;background:var(--painel);border:1px solid var(--linha2);border-radius:10px;padding:10px 14px 4px}
+.controles label:first-child{grid-column:1/-1}
+.controles output{margin-left:auto;color:var(--ciano);font-size:1.07rem}
+.controles input{display:block;width:100%;height:32px;cursor:pointer;accent-color:var(--ciano);margin:0}
+#simulador .acoes{margin:12px 0}
+#simulador button{font-size:.85rem;min-height:44px}
+.resumo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 12px}
+.resumo div{display:flex;flex-direction:column;justify-content:space-between;gap:6px;padding:13px;border:1px solid var(--linha);border-radius:10px;background:var(--painel);font-size:.91rem}
+.resumo strong{font:700 clamp(1.32rem,3.1vw,1.88rem)/1.3 "Atkinson Hyperlegible",sans-serif;color:var(--ouro2);white-space:nowrap}
+.resumo div:last-child strong,#leitura{color:var(--ciano)}
+#leitura{font-weight:700;margin:0}
+figure{margin:18px 0;padding:14px 16px;background:var(--painel);border:1px solid var(--linha2);border-radius:12px}
+#curvas{display:block;width:100%;height:auto;font:14px "Atkinson Hyperlegible",sans-serif;fill:var(--tinta)}
+.legenda{display:flex;gap:5px 15px;flex-wrap:wrap;margin-top:10px;font-size:.86rem}
+.legenda span:before{content:"";display:inline-block;vertical-align:middle;width:21px;border-top:3px solid var(--ciano);margin-right:6px}
+.legenda span:last-child:before{border-top:3px dashed var(--ouro)}
+#simulador details{padding:12px 0;border-bottom:1px solid var(--linha2)}
+#simulador summary{cursor:pointer;color:var(--ciano);font-weight:700}
+#simulador table{margin:10px 0;background:var(--painel)}
+#simulador td,#simulador th{text-align:right;padding:8px 12px}
+#simulador td:first-child,#simulador th:first-child{text-align:left}
+#simulador caption{text-align:left;margin:5px 0 8px;font-size:.89rem}
+#fontes ul{padding-left:1.3em}
+#fontes li{margin-bottom:9px}
+@media(max-width:860px){
+ .capa{grid-template-columns:minmax(0,1fr);gap:13px}
+ .capa .emblema{width:110px;margin:auto}
+ .capa .edicao,.capa h1,.capa .ato{text-align:center;margin-inline:auto}
+ .capa .acoes{justify-content:center}
+ .capa .ementa{margin-inline:auto}
+}
+@media(max-width:650px){
+ .controles,.resumo,.passos{grid-template-columns:minmax(0,1fr)}
+ .resumo div{flex-direction:row;gap:8px;align-items:center;padding:10px 12px}
+ .resumo strong{font-size:1.28rem}
+ .topo{gap:7px;padding:9px 12px}
+ .topo .btn{padding:7px 9px}
+ .rot{display:none}
+ .marca{font-size:.95rem}
+ #simulador td,#simulador th{padding:7px}
+ #simulador table{font-size:.85rem}
+ figure{padding:10px}
+}
+@media(max-width:390px){.topo .btn{font-size:.8rem;padding:7px}.marca{font-size:.84rem}.topo{gap:5px}}
+@media print{
+ .topo,.indice,.acoes,.pular,.emblema{display:none}
+ .corpo,.capa{display:block;padding:0}
+ .sec{margin-bottom:15px}
+ .passos li,.resumo,figure,tr,blockquote{break-inside:avoid}
+ .controles input{display:none}
+ body{font-size:12pt}
+}

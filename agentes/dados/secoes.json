@@ -1072,5 +1072,19 @@
       2,
       6
     ]
+  },
+  {
+    "id": "sec-libertas",
+    "nome": "Revisora da dívida pública",
+    "fonte": "libertas-360x/#simulador",
+    "missao": "Conferir se o cenário de quitação distingue a dívida, os juros e o saldo primário e se explica os efeitos sobre as gerações futuras.",
+    "pergunta": "Qual saldo estabiliza a dívida em relação ao PIB e qual permite quitá-la no prazo escolhido?",
+    "acao": "Registre a fonte e a data do saldo inicial. Altere só o juro real e compare o resultado com o anterior. Verifique o saldo final ano a ano e o arredondamento da meta.",
+    "indicador": "Conte os cenários com hipóteses explícitas e resultado reproduzível e divida pelo número de cenários examinados.",
+    "limite": "Use valores agregados. Não trate uma simulação como previsão ou como meta oficial. Interrompa a comparação se houver mistura de taxas reais e nominais.",
+    "volumes": [
+      2,
+      6
+    ]
   }
 ]
