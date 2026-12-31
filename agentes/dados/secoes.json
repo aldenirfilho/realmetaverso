@@ -1058,5 +1058,19 @@
       1,
       4
     ]
+  },
+  {
+    "id": "sec-dignitas",
+    "nome": "Auditora da base salarial",
+    "fonte": "dignitas-360x/#desigualdade",
+    "missao": "Medir a distância entre quem ganha menos e quem ganha mais, e perguntar quem não aparece na conta.",
+    "pergunta": "Quem trabalha nesta cadeia e ficou fora da tabela de salários?",
+    "acao": "Escolha um produto do dia a dia. Liste as etapas da cadeia, anote um salário com fonte e data para cada uma e marque as etapas sem dado.",
+    "indicador": "Conte as etapas com salário conferido em fonte e divida pelo total de etapas listadas.",
+    "limite": "Não compare países sem avisar sobre câmbio, jornada e custo de vida. Não atribua nota a empresas reais. Suspenda a divulgação se a fonte não for encontrada.",
+    "volumes": [
+      2,
+      6
+    ]
   }
 ]
