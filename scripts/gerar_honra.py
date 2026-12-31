@@ -255,7 +255,8 @@ def pagina(t):
     corpo += S('prosperidade-honrada', '<blockquote class="palavra">'
                + ''.join(f'<p>{p}</p>' for p in t['prosperidade'])
                + f'<cite>{credito}</cite></blockquote><div class="caixa"><p>{exemplo}</p>'
-               + f'<p>NEXUS 360X · {link(liga, chamada_liga)}</p></div>')
+               + f'<p>NEXUS 360X · {link(liga, chamada_liga)}</p>'
+               + f'<p>Dignitas 360X · {link(("en/" if en else "") + "dignitas-360x/", "Dignity and opportunity for all" if en else "Dignidade e oportunidade para todos")}</p></div>')
     corpo += S('projetos', f'<p>{t["intro_apl"]}</p><ul class="apl">' + ''.join(
         f'<li><h3>{link(u, n) if u else n}</h3><p>{d}</p><p class="perg">{"“" + q + "”"}</p></li>' for n, u, d, q in t['apl']) + '</ul>')
     corpo += S('raizes', '<ul class="gestos">' + ''.join(f'<li><span aria-hidden="true">📜</span><span><b>{link(u, n)}</b>: {d}</span></li>' for u, n, d in t['raizes']) + '</ul>')
