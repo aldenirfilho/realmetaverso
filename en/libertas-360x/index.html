@@ -1,0 +1,214 @@
+<!DOCTYPE html><html lang="en" data-language-peer="/realmetaverso/libertas-360x/" data-pele="pergaminho" data-fonte="dys"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LIBERTAS 360X · Public debt and future generations · Realmetaverso</title><meta name="author" content="ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X"><meta name="description" content="Read the Axiom of Financial Freedom for Nations and its seven corollaries. Simulate the balance required to reduce and repay public debt."><meta property="og:type" content="article"><meta property="og:locale" content="en_US"><meta property="og:title" content="LIBERTAS 360X · Public debt and future generations · Realmetaverso"><meta property="og:description" content="Read the Axiom of Financial Freedom for Nations and its seven corollaries. Simulate the balance required to reduce and repay public debt."><meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/en/libertas-360x/"><meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/codice/assets/rmv-sete-livros-1672.webp"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../../assets/brasao-oraculo.svg" type="image/svg+xml"><link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/en/libertas-360x/">
+<link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/realmetaverso/libertas-360x/"><link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/realmetaverso/en/libertas-360x/"><link rel="alternate" hreflang="x-default" href="https://aldenirfilho.github.io/realmetaverso/libertas-360x/">
+<link rel="manifest" href="../../manifest-en.webmanifest" data-app-escopo="/realmetaverso/"><meta name="theme-color" content="#0a0d16"><link rel="apple-touch-icon" href="../../codice/assets/app/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Realmetaverso"><meta name="apple-mobile-web-app-status-bar-style" content="black"><style>@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url("../../assets/fonts/cinzel-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:700;font-style:normal;font-display:swap;src:url("../../assets/fonts/cinzel-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:normal;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:normal;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:italic;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:italic;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-weight:400;font-style:normal;font-display:swap;src:url("../../assets/fonts/lexend-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-weight:600;font-style:normal;font-display:swap;src:url("../../assets/fonts/lexend-latin-600-normal.woff2") format("woff2")}
+
+:root{--fundo:#0a0d16;--painel:#111727;--painel2:#19213a;--tinta:#ece4d0;--tinta2:#aba795;
+--ouro:#d9b25f;--ouro2:#f2d38a;--ciano:#4fd8e8;--ambar:#eda63a;
+--linha:rgba(217,178,95,.30);--linha2:rgba(236,228,208,.14)}
+
+:root{--sombra:0 12px 34px rgba(0,0,0,.5);--f-display:"Cinzel","Trajan Pro",Georgia,serif;
+--f-corpo:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;color-scheme:dark}
+:root[data-pele="pergaminho"]{--fundo:#f0e6cf;--painel:#faf4e4;--painel2:#eee2c5;--tinta:#2a2316;--tinta2:#685d45;
+--ouro:#86600f;--ouro2:#5f4307;--ciano:#0a6777;--ambar:#a25a00;--linha:rgba(134,96,15,.38);--linha2:rgba(42,35,22,.16);
+--sombra:0 8px 22px rgba(90,70,25,.2);color-scheme:light}
+:root[data-fonte="dys"]{--f-corpo:"OpenDyslexic","Lexend","Atkinson Hyperlegible",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--fundo);scroll-behavior:smooth;scroll-padding-top:78px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--f-corpo);font-size:17px;line-height:1.62;-webkit-text-size-adjust:100%}
+a{color:var(--ciano);text-underline-offset:3px}
+a:hover{color:var(--ouro2)}
+:focus-visible{outline:2px solid var(--ciano);outline-offset:2px;border-radius:4px}
+b{color:var(--ouro2);font-weight:700}
+h1,h2{font-family:var(--f-display);font-weight:700;line-height:1.2;text-wrap:balance;margin:0}
+button{font:inherit;color:inherit}
+.pular{position:absolute;left:-999px;top:0}
+.pular:focus{left:12px;top:12px;z-index:50;background:var(--painel);padding:8px 12px;border-radius:8px}
+.topo{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fundo) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha2);display:flex;gap:10px;align-items:center;padding:10px clamp(16px,4vw,40px);flex-wrap:wrap}
+.marca{font-family:var(--f-display);font-weight:700;color:var(--ouro2);letter-spacing:.04em;text-decoration:none;font-size:1.08rem;margin-right:auto}
+.marca span{font-family:var(--f-corpo);font-weight:400;color:var(--tinta2);font-size:.82rem;letter-spacing:0;margin-left:10px}
+.btn{display:inline-block;background:var(--painel);border:1px solid var(--linha);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:.9rem;color:var(--tinta);text-decoration:none}
+.btn:hover{border-color:var(--ouro);color:var(--ouro2)}
+.btn[aria-pressed="true"]{background:var(--painel2);border-color:var(--ciano);color:var(--ciano)}
+.btn.forte{background:var(--ouro);border-color:var(--ouro);color:#14100a;font-weight:700}
+:root[data-pele="pergaminho"] .btn.forte{color:#fff8e6}
+.btn.forte:hover{background:var(--ouro2);border-color:var(--ouro2);color:#14100a}
+:root[data-pele="pergaminho"] .btn.forte:hover{color:#fff8e6}
+.capa{display:grid;grid-template-columns:minmax(170px,280px) minmax(0,1fr);gap:clamp(22px,5vw,64px);align-items:center;max-width:1120px;margin:0 auto;padding:clamp(28px,6vw,70px) clamp(16px,4vw,40px) clamp(22px,4vw,44px)}
+.capa .brasao svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 38px rgba(0,0,0,.5))}
+.capa .lema{font-family:var(--f-display);font-weight:500;color:var(--ciano);text-align:center;letter-spacing:.16em;font-size:.8rem;margin:12px 0 0;white-space:nowrap}
+.capa .edicao{color:var(--tinta2);margin:0 0 6px}
+.capa h1{font-size:clamp(2.3rem,6.4vw,4.4rem);color:var(--ouro2);letter-spacing:.01em}
+.capa .ato{margin:12px 0 0;font-size:1.06rem}
+.capa .ementa{margin:20px 0 0;max-width:60ch;font-style:italic;font-size:1.08rem;border-left:3px solid var(--ouro);padding-left:16px}
+.capa .autor{margin:20px 0 0;color:var(--tinta2);font-size:.95rem;max-width:64ch}
+.capa .autor strong{display:block;color:var(--ouro2);font-family:var(--f-display);letter-spacing:.05em;font-weight:700;font-size:1rem;margin-bottom:2px}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.aviso{max-width:1120px;margin:0 auto 34px;padding:0 clamp(16px,4vw,40px)}
+.aviso p{margin:0;border:1px solid color-mix(in srgb,var(--ambar) 55%,transparent);border-radius:10px;background:var(--painel);padding:12px 16px;color:var(--tinta);font-size:.95rem}
+.aviso b{color:var(--ambar)}
+.corpo{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 64px;display:grid;grid-template-columns:232px minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:start}
+.indice{position:sticky;top:74px;max-height:calc(100vh - 94px);overflow:auto;border:1px solid var(--linha2);border-radius:12px;background:var(--painel)}
+.indice summary{cursor:pointer;padding:11px 14px;font-weight:700;color:var(--ouro2);font-size:.92rem}
+.indice nav{padding:0 8px 10px;display:flex;flex-direction:column;gap:1px}
+.indice a{display:flex;gap:8px;padding:6px 8px;border-radius:8px;color:var(--tinta);text-decoration:none;font-size:.9rem;line-height:1.35}
+.indice a:hover{background:var(--painel2);color:var(--ouro2)}
+.indice .n{color:var(--ouro);font-weight:700;flex:none;width:3.9em;font-variant-numeric:tabular-nums}
+.indice hr{border:0;border-top:1px solid var(--linha2);margin:6px 8px}
+.sec{margin:0 0 40px}
+.sec>h2{font-size:clamp(1.25rem,2.5vw,1.6rem);color:var(--ouro2);margin:0 0 14px;padding-top:16px;border-top:1px solid var(--linha);display:flex;gap:10px;align-items:baseline}
+.sec>p{max-width:70ch}
+.ementa-i{font-style:italic;margin:0 0 6px;border-left:3px solid var(--ouro);padding-left:14px;max-width:68ch}
+.palavra{margin:0 0 14px;padding:16px 20px;border-left:3px solid var(--ouro);background:var(--painel);border-radius:0 12px 12px 0;max-width:76ch}
+.palavra p{margin:0;font-style:italic;font-size:1.05rem}
+.palavra cite{display:block;margin-top:8px;color:var(--tinta2);font-size:.84rem;font-style:normal}
+.arts{list-style:none;margin:0;padding:0}
+.art{display:grid;grid-template-columns:5.8rem minmax(0,1fr);gap:4px 18px;padding:16px 0;border-top:1px solid var(--linha2);scroll-margin-top:78px}
+.arts>.art:first-child{border-top:0}
+.arts.fecho>.art:first-child{border-top:1px solid var(--linha2)}
+.art .num{font-family:var(--f-display);font-weight:700;color:var(--ouro);font-size:1.15rem;line-height:1.3}
+.art .num .em{display:block;font-size:1.4rem;margin-top:4px}
+.art h3{font-family:var(--f-corpo);font-size:1.03rem;line-height:1.35;color:var(--ouro2);margin:0 0 2px}
+.art p{margin:0;max-width:68ch}
+.art .salv{margin-top:8px;font-size:.93rem;color:var(--tinta2);border-left:3px solid var(--ciano);padding-left:12px}
+.art .salv i{font-style:normal;font-weight:700;color:var(--ciano)}
+.art:target{background:var(--painel);border-radius:12px;padding-left:14px;padding-right:14px;border-top-color:transparent}
+.caixa{margin:0 0 16px;padding:14px 18px;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);max-width:82ch}
+.caixa.t-ouro{border-color:var(--linha)}
+.caixa.t-ciano{border-color:color-mix(in srgb,var(--ciano) 42%,transparent)}
+.caixa.t-ambar{border-color:color-mix(in srgb,var(--ambar) 52%,transparent)}
+.caixa h4{font-size:.98rem;margin:0 0 8px;color:var(--ouro2);line-height:1.35}
+.caixa.t-ciano h4{color:var(--ciano)}.caixa.t-ambar h4{color:var(--ambar)}
+.caixa p{margin:0;font-size:.97rem}
+dl.vig{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:6px 14px;margin:0;font-size:.97rem}
+dl.vig.larga{grid-template-columns:minmax(9rem,14rem) minmax(0,1fr)}
+dl.vig dt{font-weight:700;color:var(--ouro)}dl.vig dd{margin:0}
+ul.efe{list-style:none;margin:0;padding:0;font-size:.97rem}
+ul.efe li{display:grid;grid-template-columns:1.9rem minmax(0,1fr);padding:4px 0}
+.tw{overflow-x:auto;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);max-width:82ch}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--linha2)}
+th{font-size:.8rem;color:var(--ouro);background:var(--painel2)}
+tr:last-child td{border-bottom:0}
+.rodape{max-width:1120px;margin:0 auto;padding:18px clamp(16px,4vw,40px) 48px;color:var(--tinta2);font-size:.86rem;border-top:1px solid var(--linha)}
+.rodape strong{color:var(--ouro2);font-family:var(--f-display);letter-spacing:.05em;font-weight:700}
+.rodape p{margin:0 0 6px;max-width:84ch}
+@media (max-width:860px){
+ .corpo{grid-template-columns:minmax(0,1fr)}
+ .indice{position:static;max-height:none}
+ .capa{grid-template-columns:minmax(0,1fr)}
+ .capa .emblema{max-width:230px;margin:0 auto}
+ .marca span{display:none}
+}
+@media (max-width:520px){
+ .art{grid-template-columns:minmax(0,1fr)}
+ .art .num{display:flex;gap:10px;align-items:center}
+ .art .num .em{margin:0;font-size:1.2rem}
+ dl.vig,dl.vig.larga{grid-template-columns:minmax(0,1fr);gap:2px}
+ dl.vig dd{margin-bottom:8px}
+ .rot{display:none}
+}
+
+</style><link rel="stylesheet" href="../../libertas-360x/libertas.css"></head><body><a class="pular" href="#axioma">Skip to the axiom</a><div class="topo"><a class="marca" href="../../en/">Realmetaverso<span>LIBERTAS 360X</span></a><button class="btn" id="b-pele" type="button" aria-pressed="false" aria-label="Parchment theme">📜 <span class="rot">Parchment</span></button><button class="btn" id="b-fonte" type="button" aria-pressed="false" aria-label="Reading font">🔤 <span class="rot">Reading font</span></button><a class="btn forte" href="../../libertas-360x/" hreflang="pt-BR">Português</a></div>
+<header class="capa" id="inicio">
+<div class="emblema"><div class="brasao"><svg viewBox="0 0 240 296" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="bo-ouro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2d38a"/><stop offset="1" stop-color="#b08a3c"/></linearGradient><radialGradient id="bo-luz" cx="50%" cy="47%" r="52%"><stop offset="0" stop-color="#4fd8e8" stop-opacity=".20"/><stop offset="1" stop-color="#4fd8e8" stop-opacity="0"/></radialGradient></defs><path d="M24 18H216V138C216 206 170 250 120 276C70 250 24 206 24 138Z" fill="#0d1220" stroke="url(#bo-ouro)" stroke-width="3.2" stroke-linejoin="round"/><path d="M36 30H204V138C204 198 163 238 120 261C77 238 36 198 36 138Z" fill="url(#bo-luz)" stroke="#d9b25f" stroke-opacity=".5" stroke-width="1"/><path d="M120 46L124.6 61.4L140 66L124.6 70.6L120 86L115.4 70.6L100 66L115.4 61.4Z" fill="#f2d38a"/><circle cx="86" cy="66" r="1.7" fill="#d9b25f"/><circle cx="154" cy="66" r="1.7" fill="#d9b25f"/><path d="M120 92V107" stroke="#f2d38a" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0.1 4.6"/><g stroke="#d9b25f" stroke-width="1.8" stroke-linecap="round"><path d="M133.8 106.9L137.1 99.6"/><path d="M106.2 106.9L102.9 99.6"/><path d="M149.7 111.2L154.9 106.6"/><path d="M90.3 111.2L85.1 106.6"/></g><path d="M50 138Q120 84 190 138Q120 192 50 138Z" fill="#0a0d16" stroke="url(#bo-ouro)" stroke-width="2.6" stroke-linejoin="round"/><circle cx="120" cy="138" r="22" fill="none" stroke="#d9b25f" stroke-width="2"/><g stroke="#f2d38a" stroke-width="1.6" stroke-linecap="round"><path d="M130.5 138.0L137.5 138.0"/><path d="M129.1 143.2L135.2 146.8"/><path d="M125.2 147.1L128.8 153.2"/><path d="M120.0 148.5L120.0 155.5"/><path d="M114.8 147.1L111.2 153.2"/><path d="M110.9 143.2L104.8 146.8"/><path d="M109.5 138.0L102.5 138.0"/><path d="M110.9 132.8L104.8 129.2"/><path d="M114.8 128.9L111.2 122.8"/><path d="M120.0 127.5L120.0 120.5"/><path d="M125.2 128.9L128.8 122.8"/><path d="M129.1 132.8L135.2 129.2"/></g><circle cx="120" cy="138" r="11" fill="#4fd8e8" fill-opacity=".16"/><circle cx="120" cy="138" r="6.2" fill="#4fd8e8"/><g fill="none" stroke="#4fd8e8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M120 166V221"/><path d="M98 163V187L84 201V213"/><path d="M142 163V187L156 201V213"/><path d="M76 155V170L66 180V187"/><path d="M164 155V170L174 180V187"/></g><g fill="#0d1220" stroke="#4fd8e8" stroke-width="1.7"><circle cx="120" cy="226" r="4.4"/><circle cx="84" cy="217.5" r="3.8"/><circle cx="156" cy="217.5" r="3.8"/><circle cx="66" cy="191" r="3.4"/><circle cx="174" cy="191" r="3.4"/></g><circle cx="120" cy="226" r="1.6" fill="#4fd8e8"/></svg></div></div>
+<div><p class="edicao">Realmetaverso · December 31, 2026</p>
+<h1>LIBERTAS 360X</h1>
+<p class="ato">Program for the Financial Independence of Nations</p>
+<p class="ementa">How can we reduce public debt while protecting health care, education and opportunities for future generations?</p>
+<div class="acoes"><a class="btn forte" href="#simulador">Simulate repayment</a>
+<a class="btn" href="#axioma">Read the axiom</a><a class="btn" href="#corolarios">Seven corollaries</a></div>
+</div></header>
+<div class="corpo"><aside class="indice"><details id="indice" open><summary>Contents</summary><nav aria-label="Contents"><a href="#axioma"><span class="n" aria-hidden="true">01</span>The axiom</a><a href="#corolarios"><span class="n" aria-hidden="true">02</span>Seven corollaries</a><a href="#simulador"><span class="n" aria-hidden="true">03</span>Debt payoff simulator</a><a href="#pilares"><span class="n" aria-hidden="true">04</span>Eight pillars</a><a href="#fontes"><span class="n" aria-hidden="true">05</span>Sources and authorship</a></nav></details></aside>
+<main id="conteudo">
+<section class="sec" id="axioma"><h2>Axiom of Financial Freedom for Nations</h2>
+<blockquote class="palavra"><p>No generation should recklessly put the fruits of future generations’ labor at risk. All public debt should serve a legitimate purpose, be transparent, remain affordable to repay and reflect a commitment to human dignity.</p></blockquote>
+</section>
+<section class="sec" id="corolarios"><h2>Seven corollaries</h2>
+<ol>
+<li>Money should serve humanity.</li>
+<li>Credit should foster human development.</li>
+<li>Interest should preserve a fair balance between creditors and borrowers.</li>
+<li>Fiscal responsibility should protect the most vulnerable.</li>
+<li>Borrowing should have a demonstrable public purpose.</li>
+<li>One generation’s prosperity should preserve opportunities for those that follow.</li>
+<li>A nation’s wealth should also be measured by its people’s quality of life.</li>
+</ol>
+</section>
+<section class="sec" id="simulador"><h2>Debt payoff simulator</h2>
+
+<p>Brazil’s general government gross debt stood at <b>83.6% of gross domestic product (GDP)</b> in November 2026. Use this starting value or adjust it to explore other scenarios. <a href="#fontes">Sources</a></p>
+<p>The <b>primary balance</b> is revenue minus expenditure before interest. A positive balance is a surplus and a negative one is a deficit. Real interest and growth rates are adjusted for inflation.</p>
+<div class="interativo">
+<div class="controles"><label for="divida">Initial debt as a share of GDP<output id="v-divida" for="divida">83.6%</output><input type="range" id="divida" min="1" max="200" step="0.1" value="83.6"></label><label for="juros">Average annual real interest rate<output id="v-juros" for="juros">5.0%</output><input type="range" id="juros" min="0" max="10" step="0.1" value="5"></label><label for="crescimento">Annual real GDP growth<output id="v-crescimento" for="crescimento">2.0%</output><input type="range" id="crescimento" min="-1" max="6" step="0.1" value="2"></label><label for="saldo">Primary balance as a share of GDP<output id="v-saldo" for="saldo">3.00%</output><input type="range" id="saldo" min="-5" max="15" step="0.01" value="3"></label><label for="prazo">Repayment period<output id="v-prazo" for="prazo">30 years</output><input type="range" id="prazo" min="5" max="50" step="1" value="30"></label></div>
+<div class="acoes"><button class="btn" type="button" id="alternativo">4% interest and 3% growth</button>
+<button class="btn" type="button" id="neutro">Zero balance</button>
+<button class="btn" type="button" id="restaurar">Reset example</button></div></div>
+<noscript><p>Enable JavaScript to explore other scenarios.</p></noscript>
+<p class="nota">The initial example uses 5% real interest, 2% real growth and an annual surplus of 3% of GDP for 30 years. Results are shown as percentages of GDP.</p>
+<div aria-live="polite" aria-atomic="true">
+<div class="resumo">
+<div><span>Annual balance to stabilize</span><strong id="estavel">2.46%</strong></div>
+<div><span>Annual balance to repay</span><strong id="meta">4.23%</strong></div>
+<div><span id="ao-fim">Debt in year 30</span><strong id="final">58.10%</strong></div>
+</div><p id="leitura">Debt falls by 25.50 percentage points of GDP over the period.</p></div>
+<div class="interativo">
+<div class="acoes"><button type="button" class="btn forte" id="aplicar">Apply 4.24% to repay</button></div>
+<p class="nota">The displayed target is rounded. The button applies the smallest balance in hundredths that pays off the debt on time. In the example, a target of 4.23284…% displays as 4.23% and the button applies 4.24%.</p>
+<figure><figcaption>Debt as a percentage of GDP over time in years</figcaption>
+<svg id="curvas" role="img" aria-label="Debt paths"></svg>
+<div class="legenda"><span>Selected balance</span><span>Exact payoff target</span></div></figure>
+<details><summary>View each year</summary>
+<table><caption>Debt as a share of GDP</caption><thead><tr><th>Year</th><th>Selected balance</th><th>Exact target</th></tr></thead><tbody id="trajeto"></tbody></table></details>
+</div>
+<h3>How does the term affect the annual effort?</h3>
+<table><thead><tr><th>Repayment term</th><th>Annual surplus as a share of GDP</th></tr></thead><tbody><tr><td>10 years</td><td id="p10">9.77%</td></tr><tr><td>20 years</td><td id="p20">5.59%</td></tr><tr><td>30 years</td><td id="p30">4.23%</td></tr><tr><td>50 years</td><td id="p50">3.21%</td></tr></tbody></table>
+<p class="nota">This table uses the selected initial debt, interest and growth rates. Each row gives the constant surplus required to repay the debt over that term.</p>
+<details><summary>Method and limitations</summary>
+<p>Each year, we multiply the debt ratio by (1 + real interest rate) ÷ (1 + real growth rate) and subtract the primary balance in GDP points. The first year in the example ends at 83.6 × 1.05 ÷ 1.02 − 3 = 83.06% of GDP.</p>
+<p>Stabilizing means keeping debt at a constant share of GDP. For repayment, we find the constant annual balance that brings debt to zero in the last year. The model stops at zero without building reserves afterward.</p>
+<p>This educational model uses constant rates. Real interest is the average inflation-adjusted cost on outstanding debt. The nominal Selic rate does not measure that cost. The model omits exchange rate effects, changes in assets, differences in fiscal coverage and the impact of taxes or cuts on growth. Results are neither official targets nor forecasts.</p>
+</details>
+</section>
+<section class="sec" id="pilares"><h2>Eight pillars</h2>
+<ul class="passos"><li><b>01 · Transparency</b>Publish bond holdings by category, interest costs and repayment dates.</li>
+<li><b>02 · Responsibility</b>Before borrowing, identify the beneficiaries, the full cost and the source of repayment.</li>
+<li><b>03 · Financial fairness</b>Seek sustainable interest rates and maturities while honoring contracts and protecting household savings.</li>
+<li><b>04 · Human dignity</b>Measure how each decision affects access to health care, food and education.</li>
+<li><b>05 · Productive sovereignty</b>Evaluate investments by the jobs, skills and domestic production capacity they create.</li>
+<li><b>06 · Repayment</b>Set gradual debt reduction targets and report results and deviations every year.</li>
+<li><b>07 · International solidarity</b>Negotiate debt relief when payments put essential services at risk.</li>
+<li><b>08 · Protecting future generations</b>Build emergency reserves and disclose commitments that future generations will inherit.</li></ul>
+<div class="caixa t-ciano"><p>To evaluate a proposal, compare interest costs with public revenue and track access to health care, school retention and job creation. Repaying debt means honoring creditors’ claims. Unilaterally canceling bonds can hurt household savings and pension funds.</p></div>
+<a href="../dignitas-360x/">Explore DIGNITAS 360X and the wage simulator →</a>
+</section>
+<section class="sec" id="fontes"><h2>Sources and authorship</h2>
+<ul>
+<li><a href="https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202612_Texto_de_estatisticas_fiscais.pdf#page=3">Central Bank of Brazil · Fiscal statistics, December 30, 2026, section 2, page 3 of the PDF (in Portuguese)</a></li>
+<li><a href="https://www.tesourotransparente.gov.br/publicacoes/relatorio-de-projecoes-fiscais/2026/21">Brazilian National Treasury · Fiscal projections, second half of 2026 (in Portuguese)</a></li>
+<li><a href="https://www.imf.org/en/blogs/articles/2021/12/01/blog-sovereign-domestic-debt-restructuring">IMF · Sovereign domestic debt restructuring</a></li>
+</ul>
+<p class="nota">Realmetaverso program approved by Aldenir Rocha. ChatGPT assisted with the text and simulator. The axiom, corollaries and pillars express the project’s principles. The sources support the data and economic context.</p>
+<div class="acoes"><a class="btn" href="#inicio">Back to top</a><a class="btn" href="#simulador">Debt payoff simulator</a></div>
+</section>
+</main></div>
+<footer class="rodape" id="creditos"><p><strong>Realmetaverso · LIBERTAS 360X</strong></p><p>In the name of Jesus Christ, amen.</p></footer>
+<script defer src="../../libertas-360x/simulador.js"></script><script>
+(function(){
+  var r=document.documentElement,bp=document.getElementById('b-pele'),bf=document.getElementById('b-fonte'),ix=document.getElementById('indice');
+  function pref(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){}return null;}
+  function liga(b,a,val,on){if(on)r.setAttribute(a,val);else r.removeAttribute(a);b.setAttribute('aria-pressed',on?'true':'false');}
+  liga(bp,'data-pele','pergaminho',pref('rm-pele')!=='0');
+  liga(bf,'data-fonte','dys',pref('rm-fonte')!=='0');
+  bp.addEventListener('click',function(){var on=bp.getAttribute('aria-pressed')!=='true';liga(bp,'data-pele','pergaminho',on);pref('rm-pele',on?'1':'0');});
+  bf.addEventListener('click',function(){var on=bf.getAttribute('aria-pressed')!=='true';liga(bf,'data-fonte','dys',on);pref('rm-fonte',on?'1':'0');});
+  if(window.matchMedia&&window.matchMedia('(max-width:860px)').matches)ix.removeAttribute('open');
+})();
+</script><script src="../codice/assets/aplicativo.js"></script></body></html>
