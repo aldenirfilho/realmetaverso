@@ -77,6 +77,7 @@
       if (links.length) R[sec] = () => '<aside class="rm-reading-note"><b>Recent acts available in Portuguese</b><ul>' + links.join('') + '</ul></aside>' + render();
     }
     const satelites = () => '<div class="rm-satellites">' + [
+      ['../mesquinhez/', 'How do you recognize pettiness?', 'Prudence, reciprocity and the Guardians’ bridge dilemma'],
       ['../../legado-360/', 'Legado 360° · Portuguese', 'Protect a family reserve and divide a voluntary contribution among six fields. The simulator is in Portuguese.'],
       ['../../essencias/', 'Astrolabe of Essences · Portuguese', 'Editorial expansion v0.3: symbolic constellations, learning tracks and character creator'],
       ['../comece/', "Start here in 5 minutes", "First visit? The universe in eight ideas and five paths"],

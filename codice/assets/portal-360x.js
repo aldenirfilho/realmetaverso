@@ -58,6 +58,7 @@
     ];
     const destinos = () => '<div class="rm-worlds">' + lugares.map(a => link(a.sec, a.id, picture(a.key, a.alt) + '<span class="rm-world-caption"><small>' + a.label + '</small><strong>' + a.title + '</strong><span>' + a.desc + '</span></span>', 'rm-world')).join('') + '</div>';
     const satelites = () => '<div class="rm-satellites">' + [
+      ['../mesquinhez/', 'Como reconhecer a mesquinhez?', 'Prudência, reciprocidade e o dilema da ponte dos Guardiões'],
       ['../legado-360/', 'Legado 360°', 'Proteja a reserva de uma família e distribua uma contribuição voluntária entre seis áreas.'],
       ['../essencias/', 'Astrolábio das Essências', 'Expansão editorial v0.3: constelações simbólicas, trilhas e gerador de personagens'],
       ['../comece/', 'Comece aqui em 5 minutos', 'Primeira visita? O universo em oito ideias e cinco caminhos'],

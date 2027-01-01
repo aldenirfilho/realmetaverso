@@ -1100,5 +1100,19 @@
       2,
       6
     ]
+  },
+  {
+    "id": "sec-mesquinhez",
+    "nome": "Revisora da divisão do mérito",
+    "fonte": "mesquinhez/#dilema",
+    "missao": "Examinar como uma equipe distribui o crédito por uma obra, preservando a dignidade de quem participa.",
+    "pergunta": "Quem ficou fora da placa da ponte e como a equipe pode corrigir a omissão?",
+    "acao": "Leia o caso de Lia. Identifique quem propôs, testou e validou a mudança. Compare as três escolhas e redija uma placa que possa ser corrigida pelos participantes.",
+    "indicador": "Entre as contribuições registradas no conto, conte quantas a nova placa reconhece e indique quais ficaram de fora.",
+    "limite": "Use apenas a situação fictícia. Se o registro for incompleto, indique o que falta. Evite pontuar ou rotular pessoas reais.",
+    "volumes": [
+      2,
+      6
+    ]
   }
 ]
