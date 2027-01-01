@@ -6,6 +6,10 @@
 
 **Magic, knowledge, faith, and humanity in a fictional universe created by Aldenir Rocha de Oliveira Filho · Projeto 360X · Sobral, Ceará, Brazil.**
 
+## 🎓 Diário Oficial nº 068 · Ato nº 98 · 01/01/2027
+
+[Bolsa de Estudos e Empresas Universitárias 360X](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/) · [PDF oficial](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/Diario-068-Ato-98.pdf) · [Calcular a bolsa](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/#simulador) · [Leilão acadêmico](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/#leilao) · [Códice Vivo](https://aldenirfilho.github.io/realmetaverso/codice/#diario--do-068)
+
 ## 🌎 360X GLOBAL — Conhecimento sem fronteiras / Knowledge Without Borders
 
 [Diretório internacional (PT-BR)](https://aldenirfilho.github.io/realmetaverso/global-360x/) · [International directory (EN)](https://aldenirfilho.github.io/realmetaverso/en/global-360x/) · [简体中文目录 (ZH)](https://aldenirfilho.github.io/realmetaverso/zh/global-360x/) · [中文简介](https://aldenirfilho.github.io/realmetaverso/zh/)
@@ -66,13 +70,13 @@ The new [Astrolabe of Essences](https://aldenirfilho.github.io/realmetaverso/ess
 
 O site tem **edições em português e inglês**, **modo pergaminho** e **OpenDyslexic incluída**, sem instalar a fonte no aparelho. Troque idioma, tema e fonte pela barra de leitura. Explore o mapa vivo, use a busca por teclado e guarde capítulos na estante local de favoritos.
 
-Os Atos 94 a 98 estão disponíveis em português, também pelo índice em inglês. Os **PDFs originais vinculados permanecem em português**. A Mesa das Mensagens em inglês é um **retrato traduzido de 28/11/2026**, sem sincronização automática com o blog.
+Os Atos 94 a 97 estão disponíveis em português, também pelo índice em inglês. Os **PDFs originais vinculados permanecem em português**. A Mesa das Mensagens em inglês é um **retrato traduzido de 28/11/2026**, sem sincronização automática com o blog.
 
 ### 🇬🇧 Read at your own pace
 
 The website has **Portuguese and English editions**, a **parchment reading mode**, and **bundled OpenDyslexic**—no font installation required. Use the reading bar to choose your language, theme, and font. Explore the living map, search with your keyboard, and save chapters to your local bookshelf.
 
-The English index links to the Portuguese originals for Acts 94–98. **Linked original PDFs remain in Portuguese**. The English Table of Messages is a **translated snapshot dated 28 November 2026**, with no automatic synchronization with the blog.
+The English index links to the Portuguese originals for Acts 94–97. **Linked original PDFs remain in Portuguese**. The English Table of Messages is a **translated snapshot dated 28 November 2026**, with no automatic synchronization with the blog.
 
 ## 🌟 Compartilhe a descoberta / Share the discovery
 

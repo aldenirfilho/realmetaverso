@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v182-ato98-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v183-ato-98-ratificacao';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'empresas-universitarias-360x/', 'empresas-universitarias-360x/mente-e-corpo.html', 'empresas-universitarias-360x/simulador.html',
   'guia-301/', 'en/guia-301/', 'guia-301/plugin.js', 'guia-301/aulas/01.webp', 'guia-301/aulas/02.webp', 'guia-301/aulas/03.webp',
   'guia-301/aulas/en/01.webp', 'guia-301/aulas/en/02.webp', 'guia-301/aulas/en/03.webp',
   'guia-301/aulas/fr/01.webp', 'guia-301/aulas/fr/02.webp', 'guia-301/aulas/fr/03.webp',
@@ -136,7 +137,7 @@ const ESSENCIAIS = [
   'assets/ilustracoes.css', 'assets/ampliar.js', 'assets/pranchas.js', 'busca/busca.js',
   'assets/uni-verso.css', 'assets/uni-verso.js',
   'en/biblioteca/', 'patrimonio-vivo/', 'brasil-2040/', 'pocus/',
-  './', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'agentes-360x/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'justica/', 'completude/', 'honra-acima-do-poder/', 'constituicao/', 'constituicao-arcana/', 'sete-livros/', 'empresas-universitarias-360x/', 'empresas-universitarias-360x/simulador.html', 'legislacao-da-magia/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'orion/codice/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
+  './', 'comece/', 'atos/', 'busca/', 'busca/indice.json', 'livro/', 'biblioteca/', 'gratidao/', 'agentes-360x/', 'concordia/', 'tradicoes/', 'arca/', 'gratuidade/', 'justica/', 'completude/', 'honra-acima-do-poder/', 'constituicao/', 'constituicao-arcana/', 'sete-livros/', 'legislacao-da-magia/', 'cubo/', 'cubo-vivo/', 'extrato/', 'anjo/', 'cor/', 'protetores/', 'querubins/', 'academias/', 'eras-perdidas/', 'recomeco/', 'meio-consciente/', 'camadas/', 'intuicao/', 'ciclo/', 'paradoxos/', 'codice-360x/', 'biblia365/', 'cifra/', 'diversamente/', 'orion/', 'orion/codice/', 'origem/', 'guildas/', 'ordens/', 'codice/', 'codice/assets/edicao-ilustrada.css', 'codice/assets/edicao-ilustrada.js',
   'codice/assets/portal-360x.css', 'codice/assets/portal-360x.js',
   'codice/assets/aplicativo.js', 'assets/leitura.css', 'assets/leitura.js', 'assets/barra-360x/barra-360x.js', 'manifest-en.webmanifest',
   'en/', 'en/comece/', 'en/atos/', 'en/busca/', 'en/busca/indice.json', 'en/livro/', 'en/codice/', 'en/concordia/', 'en/origem/', 'en/guildas/', 'en/ordens/',
@@ -465,6 +466,7 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'empresas-universitarias-360x/Diario-068-Ato-98.pdf',
   'guia-301/atlas-301.pdf',
   'protecao/ficha.pdf',
   'siga-o-dinheiro/Siga-o-Dinheiro-360X.pdf',
