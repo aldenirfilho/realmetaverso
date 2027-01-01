@@ -1,0 +1,47 @@
+{
+  "versao": 1,
+  "fontes": [
+    {
+      "id": "es",
+      "fonte": "INCIBE",
+      "idioma": "es",
+      "origem": "https://www.incibe.es/ciudadania/avisos",
+      "tentativa": "2027-01-01",
+      "atualizado": "2027-01-01",
+      "estado": "ok",
+      "avisos": [
+        {
+          "titulo": "Un falso concurso de baile permite a los ciberdelincuentes utilizar tu cuenta de WhatsApp",
+          "url": "https://www.incibe.es/ciudadania/avisos/un-falso-concurso-de-baile-permite-los-ciberdelincuentes-utilizar-tu-cuenta-de",
+          "data": "2026-10-21"
+        },
+        {
+          "titulo": "Correos y SMS suplantan a la DGT para robar tus datos con falsas multas",
+          "url": "https://www.incibe.es/ciudadania/avisos/correos-y-sms-suplantan-la-dgt-para-robar-tus-datos-con-falsas-multas",
+          "data": "2026-09-28"
+        },
+        {
+          "titulo": "Campaña de smishing suplantando a la Seguridad Social",
+          "url": "https://www.incibe.es/ciudadania/avisos/campana-de-smishing-suplantando-la-seguridad-social",
+          "data": "2026-08-19"
+        }
+      ]
+    },
+    {
+      "id": "gb",
+      "fonte": "GOV.UK",
+      "idioma": "en",
+      "origem": "https://www.gov.uk/report-suspicious-emails-websites-phishing",
+      "tentativa": "2027-01-01",
+      "atualizado": "2027-01-01",
+      "estado": "ok",
+      "avisos": [
+        {
+          "titulo": "Avoid and report internet scams and phishing",
+          "url": "https://www.gov.uk/report-suspicious-emails-websites-phishing",
+          "data": "2024-10-11"
+        }
+      ]
+    }
+  ]
+}

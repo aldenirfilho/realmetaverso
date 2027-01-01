@@ -28,3 +28,19 @@ Rode na raiz com o ambiente de desenvolvimento do repositório.
     node --check protecao/app.js
     node scripts/conselho.mjs
     realmetaverso verificar
+
+## Antes de agir
+
+As oficinas em [português](https://aldenirfilho.github.io/realmetaverso/protecao/oficinas/) e [inglês](https://aldenirfilho.github.io/realmetaverso/en/protecao/oficinas/) compartilham três MP4, capas e legendas. O áudio e as legendas abertas são em português. A faixa inglesa é condensada. Os vídeos são solicitados ao reproduzir ou baixar e ficam fora da pré-carga do site.
+
+A Fortaleza registra 12 marcações declaradas, sem conexão às contas. O Escudo usa cinco casos fictícios. O Conselho de Ética propõe revisão por pessoas diferentes. A coordenação entrega em privado o mesmo código e material, verifica autoria e independência por fora e recolhe os arquivos A e B. Um código não é uma assinatura. Um afastamento, dúvida ou divergência impede prosseguir para deliberação sem nova análise. O site não recebe pareceres nem conserva justificativas. As fichas JSON baixadas ficam sob a guarda de quem as salva.
+
+A Arca contém uma seleção de materiais públicos em PDF e texto UTF-8. Confira o ZIP recuperado no próprio aparelho e guarde a referência SHA-256 separadamente. Para uma nova edição, revise os textos nas duas línguas, atualize as transcrições, a ficha e o manifesto SHA256SUMS.txt antes de recalcular o resumo do ZIP nas duas páginas. Mantenha cópias anteriores. A distribuição geográfica, restauração e sucessão dependem de responsáveis humanos.
+
+### Consulta internacional
+
+Às quartas-feiras às 13h17 UTC, na atualização dos arquivos do coletor na main ou por execução manual, internacional.yml lê o feed público do INCIBE e os metadados de um guia do GOV.UK. A atualização grava apenas protecao/internacional.json no ramo dados-internacionais-360x. Títulos e endereços passam por filtros antes da publicação e no navegador. Consulte o [histórico](https://github.com/aldenirfilho/realmetaverso/actions/workflows/internacional.yml) mensalmente, inclusive para detectar agendamentos inativos. Em caso de falha, a última seleção válida é preservada por país. A data da consulta pode ser muito mais recente que a publicação. Restaure a coleta após conferir as fontes e, por PR, atualize a cópia de contingência das duas páginas junto com o JSON.
+
+    python3 scripts/teste_internacional.py
+    python3 scripts/internacional_360x.py --validar
+    pytest -q tests/test_oficinas.py

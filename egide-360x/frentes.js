@@ -60,32 +60,6 @@
     });
   });
 
-  const fo = [...d.querySelectorAll('[name=forte]')];
-  if (fo.length) {
-    const conta = function () {
-      const n = fo.filter(function (x) { return x.checked; }).length, falta = fo.find(function (x) { return !x.checked; });
-      $('#r-forte').textContent = n + ' de ' + fo.length + ' proteções. ' + (falta ? 'Próxima: ' + falta.parentNode.textContent.trim() + '.' : 'Repita a conferência em três meses.');
-    };
-    fo.forEach(function (x) { x.addEventListener('change', conta); });
-    conta();
-  }
-
-  const fd = $('#f-decl');
-  if (fd) fd.addEventListener('submit', function (ev) {
-    ev.preventDefault();
-    const x = fd.elements;
-    if (!x.assunto.value.trim()) { $('#r-decl').textContent = 'Escreva o assunto avaliado.'; x.assunto.focus(); return; }
-    const t = ['DECLARAÇÃO DE INTERESSE · ÉGIDE 360X', 'Data: ' + new Date().toLocaleDateString('pt-BR'), 'Assunto: ' + x.assunto.value.trim(),
-      'Vínculo: ' + x.vinculo.value, 'Explicação: ' + (x.texto.value.trim() || 'não informada'), '', 'Nome e assinatura: ______________________________', '',
-      'ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X'].join('\n');
-    const a = d.createElement('a');
-    a.href = URL.createObjectURL(new Blob([t], { type: 'text/plain;charset=utf-8' }));
-    a.download = 'declaracao-de-interesse-360x.txt';
-    a.click();
-    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
-    $('#r-decl').textContent = 'Declaração baixada. Assine antes de entregar.';
-  });
-
   const fila = $('.fila');
   if (fila) ['../validade.json', '/aldenirmed89/data/validade-clinica.json'].forEach(function (arq) {
     fetch(arq).then(function (x) { return x.ok ? x.json() : Promise.reject(); }).then(function (j) {

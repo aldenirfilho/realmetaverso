@@ -187,11 +187,11 @@ IDEIAS = [
 ]
 
 FRENTES = [
-    ('oficina', '🧠', 'Escudo Cognitivo e Oficina', 'Ficha de pausa, jogo de mensagens e cartão da família.', 'Cognitive Shield and Workshop', 'A pause checklist, a message game and a family card.'),
-    ('fortaleza', '🏰', 'Fortaleza, Arca e Cápsula 2127', 'Quatro anéis de contas, seis lugares de cópia e uma carta.', 'Fortress, Ark and Capsule 2127', 'Four rings of accounts, six places for copies and a letter.'),
-    ('etica', '⚖️', 'Conselho de Ética e Observatório', 'Conflito de interesse e fontes oficiais por país.', 'Ethics Council and Observatory', 'Conflicts of interest and official sources by country.'),
+    ('oficina', '🎓', 'Oficina Antigolpe para famílias', 'Roteiro de 55 minutos, ficha de pausa e cartão da família.', 'Anti-scam workshop for families', 'A 55-minute session, a pause checklist and a family card.'),
+    ('capsula', '🏺', 'Arca do Conhecimento e Cápsula 2127', 'Seis lugares de cópia, três ensaios de crise e uma carta.', 'Knowledge Ark and Capsule 2127', 'Six places for copies, three crisis drills and a letter.'),
+    ('etica', '⚖️', 'Regras de ética e fontes oficiais', 'Quem se afasta, prazos do parecer e onde denunciar.', 'Ethics rules and official sources', 'Recusals, deadlines and where to report.'),
     ('validade', '⏳', 'Validade clínica', 'Fila de revisão médica das páginas clínicas.', 'Clinical expiry', 'A medical review queue for clinical pages.'),
-    ('serie', '🎬', 'Série Pausa e Confere', 'Piloto legendado e seis roteiros abertos.', 'Pausa e Confere series', 'A captioned pilot and six open scripts.'),
+    ('serie', '🎬', 'Antes de agir · novos roteiros', 'Quatro roteiros e um vídeo sem som.', 'Antes de agir · new scripts', 'Four scripts and a silent video.'),
 ]
 
 FONTES = [
@@ -430,7 +430,7 @@ def pagina(en):
 <div><h3>{t('Quando um alerta vira ação', 'When an alert becomes action')}</h3><ol><li>{t('Registrar o que foi visto, com data e endereço.', 'Record what was seen, with date and address.')}</li><li>{t('Separar fato confirmado de suspeita.', 'Separate confirmed fact from suspicion.')}</li><li>{t('Conter: retirar, trocar a senha ou avisar.', 'Contain: withdraw, change the password or warn people.')}</li><li>{t('Corrigir e contar o que aconteceu.', 'Fix it and explain what happened.')}</li></ol><p>{t('Os avisos sobre golpes ficam na', 'Scam alerts are in the')} <a href="../protecao/#observatorio">{t('Proteção 360X', '360X Protection guide')}</a>. {t('Ameaças cibernéticas ficam no', 'Cyber threats are covered by')} <a href="../vigia-dark-360x/">VIGIA DARK 360X</a>. {t('A visibilidade dos sites fica no', 'Site visibility is covered by')} <a href="../farol-360x/">FAROL 360X</a>.</p></div></div>
 <p><a class="btn" href="{p}egide-360x/ameacas.json">{t('Abrir a matriz em JSON', 'Open the matrix as JSON')}</a></p></section>
 
-<section class="sec" id="frentes"><h2>🧭 {t('Cinco frentes em andamento', 'Five ongoing fronts')}</h2>{t('', '<p>These pages are in Portuguese.</p>')}<ul class="frentes">{frentes}</ul></section>
+<section class="sec" id="frentes"><h2>🧭 {t('Cinco frentes em andamento', 'Five ongoing fronts')}</h2><p>{t('Completam as <a href="../protecao/oficinas/">oficinas Antes de agir</a>, com vídeos, treino e conferência de contas.', 'They complement the <a href="../protecao/oficinas/">Before You Act workshops</a>. These pages are in Portuguese.')}</p><ul class="frentes">{frentes}</ul></section>
 
 <section class="sec" id="plano"><h2>🗓️ {t('Plano 2027', '2027 plan')}</h2><p>{t('Três passos por vez. As datas são propostas do redator e dependem do autor.', 'Three steps at a time. The dates are the writer’s proposals and depend on the author.')}</p><div class="tres">{plano}</div>
 <h3 class="sub">{t('Novas abordagens em estudo', 'New approaches under study')}</h3><ul class="ideias">{ideias}</ul></section>

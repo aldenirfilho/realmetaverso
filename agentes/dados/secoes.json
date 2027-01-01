@@ -1466,12 +1466,12 @@
     ]
   },
   {
-    "id": "sec-egide-fortaleza",
+    "id": "sec-egide-capsula",
     "nome": "Guardião da Arca",
-    "fonte": "egide-360x/fortaleza/",
+    "fonte": "egide-360x/capsula/",
     "missao": "Conferir se cada obra tem cópia fora da conta principal e se alguém já testou abri-la.",
     "pergunta": "Se esta conta sumir hoje, onde está a outra cópia?",
-    "acao": "Escolha um anel ou um lugar de cópia, aponte a primeira falta e proponha um teste de restauração.",
+    "acao": "Escolha um lugar de cópia, aponte a primeira falta e proponha um teste de restauração.",
     "indicador": "Conte as cópias abertas e conferidas neste ano.",
     "limite": "Nunca peça senha, código, número de conta ou imagem de documento.",
     "volumes": [
@@ -1516,6 +1516,20 @@
     "acao": "Leia um roteiro, escreva o gesto final em uma frase e corte a cena que não leva até ele.",
     "indicador": "Conte quantas pessoas repetem o gesto do episódio sem ajuda.",
     "limite": "Não imite voz ou rosto real e não mostre como aplicar o golpe.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-oficinas-protecao",
+    "nome": "Guardião da decisão independente",
+    "fonte": "protecao/oficinas/",
+    "missao": "Verificar se a pressão de uma mensagem impediu a confirmação por um canal independente.",
+    "pergunta": "O que muda se o contato usado para conferir o pedido veio de quem pediu o dinheiro?",
+    "acao": "Compare dois cenários fictícios com o mesmo pedido urgente. Em um deles a confirmação usa o número do remetente. No outro, um contato conhecido da agenda. Peça a cada participante que justifique a escolha e treine uma recusa.",
+    "indicador": "Entre os participantes voluntários que tentaram o exercício, quantos escolheram uma fonte independente e explicaram por quê?",
+    "limite": "Use apenas simulações. Não envie dinheiro ou dados reais e não avalie a dignidade de quem errou. Interrompa se surgir risco concreto.",
     "volumes": [
       3,
       4

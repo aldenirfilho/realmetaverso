@@ -1,4 +1,6 @@
-"""Gera as frentes da ÉGIDE 360X: oficina, fortaleza, ética, validade clínica e série.
+"""Gera as frentes da ÉGIDE 360X: oficina, cápsula, ética, validade clínica e roteiros.
+
+Complementam protecao/oficinas/ (Antes de agir), sem repetir o que já está lá.
 
 Rodar na raiz: python scripts/gerar_egide_frentes.py
 As páginas são geradas. Edite os textos aqui, nunca no HTML.
@@ -15,11 +17,11 @@ AUTOR = 'ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X'
 e = html.escape
 
 FRENTES = [
-    ('oficina', '🧠', 'Escudo Cognitivo e Oficina'),
-    ('fortaleza', '🏰', 'Fortaleza, Arca e Cápsula'),
-    ('etica', '⚖️', 'Ética e Observatório'),
+    ('oficina', '🎓', 'Oficina em grupo'),
+    ('capsula', '🏺', 'Arca e Cápsula 2127'),
+    ('etica', '⚖️', 'Regras de ética e fontes'),
     ('validade', '⏳', 'Validade clínica'),
-    ('serie', '🎬', 'Série Pausa e Confere'),
+    ('serie', '🎬', 'Novos roteiros'),
 ]
 
 
@@ -112,12 +114,12 @@ def oficina():
                    f'<button class="btn" type="button" data-r="comum">👍 Parece comum</button></div><details><summary>Resposta comentada</summary>'
                    f'<p><b>{"Pausar e conferir." if c == "pausa" else "Parece comum."}</b> {e(x)}</p></details></li>' for m, c, x in MENSAGENS)
     ag = ''.join(f'<li><b>{t}</b><span><strong>{n}</strong> {e(x)}</span></li>' for t, n, x in AGENDA)
-    return casca('oficina', 'Escudo Cognitivo e Oficina Antigolpe',
-                 'Ficha de pausa contra decisões por impulso e oficina gratuita de 55 minutos contra golpes, para idosos, famílias e estudantes.',
+    return casca('oficina', 'Oficina Antigolpe para famílias',
+                 'Oficina gratuita de 55 minutos contra golpes, com ficha de pausa e cartão da família. Para idosos, famílias e estudantes.',
                  '<p class="lema">Golpe não procura gente boba. Procura gente apressada, assustada ou com amor.</p>'
                  '<div class="acoes"><a class="btn forte" href="#pausa">Estou diante de um pedido agora</a><a class="btn" href="#oficina">Dar a oficina</a>'
                  '<a class="btn" href="Kit-Oficina-Antigolpe-360X.pdf" download>Baixar o kit em PDF</a></div>',
-                 f'''<section class="sec" id="pausa"><h2>🧠 Ficha de pausa</h2><p>Marque o que você sentiu no pedido. Nada é enviado nem guardado.</p>
+                 f'''<section class="sec" id="pausa"><h2>🧠 Ficha de pausa</h2><p>Complementa o <a href="../../protecao/oficinas/#escudo">treino do Escudo Cognitivo</a>. Marque o que você sentiu no pedido. Nada é enviado nem guardado.</p>
 <form id="f-pausa"><div class="gatilhos">{gat}</div><label class="linha"><input type="checkbox" name="sai"> O pedido faz sair dinheiro, senha, código ou documento.</label></form>
 <div class="caixa"><p id="r-pausa" role="status" aria-live="polite">Um gatilho: espere 10 minutos e confira. Três ou mais, ou pedido de segredo: espere até amanhã e converse com alguém.</p>
 <p>Frase pronta: <q id="frase">Não decido por mensagem. Vou conferir e respondo depois.</q></p><button class="btn js" type="button" data-copia="frase" hidden>Copiar a frase</button></div>
@@ -128,7 +130,7 @@ def oficina():
 <p>Em um ensaio com mais de 4.000 adultos nos Estados Unidos, o treino com exemplos aumentou a detecção de golpes sem reduzir a confiança em mensagens verdadeiras. O efeito caiu com o tempo e dependeu do meio treinado. Por isso a oficina usa exemplos, mistura mensagens comuns e deve ser repetida.</p>
 <p class="nota">Os tempos de espera desta ficha são uma regra prática do projeto. Não foram testados em estudo.</p></section>
 
-<section class="sec" id="oficina"><h2>🎓 Oficina de 55 minutos</h2><p>Serve para igreja, escola, posto de saúde, associação ou sala de casa. Precisa de uma pessoa para conduzir e de papel e caneta.</p>
+<section class="sec" id="oficina"><h2>🎓 Oficina de 55 minutos</h2><p>Serve para igreja, escola, posto de saúde, associação ou sala de casa. Precisa de uma pessoa para conduzir e de papel e caneta. Se houver tela, comece com um vídeo de <a href="../../protecao/oficinas/">Antes de agir</a>.</p>
 <ol class="marcos agenda">{ag}</ol>
 <h3 class="sub">Jogo das mensagens</h3><p>Todas são fictícias. Cinco pedem pausa e três são comuns.</p><p id="placar" role="status" aria-live="polite"></p><ol class="msgs">{msgs}</ol></section>
 
@@ -143,17 +145,6 @@ def oficina():
 
 
 # -------------------------------------------------------------- fortaleza
-ANEIS = [
-    ('1', 'A chave-mestra', 'O e-mail que recupera todas as outras contas.', 'Quem entra nele troca as outras senhas.',
-     ['Senha única, criada pelo gerenciador de senhas', 'Chave de acesso ou segundo fator, sem depender só de SMS', 'Códigos de recuperação em papel, fora da nuvem']),
-    ('2', 'A oficina', 'As contas que publicam: código, vídeo e redes.', 'Uma publicação falsa sai com a identidade verdadeira.',
-     ['Segundo fator ativo', 'Versão publicada do site só muda por revisão', 'Retirar o acesso de aplicativos que não uso mais']),
-    ('3', 'O tesouro', 'Banco, cartões e documentos.', 'A perda é imediata e difícil de desfazer.',
-     ['Limites baixos de Pix à noite e para contato novo', 'BC Protege+ ativo no site do Banco Central, contra conta aberta em meu nome', 'Nenhuma senha de banco em conversa, nota ou foto']),
-    ('4', 'O acervo', 'Livros, aulas, vídeos e páginas.', 'O que só existe em um lugar já está em risco.',
-     ['Cópia fora da conta principal', 'Uma restauração feita e anotada neste ano', 'Lista do que é insubstituível']),
-]
-
 ENSAIOS = [
     ('📱 O celular sumiu', 'Consigo entrar no e-mail principal hoje, sem ele?', 'Se não, falta código de recuperação em papel.'),
     ('🔓 A conta foi invadida', 'Sei encerrar todas as sessões e avisar os leitores por outro canal?', 'Se não, falta um segundo canal oficial.'),
@@ -181,7 +172,7 @@ CARTA = [
 ]
 
 ERROS = [
-    'Em 01/01/2027, duas sessões de IA construíram o mesmo projeto de proteção no mesmo dia. Uma precisou virar complemento da outra.',
+    'Em 01/01/2027, sessões de IA diferentes construíram a mesma proteção duas vezes no mesmo dia. Nas duas, uma precisou cortar o que a outra já tinha feito.',
     'Oito páginas do Realmetaverso ainda citavam hospedagem temporária.',
     'O repositório não tinha licença. O leitor não sabia o que podia reutilizar.',
     'Nenhuma das páginas clínicas do primeiro inventário tinha data de revisão médica que pudéssemos confirmar.',
@@ -194,24 +185,19 @@ def pdfs():
     return [RAIZ / n for n in nomes if n and (RAIZ / n).is_file()]
 
 
-def fortaleza(total, mb):
-    an = ''.join(f'<div class="anel"><h3><span class="cod">{n}</span> {t}</h3><p>{d} <b>{r}</b></p>' + ''.join(
-        f'<label class="linha"><input type="checkbox" name="forte"> {e(x)}</label>' for x in its) + '</div>' for n, t, d, r, its in ANEIS)
+def capsula(total, mb):
     en = ''.join(f'<div><h3>{t}</h3><p>{e(p)}</p><p class="nota">{e(s)}</p></div>' for t, p, s in ENSAIOS)
     ar = ''.join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td><td><span class="est {c}">{c}</span></td><td>{e(d)}</td></tr>' for a, b, c, d in ARCA)
     carta = ''.join(f'<p>{e(x)}</p>' for x in CARTA)
-    return casca('fortaleza', 'Fortaleza Digital, Arca e Cápsula 2127',
-                 'Proteção das contas em quatro anéis, cópias do acervo em seis lugares e a carta para ser aberta em 2127.',
-                 '<p class="lema">Proteger a conta guarda o presente. Espalhar cópias guarda o que vem depois.</p>'
-                 '<div class="acoes"><a class="btn forte" href="#aneis">Conferir minhas contas</a><a class="btn" href="#arca">Ver a Arca</a><a class="btn" href="#capsula">Ler a carta</a></div>',
-                 f'''<section class="sec" id="aneis"><h2>🏰 Quatro anéis</h2><p>Comece pelo primeiro: ele abre os outros. As marcas somem ao fechar a página, e você não precisa dizer nome de conta nem senha.</p>
-<p id="r-forte" role="status" aria-live="polite"></p><div class="aneis">{an}</div>
-<h3 class="sub">Três ensaios de crise</h3><div class="tres">{en}</div></section>
-
-<section class="sec" id="arca"><h2>📚 Arca do Conhecimento</h2><p>A ideia é simples: nenhuma empresa, conta ou casa pode guardar a única cópia.</p>
+    return casca('capsula', 'Arca do Conhecimento e Cápsula 2127',
+                 'Seis lugares para guardar o acervo 360X, três ensaios de crise e a carta para ser aberta em 2127.',
+                 '<p class="lema">O que só existe em um lugar já está em risco.</p>'
+                 '<div class="acoes"><a class="btn forte" href="#capsula">Ler a carta</a><a class="btn" href="#arca">Ver a Arca</a><a class="btn" href="../../protecao/oficinas/#fortaleza">Conferir minhas contas</a></div>',
+                 f'''<section class="sec" id="arca"><h2>📚 Arca do Conhecimento</h2><p>A ideia é simples: nenhuma empresa, conta ou casa pode guardar a única cópia.</p>
 <div class="rolo"><table><thead><tr><th scope="col">Lugar</th><th scope="col">O que guarda</th><th scope="col">Estado</th><th scope="col">Observação</th></tr></thead><tbody>{ar}</tbody></table></div>
 <p>O <a href="arca-2027-01-01.txt">inventário de 01/01/2027</a> lista {total} PDFs do Realmetaverso, {mb} MB, com a impressão digital SHA-256 de cada um. Daqui a dez anos, quem tiver uma cópia pode provar que ela é igual.</p>
-<p class="nota">O inventário é um retrato da data. Um PDF corrigido depois terá outro código.</p></section>
+<p class="nota">O inventário é um retrato da data. Um PDF corrigido depois terá outro código. Para levar uma cópia pequena e treinar a restauração, use o <a href="../../protecao/oficinas/#arca">pacote da Arca</a>.</p>
+<h3 class="sub">Três ensaios de crise</h3><div class="tres">{en}</div></section>
 
 <section class="sec" id="capsula"><h2>🏺 Carta da Cápsula 2127</h2><p class="estado">Minuta escrita por Claude para o autor ler, mudar e assinar. Enquanto ele não assinar, não é palavra dele.</p>
 <article class="carta">{carta}<p class="assina">Aldenir Rocha de Oliveira Filho <span>(assinatura pendente)</span></p></article>
@@ -262,23 +248,17 @@ def etica():
     flu = ''.join(f'<li><b>{a}</b><span>{e(b)}</span></li>' for a, b in FLUXO)
     cad = ''.join(f'<div><h3>{a}</h3><p>{e(b)}</p><p><span class="est criar">vaga aberta</span></p></div>' for a, b in CADEIRAS)
     obs = ''.join(f'<tr><th scope="row">{a}</th><td><a href="{u}" rel="noopener">{e(n)}</a></td><td>{x}</td></tr>' for a, n, u, x in OBSERVA)
-    return casca('etica', 'Conselho de Ética e Observatório internacional',
-                 'Regras para conflito de interesse no ecossistema 360X, declaração para baixar e fontes oficiais de prevenção de golpes em cinco países.',
+    return casca('etica', 'Regras de ética e fontes oficiais',
+                 'Quem se afasta, em que prazo sai o parecer e onde aprender ou denunciar golpes em cinco países.',
                  '<p class="lema">Quem ganha com a resposta não pode ser o único a responder.</p>'
-                 '<div class="acoes"><a class="btn forte" href="#declarar">Declarar um conflito</a><a class="btn" href="#observatorio">Fontes por país</a><a class="btn" href="../../protecao/#constituicao">Constituição 2.0</a></div>',
+                 '<div class="acoes"><a class="btn forte" href="../../protecao/oficinas/#etica">Preencher um parecer</a><a class="btn" href="#observatorio">Fontes por país</a><a class="btn" href="../../protecao/#constituicao">Constituição 2.0</a></div>',
                  f'''<section class="sec" id="conselho"><h2>⚖️ Conselho de Ética</h2><p class="estado">Ainda não existe conselho em funcionamento. Há regras e três vagas. Nenhum parecer foi emitido, e nenhuma IA pode ocupar uma cadeira.</p>
 <div class="tres">{cad}</div>
 <h3 class="sub">Quando alguém se afasta</h3><div class="rolo"><table><thead><tr><th scope="col">Vínculo</th><th scope="col">Situação</th><th scope="col">O que fazer</th></tr></thead><tbody>{imp}</tbody></table></div>
 <h3 class="sub">Do alerta ao parecer</h3><ol class="marcos">{flu}</ol>
 <p>A regra vale também para o autor. O parecer não o obriga, mas ele precisa publicá-lo.</p></section>
 
-<section class="sec" id="declarar"><h2>📝 Declaração de interesse</h2><p>O texto é montado no seu aparelho. Nada é enviado.</p>
-<form id="f-decl" class="decl"><label>Assunto avaliado<input name="assunto" maxlength="160" autocomplete="off"></label>
-<label>Vínculo<select name="vinculo"><option>Nenhum vínculo conhecido</option>{''.join(f'<option>{a}</option>' for a, _b, _c in IMPEDIMENTOS)}</select></label>
-<label>Explique em uma frase, sem dados de terceiros<textarea name="texto" rows="3" maxlength="500"></textarea></label>
-<button class="btn forte" type="submit">Baixar a declaração</button></form><p id="r-decl" role="status" aria-live="polite"></p><noscript><p>Sem JavaScript, copie os três campos em um papel e assine.</p></noscript></section>
-
-<section class="sec" id="observatorio"><h2>📡 Observatório internacional</h2><p>Fontes oficiais de cinco países e três redes. Os endereços foram reunidos em 01/01/2027. O boletim automático continua lendo só o Procon-SP, na <a href="../../protecao/#observatorio">Proteção 360X</a>.</p>
+<section class="sec" id="observatorio"><h2>📡 Onde aprender e denunciar</h2><p>Fontes oficiais de cinco países e três redes. Os endereços foram reunidos em 01/01/2027. Os títulos mais novos ficam no <a href="../../protecao/oficinas/#internacional">boletim semanal</a>, que lê Procon-SP, INCIBE e GOV.UK.</p>
 <div class="rolo"><table><thead><tr><th scope="col">Onde</th><th scope="col">Fonte</th><th scope="col">Serve para</th></tr></thead><tbody>{obs}</tbody></table></div>
 <p>No Brasil, quem pagou por Pix fala primeiro com o banco. <a href="../#socorro">Passo a passo</a>.</p></section>''')
 
@@ -365,71 +345,61 @@ def validade():
 
 
 # ------------------------------------------------------------------ série
-EPISODIOS = [
-    ('A voz conhecida', 'uma voz igual à da sua filha não prova que é ela', [
-        ('Celular toca no escuro. Nome na tela: “Filha”.', 'São onze da noite. A voz é da sua filha. Ela está chorando.'),
-        ('Balões: “Mãe, bati o carro.” “Preciso de um Pix agora.”', 'Ela pede dinheiro e pede segredo. Seu coração já decidiu antes de você.'),
-        ('O forte em estrela fecha o portão. Palavra: PAUSA.', 'Então pare. A voz pode ter sido copiada.'),
-        ('Mão desliga e abre a agenda.', 'Desligue. Ligue para o número que você já tem.'),
-        ('Cartão da família. Campo: “palavra combinada”.', 'Peça a palavra combinada. Quem é da casa sabe.'),
-        ('Tela final: “Pausa. Confere. Depois ajuda.”', 'Se for ela, você perdeu um minuto. Se não for, você ganhou o mês.')]),
-    ('O prêmio que cobra', 'prêmio verdadeiro não cobra taxa para sair', [
-        ('Confete e um baú dourado: “Você ganhou!”', 'Parabéns! Você ganhou um prêmio de um sorteio em que nunca entrou.'),
-        ('O baú mostra um cadeado e a etiqueta “taxa”.', 'Falta só pagar a liberação. Curioso: o prêmio tem dinheiro, menos para se soltar.'),
-        ('Depois da taxa aparece outra, e mais outra.', 'Quem paga a primeira taxa recebe a segunda.'),
-        ('Três perguntas em pergaminho.', 'Eu me inscrevi? Quem organiza? Por que eu pago para receber?'),
-        ('O baú fica vazio. Selo: “não pague para receber”.', 'Se precisa pagar para receber, o prêmio é você.')]),
-    ('A central que ligou', 'o banco de verdade aguenta você desligar', [
-        ('Número do banco na tela. Música de espera.', 'O número é do banco. A música é do banco. A pessoa não é do banco.'),
-        ('Balão: “Instale o suporte para cancelar a compra.”', 'Ela quer ajudar. Basta instalar um aplicativo e ler um código.'),
-        ('O código vira uma chave na mão errada.', 'Código é chave. Quem dita a chave abre a porta.'),
-        ('Verso de um cartão sem números legíveis.', 'Desligue e ligue para o número do seu cartão. De outro aparelho, se puder.'),
-        ('Selo: “banco sério espera”.', 'O banco de verdade não se ofende quando você desliga.')]),
-    ('O Pix que voltou errado', 'devolução se faz pela função do aplicativo, para a conta de origem', [
-        ('Notificação: “Você recebeu um Pix”.', 'Caiu um Pix na sua conta. Logo vem a mensagem: foi engano.'),
-        ('Balão: “Devolve nesta outra chave?”', 'A pessoa é educada, tem pressa e manda outra chave.'),
-        ('Dois caminhos: “origem” e “outra chave”.', 'Se você mandar para a outra chave, pode perder duas vezes.'),
-        ('Extrato fictício com botão “devolver”.', 'Abra o extrato. Entrou mesmo? Use a devolução do aplicativo.'),
-        ('Selo: “volta por onde veio”.', 'Dinheiro honesto volta pelo caminho por onde veio.')]),
-    ('O rosto que não falou', 'um vídeo não vale como prova fora do canal oficial', [
-        ('Silhueta sem rosto em um palco.', 'O vídeo mostra alguém em quem você confia. Ele recomenda um investimento.'),
-        ('A boca da silhueta sai do compasso.', 'Às vezes a boca escapa. Às vezes o falso é perfeito.'),
-        ('Lupa sobre o nome do canal.', 'Por isso não procure defeito no rosto. Procure o endereço.'),
-        ('Página de conferência da ÉGIDE.', 'O vídeo está no canal oficial? A oferta está na página oficial?'),
-        ('Selo: “rosto não é recibo”.', 'Rosto não é recibo.')]),
-    ('Caí. E agora?', 'agir rápido importa mais do que ter vergonha', [
-        ('Pessoa sentada, celular na mesa. Silêncio.', 'Aconteceu. A culpa é de quem mentiu.'),
-        ('Relógio e botão “contestar Pix”.', 'Primeiro, o banco. Conteste o Pix no aplicativo, agora.'),
-        ('Pasta guardando conversa e comprovante.', 'Segundo, guarde tudo. Não apague a conversa.'),
-        ('Delegacia desenhada em bico de pena.', 'Terceiro, registre a ocorrência.'),
-        ('Alguém senta ao lado.', 'Quarto, conte a alguém. O golpista conta com o seu silêncio.'),
-        ('Selo: “ninguém recupera cobrando taxa”.', 'E desconfie de quem cobrar para recuperar o valor. É o mesmo golpe, de volta.')]),
-]
+EPISODIOS = [('O prêmio que cobra',
+  'prêmio verdadeiro não cobra taxa para sair',
+  [('Confete e um baú dourado: “Você ganhou!”', 'Parabéns! Você ganhou um prêmio de um sorteio em que nunca entrou.'),
+   ('O baú mostra um cadeado e a etiqueta “taxa”.', 'Falta só pagar a liberação. Curioso: o prêmio tem dinheiro, menos para se soltar.'),
+   ('Depois da taxa aparece outra, e mais outra.', 'Quem paga a primeira taxa recebe a segunda.'),
+   ('Três perguntas em pergaminho.', 'Eu me inscrevi? Quem organiza? Por que eu pago para receber?'),
+   ('O baú fica vazio. Selo: “não pague para receber”.', 'Se precisa pagar para receber, o prêmio é você.')]),
+ ('O Pix que voltou errado',
+  'devolução se faz pela função do aplicativo, para a conta de origem',
+  [('Notificação: “Você recebeu um Pix”.', 'Caiu um Pix na sua conta. Logo vem a mensagem: foi engano.'),
+   ('Balão: “Devolve nesta outra chave?”', 'A pessoa é educada, tem pressa e manda outra chave.'),
+   ('Dois caminhos: “origem” e “outra chave”.', 'Se você mandar para a outra chave, pode perder duas vezes.'),
+   ('Extrato fictício com botão “devolver”.', 'Abra o extrato. Entrou mesmo? Use a devolução do aplicativo.'),
+   ('Selo: “volta por onde veio”.', 'Dinheiro honesto volta pelo caminho por onde veio.')]),
+ ('O rosto que não falou',
+  'um vídeo não vale como prova fora do canal oficial',
+  [('Silhueta sem rosto em um palco.', 'O vídeo mostra alguém em quem você confia. Ele recomenda um investimento.'),
+   ('A boca da silhueta sai do compasso.', 'Às vezes a boca escapa. Às vezes o falso é perfeito.'),
+   ('Lupa sobre o nome do canal.', 'Por isso não procure defeito no rosto. Procure o endereço.'),
+   ('Página de conferência da ÉGIDE.', 'O vídeo está no canal oficial? A oferta está na página oficial?'),
+   ('Selo: “rosto não é recibo”.', 'Rosto não é recibo.')]),
+ ('Caí. E agora?',
+  'agir rápido importa mais do que ter vergonha',
+  [('Pessoa sentada, celular na mesa. Silêncio.', 'Aconteceu. A culpa é de quem mentiu.'),
+   ('Relógio e botão “contestar Pix”.', 'Primeiro, o banco. Conteste o Pix no aplicativo, agora.'),
+   ('Pasta guardando conversa e comprovante.', 'Segundo, guarde tudo. Não apague a conversa.'),
+   ('Delegacia desenhada em bico de pena.', 'Terceiro, registre a ocorrência.'),
+   ('Alguém senta ao lado.', 'Quarto, conte a alguém. O golpista conta com o seu silêncio.'),
+   ('Selo: “ninguém recupera cobrando taxa”.', 'E desconfie de quem cobrar para recuperar o valor. É o mesmo golpe, de volta.')])]
 
 
 def serie():
     eps = ''
-    for i, (t, fio, cenas) in enumerate(EPISODIOS, 1):
+    for i, (t, fio, cenas) in enumerate(EPISODIOS, 4):
         n = sum(len(f.split()) for _v, f in cenas)
         lin = ''.join(f'<tr><td>{e(v)}</td><td>{e(f)}</td></tr>' for v, f in cenas)
-        eps += (f'<details class="ep" id="ep{i}"{" open" if i == 1 else ""}><summary><span class="cod">{i}</span> {t}</summary><p><b>Fio:</b> quem assistir sai sabendo que {fio}.</p>'
+        eps += (f'<details class="ep" id="ep{i}"{" open" if i == 4 else ""}><summary><span class="cod">{i}</span> {t}</summary><p><b>Fio:</b> quem assistir sai sabendo que {fio}.</p>'
                 f'<div class="rolo"><table><thead><tr><th scope="col">O que aparece</th><th scope="col">O que se fala</th></tr></thead><tbody>{lin}</tbody></table></div>'
                 f'<p class="nota">{n} palavras, cerca de {round(n / 145 * 60 / 5) * 5 + 10} segundos com pausas.</p></details>')
-    return casca('serie', 'Pausa e Confere · série contra golpes',
-                 'Série gratuita de seis vídeos curtos contra golpes e manipulação digital, com piloto legendado e roteiros abertos.',
-                 '<p class="lema">Seis roteiros curtos. Em cada um, uma situação, uma pausa e um gesto para copiar.</p>',
-                 f'''<section class="sec" id="piloto"><h2>🎬 Piloto · A voz conhecida</h2>
-<video controls preload="metadata" playsinline poster="piloto-capa.webp" width="1280" height="720"><source src="Pausa-e-Confere-01-piloto.mp4" type="video/mp4">Seu navegador não abre o vídeo. Leia o roteiro do episódio 1.</video>
-<p>O piloto é mudo, com todo o texto na tela. A narração depende da voz escolhida pelo autor. Personagens e telefones são fictícios, e as imagens foram desenhadas em código por IA.</p></section>
-<section class="sec" id="roteiros"><h2>📜 Seis roteiros</h2><p>Estão abertos para leitura e para quem quiser dar a <a href="../oficina/">oficina</a> sem vídeo. Nenhum episódio narrado foi gravado ainda.</p>{eps}</section>
-<section class="sec" id="cuidados"><h2>🛡️ Cuidados da série</h2><ul><li>Nunca imitar a voz ou o rosto de pessoa real.</li><li>Nunca mostrar o passo a passo de quem aplica o golpe.</li><li>Não ridicularizar a vítima.</li><li>Avisar na tela quando a voz for sintética.</li><li>Publicar no YouTube só depois que o autor assistir e aprovar.</li></ul></section>''')
+    return casca('serie', 'Antes de agir · novos roteiros',
+                 'Quatro roteiros para a continuação da série Antes de agir e um vídeo sem som sobre voz imitada, para salas e leitores surdos.',
+                 '<p class="lema">A série já tem três vídeos narrados. Aqui estão os quatro próximos roteiros.</p>'
+                 '<div class="acoes"><a class="btn forte" href="../../protecao/oficinas/">Assistir aos três vídeos</a><a class="btn" href="#roteiros">Ler os roteiros</a></div>',
+                 f'''<section class="sec" id="piloto"><h2>🔇 Versão sem som · voz imitada</h2>
+<video controls preload="metadata" playsinline poster="capa.webp" width="1280" height="720"><source src="Antes-de-agir-sem-som.mp4" type="video/mp4">Seu navegador não abre o vídeo.</video>
+<p>Todo o texto está na tela, para recepções, salas de espera e pessoas surdas que leem português. Dura 49 segundos. Personagens são fictícios, e as imagens foram desenhadas em código por IA.</p></section>
+<section class="sec" id="roteiros"><h2>📜 Episódios 4 a 7</h2><p>São propostas. Nenhum destes foi gravado, e a publicação depende da aprovação do autor.</p>{eps}</section>
+<section class="sec" id="cuidados"><h2>🛡️ Cuidados da série</h2><ul><li>Nunca imitar a voz ou o rosto de pessoa real.</li><li>Nunca ensinar o passo a passo de quem aplica o golpe.</li><li>Não ridicularizar a vítima.</li><li>Avisar na tela quando a voz for sintética.</li></ul></section>''')
 
 
 def arquivos():
     fs = pdfs_fixos()
     return {
         'egide-360x/oficina/index.html': oficina(),
-        'egide-360x/fortaleza/index.html': fortaleza(*fs),
+        'egide-360x/capsula/index.html': capsula(*fs),
         'egide-360x/etica/index.html': etica(),
         'egide-360x/validade/index.html': validade(),
         'egide-360x/serie/index.html': serie(),
@@ -438,7 +408,7 @@ def arquivos():
 
 def pdfs_fixos():
     """Total e tamanho lidos do inventário datado, que é um retrato e não muda."""
-    linhas = (RAIZ / 'egide-360x/fortaleza/arca-2027-01-01.txt').read_text(encoding='utf-8').splitlines()
+    linhas = (RAIZ / 'egide-360x/capsula/arca-2027-01-01.txt').read_text(encoding='utf-8').splitlines()
     corpo = [x for x in linhas if x and not x.startswith('#')]
     mb = next(x for x in linhas if x.startswith('# MB ')).split()[-1]
     return len(corpo), mb
@@ -447,7 +417,7 @@ def pdfs_fixos():
 def inventariar():
     import hashlib
     fs = sorted(pdfs())
-    destino = RAIZ / 'egide-360x/fortaleza/arca-2027-01-01.txt'
+    destino = RAIZ / 'egide-360x/capsula/arca-2027-01-01.txt'
     destino.parent.mkdir(parents=True, exist_ok=True)
     mb = round(sum(f.stat().st_size for f in fs) / 1e6)
     destino.write_text(f'# Arca do Conhecimento 360X · PDFs do Realmetaverso em 2027-01-01\n# {AUTOR}\n# MB {mb}\n' + ''.join(

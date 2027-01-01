@@ -1,0 +1,82 @@
+name: Observatório internacional 360X
+on:
+  schedule:
+    - cron: "17 13 * * 3" # Quarta às 10h17 em Fortaleza, sujeito à fila do GitHub.
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/internacional.yml"
+      - "scripts/internacional_360x.py"
+      - "scripts/teste_internacional.py"
+      - "protecao/internacional.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dados-internacionais-360x
+  cancel-in-progress: false
+
+jobs:
+  boletim:
+    if: github.ref == 'refs/heads/main' && github.repository == 'aldenirfilho/realmetaverso'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      RAMO: dados-internacionais-360x
+      ARQUIVO: protecao/internacional.json
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/internacional_360x.py
+            /scripts/teste_internacional.py
+            /protecao/internacional.json
+
+      - name: Testar a cópia de segurança e as regras de seleção
+        run: |
+          python3 -B scripts/teste_internacional.py
+          python3 -B scripts/internacional_360x.py --validar
+
+      # A cópia da main continua disponível no Pages. Só o JSON do ramo de dados
+      # é atualizado. O código executado vem sempre da main, nunca desse ramo.
+      - name: Recuperar a última seleção ou iniciar o ramo de dados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY"
+          gh api "$api/git/matching-refs/heads/$RAMO" > "$RUNNER_TEMP/refs.json"
+          if ! jq -e --arg ref "refs/heads/$RAMO" 'any(.[]; .ref == $ref)' "$RUNNER_TEMP/refs.json" >/dev/null; then
+            gh api -X POST "$api/git/refs" -f ref="refs/heads/$RAMO" -f sha="$GITHUB_SHA" --silent
+          fi
+          gh api "$api/contents/$ARQUIVO?ref=$RAMO" > "$RUNNER_TEMP/arquivo.json"
+          jq -e '.type == "file" and .encoding == "base64" and .size < 10000 and (.sha|test("^[a-f0-9]{40}$"))' "$RUNNER_TEMP/arquivo.json" >/dev/null
+          jq -r '.content' "$RUNNER_TEMP/arquivo.json" | base64 --decode > "$RUNNER_TEMP/anterior.json"
+          cp "$RUNNER_TEMP/anterior.json" "$ARQUIVO"
+
+      - name: Consultar as fontes internacionais sem credenciais e validar os metadados
+        run: |
+          set -euo pipefail
+          python3 -B scripts/internacional_360x.py --validar
+          python3 -B scripts/internacional_360x.py
+          python3 -B scripts/internacional_360x.py --validar
+
+      - name: Publicar apenas os dados no ramo exclusivo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! cmp -s "$RUNNER_TEMP/anterior.json" "$ARQUIVO"; then
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/$ARQUIVO" \
+              -f message="Atualiza as referências oficiais da Espanha e do Reino Unido" \
+              -f branch="$RAMO" -f sha="$(jq -r '.sha' "$RUNNER_TEMP/arquivo.json")" \
+              -f content="$(base64 -w0 "$ARQUIVO")" --silent
+          fi
+          if ! jq -e 'all(.fontes[]; .estado == "ok")' "$ARQUIVO" >/dev/null; then
+            echo "::warning::Confira quais fontes mantiveram a última leitura válida."
+            exit 1
+          fi
