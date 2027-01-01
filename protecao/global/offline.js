@@ -23,7 +23,7 @@
       registration.active.postMessage({tipo:'verificar-global'}, [channel.port2]);
       const result = await Promise.race([reply, limit]);
       if (current !== checkId) return;
-      if (result.complete !== true || !result.community) throw Error();
+      if (result.complete !== true || !result.community || !result.daily) throw Error();
       status.textContent = t('Cópia offline verificada neste navegador.', 'Offline copy verified in this browser.');
       status.dataset.ready = 'true';
     } catch {

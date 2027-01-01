@@ -1,0 +1,84 @@
+/* Everyday protection extends the global app's themes and navigation. */
+.hero{grid-template-columns:1fr 1.06fr;padding:2.2rem 0}
+.hero h1{font-size:clamp(3.4rem,5.5vw,4.65rem);line-height:1}
+.hero h1 span{white-space:normal}
+.hero p{max-width:38ch;font-size:1.22rem}
+.hero .art{max-width:550px;justify-self:center}
+.tools,.bar>*,.tools>*,.actions>*,.hero>*,#menu a,.panels,.row span,button{min-width:0}
+.skip:not(:focus){clip-path:inset(50%);width:1px;height:1px;padding:0;overflow:hidden}
+.skip:focus{left:1rem;max-width:90%}
+:focus-visible,#menu:focus,.panel :is(h2,h3,.feedback):focus{outline:3px solid var(--focus);outline-offset:4px}
+:focus{scroll-margin-block:1.5rem}
+#menu{gap:.65rem}
+.panel .intro-text{margin-bottom:.2rem}
+.quiz{gap:1.4rem}
+.quizbar{display:flex;align-items:center;gap:1rem;color:var(--mint);font-size:1rem}
+.quizbar progress{accent-color:var(--mint);flex:1;min-width:2rem;height:.6rem}
+.case h3,.summary h3{color:var(--gold)}
+.case .story,.feedback p,.summary li{color:var(--text)}
+.case details{border-block:1px solid var(--line)}
+.case summary{color:var(--mint);padding:.65rem 0}
+.case details p{padding-bottom:.85rem}
+.options{gap:.7rem}
+.panel .option{width:100%;justify-content:flex-start;text-align:left;font-weight:400;font-size:1.1rem;padding:.85rem 1rem}
+.panel button.secondary,.panel select,.tools button,footer button{border-color:color-mix(in srgb,var(--muted) 62%,var(--panel))}
+.panel .option:hover{border-color:var(--gold)}
+.panel .feedback{gap:.65rem}
+.feedback strong,.counter{color:var(--mint)}
+.feedback .picked{color:var(--muted);font-size:.98rem}
+.feedback p+p{margin:0}
+.panel .feedback .advance{margin-top:.5rem}
+.summary ol li{margin-bottom:1.2rem}
+.summary ol strong{color:var(--mint)}
+.panel .back{justify-content:space-between}
+.panel .row{margin:0;padding-top:.25rem}
+.panel input[type=checkbox]{flex:none}
+#calendar-note:empty{display:none}
+#review-date{color:var(--gold);white-space:normal}
+footer .actions{gap:.9rem 1.45rem}
+:root[data-size="125"]{font-size:125%}
+:root[data-size="150"]{font-size:150%}
+:root[data-size="175"]{font-size:175%}
+:root[data-size="200"]{font-size:200%}
+:root.contrast{--paper:#000;--panel:#000;--text:#fff;--muted:#fff;--line:#fff;--pale:#171717;--mint:#69ffec;--gold:#ffe54c;--focus:#ff81ed}
+:root.contrast.light{--paper:#fff;--panel:#fff;--text:#000;--muted:#000;--line:#000;--pale:#eee;--mint:#003081;--gold:#573900;--focus:#9a006b}
+.contrast body{background:var(--paper)}
+.contrast a{text-decoration:underline}
+.contrast button,.contrast .panel select{border:2px solid var(--text)}
+.spacing body :is(p,li,button,summary,.row,a,h1,h2,h3,span,small,strong){letter-spacing:.06em;word-spacing:.12em;line-height:1.75}
+.spacing .hero h1{line-height:1.2}
+@media(max-height:620px){#menu{position:static}}
+@media(max-width:950px){
+ .hero{grid-template-columns:1.25fr 1fr}
+ .hero h1{font-size:3.3rem}
+ .hero .actions{gap:1rem}
+}
+@media(max-width:660px){
+ .hero{padding:1.45rem 0 1.7rem}
+ .hero h1{max-width:63%;font-size:clamp(2rem,8.7vw,3.1rem)}
+ .hero .art{width:36%;top:3.3rem}
+ .hero p{font-size:1.11rem}
+ .tools{font-size:.93rem}
+ .panel{padding:1.05rem}
+ .panel h2{font-size:1.85rem}
+ .panel .result,.notice{padding:.9rem}
+ #menu{gap:.5rem}
+}
+@media(max-width:385px){
+ #menu svg{display:none}
+ #menu a{padding:.72rem .55rem;font-size:.96rem;justify-content:center;text-align:center}
+}
+:is([data-size]:not([data-size="100"]),.spacing) :is(.workspace,.fields){grid-template-columns:minmax(0,1fr)}
+:is([data-size]:not([data-size="100"]),.spacing) #menu{position:static;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))}
+[data-size]:not([data-size="100"]) .hero{display:block}
+[data-size]:not([data-size="100"]) .hero h1{max-width:none;font-size:2.1rem}
+[data-size]:not([data-size="100"]) .hero .art{position:static;max-width:18rem;width:80%;margin:1rem auto 0}
+@media(max-width:650px){
+ [data-size]:not([data-size="100"]) :is(.hero h1,.panel h2){font-size:1.55rem}
+ [data-size]:not([data-size="100"]) :is(.panel,.notice,.panel .result,.panel button,.panel select,.primary){padding:.55rem}
+ [data-size]:not([data-size="100"]) .brand{font-size:.95rem;gap:.25rem}
+ [data-size]:not([data-size="100"]) .hero .art{display:none}
+ [data-size]:not([data-size="100"]) .quizbar{display:grid}
+ [data-size]:not([data-size="100"]) progress{width:100%}
+}
+@media(forced-colors:active){#menu a[aria-current],button[aria-pressed=true]{border:3px solid Highlight}}
