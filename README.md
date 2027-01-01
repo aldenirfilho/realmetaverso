@@ -6,6 +6,10 @@
 
 **Magic, knowledge, faith, and humanity in a fictional universe created by Aldenir Rocha de Oliveira Filho · Projeto 360X · Sobral, Ceará, Brazil.**
 
+## 🌎 360X GLOBAL — Conhecimento sem fronteiras / Knowledge Without Borders
+
+[Diretório internacional (PT-BR)](https://aldenirfilho.github.io/realmetaverso/global-360x/) · [International directory (EN)](https://aldenirfilho.github.io/realmetaverso/en/global-360x/)
+
 ## 📖 Entre no universo / Enter the universe
 
 | | Português | English |
