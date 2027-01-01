@@ -6,6 +6,10 @@
 
 **Magic, knowledge, faith, and humanity in a fictional universe created by Aldenir Rocha de Oliveira Filho · Projeto 360X · Sobral, Ceará, Brazil.**
 
+## 🎓 Diário Oficial nº 068 · Ato nº 98 · 01/01/2027
+
+[Bolsa de Estudos e Empresas Universitárias 360X](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/) · [PDF oficial](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/Diario-068-Ato-98.pdf) · [Calcular a bolsa](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/#simulador) · [Leilão acadêmico](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/#leilao) · [Códice Vivo](https://aldenirfilho.github.io/realmetaverso/codice/#diario--do-068)
+
 ## 🌎 360X GLOBAL — Conhecimento sem fronteiras / Knowledge Without Borders
 
 [Diretório internacional (PT-BR)](https://aldenirfilho.github.io/realmetaverso/global-360x/) · [International directory (EN)](https://aldenirfilho.github.io/realmetaverso/en/global-360x/) · [简体中文目录 (ZH)](https://aldenirfilho.github.io/realmetaverso/zh/global-360x/) · [中文简介](https://aldenirfilho.github.io/realmetaverso/zh/)
@@ -57,8 +61,8 @@ The new [Astrolabe of Essences](https://aldenirfilho.github.io/realmetaverso/ess
 |---|---|
 | 📚 Livros / Books | **19** |
 | ⚖️ Artigos / Articles | **116** do Códice da Magia Branca / in the White Magic Codex + **21** do Regimento do Tribunal / in the Tribunal Rules |
-| 📰 Diários Oficiais / Official Gazettes | **67 + Edição Extra / Extra Edition** |
-| 📜 Atos / Acts | **97** |
+| 📰 Diários Oficiais / Official Gazettes | **68 + Edição Extra / Extra Edition** |
+| 📜 Atos / Acts | **98** |
 | 🛠️ Guildas / Guilds | **52** |
 | 🎨 Ilustrações / Illustrations | **120** |
 

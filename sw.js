@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v181-guia-301-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v182-ato-98-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'empresas-universitarias-360x/',
   'guia-301/', 'en/guia-301/', 'guia-301/plugin.js', 'guia-301/aulas/01.webp', 'guia-301/aulas/02.webp', 'guia-301/aulas/03.webp',
   'guia-301/aulas/en/01.webp', 'guia-301/aulas/en/02.webp', 'guia-301/aulas/en/03.webp',
   'guia-301/aulas/fr/01.webp', 'guia-301/aulas/fr/02.webp', 'guia-301/aulas/fr/03.webp',
@@ -465,6 +466,7 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'empresas-universitarias-360x/Diario-068-Ato-98.pdf',
   'guia-301/atlas-301.pdf',
   'protecao/ficha.pdf',
   'siga-o-dinheiro/Siga-o-Dinheiro-360X.pdf',
