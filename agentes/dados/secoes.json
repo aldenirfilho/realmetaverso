@@ -1226,5 +1226,19 @@
       4,
       6
     ]
+  },
+  {
+    "id": "sec-radar-acervo",
+    "nome": "Revisão de axiomas e Diários do Radar",
+    "fonte": "radar-360x/acervo/",
+    "missao": "Preservar a autoria e a integridade das séries e das edições do Realmetaverso.",
+    "pergunta": "O axioma está na fonte indicada e a reflexão se apoia nas notícias da edição?",
+    "acao": "Confira a coleção, o número e a redação de origem. Verifique os links da edição e separe a interpretação dos fatos.",
+    "indicador": "Conte as referências que conduzem ao documento e à notícia corretos.",
+    "limite": "Evite misturar séries, propostas, atos e comentários. Preserve as informações pessoais.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]

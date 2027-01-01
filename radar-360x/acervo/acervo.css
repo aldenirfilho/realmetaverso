@@ -1,0 +1,29 @@
+.atalho,.atalhos,.c-top a,.registro .row,#catalogo a{font-size:.9rem;font-weight:650}
+.atalho{margin-bottom:.5rem}
+#catalogo,#diarios,#axiomas,.registro,[data-serie]{scroll-margin-top:1.5rem}
+#catalogo{border-top:2px solid var(--ink);margin:2rem 0;padding-top:1.35rem}
+#catalogo>p,[data-serie]>.note,#axiomas>.note{max-width:78ch;margin:.65rem 0 1.25rem}
+.atalhos{gap:.4rem}
+.atalhos a{border:1px solid var(--line);padding:.45rem .85rem;text-decoration:none;border-radius:3px}
+.atalhos a[aria-current]{background:var(--ink);border-color:var(--ink);color:#fff}
+.linha{display:grid;grid-template-columns:1.25fr 1fr auto;gap:1rem;align-items:end;margin:1.1rem 0}
+.linha label{font-size:.86rem;font-weight:650;min-width:0}
+.linha input,.linha select,.linha button{width:100%;min-height:2.8rem;border:1px solid var(--muted);border-radius:4px;padding:.55rem .7rem}
+.linha input,.linha select{display:block;background:white;font-size:1rem;font-weight:400;margin-top:.28rem}
+.linha button:hover{background:var(--soft)}
+.c-top{margin-top:2.25rem;padding-top:1rem;border-top:2px solid var(--ink)}
+.fichas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 2rem;list-style:none;margin:0;padding:0}
+.registro{padding:1rem 0;border-top:1px solid var(--line);break-inside:avoid}
+.registro:target{box-shadow:0 0 0 .6rem var(--soft);background:var(--soft);border-top-color:var(--accent)}
+.registro h4{margin:0;font:700 1.3rem/1.28 var(--serif);letter-spacing:-.01em}
+.registro h4 a{color:var(--ink);text-decoration:none}
+.registro h4 a:hover{text-decoration:underline}
+.registro p{margin:.55rem 0 .75rem}
+.registro .serial{margin-top:0}
+.registro .row{font-size:.84rem}
+#resultados{color:var(--flash)}
+@media(max-width:760px){.linha,.fichas{grid-template-columns:1fr}.atalhos a{padding:.55rem;font-size:.84rem}.registro h4{font-size:1.22rem}}
+@media print{.fichas{display:block}.atalho,.c-top a,#pesquisa-acervo{display:none}}
+#catalogo details{max-width:75ch;margin:0 0 1.15rem;font-size:.91rem}
+#catalogo summary{color:var(--accent);font-weight:650}
+#catalogo details p{margin:.6rem 0}

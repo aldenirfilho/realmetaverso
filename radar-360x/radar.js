@@ -56,7 +56,63 @@
     } catch(err) { if (err.name!=='AbortError') window.prompt('Copie este endereço', url.href) }
   };
   $('opcoes').hidden=false;
-  if(!['jornal','buscas','arquivo','pautas'].includes(page))return;
+  if(!['jornal','buscas','arquivo','pautas','acervo'].includes(page))return;
+  // A edição aponta para um texto do acervo. Somente a leitura editorial varia.
+  const acervo=page==='acervo';
+  const feature=$('axioma-do-dia');
+  if(feature&&selectedDate!==null&&selectedDate!==launch)feature.hidden=true;
+  async function reflection(d){
+    if(!feature)return;
+    if(d.data!==launch)feature.hidden=true;
+    const date='Edição de '+fmt(d.data);
+    const section=base+'acervo/';
+    const more=link(section+'#axiomas','Consultar o acervo →');
+    const menu=$('menu-acervo');
+    if(menu)menu.href=section+'?data='+d.data;
+    if(acervo)$('menu-jornal').href='../?data='+d.data;
+    const r=d.reflexao;
+    if(d.data===launch&&!r){
+      feature.hidden=false;
+      return;
+    }
+    try{
+      if(!r||!string(r.axioma,80)||!string(r.texto,950)||!string(r.pergunta,280)||
+         !Array.isArray(r.notas)||r.notas.length<1||r.notas.length>3||
+         !r.notas.every(i=>Number.isInteger(i)&&i>0&&d.noticias[i-1])||
+         new Set(r.notas).size!==r.notas.length)throw Error();
+      const catalog=await read(section+'axiomas.json');
+      const item=catalog.find(a=>a.id===r.axioma&&a.destaque===true);
+      if(!item||!string(item.titulo,200)||!string(item.texto,2500)||
+          !/^[a-z0-9-]+\/(?:#[a-z0-9-]+)?$/.test(item.href))throw Error();
+      const left=tag('div'),right=tag('div');
+      const head=tag('h2',item.titulo);
+      head.id='axioma-titulo';
+      left.append(tag('p','Axioma do dia · '+fmt(d.data),'eyebrow'),head,
+        tag('blockquote',item.texto),tag('p',item.grupo+' · Realmetaverso','note'));
+      const links=tag('p',null,'row');
+      links.append(link(base+'../'+item.href,'Ler na fonte ↗'),
+        link(section+'#'+item.id,'Ver no acervo →'));
+      left.append(links);
+      right.append(tag('h3','Reflexão editorial'),tag('p',r.texto),tag('p',r.pergunta,'pergunta'),
+        tag('p','Notícias desta edição','serial'));
+      const notes=tag('ul');
+      for(const i of r.notas){
+        const li=tag('li');
+        li.append(link(base+'?data='+d.data+'#nota-'+i,d.noticias[i-1].titulo));
+        notes.append(li);
+      }
+      right.append(notes);
+      feature.replaceChildren(left,right);
+    }catch{
+      if(d.data!==launch){
+        const box=tag('div');
+        box.append(tag('h2','Axioma do dia'),tag('p',date+' · Reflexão indisponível.'),more);
+        feature.replaceChildren(box);
+      }
+    }
+    feature.hidden=false;
+  }
+
   function dateOK(s) {
     return typeof s==='string' && /^\d{4}-\d\d-\d\d$/.test(s) && Number.isFinite(Date.parse(s)) &&
       new Date(s).toISOString().slice(0,10)===s && s<=now;
@@ -103,7 +159,7 @@
       $('n-ed').textContent=show.length===0?'Nenhuma edição com estes filtros.':show.length===1?'1 edição':show.length+' edições';
       $('arquivo').replaceChildren(...show.map(x=>{
         const li=tag('li'), t=tag('time',fmt(x.data));t.dateTime=x.data;
-        li.append(t,link('../?data='+x.data,x.titulo),link('../buscas/?data='+x.data,'Buscas →'));
+        li.append(t,link('../?data='+x.data,x.titulo),link('../?data='+x.data+'#axioma-do-dia','Reflexão →'),link('../buscas/?data='+x.data,'Buscas →'));
         return li;
       }));
     }
@@ -225,11 +281,19 @@
       $('sinal').textContent=keep.length?'Para acompanhar amanhã, estes termos apareceram nas duas coletas de '+fmt(yesterday)+' e '+fmt(d.data)+'. '+keep.join(' · ')+'.':'Nenhum termo se repetiu nas duas coletas mais recentes. Ainda não há sinal de continuidade.';
     } catch { $('sinal').textContent='Faltam duas coletas consecutivas válidas para fazer a comparação.' }
   }
-  function paint(d,msg) {
+  async function paint(d,msg) {
     $('data').dateTime=d.data;
     $('data').textContent=home?new Date(d.data+'T12:00:00Z').toLocaleDateString('pt-BR',{dateStyle:'full',timeZone:'America/Fortaleza'}):fmt(d.data);
     $('hora').textContent=(home?'Fechamento às ':'Coleta às ')+d.hora.replace(':','h')+(home?' · '+d.noticias.length+(d.noticias.length===1?' notícia':' notícias'):' · Horário de Fortaleza');
     $('estado').textContent=msg||(!selectedDate&&d.data<now?'A última edição disponível é de '+fmt(d.data)+'. A edição de hoje ainda não está disponível.':'');
+    if(acervo){
+      document.title='Axiomas e Diários Oficiais · Radar 360X · '+fmt(d.data);
+      $('hora').textContent='';
+      await reflection(d);
+      if(location.hash==='#axioma-do-dia')feature.scrollIntoView();
+      else if(location.hash)document.dispatchEvent(new Event('radar-pronto'));
+      return;
+    }
     document.title=(home?'Jornal Radar Diário':'Buscas Google')+' 360X · '+fmt(d.data);
     trends(d.buscas);
     outlook(d);
@@ -237,6 +301,7 @@
       $('lista-link').href='buscas/?data='+d.data;
       $('permanente').href='?data='+d.data;
       news(d.noticias);
+      await reflection(d);
     }
     const hash=location.hash.slice(1);
     if(hash&&$(hash))$(hash).scrollIntoView();
@@ -255,16 +320,16 @@
       const d=await read(raw+wanted+'.json');
       if(!valid(d)||d.data!==wanted)throw Error('Edição inválida');
       if(!selectedDate)save('ultima',d);
-      paint(d,'');
+      await paint(d,'');
     }catch{
       const d=valid(cache)&&(!selectedDate||cache.data===selectedDate)?cache:await read(base+'edicoes/'+launch+'.json').catch(()=>null);
       if(selectedDate!==null&&(!valid(d)||d.data!==selectedDate)){
         $('estado').replaceChildren('Edição indisponível para a data solicitada. ',link(base+'arquivo/','Consultar arquivo →'));
-        for(const id of ['lead','noticias','dia','hora','data','permanente','chamada','persistencia'])if($(id))$(id).hidden=true;
+        for(const id of ['ir-axioma','axioma-do-dia','lead','noticias','dia','hora','data','permanente','chamada','persistencia'])if($(id))$(id).hidden=true;
         return;
       }
       const msg='Não foi possível consultar a publicação mais recente. Exibindo a cópia de '+fmt(d?.data||launch)+'.';
-      if(valid(d))paint(d,selectedDate?'Exibindo a cópia local desta edição.':msg);else $('estado').textContent=msg;
+      if(valid(d))await paint(d,selectedDate?'Exibindo a cópia local desta edição.':msg);else $('estado').textContent=msg;
     }
   }
   start();
