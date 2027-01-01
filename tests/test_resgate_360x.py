@@ -77,3 +77,22 @@ def test_resgate_integrado_ao_acervo_e_sitemap():
     assert entrada["href"] == portal + "#axioma"
     assert entrada["texto"] in (RAIZ / portal / "index.html").read_text()
     assert "../resgate-360x/#bolsa" in (RAIZ / "constituicao-arcana/index.html").read_text()
+
+
+def test_fase_dois_resgate_prontidao_e_protecao():
+    abas_fase_dois = {"preparacao", "rota-sobral", "protocolo", "simulacoes", "painel-piloto"}
+    for caminho in ("resgate-360x/", "en/resgate-360x/"):
+        texto = (RAIZ / caminho / "index.html").read_text()
+        pagina = Pagina()
+        pagina.feed(texto)
+        assert abas_fase_dois.issubset(pagina.ids)
+        assert all("#" + aba in pagina.links for aba in abas_fase_dois)
+        assert texto.count("data-gate autocomplete") == 6
+        assert pagina.tags.count("details") == 3
+        assert pagina.tags.count("input") == 6
+        assert texto.count('type="checkbox"') == 6
+        assert "form" not in pagina.tags
+        assert "localStorage" not in texto and "sessionStorage" not in texto
+        assert "fetch(" not in texto and "XMLHttpRequest" not in texto
+        assert 'id="gate-result" role="status" aria-live="polite"' in texto
+        assert "formal" in texto and ("Sem dados" in texto or "No data" in texto)
