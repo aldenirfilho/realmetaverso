@@ -122,3 +122,21 @@ html.dys{--serif:OpenDyslexic,sans-serif;--mono:OpenDyslexic,sans-serif;font-fam
 #pt-origem h2{font-size:1.55rem}
 #pt-origem .row{font-size:.86rem}
 @media print{.story-tools{display:none}}
+
+/* O texto do autor e a leitura da edição têm créditos e links próprios. */
+.ax-atalho,.vox a{font-size:.88rem;font-weight:650}
+.vox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);margin:2rem 0 0;border-top:3px solid var(--accent);background:var(--soft);scroll-margin-top:1rem}
+.vox>div{padding:clamp(1.1rem,2.5vw,2rem)}
+.vox>div+div{background:#f2f3ed}
+.vox h2{font-size:clamp(1.5rem,2.3vw,2rem);margin:.65rem 0 1rem}
+.vox blockquote{font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.33;font-style:italic;letter-spacing:-.015em}
+.vox .note,.vox .row{margin-top:.8rem}
+.vox h3{color:#94331f;font-size:1.32rem;margin-bottom:.65rem}
+.vox .pergunta{margin:.68rem 0 1.1rem;font-weight:660}
+.vox ul{padding-left:1.15rem;margin-top:.28rem;line-height:1.38}
+.vox li+li{margin-top:.35rem}
+.vox li::marker{color:var(--flash)}
+.dys .vox blockquote{font-style:normal}
+.issues li a:nth-child(n+3){font:650 .9rem/1.45 system-ui,sans-serif;white-space:nowrap;text-decoration:underline}
+@media(max-width:760px){.vox{grid-template-columns:1fr}.vox .eyebrow{font-size:.74rem}.issues li a:nth-child(2){width:100%}.dateline .ax-atalho{order:3}.dys .vox .row{gap:.6rem}}
+@media print{.vox{display:block}.vox>div{padding:1rem 0}.ax-atalho{display:none}}

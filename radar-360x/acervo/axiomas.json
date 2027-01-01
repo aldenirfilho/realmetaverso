@@ -1,0 +1,514 @@
+[
+  {
+    "id": "corpus-1",
+    "titulo": "Axioma 1 · da expansão humana",
+    "texto": "A inteligência artificial é a nova pederneira da humanidade: bate contra o desconhecido e faz saltar faíscas de descoberta, da bancada do laboratório até as estrelas.",
+    "href": "codice/#axiomas--ax-1",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-2",
+    "titulo": "Axioma 2 · dos limites da posse",
+    "texto": "Ainda que alguém possuísse tudo, esse tudo caberia numa mão fechada. O infinito só cabe em mãos abertas.",
+    "href": "codice/#axiomas--ax-2",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-3",
+    "titulo": "Axioma 3 · da riqueza compartilhada",
+    "texto": "O que eu divido não diminui: continua vivendo em outras vidas, como brasa passada de mão em mão numa noite fria.",
+    "href": "codice/#axiomas--ax-3",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-4",
+    "titulo": "Axioma 4 · da humanidade infinita",
+    "texto": "É partilhando o que importa que a humanidade amplia sua prosperidade e mantém aberta a porta do infinito.",
+    "href": "codice/#axiomas--ax-4",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-5",
+    "titulo": "Axioma 5 · da solidariedade oportuna",
+    "texto": "A ajuda tem hora certa, pessoa certa e jeito certo: chegar a quem precisa, como precisa, quando ainda faz diferença.",
+    "href": "codice/#axiomas--ax-5",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-6",
+    "titulo": "Axioma 6 · da dignidade recíproca",
+    "texto": "Quem dá e quem recebe saem de pé, ou não houve partilha: houve humilhação.",
+    "href": "codice/#axiomas--ax-6",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-7",
+    "titulo": "Axioma 7 · da prosperidade justa",
+    "texto": "Que a prosperidade favoreça quem mais faz o essencial chegar a quem precisa, com justiça, dignidade e olhar atento a cada circunstância.",
+    "href": "codice/#axiomas--ax-7",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-8",
+    "titulo": "Axioma 8 · do cansaço e da ira",
+    "texto": "Quando o cansaço vence o esforço, a ira desperta.",
+    "href": "codice/#axiomas--ax-8",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-9",
+    "titulo": "Axioma 9 · da dúvida e da aprendizagem",
+    "texto": "A dúvida abre a porta da aprendizagem; a coragem de investigar nos faz atravessá-la.",
+    "href": "codice/#axiomas--ax-9",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-21",
+    "titulo": "Axioma 21 · do preço da formação",
+    "texto": "Cada conquista da residência cobra um alto preço de seus residentes: em sono, em juventude, em sangue-frio.",
+    "href": "codice/#axiomas--ax-21",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-23",
+    "titulo": "Axioma 23 · da força dos detalhes",
+    "texto": "Grandes diferenças nascem de pequenos detalhes somados em silêncio.",
+    "href": "codice/#axiomas--ax-23",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-24",
+    "titulo": "Axioma 24 · da humildade",
+    "texto": "A humildade é o dom da sabedoria.",
+    "href": "codice/#axiomas--ax-24",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-25",
+    "titulo": "Axioma 25 · da história vivida",
+    "texto": "Prefiro a história de uma cicatriz à imagem de uma tatuagem.",
+    "href": "codice/#axiomas--ax-25",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-26",
+    "titulo": "Axioma 26 · do tempo irrepetível",
+    "texto": "O que eu viver nestes anos não viverei do mesmo jeito na próxima década.",
+    "href": "codice/#axiomas--ax-26",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-27",
+    "titulo": "Axioma 27 · da verdade inesperada",
+    "texto": "Quanto mais uma verdade desafia a intuição, mais brilhante é o raciocínio que a revela.",
+    "href": "codice/#axiomas--ax-27",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-28",
+    "titulo": "Axioma 28 · da história que retorna",
+    "texto": "O que hoje volta pode ser aquilo que ontem sumiu sem explicação.",
+    "href": "codice/#axiomas--ax-28",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-32",
+    "titulo": "Axioma 32 · do equilíbrio integral",
+    "texto": "O equilíbrio de uma vida se cultiva no cuidado com o corpo, na atenção à mente, no exercício do intelecto e no respeito aos vínculos.",
+    "href": "codice/#axiomas--ax-32",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-33",
+    "titulo": "Axioma 33 · das marcas da leitura",
+    "texto": "Os livros que lemos também escrevem quem nos tornamos.",
+    "href": "codice/#axiomas--ax-33",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-34",
+    "titulo": "Axioma 34 · da prosperidade em equilíbrio",
+    "texto": "Prosperar é renovar objetivos sem perder a liberdade de desfrutar da vida e das próprias conquistas, sem virar escravo do acúmulo.",
+    "href": "codice/#axiomas--ax-34",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-35",
+    "titulo": "Axioma 35 · dos pequenos avanços",
+    "texto": "Todo avanço, por menor que seja, já é conquista. E a superação se constrói no compromisso de aprender, ajustar e tornar-se melhor naquilo que importa.",
+    "href": "codice/#axiomas--ax-35",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-36",
+    "titulo": "Axioma 36 · do dia conquistado",
+    "texto": "Cada dia vivido é vitória da existência; cada dia de trabalho, batalha pela prosperidade; cada dia de estudo, semente lançada no futuro.",
+    "href": "codice/#axiomas--ax-36",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-37",
+    "titulo": "Axioma 37 · da vida que não se adia",
+    "texto": "Investir no futuro é estudar, treinar e trabalhar sem abrir mão de viver.",
+    "href": "codice/#axiomas--ax-37",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-38",
+    "titulo": "Axioma 38 · das maneiras de viver",
+    "texto": "A vida se realiza de modos singulares: há quem encontre intensidade na ação, quem a descubra no pensamento e quem a reconheça na delicadeza de sentir.",
+    "href": "codice/#axiomas--ax-38",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-39",
+    "titulo": "Axioma 39 · do sentimento escrito",
+    "texto": "Quando o sentimento encontra palavras, a experiência vira poema, reflexão ou axioma.",
+    "href": "codice/#axiomas--ax-39",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-40",
+    "titulo": "Axioma 40 · do amor que preserva",
+    "texto": "Um amor digno arde sem queimar: aproxima sem aprisionar e preserva a liberdade de quem ama.",
+    "href": "codice/#axiomas--ax-40",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-42",
+    "titulo": "Axioma 42 · da parentalidade consciente",
+    "texto": "Que a decisão de ter filhos venha com o compromisso de cultivar equilíbrio físico, mental, espiritual e social, oferecendo cuidado, presença e responsabilidade aos filhos e aos pais.",
+    "href": "codice/#axiomas--ax-42",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-43",
+    "titulo": "Axioma 43 · da excelência possível",
+    "texto": "Busque o melhor que puder, com discernimento para reconhecer o que tem valor e prudência para respeitar suas possibilidades.",
+    "href": "codice/#axiomas--ax-43",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-44",
+    "titulo": "Axioma 44 · do progresso orientado",
+    "texto": "Ordem para organizar, coragem para agir e sabedoria para escolher: assim orientamos nossos passos rumo ao sucesso e à prosperidade.",
+    "href": "codice/#axiomas--ax-44",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-46",
+    "titulo": "Axioma 46 · do amor que sustenta",
+    "texto": "Que o amor sustente a coragem de agir, a sabedoria de escolher e a ordem de construir, mantendo a dignidade das pessoas no centro de tudo o que realizamos.",
+    "href": "codice/#axiomas--ax-46",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-47",
+    "titulo": "Axioma 47 · da parceria que se escolhe",
+    "texto": "Que a escolha afetiva seja livre e recíproca, e que o vínculo se renove pelo cuidado, pelo diálogo, pelo desejo e pelo respeito à autonomia de cada um.",
+    "href": "codice/#axiomas--ax-47",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-48",
+    "titulo": "Axioma 48 · da família que floresce",
+    "texto": "Que a família floresça no cuidado compartilhado, acolhendo as diferenças e oferecendo a cada pessoa apoio para construir seu caminho sem perder o pertencimento.",
+    "href": "codice/#axiomas--ax-48",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-49",
+    "titulo": "Axioma 49 · da coragem humilde",
+    "texto": "Que a coragem nos permita afirmar quem somos e a humildade nos mantenha abertos a aprender e mudar.",
+    "href": "codice/#axiomas--ax-49",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-50",
+    "titulo": "Axioma 50 · da confiança construída",
+    "texto": "A confiança se constrói com sinceridade, dignidade e coerência entre palavras e atos. Quando se abala, merece esclarecimento antes de qualquer julgamento sobre as intenções do outro.",
+    "href": "codice/#axiomas--ax-50",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-51",
+    "titulo": "Axioma 51 · da prosperidade justa",
+    "texto": "A prosperidade justa é o reconhecimento da honra e do mérito.",
+    "href": "codice/#axiomas--ax-51",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-52",
+    "titulo": "Axioma 52 · da decisão responsável",
+    "texto": "Decidir com responsabilidade é compreender a circunstância, reconhecer limites e responder pelas escolhas, mantendo abertura para corrigir o rumo.",
+    "href": "codice/#axiomas--ax-52",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-53",
+    "titulo": "Axioma 53 · da comunidade cooperativa",
+    "texto": "Uma comunidade digna abre espaço para contribuir, aprender, discordar e receber cuidado. Seu progresso se constrói com participação e responsabilidade compartilhada.",
+    "href": "codice/#axiomas--ax-53",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-54",
+    "titulo": "Axioma 54 · da empresa corresponsável",
+    "texto": "Que toda pessoa que trabalha numa empresa encontre nela voz, participação nos resultados e responsabilidades proporcionais ao que decide e realiza — e que essa corresponsabilidade alcance clientes, produtos e comunidade.",
+    "href": "codice/#axiomas--ax-54",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-55",
+    "titulo": "Axioma 55 · da ousadia prudente",
+    "texto": "Poupar com propósito e ousar com prudência são escolhas que merecem discernimento. A coragem de avançar inclui saber o que se pode perder e o que precisa ser preservado.",
+    "href": "codice/#axiomas--ax-55",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-56",
+    "titulo": "Axioma 56 · da partilha que preserva",
+    "texto": "A partilha deve alcançar quem precisa de ajuda e o que depende de cuidado — pessoas, animais, plantas, rochas e o patrimônio que desejamos transmitir.",
+    "href": "codice/#axiomas--ax-56",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-57",
+    "titulo": "Axioma 57 · da memória material",
+    "texto": "Um objeto pode reunir história, lembrança e significado. Preservá-lo com sentido é oferecer continuidade à memória que desejamos transmitir.",
+    "href": "codice/#axiomas--ax-57",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-58",
+    "titulo": "Axioma 58 · da reconstrução responsável",
+    "texto": "Diante da adversidade, que tenhamos liberdade para rever propósitos, buscar apoio e reconstruir o que ainda fizer sentido.",
+    "href": "codice/#axiomas--ax-58",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-59",
+    "titulo": "Axioma 59 · da guarda com destino",
+    "texto": "Guardar com sentido é conhecer o que se preserva, cuidar de suas condições e considerar seus destinos possíveis.",
+    "href": "codice/#axiomas--ax-59",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-60",
+    "titulo": "Axioma 60 · da competição em paz",
+    "texto": "Competir em paz é buscar o próprio melhor sem diminuir a dignidade de quem disputa conosco. Que a vitória celebre o esforço e a derrota conserve o respeito.",
+    "href": "codice/#axiomas--ax-60",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-61",
+    "titulo": "Axioma 61 · do dia de boa",
+    "texto": "O dia sagrado é o dia em que a pessoa faz o que quer e fica em paz.",
+    "href": "codice/#axiomas--ax-61",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-62",
+    "titulo": "Axioma 62 · do calendário livre",
+    "texto": "Pode ser qualquer dia; fica no domingo por cultura, não por obrigação.",
+    "href": "codice/#axiomas--ax-62",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-63",
+    "titulo": "Axioma 63 · de quem trabalha no domingo",
+    "texto": "Não é obrigado a guardá-lo; escolhe outro dia, sem culpa e sem julgamento.",
+    "href": "codice/#axiomas--ax-63",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-64",
+    "titulo": "Axioma 64 · de todos os dias",
+    "texto": "Todos os dias são para ser sagrados: todo dia é dia de ser feliz.",
+    "href": "codice/#axiomas--ax-64",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-65",
+    "titulo": "Axioma 65 · da verdadeira riqueza",
+    "texto": "Rico é quem tem tempo livre para fazer o que quiser fazer.",
+    "href": "codice/#axiomas--ax-65",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-71",
+    "titulo": "Axioma 71 · da liberdade",
+    "texto": "Todo animal é livre; a gaiola só se justifica para salvar a espécie ou abrigar o doméstico.",
+    "href": "codice/#axiomas--ax-71",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-77",
+    "titulo": "Axioma 77 · do justo imperfeito",
+    "texto": "Ninguém é santo: pontua quem faz o que é justo, mesmo com as próprias falhas.",
+    "href": "codice/#axiomas--ax-77",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-81",
+    "titulo": "Axioma 81 · do autocontrole",
+    "texto": "O desejo é humano; a escravidão começa quando é ele quem manda.",
+    "href": "codice/#axiomas--ax-81",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-83",
+    "titulo": "Axioma 83 · da perseverança",
+    "texto": "Crê em Deus e em Jesus Cristo com fé e honra: tudo lhe será dado, desde que persevere no que importa.",
+    "href": "codice/#axiomas--ax-83",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "corpus-84",
+    "titulo": "Axioma 84 · da fé em si",
+    "texto": "Primeiro acredite em você, com fé em Deus e em Jesus Cristo, honra, justiça e propósito correto; depois os outros poderão confiar que você é capaz.",
+    "href": "codice/#axiomas--ax-84",
+    "grupo": "Corpus da Chama · Livro II",
+    "destaque": true
+  },
+  {
+    "id": "juizo-1",
+    "titulo": "Axioma do Juízo 1",
+    "texto": "Pensar não é julgar; afirmar sem prova é.",
+    "href": "codice/#axiomas--ax-juizo",
+    "grupo": "Axiomas do Juízo",
+    "destaque": true
+  },
+  {
+    "id": "juizo-2",
+    "titulo": "Axioma do Juízo 2",
+    "texto": "Com prova, não é julgamento: é constatação.",
+    "href": "codice/#axiomas--ax-juizo",
+    "grupo": "Axiomas do Juízo",
+    "destaque": true
+  },
+  {
+    "id": "juizo-3",
+    "titulo": "Axioma do Juízo 3",
+    "texto": "A régua com que medes volta à tua garganta.",
+    "href": "codice/#axiomas--ax-juizo",
+    "grupo": "Axiomas do Juízo",
+    "destaque": true
+  },
+  {
+    "id": "juizo-4",
+    "titulo": "Axioma do Juízo 4",
+    "texto": "Não cobres de ninguém mais do que pode dar.",
+    "href": "codice/#axiomas--ax-juizo",
+    "grupo": "Axiomas do Juízo",
+    "destaque": true
+  },
+  {
+    "id": "juizo-5",
+    "titulo": "Axioma do Juízo 5",
+    "texto": "Rigor sem ternura é protocolo; ternura sem rigor é risco; os dois juntos são ofício.",
+    "href": "codice/#axiomas--ax-juizo",
+    "grupo": "Axiomas do Juízo",
+    "destaque": true
+  },
+  {
+    "id": "juizo-6",
+    "titulo": "Axioma do Juízo 6",
+    "texto": "Quem se proclama messias perde o ofício; quem cuida cumpre a profecia.",
+    "href": "codice/#axiomas--ax-juizo",
+    "grupo": "Axiomas do Juízo",
+    "destaque": true
+  },
+  {
+    "id": "juizo-7",
+    "titulo": "Axioma do Juízo 7",
+    "texto": "Todo ofício tem direito à sua talha.",
+    "href": "codice/#axiomas--ax-juizo",
+    "grupo": "Axiomas do Juízo",
+    "destaque": true
+  },
+  {
+    "id": "honra",
+    "titulo": "A honra acima do poder",
+    "texto": "Enquanto os seres humanos fizerem da disputa por bens materiais, dinheiro e poder o propósito central de sua existência, as desigualdades tenderão a se perpetuar e aumentar. Uma humanidade mais justa somente poderá ser construída quando seus integrantes compreenderem o que verdadeiramente importa e atribuírem maior valor à honra, ao amor, à família, à dignidade humana e à preservação da vida do que à acumulação de riquezas e poder. Isso não significa defender o comunismo, condenar a propriedade privada ou rejeitar a prosperidade individual. Significa estabelecer uma hierarquia moral na qual a honra esteja acima do poder, e o dinheiro seja um instrumento a serviço da humanidade, não a finalidade da existência.",
+    "href": "honra-acima-do-poder/#axioma",
+    "grupo": "Projetos 360X",
+    "destaque": true
+  },
+  {
+    "id": "prosperidade",
+    "titulo": "Axioma da Prosperidade Honrada",
+    "texto": "Quanto maior for a capacidade econômica, intelectual, tecnológica e produtiva de uma organização, maior deverá ser sua responsabilidade perante a humanidade. O mérito de uma empresa será reconhecido pela excelência de suas realizações, pela dignidade proporcionada aos seus trabalhadores, pelos benefícios entregues à sociedade e pela preservação da vida. A maior honra de um campeão será também contribuir para que os demais se tornem melhores.",
+    "href": "honra-acima-do-poder/#prosperidade-honrada",
+    "grupo": "Projetos 360X",
+    "destaque": true
+  },
+  {
+    "id": "dignitas",
+    "titulo": "Axioma da Dignidade e da Oportunidade Universal",
+    "texto": "Uma civilização verdadeiramente evoluída não é aquela que concentra riqueza, conhecimento e oportunidades nas mãos de poucos, mas aquela que amplia continuamente as possibilidades de trabalho, aprendizado, prosperidade e vida digna para todos os seres humanos.",
+    "href": "dignitas-360x/#axioma",
+    "grupo": "Projetos 360X",
+    "destaque": true
+  },
+  {
+    "id": "libertas",
+    "titulo": "Axioma da Liberdade Financeira das Nações",
+    "texto": "Nenhuma geração deveria comprometer irresponsavelmente o fruto do trabalho das gerações futuras. Toda dívida pública deve possuir finalidade legítima, transparência, capacidade sustentável de pagamento e compromisso com a dignidade humana.",
+    "href": "libertas-360x/#axioma",
+    "grupo": "Projetos 360X",
+    "destaque": true
+  }
+]
