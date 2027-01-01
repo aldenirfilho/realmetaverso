@@ -1450,5 +1450,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-codice-301",
+    "nome": "Guardião do Códice 301",
+    "fonte": "codice-301/",
+    "missao": "Transformar lições de prudência em decisões curtas, com um ponto claro de parada.",
+    "pergunta": "Uma oferta de dinheiro chega com pressa. Qual das 43 lições ajuda a decidir, e em que momento você para?",
+    "acao": "Sorteie três cartas da situação Golpe. Aplique cada uma à mesma mensagem fictícia e anote a decisão em uma frase. Peça a outra pessoa que aplique as mesmas cartas sem ver suas respostas e comparem as diferenças.",
+    "indicador": "Cartas que levaram as duas pessoas à mesma decisão ÷ 3.",
+    "limite": "Use mensagens inventadas. A cifra da página é didática e não protege segredo: não a use para denúncia, dado pessoal ou assunto de crime. Diante de perigo real, ligue 190.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]

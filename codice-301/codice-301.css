@@ -1,0 +1,68 @@
+/* Códice 301 · Realmetaverso · ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X */
+@font-face{font-family:Atkinson;src:url(../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Atkinson;src:url(../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Cinzel;src:url(../assets/fonts/cinzel-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(../assets/fonts/OpenDyslexic-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(../assets/fonts/OpenDyslexic-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Kanji 301";src:url(../assets/fonts/noto-serif-jp-codice-301.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:dark;--bg:#0e0f13;--bg2:#14161b;--pan:#181a20;--lin:#343740;--ink:#f0eadb;--sub:#b9b3a4;--ouro:#dcb65f;--metal:#dcb65f;--cia:#63d6df;--corpo:Atkinson,system-ui,sans-serif;--titulo:Cinzel,Georgia,serif}
+:root[data-pele=pergaminho]{color-scheme:light;--bg:#f6eedb;--bg2:#efe4cb;--pan:#fffaf0;--lin:#cbb98f;--ink:#2a2316;--sub:#5f5439;--ouro:#7a5510;--cia:#00626b}
+:root[data-fonte=dys]{--corpo:OpenDyslexic,Atkinson,sans-serif;--titulo:OpenDyslexic,Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--corpo);overflow-x:clip;}
+h1,h2{font-family:var(--titulo);font-weight:700;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,66px)}h2{font-size:clamp(28px,4.2vw,40px)}
+p{margin:0;max-width:64ch}a{color:var(--cia)}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+button,select,input,textarea{font:400 16px/1.3 var(--corpo);color:var(--ink);background:var(--pan);border:1px solid var(--lin);border-radius:6px;min-height:44px;padding:9px 14px}
+button{cursor:pointer}button:hover{border-color:var(--ouro)}
+button[aria-pressed=true],.main{background:var(--metal);border-color:var(--metal);color:#16130a;font-weight:700}
+:focus-visible{outline:3px solid var(--cia);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}.k{font-family:"Kanji 301","Hiragino Mincho ProN",serif;font-weight:600}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+
+#topo .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(20px,4vw,56px);align-items:center}
+#topo p{margin-top:14px;color:var(--sub);font-size:19px}
+#carta{margin-top:22px;border:1px solid var(--ouro);border-radius:10px;padding:18px 20px;background:var(--pan)}
+#carta b{display:block;color:var(--ouro);font-size:17px}#carta .e{font-size:clamp(21px,2.6vw,26px);line-height:1.25;font-weight:700;margin:8px 0}
+#carta small{display:block;font-size:15px;color:var(--sub)}
+#disco{width:100%;height:auto;display:block}
+@media(max-width:760px){#topo .in{grid-template-columns:minmax(0,1fr)}#disco{max-width:400px;margin:auto}}
+
+
+#lista{background:var(--bg2)}.filtros{display:grid;gap:10px;margin:20px 0 8px}
+#busca{width:100%;max-width:520px}#conta{color:var(--sub);margin:12px 0}
+#cartas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:1px;padding:1px}
+#cartas article{outline:1px solid var(--lin);padding:16px 18px}
+#cartas header{display:flex;justify-content:space-between;gap:10px;color:var(--sub);font-size:15px}
+#cartas header b{color:var(--ouro);font-size:18px}
+#cartas h3{margin:4px 0 8px;font-size:20px;line-height:1.2}
+#cartas p{font-size:16px;margin-top:5px}#cartas .se,#cartas .pr{color:var(--sub)}#cartas strong{color:var(--cia)}
+#mais{margin-top:16px}
+
+
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);margin-top:22px}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
+.duo label{display:block;font-weight:700;margin:14px 0 6px}.duo textarea,.duo select{width:100%}
+#saida{background:var(--pan);border:1px solid var(--lin);border-radius:6px;padding:14px;min-height:92px;font-size:21px;line-height:1.5;overflow-wrap:anywhere;margin-top:6px}
+#passo{margin:12px 0;padding:14px;border:1px dashed var(--ouro);border-radius:6px;font-size:18px}#passo b{color:var(--ouro)}
+#quebrado{margin-top:12px;font-size:18px}#quebrado b{color:var(--cia);overflow-wrap:anywhere}
+.aviso{margin-top:18px;border-radius:8px;padding:14px 18px;background:#63d6df;color:#08191b;max-width:none;font-weight:500}
+#kanjis{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:1px;margin-top:24px;padding:1px}
+#kanjis div{outline:1px solid var(--lin);padding:8px 10px;font-size:14px;color:var(--sub);line-height:1.3}#kanjis .k{font-size:26px;color:var(--ink);margin-right:6px}#kanjis b{color:var(--ouro);font-size:17px}
+
+
+#familia{background:var(--metal);color:#17130a}#familia p{margin-top:10px}
+#familia table{width:100%;border-collapse:collapse;margin-top:20px;font-size:18px}
+#familia td,#familia th{text-align:start;padding:12px 14px 12px 0;border-top:1px solid #8a6c27;vertical-align:top;width:50%}#familia th{border:0;padding-bottom:6px}
+#familia ol{padding-left:1.2em;max-width:64ch}#familia li{margin:6px 0}
+footer{color:var(--sub);font-size:15px}
+
+.skip{position:absolute;top:-100px;left:16px;padding:12px 16px;background:var(--pan);z-index:5}.skip:focus{top:8px}
+.barra{border-bottom:1px solid var(--lin);padding:12px max(5vw,16px)}.barra .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}
+.marca{display:flex;align-items:center;gap:10px;font:700 20px var(--titulo);color:var(--ouro);text-decoration:none}
+.nota{margin-top:18px;color:var(--sub);font-size:15px}
+.d-aro{fill:var(--metal)}.d-anel{fill:var(--pan)}.d-centro{fill:var(--bg);stroke:var(--metal);stroke-width:2}.d-raio{stroke:var(--bg);stroke-width:1.5}.d-foco{fill:#63d6df}.d-letra{fill:#16130a;font:700 26px var(--corpo)}.d-kanji{fill:var(--ink);font-size:23px}.d-kanji.on{fill:#08191b}.d-grande{fill:var(--ink);font-size:88px}.d-nome{fill:var(--ouro);font:400 21px var(--corpo)}
+footer a{margin-right:18px}footer p{margin-top:8px}
