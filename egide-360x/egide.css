@@ -89,3 +89,4 @@ footer{padding-block:28px 48px;color:var(--tinta2);font-size:.92rem}
 @media(max-width:860px){.capa{grid-template-columns:minmax(0,1fr)}.topo{position:static}html{scroll-padding-top:12px}.ficha{scroll-margin-top:12px}.n-ameaca{font-size:34px}.n-selo{font-size:38px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.topo,.menu,.filtros,.conta,.acoes,#conferir,.btn,figcaption{display:none!important}body{font-size:10.5pt}.capa{display:block;padding-top:0}.capa figure{max-width:15cm;margin:18px auto 0}.sec{padding-block:18px;border:0}.ficha,.artigos li,.caixa,.etapas li,.marcos li,.ideias li,.principios li,.tres>div,tr{break-inside:avoid}h2,h3{break-after:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.titulos{columns:3 240px;column-gap:40px}.titulos li{break-inside:avoid}

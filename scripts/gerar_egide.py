@@ -116,31 +116,23 @@ AMEACAS = [
       'A terms-of-service notice; a new health, data or AI regulation.', 'A quarterly review of rules affecting the collection, with date and source.')),
 ]
 
-ARTIGOS = [
-    ('Da finalidade', 'A proteção serve a pessoas e princípios. A imagem do autor e o patrimônio do projeto vêm depois.',
-     'Purpose', 'Protection serves people and principles. The author’s image and the project’s assets come second.'),
-    ('Dos dez princípios', 'São protegidos os dez princípios desta página. Quando dois deles entram em conflito, prevalecem a vida e a dignidade humana.',
-     'The ten principles', 'The ten principles on this page are protected. When two of them conflict, life and human dignity prevail.'),
-    ('Da crítica', 'Crítica, pergunta, sátira e discordância não são ameaças. Nenhuma defesa pode ser usada para silenciá-las.',
-     'Criticism', 'Criticism, questions, satire and disagreement are not threats. No defense may be used to silence them.'),
-    ('Da verdade e da correção', 'Toda afirmação de fato indica a fonte. O erro confirmado é corrigido com data e explicação, sem apagar o registro.',
-     'Truth and correction', 'Every factual claim states its source. A confirmed error is corrected with a date and an explanation, and the record is kept.'),
-    ('Da decisão humana', 'Nenhuma IA ratifica, acusa, diagnostica ou pune. Ela sugere; uma pessoa identificada decide e responde.',
-     'Human decision', 'No AI ratifies, accuses, diagnoses or punishes. It suggests; an identified person decides and answers for it.'),
-    ('Da gratuidade', 'Ler o acervo é gratuito. Título, XP, honra, sorte e amuleto não se vendem. Doação é voluntária e presta contas.',
-     'Free access', 'Reading the collection is free. Titles, XP, honor, luck and amulets are not for sale. Donations are voluntary and accounted for.'),
-    ('Da privacidade', 'Não se publica dado de paciente, de criança ou de vida privada. A denúncia segue a mesma regra.',
-     'Privacy', 'No patient, child or private-life data is published. Reports follow the same rule.'),
-    ('Da consciência', 'A fé do autor inspira a obra e não é exigida de ninguém. Quem crê, quem crê diferente e quem não crê têm o mesmo lugar.',
-     'Conscience', 'The author’s faith inspires the work and is required of no one. Believers, people of other faiths and nonbelievers have equal standing.'),
-    ('Da defesa lícita', 'A defesa usa registro, correção, denúncia à plataforma e às autoridades e ação judicial. São vedados o ataque, a invasão, a perseguição e a exposição de pessoas.',
-     'Lawful defense', 'Defense means keeping records, correcting, reporting to platforms and authorities, and legal action. Attacks, intrusion, harassment and exposing individuals are forbidden.'),
-    ('Do direito de resposta', 'Quem for citado em um alerta pode responder. Sem prova, o alerta descreve o golpe e não nomeia o suspeito.',
-     'Right of reply', 'Anyone mentioned in an alert may reply. Without proof, an alert describes the scam and does not name a suspect.'),
-    ('Da sucessão', 'Dois guardiões escolhidos pelo autor recebem o roteiro para manter o acervo. Eles preservam a obra e não falam em nome dele.',
-     'Succession', 'Two custodians chosen by the author receive the guide to maintaining the collection. They preserve the work and do not speak for him.'),
-    ('Da emenda', 'Mudanças exigem texto público, motivo, prazo para objeções e ratificação do autor. Os artigos 3º, 5º e 9º só podem ser ampliados.',
-     'Amendment', 'Changes require a public text, a reason, time for objections and the author’s ratification. Articles 3, 5 and 9 may only be strengthened.'),
+# Títulos da Constituição de Proteção 2.0. O texto completo mora em protecao/.
+TITULOS = [
+    ('Pessoas antes do projeto', 'People before the project'),
+    ('Dignidade e acesso livre', 'Dignity and free access'),
+    ('Tempo de cuidar', 'Time for care'),
+    ('Justiça para quem trabalha', 'Fairness for contributors'),
+    ('Verdade e correção', 'Truth and correction'),
+    ('Independência', 'Independence'),
+    ('Ciência e presença no interior', 'Evidence and local care'),
+    ('Talento com liberdade', 'Freedom to learn'),
+    ('A tecnologia serve à vida', 'Technology serves life'),
+    ('Privacidade', 'Privacy'),
+    ('Preservação e sucessão', 'Preservation and succession'),
+    ('Fé e consciência', 'Faith and conscience'),
+    ('Crítica e resposta', 'Criticism and reply'),
+    ('Defesa lícita', 'Lawful defense'),
+    ('Emenda', 'Amendment'),
 ]
 
 MARCOS = [
@@ -176,7 +168,7 @@ PLANO = [
     ('Até 31/01', 'By Jan 31', [
         ('Ativar chave de acesso ou segundo fator nas contas que publicam.', 'Turn on a passkey or second factor for every publishing account.'),
         ('Proteger a versão publicada do site contra gravação direta.', 'Protect the published version of the site from direct writes.'),
-        ('Decidir quais artigos complementares entram na Constituição de Proteção 1.0.', 'Decide which complementary articles join Protection Constitution 1.0.')]),
+        ('Convidar três pessoas para o Conselho de Ética.', 'Invite three people to the Ethics Council.')]),
     ('Até 31/03', 'By Mar 31', [
         ('Escolher a licença do acervo.', 'Choose a license for the collection.'),
         ('Nomear dois guardiões e escrever o roteiro de sucessão.', 'Name two custodians and write the succession guide.'),
@@ -190,14 +182,16 @@ PLANO = [
 IDEIAS = [
     ('🔥', 'Dia da Crítica', 'Uma vez por ano, leitores são convidados a apontar o maior erro do 360X. As melhores objeções são publicadas.',
      'Criticism Day', 'Once a year, readers are invited to point out 360X’s biggest mistake. The best objections are published.'),
-    ('⏳', 'Validade clínica', 'Páginas médicas mudam de cor quando passa a data da revisão.',
-     'Clinical expiry', 'Medical pages change color once the review date passes.'),
-    ('🏺', 'Cápsula 2127', 'Uma carta, os dez princípios e uma lista dos erros conhecidos, para abrir em 100 anos.',
-     'Capsule 2127', 'A letter, the ten principles and a list of known errors, to be opened in 100 years.'),
-    ('🎓', 'Oficina antigolpe', 'Aula curta para idosos, famílias e estudantes, com mensagens fictícias para treinar.',
-     'Anti-scam workshop', 'A short class for older adults, families and students, using fictional messages for practice.'),
     ('🔏', 'Credencial de conteúdo', 'Estudar o padrão aberto C2PA para registrar a origem de imagens e vídeos.',
      'Content credentials', 'Explore the open C2PA standard for recording where images and videos come from.'),
+]
+
+FRENTES = [
+    ('oficina', '🧠', 'Escudo Cognitivo e Oficina', 'Ficha de pausa, jogo de mensagens e cartão da família.', 'Cognitive Shield and Workshop', 'A pause checklist, a message game and a family card.'),
+    ('fortaleza', '🏰', 'Fortaleza, Arca e Cápsula 2127', 'Quatro anéis de contas, seis lugares de cópia e uma carta.', 'Fortress, Ark and Capsule 2127', 'Four rings of accounts, six places for copies and a letter.'),
+    ('etica', '⚖️', 'Conselho de Ética e Observatório', 'Conflito de interesse e fontes oficiais por país.', 'Ethics Council and Observatory', 'Conflicts of interest and official sources by country.'),
+    ('validade', '⏳', 'Validade clínica', 'Fila de revisão médica das páginas clínicas.', 'Clinical expiry', 'A medical review queue for clinical pages.'),
+    ('serie', '🎬', 'Série Pausa e Confere', 'Piloto legendado e seis roteiros abertos.', 'Pausa e Confere series', 'A captioned pilot and six open scripts.'),
 ]
 
 FONTES = [
@@ -300,8 +294,8 @@ def pagina(en):
     p = '../../' if en else '../'
     caminho = 'en/egide-360x/' if en else 'egide-360x/'
     titulo = t('ÉGIDE 360X · Ameaças, defesas e legado · Realmetaverso', 'ÉGIDE 360X · Threats, defenses and legacy · Realmetaverso')
-    desc = t('Projeto de proteção do ecossistema 360X: mapa de 15 ameaças, sistema antigolpe, artigos complementares, conselho de IAs, observatório e legado de 100 anos.',
-             'A protection plan for the 360X ecosystem: a map of 15 threats, an anti-scam system, complementary articles, an AI council, an observatory and a 100-year legacy.')
+    desc = t('Projeto de proteção do ecossistema 360X: mapa de 15 ameaças, sistema antigolpe, Constituição de Proteção, conselho de IAs, observatório e legado de 100 anos.',
+             'A protection plan for the 360X ecosystem: a map of 15 threats, an anti-scam system, a Protection Charter, an AI council, an observatory and a 100-year legacy.')
     ld = json.dumps({'@context': 'https://schema.org', '@type': 'WebPage', 'name': titulo, 'description': desc, 'url': BASE + caminho,
                      'inLanguage': t('pt-BR', 'en'), 'isAccessibleForFree': True, 'datePublished': DATA,
                      'author': {'@type': 'Person', 'name': 'Aldenir Rocha de Oliveira Filho'},
@@ -326,19 +320,19 @@ def pagina(en):
         f'<li><span aria-hidden="true">{emo}</span><div><strong>{e(t(a, b))}</strong><span class="alvos">{t("Ameaças", "Threats")}: '
         + ' '.join(f'<a href="#{cod(i).lower()}" aria-label="{t("Ameaça", "Threat")} {i}">{i}</a>' for i in alvo) + '</span></div></li>'
         for emo, a, b, alvo in PRINCIPIOS)
-    artigos = ''.join(f'<li id="art-{i}"><h3>Art. {i}{t("º" if i < 10 else "", "")} · {e(t(a, c))}</h3><p>{e(t(b, d))}</p></li>'
-                      for i, (a, b, c, d) in enumerate(ARTIGOS, 1))
+    artigos = ''.join(f'<li>{e(t(a, b))}</li>' for a, b in TITULOS)
     marcos = ''.join(f'<li><b>{ano}</b><span>{e(t(a, b))}</span></li>' for ano, a, b in MARCOS)
     etapas = ''.join(f'<li><h3>{e(t(a, c))}</h3><p>{e(t(b, d))}</p></li>' for a, b, c, d in ETAPAS)
     risco = ''.join(f'<tr><th scope="row">{e(t(r[0], r[3]))}</th><td>{e(t(r[1], r[4]))}</td><td>{e(t(r[2], r[5]))}</td></tr>' for r in RISCO_IA)
     plano = ''.join(f'<div><h3>{t(a, b)}/2027</h3><ul>' .replace('/2027', t('/2027', ', 2027')) + ''.join(f'<li>{e(t(x, y))}</li>' for x, y in its) + '</ul></div>'
                     for a, b, its in PLANO)
     ideias = ''.join(f'<li><span aria-hidden="true">{emo}</span><div><strong>{e(t(a, c))}</strong><p>{e(t(b, d))}</p></div></li>' for emo, a, b, c, d in IDEIAS)
+    frentes = ''.join(f'<li><a href="{p}egide-360x/{s}/"{t("", ' hreflang="pt-BR"')}>{m} {e(t(a, c))}</a><p>{e(t(b, d))}</p></li>' for s, m, a, b, c, d in FRENTES)
     fontes = ''.join(f'<li><a href="{u}" rel="noopener">{e(n)}</a></li>' for n, u in FONTES)
     filtros = f'<button type="button" class="btn" data-filtro="" aria-pressed="true">{t("Todas", "All")}</button>' + ''.join(
         f'<button type="button" class="btn" data-filtro="{c}" aria-pressed="false">{emo} {e(t(a, b))}</button>' for _r, emo, c, a, b in BALUARTES)
     nav = [('mapa', '🎨', t('Mapa', 'Map')), ('ameacas', '⚔️', t('Ameaças', 'Threats'))] + [(c, m, t(a, b)) for _r, m, c, a, b in BALUARTES] + [
-        ('plano', '🗓️', t('Plano 2027', '2027 plan')), ('fontes', '📚', t('Fontes', 'Sources'))]
+        ('frentes', '🧭', t('Frentes', 'Fronts')), ('plano', '🗓️', t('Plano 2027', '2027 plan')), ('fontes', '📚', t('Fontes', 'Sources'))]
     menu = ''.join(f'<a href="#{c}">{m} {e(n)}</a>' for c, m, n in nav)
     issue = 'https://github.com/aldenirfilho/realmetaverso/issues/new?template=falsificacao.yml'
     pdf = f'{p}egide-360x/Egide-360X.pdf'
@@ -365,6 +359,7 @@ def pagina(en):
 <link rel="alternate" hreflang="x-default" href="{BASE}egide-360x/">
 <link rel="icon" href="{p}assets/brasao-oraculo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{p}egide-360x/egide.css">
+<link rel="stylesheet" href="{p}egide-360x/frentes.css">
 <script type="application/ld+json">{ld}</script>
 <script src="{p}egide-360x/egide.js" defer></script>
 </head>
@@ -410,9 +405,10 @@ def pagina(en):
 <li>{t('Desconfie de quem oferecer recuperar o valor mediante taxa. É um segundo golpe comum.', 'Be wary of anyone offering to recover the money for a fee. This is a common second scam.')}</li></ol></div>
 <p><a class="btn" href="{issue}" rel="noopener">{t('Denunciar uma falsificação no GitHub', 'Report a fake on GitHub')}</a></p><p class="nota">{t('A denúncia fica pública e exige conta no GitHub. Não inclua documento, telefone, dado bancário nem nome de suspeito.', 'Reports are public and require a GitHub account. Do not include ID documents, phone numbers, bank details or a suspect’s name.')}</p></section>
 
-<section class="sec" id="constituicao"><h2>📜 II · {t('Artigos complementares de proteção', 'Complementary protection articles')}</h2>
-<p class="estado">{t('Minuta, sem número de Ato e sem vigência. O texto publicado é a', 'Draft, with no Act number and not in force. The published text is the')} <a href="../protecao/#constituicao">{t('Constituição de Proteção 360X 1.0', '360X Protection Constitution 1.0')}</a>. {t('Estes doze artigos são sugestões para o autor fundir a ela ou recusar.', 'These twelve articles are suggestions for the author to merge into it or reject.')}</p>
-<ol class="artigos">{artigos}</ol></section>
+<section class="sec" id="constituicao"><h2>📜 II · {t('Constituição de Proteção', 'Protection Charter')}</h2>
+<p>{t('Os doze artigos propostos aqui foram unidos aos dez da versão 1.0. O texto único tem quinze artigos.', 'The twelve articles proposed here were merged with the ten of version 1.0. The single text has fifteen articles.')}</p>
+<ol class="titulos">{artigos}</ol>
+<p><a class="btn forte" href="../protecao/#constituicao">{t('Ler a Constituição 2.0', 'Read Charter 2.0')}</a></p></section>
 
 <section class="sec" id="legado"><h2>🧬 III · {t('Legado de 100 anos', '100-year legacy')}</h2>
 <p>{t('Nenhuma tecnologia atual garante um século. O que dura é o hábito de copiar, testar e passar adiante.', 'No current technology guarantees a century. What lasts is the habit of copying, testing and handing on.')}</p>
@@ -433,6 +429,8 @@ def pagina(en):
 <div class="duas"><div><h3>{t('Ritmo', 'Rhythm')}</h3><ul><li><b>{t('A cada publicação:', 'With each release:')}</b> {t('testes, links e dados pessoais.', 'tests, links and personal data.')}</li><li><b>{t('Todo mês:', 'Every month:')}</b> {t('busca por cópias e cobranças falsas.', 'a search for copies and fake charges.')}</li><li><b>{t('Todo trimestre:', 'Every quarter:')}</b> {t('notas da matriz, leis e regras das plataformas.', 'matrix scores, laws and platform rules.')}</li><li><b>{t('Todo ano:', 'Every year:')}</b> {t('ensaio de restauração e Dia da Crítica.', 'restoration rehearsal and Criticism Day.')}</li></ul></div>
 <div><h3>{t('Quando um alerta vira ação', 'When an alert becomes action')}</h3><ol><li>{t('Registrar o que foi visto, com data e endereço.', 'Record what was seen, with date and address.')}</li><li>{t('Separar fato confirmado de suspeita.', 'Separate confirmed fact from suspicion.')}</li><li>{t('Conter: retirar, trocar a senha ou avisar.', 'Contain: withdraw, change the password or warn people.')}</li><li>{t('Corrigir e contar o que aconteceu.', 'Fix it and explain what happened.')}</li></ol><p>{t('Os avisos sobre golpes ficam na', 'Scam alerts are in the')} <a href="../protecao/#observatorio">{t('Proteção 360X', '360X Protection guide')}</a>. {t('Ameaças cibernéticas ficam no', 'Cyber threats are covered by')} <a href="../vigia-dark-360x/">VIGIA DARK 360X</a>. {t('A visibilidade dos sites fica no', 'Site visibility is covered by')} <a href="../farol-360x/">FAROL 360X</a>.</p></div></div>
 <p><a class="btn" href="{p}egide-360x/ameacas.json">{t('Abrir a matriz em JSON', 'Open the matrix as JSON')}</a></p></section>
+
+<section class="sec" id="frentes"><h2>🧭 {t('Cinco frentes em andamento', 'Five ongoing fronts')}</h2>{t('', '<p>These pages are in Portuguese.</p>')}<ul class="frentes">{frentes}</ul></section>
 
 <section class="sec" id="plano"><h2>🗓️ {t('Plano 2027', '2027 plan')}</h2><p>{t('Três passos por vez. As datas são propostas do redator e dependem do autor.', 'Three steps at a time. The dates are the writer’s proposals and depend on the author.')}</p><div class="tres">{plano}</div>
 <h3 class="sub">{t('Novas abordagens em estudo', 'New approaches under study')}</h3><ul class="ideias">{ideias}</ul></section>

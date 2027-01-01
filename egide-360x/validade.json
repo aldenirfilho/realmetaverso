@@ -1,0 +1,39 @@
+{
+  "titulo": "Validade clínica 360X",
+  "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
+  "inventario": "2027-01-01",
+  "meses_de_validade": {
+    "dose": 6,
+    "conduta": 12
+  },
+  "regra": "A validade conta da revisão médica registrada. Sem revisão registrada, não há validade.",
+  "paginas": [
+    {
+      "url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/antibioticos/",
+      "titulo": "Quando rever o antibiótico?",
+      "tipo": "conduta",
+      "aviso_na_pagina": false,
+      "revisado_em": null,
+      "revisor": null,
+      "fonte": null
+    },
+    {
+      "url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/oxigenio/",
+      "titulo": "O oxigênio chega ao leito?",
+      "tipo": "conduta",
+      "aviso_na_pagina": false,
+      "revisado_em": null,
+      "revisor": null,
+      "fonte": null
+    },
+    {
+      "url": "https://aldenirfilho.github.io/realmetaverso/pocus/",
+      "titulo": "POCUS à beira-leito · apostila",
+      "tipo": "conduta",
+      "aviso_na_pagina": false,
+      "revisado_em": null,
+      "revisor": null,
+      "fonte": null
+    }
+  ]
+}

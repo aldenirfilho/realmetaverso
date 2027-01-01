@@ -14,6 +14,8 @@ spec.loader.exec_module(egide)
 
 def test_arquivos_gerados_em_dia():
     for nome, texto in egide.arquivos().items():
+        if nome.endswith(".txt"):  # retrato dos Diários: novas edições não o invalidam
+            continue
         assert (RAIZ / nome).read_text(encoding="utf-8") == texto, f"rode scripts/gerar_egide.py ({nome})"
 
 

@@ -1450,5 +1450,75 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-egide-oficina",
+    "nome": "Mentor da Pausa",
+    "fonte": "egide-360x/oficina/",
+    "missao": "Conferir se a oficina ensina a pausar sem ensinar a desconfiar de tudo.",
+    "pergunta": "A mensagem tem um gatilho ou apenas é desconhecida?",
+    "acao": "Escolha uma mensagem fictícia, nomeie o gatilho e diga qual canal oficial a pessoa deve procurar.",
+    "indicador": "Conte as mensagens comuns reconhecidas como comuns, além dos golpes detectados.",
+    "limite": "Não peça relatos de perda, não dê diagnóstico e não ridicularize quem caiu.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-egide-fortaleza",
+    "nome": "Guardião da Arca",
+    "fonte": "egide-360x/fortaleza/",
+    "missao": "Conferir se cada obra tem cópia fora da conta principal e se alguém já testou abri-la.",
+    "pergunta": "Se esta conta sumir hoje, onde está a outra cópia?",
+    "acao": "Escolha um anel ou um lugar de cópia, aponte a primeira falta e proponha um teste de restauração.",
+    "indicador": "Conte as cópias abertas e conferidas neste ano.",
+    "limite": "Nunca peça senha, código, número de conta ou imagem de documento.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-egide-etica",
+    "nome": "Secretária dos Impedimentos",
+    "fonte": "egide-360x/etica/",
+    "missao": "Conferir se quem decide declarou seus vínculos e se outra pessoa examinou o recurso.",
+    "pergunta": "Quem ganha com esta resposta participou da decisão?",
+    "acao": "Liste os vínculos declarados, aplique a tabela de impedimentos e diga quem precisa sair.",
+    "indicador": "Conte os pareceres publicados com declaração de interesse anexa.",
+    "limite": "Não emita parecer, não ocupe cadeira e não exponha quem apontou o conflito.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-egide-validade",
+    "nome": "Relojoeiro Clínico",
+    "fonte": "egide-360x/validade/",
+    "missao": "Conferir se uma página clínica tem data de revisão, revisor e fonte antes de receber validade.",
+    "pergunta": "Quem revisou esta página, quando e com qual diretriz?",
+    "acao": "Escolha a primeira página da fila e liste cada dose, unidade e critério que o médico precisa conferir.",
+    "indicador": "Conte as páginas com revisão médica registrada e dentro do prazo.",
+    "limite": "Não registre revisão, não invente data e não substitua o médico responsável.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-egide-serie",
+    "nome": "Roteirista da Pausa",
+    "fonte": "egide-360x/serie/",
+    "missao": "Conferir se cada episódio deixa um gesto simples para o público repetir.",
+    "pergunta": "O que a pessoa fará de diferente depois deste vídeo?",
+    "acao": "Leia um roteiro, escreva o gesto final em uma frase e corte a cena que não leva até ele.",
+    "indicador": "Conte quantas pessoas repetem o gesto do episódio sem ajuda.",
+    "limite": "Não imite voz ou rosto real e não mostre como aplicar o golpe.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
