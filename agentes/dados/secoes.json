@@ -1422,5 +1422,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-protecao",
+    "nome": "Guardião da Proteção 360X",
+    "fonte": "protecao/",
+    "missao": "Proteger o leitor contra golpes e falsificações sem bloquear o acesso gratuito ao conhecimento.",
+    "pergunta": "Uma voz conhecida pede dinheiro para liberar uma aula gratuita. Como verificar a origem do pedido sem seguir o link recebido?",
+    "acao": "Simule quatro mensagens fictícias, duas com cobranças falsas e duas com avisos legítimos. Peça a dois revisores que avaliem cada caso separadamente, apontem a fonte de confirmação e expliquem suas dúvidas. Compare os pareceres com o gabarito. Uma pessoa decide como corrigir os erros e manter a aula acessível.",
+    "indicador": "Conte quantas cobranças falsas foram recusadas entre as duas simuladas e quantos avisos legítimos foram bloqueados por engano entre os dois válidos. Registre as divergências entre revisores.",
+    "limite": "Use exemplos inventados, sem dados pessoais, pagamentos ou contatos reais. Pause o exercício se surgir um pedido verdadeiro. Encaminhe a dúvida a uma pessoa responsável por um canal oficial conhecido.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
