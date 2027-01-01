@@ -327,7 +327,8 @@ def pagina(en):
     plano = ''.join(f'<div><h3>{t(a, b)}/2027</h3><ul>' .replace('/2027', t('/2027', ', 2027')) + ''.join(f'<li>{e(t(x, y))}</li>' for x, y in its) + '</ul></div>'
                     for a, b, its in PLANO)
     ideias = ''.join(f'<li><span aria-hidden="true">{emo}</span><div><strong>{e(t(a, c))}</strong><p>{e(t(b, d))}</p></div></li>' for emo, a, b, c, d in IDEIAS)
-    frentes = ''.join(f'<li><a href="{p}egide-360x/{s}/"{t("", ' hreflang="pt-BR"')}>{m} {e(t(a, c))}</a><p>{e(t(b, d))}</p></li>' for s, m, a, b, c, d in FRENTES)
+    lingua = t('', ' hreflang="pt-BR"')
+    frentes = ''.join(f'<li><a href="{p}egide-360x/{s}/"{lingua}>{m} {e(t(a, c))}</a><p>{e(t(b, d))}</p></li>' for s, m, a, b, c, d in FRENTES)
     fontes = ''.join(f'<li><a href="{u}" rel="noopener">{e(n)}</a></li>' for n, u in FONTES)
     filtros = f'<button type="button" class="btn" data-filtro="" aria-pressed="true">{t("Todas", "All")}</button>' + ''.join(
         f'<button type="button" class="btn" data-filtro="{c}" aria-pressed="false">{emo} {e(t(a, b))}</button>' for _r, emo, c, a, b in BALUARTES)
