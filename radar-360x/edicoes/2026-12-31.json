@@ -1,0 +1,142 @@
+{
+  "data": "2026-12-31",
+  "hora": "23:32",
+  "noticias": [
+    {
+      "editoria": "Brasil",
+      "titulo": "Temporal deixa Porto Alegre em situação de emergência",
+      "resumo": "Rajadas acima de 100 km/h atingiram a capital gaúcha em 30 de dezembro. Segundo a prefeitura, a falta de energia paralisou 25 estações de água e esgoto e interrompeu parte dos atendimentos de saúde.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/porto-alegre-decreta-situacao-de-emergencia-apos-temporal",
+      "publicada": "2026-12-31"
+    },
+    {
+      "editoria": "Ceará e Sobral",
+      "titulo": "Enel renova concessão no Ceará até maio de 2058",
+      "resumo": "O aditivo assinado no dia 30 prorrogou por 30 anos o contrato de distribuição de energia. A concessionária atende 4,4 milhões de clientes nos 184 municípios do estado.",
+      "fonte": "Diário do Nordeste",
+      "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/victor-ximenes/enel-renova-concessao-por-mais-30-anos-e-fica-no-ceara-ate-2058-1.3815163",
+      "publicada": "2026-12-31"
+    },
+    {
+      "editoria": "Saúde",
+      "titulo": "Ceará está entre os dez estados com alta de casos graves de covid-19",
+      "resumo": "A Fiocruz identificou tendência de alta de síndrome respiratória aguda grave por covid-19 no estado. Em todo o país, menores de 5 anos e pessoas a partir de 65 anos somaram 74,7% das internações pela doença nas oito semanas analisadas, segundo dados preliminares.",
+      "fonte": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes-e-ministerio-da-saude-reforca-importancia-da-vacinacao",
+      "publicada": "2026-12-31"
+    },
+    {
+      "editoria": "Economia",
+      "titulo": "Desconto de tributos sobre a gasolina será menor em janeiro",
+      "resumo": "O governo federal prorrogou a medida até 31 de janeiro de 2027. O abatimento cai de R$ 0,89 para R$ 0,79 por litro de gasolina A, antes da mistura com etanol. O preço na bomba depende também de outros custos.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+      "publicada": "2026-12-31"
+    },
+    {
+      "editoria": "Mundo",
+      "titulo": "O Pacífico recebeu 2027 quando ainda era manhã no Ceará",
+      "resumo": "Em Kiritimati, ilha de Kiribati, a virada ocorreu às 7h de 31 de dezembro pelo horário cearense. Uma hora depois, Auckland, na Nova Zelândia, celebrou o novo ano com fogos na Sky Tower.",
+      "fonte": "Exame",
+      "url": "https://exame.com/mundo/ja-e-2027-nova-zelandia-e-australia-celebram-a-chegada-do-ano-novo/",
+      "publicada": "2026-12-31"
+    },
+    {
+      "editoria": "Tecnologia e IA",
+      "titulo": "Nova York vai exigir planos de segurança de grandes empresas de IA",
+      "resumo": "A lei estadual RAISE começa a valer em 1º de janeiro de 2027. Desenvolvedores abrangidos pelas regras terão de divulgar seus planos de segurança e comunicar incidentes graves ao estado em até 72 horas.",
+      "fonte": "The Next Web",
+      "url": "https://thenextweb.com/news/new-york-ai-safety-law-raise-act-starts",
+      "publicada": "2026-12-31"
+    },
+    {
+      "editoria": "Flamengo",
+      "titulo": "Instituto de Samuel Lino atende cerca de 380 jovens em São Bernardo do Campo",
+      "resumo": "O atacante do Flamengo visitou nas férias o projeto que criou em sua cidade natal, em São Paulo. Os participantes podem praticar futebol, vôlei e judô.",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/30/destaque-do-flamengo-em-2026-samuel-lino-cria-instituto-em-sua-cidade-natal-e-inspira-criancas.ghtml",
+      "publicada": "2026-12-30"
+    },
+    {
+      "editoria": "Ceará e Sobral",
+      "titulo": "Sobralense é anunciado para o Ministério do Turismo",
+      "resumo": "O deputado federal Moses Rodrigues está entre os 21 nomes anunciados pelo governo federal em 30 de dezembro. A cerimônia de posse foi prevista para 5 de janeiro.",
+      "fonte": "Sobral Online",
+      "url": "https://sobralonline.com.br/sobralense-moses-rodrigues-e-anunciado-como-novo-ministro-do-turismo/",
+      "publicada": "2026-12-30",
+      "apoio": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
+    },
+    {
+      "editoria": "Tecnologia e IA",
+      "titulo": "Streaming terá cota gradual para obras brasileiras",
+      "resumo": "A regra prevê uma reserva inicial de 2% do catálogo dos serviços abrangidos, a partir de dezembro de 2027. Ao menos metade da cota deve ser preenchida por produções independentes.",
+      "fonte": "Tecnoblog",
+      "url": "https://tecnoblog.net/noticias/lei-do-streaming-e-sancionada-com-novo-tributo-e-cota-de-10-para-obras-nacionais/",
+      "publicada": "2026-12-31",
+      "apoio": "Ministério da Cultura",
+      "link": "https://www.gov.br/cultura/pt-br/assuntos/noticias/vetos-ao-pl-do-streaming-fortalecem-a-producao-audiovisual-independente-e-dao-efetividade-a-cota-de-obras-brasileiras"
+    },
+    {
+      "editoria": "Brasil",
+      "titulo": "Governo anuncia cerca de R$ 100 milhões para combater incêndios no Pará",
+      "resumo": "Em Santarém, o governo federal anunciou reforço às brigadas de combate ao fogo. O plano inclui equipamentos de proteção para voluntários de comunidades indígenas.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-anuncia-r-100-milhoes-para-combate-incendios-florestais-no-para",
+      "publicada": "2026-12-31"
+    }
+  ],
+  "buscas": [
+    {
+      "termo": "clima para amanhã",
+      "volume": "1 mi+",
+      "alta": 50
+    },
+    {
+      "termo": "mega da virada",
+      "volume": "500 mil+",
+      "alta": 700
+    },
+    {
+      "termo": "mensagem de ano novo",
+      "volume": "50 mil+",
+      "alta": 1000
+    },
+    {
+      "termo": "ubatuba",
+      "volume": "20 mil+",
+      "alta": 1000
+    },
+    {
+      "termo": "copacabana",
+      "volume": "20 mil+",
+      "alta": 1000
+    },
+    {
+      "termo": "ano novo",
+      "volume": "20 mil+",
+      "alta": 300
+    },
+    {
+      "termo": "chatgpt",
+      "volume": "20 mil+",
+      "alta": 50
+    },
+    {
+      "termo": "pelicans x lakers",
+      "volume": "10 mil+",
+      "alta": 1000
+    },
+    {
+      "termo": "azul no ano novo",
+      "volume": "10 mil+",
+      "alta": 1000
+    },
+    {
+      "termo": "são paulo",
+      "volume": "10 mil+",
+      "alta": 1000
+    }
+  ]
+}

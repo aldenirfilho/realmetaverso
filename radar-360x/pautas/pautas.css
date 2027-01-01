@@ -1,0 +1,22 @@
+#pt-oficina[hidden]{display:none}
+#pt-oficina{align-items:start}
+#pt-oficina .panel{min-width:0;overflow-wrap:anywhere}
+#pt-form label{display:block;font-weight:700;margin:0 0 .45rem;font-size:.95rem}
+#pt-form :is(input,select){display:block;width:100%;min-width:0;min-height:2.9rem;box-sizing:border-box;color:var(--ink);background:var(--paper);border:1px solid var(--muted);border-radius:.35rem;padding:.65rem;font:inherit;font-size:1rem}
+#pt-form .pt-exemplos{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 1.5rem}
+#pt-form .pt-exemplos button{padding:.45rem .75rem;min-height:2.35rem;font-size:.88rem;cursor:pointer}
+#pt-form details{padding:1rem 0;margin:1.3rem 0;border-block:1px solid var(--line)}
+#pt-form summary{font-weight:700;cursor:pointer}
+#pt-form summary small{font-weight:400;color:var(--muted)}
+#pt-form .pt-dupla{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:.75rem;margin:1rem 0}
+#pt-form .pt-dupla div{min-width:0}
+#pt-oficina .row{display:flex;flex-wrap:wrap;gap:.8rem 1rem;align-items:center}
+#pt-oficina .note{margin:1rem 0}
+#pt-pauta h2{margin:.6rem 0;scroll-margin-top:8rem}
+#pt-pauta h3{font-size:1.15rem;margin:1.25rem 0 .5rem}
+#pt-pauta :is(ol,ul){margin:.45rem 0;padding-left:1.25rem}
+#pt-pauta li{margin-bottom:.6rem}
+#pt-pauta ol{list-style:none;padding:0}
+#pt-cenas strong{display:block;font-size:.89rem;font-variant-numeric:tabular-nums;color:var(--accent)}
+#pt-pauta .row{margin-top:1.4rem;padding-top:1rem;border-top:1px solid var(--line)}
+#pt-aviso:empty{display:none}

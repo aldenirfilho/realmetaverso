@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v159-gta6-honra-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v160-jornal-radar-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,17 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'radar-360x/',
+  'radar-360x/buscas/',
+  'radar-360x/pautas/',
+  'radar-360x/arquivo/',
+  'radar-360x/metodo/',
+  'radar-360x/edicoes/2026-12-31.json',
+  'radar-360x/edicoes/indice.json',
+  'radar-360x/jornal.css',
+  'radar-360x/pautas/pautas.css',
+  'radar-360x/pautas/pautas.js',
+  'radar-360x/radar.js',
   'cinema-360x/', 'cinema-360x/radar.css', 'cinema-360x/radar.js',
   'cinema-360x/pautas.js', 'cinema-360x/dados.js', 'cinema-360x/estudio.js',
   'siga-o-dinheiro/', 'en/siga-o-dinheiro/', 'siga-o-dinheiro/leitura.css', 'siga-o-dinheiro/leitura.js',
