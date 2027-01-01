@@ -10,22 +10,30 @@ on:
       - "scripts/internacional_360x.py"
       - "scripts/teste_internacional.py"
       - "protecao/internacional.json"
+      - "protecao/americas.json"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: dados-internacionais-360x
+  group: dados-internacionais-360x-${{ github.ref }}
   cancel-in-progress: false
 
+env:
+  RAMO: dados-internacionais-360x
+
 jobs:
-  boletim:
-    if: github.ref == 'refs/heads/main' && github.repository == 'aldenirfilho/realmetaverso'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    env:
-      RAMO: dados-internacionais-360x
-      ARQUIVO: protecao/internacional.json
+  coleta:
+    if: github.repository == 'aldenirfilho/realmetaverso'
+    # Rede distinta da tentativa anterior no Ubuntu. Executor padrão do GitHub.
+    runs-on: macos-15
+    timeout-minutes: 7
+    outputs:
+      internacional: ${{ steps.dados.outputs.internacional }}
+      americas: ${{ steps.dados.outputs.americas }}
+      pendencias: ${{ steps.dados.outputs.pendencias }}
+      sha_internacional: ${{ steps.anterior.outputs.sha_internacional }}
+      sha_americas: ${{ steps.anterior.outputs.sha_americas }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -35,48 +43,126 @@ jobs:
             /scripts/internacional_360x.py
             /scripts/teste_internacional.py
             /protecao/internacional.json
-
-      - name: Testar a cópia de segurança e as regras de seleção
+            /protecao/americas.json
+      - name: Testar as regras e as duas cópias de contingência
         run: |
           python3 -B scripts/teste_internacional.py
           python3 -B scripts/internacional_360x.py --validar
-
-      # A cópia da main continua disponível no Pages. Só o JSON do ramo de dados
-      # é atualizado. O código executado vem sempre da main, nunca desse ramo.
-      - name: Recuperar a última seleção ou iniciar o ramo de dados
+      - name: Recuperar apenas JSON do ramo de dados
+        id: anterior
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          api="repos/$GITHUB_REPOSITORY"
-          gh api "$api/git/matching-refs/heads/$RAMO" > "$RUNNER_TEMP/refs.json"
-          if ! jq -e --arg ref "refs/heads/$RAMO" 'any(.[]; .ref == $ref)' "$RUNNER_TEMP/refs.json" >/dev/null; then
-            gh api -X POST "$api/git/refs" -f ref="refs/heads/$RAMO" -f sha="$GITHUB_SHA" --silent
-          fi
-          gh api "$api/contents/$ARQUIVO?ref=$RAMO" > "$RUNNER_TEMP/arquivo.json"
-          jq -e '.type == "file" and .encoding == "base64" and .size < 10000 and (.sha|test("^[a-f0-9]{40}$"))' "$RUNNER_TEMP/arquivo.json" >/dev/null
-          jq -r '.content' "$RUNNER_TEMP/arquivo.json" | base64 --decode > "$RUNNER_TEMP/anterior.json"
-          cp "$RUNNER_TEMP/anterior.json" "$ARQUIVO"
-
-      - name: Consultar as fontes internacionais sem credenciais e validar os metadados
+          api="repos/$GITHUB_REPOSITORY/contents/protecao"
+          gh api "$api?ref=$RAMO" --jq '.[].name' > "$RUNNER_TEMP/lista"
+          for n in internacional americas; do
+            # Primeira publicação das Américas parte do arquivo versionado na main.
+            if [[ "$n" == americas ]] && ! grep -Fxq 'americas.json' "$RUNNER_TEMP/lista"; then
+              continue
+            fi
+            gh api "$api/$n.json?ref=$RAMO" > "$RUNNER_TEMP/dados.json"
+            jq -e '.type == "file" and .encoding == "base64" and .size < 10000 and (.sha|test("^[a-f0-9]{40}$"))' "$RUNNER_TEMP/dados.json" >/dev/null
+            jq -r .content "$RUNNER_TEMP/dados.json" | python3 -m base64 -d > "protecao/$n.json"
+            echo "sha_$n=$(jq -r .sha "$RUNNER_TEMP/dados.json")" >> "$GITHUB_OUTPUT"
+          done
+      - name: Consultar as cinco fontes sem credenciais
+        id: dados
         run: |
           set -euo pipefail
           python3 -B scripts/internacional_360x.py --validar
           python3 -B scripts/internacional_360x.py
-          python3 -B scripts/internacional_360x.py --validar
+          for n in internacional americas; do
+            echo "$n=$(jq -c . "protecao/$n.json")" >> "$GITHUB_OUTPUT"
+          done
+          if python3 -B scripts/internacional_360x.py --validar --exigir-sucesso; then
+            echo "pendencias=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "pendencias=true" >> "$GITHUB_OUTPUT"
+            echo "::warning::Nova tentativa das fontes pendentes em outro executor."
+          fi
 
-      - name: Publicar apenas os dados no ramo exclusivo
+  reforco:
+    needs: coleta
+    if: needs.coleta.outputs.pendencias == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    outputs:
+      internacional: ${{ steps.retry.outputs.internacional }}
+      americas: ${{ steps.retry.outputs.americas }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/internacional_360x.py
+            /protecao/internacional.json
+            /protecao/americas.json
+      - name: Reconsultar apenas as fontes pendentes
+        id: retry
         env:
-          GH_TOKEN: ${{ github.token }}
+          EUROPA: ${{ needs.coleta.outputs.internacional }}
+          AMERICAS: ${{ needs.coleta.outputs.americas }}
         run: |
           set -euo pipefail
-          if ! cmp -s "$RUNNER_TEMP/anterior.json" "$ARQUIVO"; then
-            gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/$ARQUIVO" \
-              -f message="Atualiza as referências oficiais da Espanha e do Reino Unido" \
-              -f branch="$RAMO" -f sha="$(jq -r '.sha' "$RUNNER_TEMP/arquivo.json")" \
-              -f content="$(base64 -w0 "$ARQUIVO")" --silent
+          printf '%s\n' "$EUROPA" > protecao/internacional.json
+          printf '%s\n' "$AMERICAS" > protecao/americas.json
+          python3 -B scripts/internacional_360x.py --repetir-falhas
+          for n in internacional americas; do
+            echo "$n=$(jq -c . "protecao/$n.json")" >> "$GITHUB_OUTPUT"
+          done
+          # Em PR, a execução manual termina aqui. Em produção, comunicar as
+          # falhas somente depois de preservar os avanços das demais fontes.
+          if [[ "$GITHUB_REF" != refs/heads/main ]]; then
+            python3 -B scripts/internacional_360x.py --validar --exigir-sucesso
           fi
-          if ! jq -e 'all(.fontes[]; .estado == "ok")' "$ARQUIVO" >/dev/null; then
-            echo "::warning::Confira quais fontes mantiveram a última leitura válida."
-            exit 1
-          fi
+
+  publicar:
+    needs: [coleta, reforco]
+    if: >-
+      ${{ !cancelled() && github.ref == 'refs/heads/main' && github.repository == 'aldenirfilho/realmetaverso' &&
+      needs.coleta.result == 'success' &&
+      (needs.reforco.result == 'success' || needs.reforco.result == 'skipped') }}
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/internacional_360x.py
+            /protecao/internacional.json
+            /protecao/americas.json
+      - name: Conferir os dados sem acessar os portais
+        env:
+          EUROPA: ${{ needs.reforco.outputs.internacional || needs.coleta.outputs.internacional }}
+          AMERICAS: ${{ needs.reforco.outputs.americas || needs.coleta.outputs.americas }}
+        run: |
+          set -euo pipefail
+          printf '%s\n' "$EUROPA" | jq -e . > protecao/internacional.json
+          printf '%s\n' "$AMERICAS" | jq -e . > protecao/americas.json
+          python3 -B scripts/internacional_360x.py --validar
+      - name: Publicar no ramo exclusivo e indicar falhas remanescentes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA_EUROPA: ${{ needs.coleta.outputs.sha_internacional }}
+          SHA_AMERICAS: ${{ needs.coleta.outputs.sha_americas }}
+        run: |
+          set -euo pipefail
+          for n in internacional americas; do
+            sha="$SHA_EUROPA"
+            if [[ "$n" == americas ]]; then sha="$SHA_AMERICAS"; fi
+            arquivo="protecao/$n.json"
+            if [[ "$sha" == "$(git hash-object "$arquivo")" ]]; then continue; fi
+            extra=()
+            if [[ -n "$sha" ]]; then extra=(-f "sha=$sha"); fi
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/$arquivo" \
+              -f message="Atualiza metadados oficiais de prevenção · $n" \
+              -f branch="$RAMO" "${extra[@]}" \
+              -f content="$(base64 -w0 "$arquivo")" --silent
+          done
+          python3 -B scripts/internacional_360x.py --validar --exigir-sucesso

@@ -33,7 +33,9 @@ class Testes(unittest.TestCase):
 
     def test_metadados(self):
         es, gb = self.base["fontes"]
-        self.assertEqual(es["avisos"], [{"titulo": TITULO, "url": URL, "data": "2025-01-03"}])
+        self.assertEqual(
+            es["avisos"], [{"titulo": TITULO, "url": URL, "data": "2025-01-03"}]
+        )
         self.assertEqual(gb["avisos"][0]["data"], "2025-01-02")
         self.assertNotIn("privado", json.dumps(self.base))
         self.assertLess(len(json.dumps(self.base)), 10000)
@@ -48,7 +50,11 @@ class Testes(unittest.TestCase):
 
             with redirect_stderr(StringIO()):
                 parcial = obs.atualizar(self.base, self.amanha, falha)
-            mantida = {**self.base["fontes"][i], "tentativa": "2025-01-11", "estado": "falha"}
+            mantida = {
+                **self.base["fontes"][i],
+                "tentativa": "2025-01-11",
+                "estado": "falha",
+            }
             self.assertEqual(parcial["fontes"][i], mantida)
             self.assertEqual(parcial["fontes"][1 - i]["atualizado"], "2025-01-11")
             normal = obs.atualizar(parcial, self.amanha, obter)
@@ -64,7 +70,12 @@ class Testes(unittest.TestCase):
         for url in (URL, "https://www.gov.uk.ejemplo.org", obs.GB + "?redir=1"):
             with self.assertRaises(ValueError):
                 obs.ler_fonte(url)
-        for url in (URL.replace("https:", "http:"), URL + "/../", URL + "?id=123", URL + "123456"):
+        for url in (
+            URL.replace("https:", "http:"),
+            URL + "/../",
+            URL + "?id=123",
+            URL + "123456",
+        ):
             self.assertFalse(obs.seguro("es", TITULO, url))
         for texto in (
             "Vulnerabilidad y phishing",
@@ -88,7 +99,9 @@ class Testes(unittest.TestCase):
             GUIA.replace(b"2025", b"2024"),
         ):
             with redirect_stderr(StringIO()):
-                copia = obs.atualizar(self.base, self.amanha, lambda url, conteudo=conteudo: conteudo)
+                copia = obs.atualizar(
+                    self.base, self.amanha, lambda url, conteudo=conteudo: conteudo
+                )
             for i, fonte in enumerate(copia["fontes"]):
                 self.assertEqual(fonte["estado"], "falha")
                 self.assertEqual(fonte["avisos"], self.base["fontes"][i]["avisos"])
@@ -106,6 +119,116 @@ class Testes(unittest.TestCase):
             copia["fontes"][0][campo] = valor
             with self.assertRaises(ValueError):
                 obs.validar(copia, self.hoje)
+
+    def test_incibe_html_quando_rss_indisponivel(self):
+        html = (
+            f'<link rel="canonical" href="{obs.ES}" />'
+            '<article class="node--type-content-incibe-avisos"><h3>'
+            f'<a href="/ciudadania/avisos/mensajes-falsos-de-una-tienda" rel="bookmark" title="{TITULO}">texto</a>'
+            "</h3><div>Publicado el 03/01/2025</div>Conteúdo privado</article>"
+        ).encode()
+        chamadas = []
+
+        def coleta(url):
+            chamadas.append(url)
+            if url == obs.ES + "/feed":
+                raise TimeoutError()
+            return html if url == obs.ES else obter(url)
+
+        with redirect_stderr(StringIO()):
+            self.assertEqual(obs.atualizar(self.base, self.hoje, coleta), self.base)
+        self.assertEqual(chamadas, [obs.ES + "/feed", obs.ES, obs.GB])
+        for invalido in (
+            b"",
+            html.replace(b"2025", b"2026"),
+            html.replace(b"www.incibe.es", b"www.incibe.es.ejemplo.org"),
+            html.replace(b"mensajes-falsos", b"../otra"),
+            html.replace(TITULO.encode(), b"Fraude de Persona Ejemplo"),
+        ):
+            with self.assertRaises(ValueError):
+                obs.incibe_html(invalido, self.hoje)
+
+    def test_titulos_e_revisoes_americanas(self):
+        datas = [
+            '<p id="last-updated">LAST UPDATED:  January 5, 2025 </p>',
+            '<time property="dateModified">2025-01-06</time>',
+            '<meta property="article:modified_time" content="2025-01-07T08:00:00-03:00" />',
+        ]
+        paginas = {
+            url: f'<h1 id="nome">\n<span>{titulo}</span>\n</h1>{dia}<p>Conteúdo privado</p>'.encode()
+            for (url, titulo), dia in zip(obs.GUIAS.values(), datas)
+        }
+        base = obs.atualizar(None, self.hoje, paginas.__getitem__, obs.AMERICAS)
+        self.assertEqual([f["id"] for f in base["fontes"]], ["us", "ca", "ar"])
+        self.assertEqual(
+            [f["avisos"][0]["data"] for f in base["fontes"]],
+            ["2025-01-05", "2025-01-06", "2025-01-07"],
+        )
+        self.assertNotIn("privado", json.dumps(base))
+        for item in base["fontes"]:
+            url = item["origem"]
+            for errado in (
+                b"",
+                b"erro",
+                paginas[url].replace(b"2025", b"2028"),
+                paginas[url].replace(b"<h1", b"<h3"),
+            ):
+                with self.assertRaises(ValueError):
+                    obs.guia(item["id"], errado, self.hoje)
+            self.assertFalse(
+                obs.seguro(item["id"], item["avisos"][0]["titulo"], url + "?ref=outro")
+            )
+        with redirect_stderr(StringIO()):
+            falha = obs.atualizar(
+                base,
+                self.amanha,
+                lambda url: b"erro" if url == obs.CA else paginas[url],
+                obs.AMERICAS,
+            )
+        self.assertEqual([f["estado"] for f in falha["fontes"]], ["ok", "falha", "ok"])
+        self.assertEqual(falha["fontes"][1]["avisos"], base["fontes"][1]["avisos"])
+        chamadas = []
+
+        def reforco(url):
+            chamadas.append(url)
+            return paginas[url]
+
+        recuperado = obs.atualizar(
+            falha, self.amanha, reforco, obs.AMERICAS, repetir=True
+        )
+        self.assertEqual(chamadas, [obs.CA])
+        self.assertTrue(all(f["estado"] == "ok" for f in recuperado["fontes"]))
+
+    def test_segunda_rede_so_tenta_incibe_se_pendente(self):
+        def falha(url):
+            if url != obs.GB:
+                raise TimeoutError()
+            return obter(url)
+
+        with redirect_stderr(StringIO()):
+            parcial = obs.atualizar(self.base, self.hoje, falha)
+        self.assertEqual(parcial["fontes"][0]["estado"], "falha")
+        chamadas = []
+
+        def reforco(url):
+            chamadas.append(url)
+            return obter(url)
+
+        self.assertEqual(
+            obs.atualizar(parcial, self.hoje, reforco, repetir=True), self.base
+        )
+        self.assertEqual(chamadas, [obs.ES + "/feed"])
+        self.assertEqual(
+            obs.atualizar(self.base, self.hoje, reforco, repetir=True), self.base
+        )
+        self.assertEqual(len(chamadas), 1)
+
+    def test_rejeita_configuracao_errada(self):
+        with self.assertRaises(ValueError):
+            obs.validar(self.base, self.hoje, obs.AMERICAS)
+        for url in (obs.US, obs.CA, obs.AR):
+            with self.assertRaises(ValueError):
+                obs.ler_fonte(url.replace("https://", "http://"))
 
 
 if __name__ == "__main__":
