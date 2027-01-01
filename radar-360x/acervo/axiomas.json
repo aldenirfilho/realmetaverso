@@ -510,5 +510,13 @@
     "href": "libertas-360x/#axioma",
     "grupo": "Projetos 360X",
     "destaque": true
+  },
+  {
+    "id": "solidariedade",
+    "titulo": "A Solidariedade Além das Palavras",
+    "texto": "As pessoas enviam cartas de apoio, mensagens de boa sorte e palavras de conforto, mas raramente se organizam em redes capazes de amparar aqueles que enfrentam dificuldades prolongadas e injustiças crônicas. A verdadeira solidariedade nasce quando compreendemos que não basta desejar que alguém seja resgatado: é preciso contribuir, dentro de nossas possibilidades, para que o resgate aconteça.",
+    "href": "resgate-360x/#axioma",
+    "grupo": "Projetos 360X",
+    "destaque": true
   }
 ]

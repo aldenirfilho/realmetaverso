@@ -1240,5 +1240,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-resgate-360x",
+    "nome": "Rede de solidariedade · RESGATE 360X",
+    "fonte": "resgate-360x/",
+    "missao": "Transformar solidariedade em ações concretas, consentidas e sustentáveis, com a Bolsa de Ajuda 360°.",
+    "pergunta": "A pessoa recebeu apoio útil e pôde decidir livremente, sem exposição ou abandono?",
+    "acao": "Confirme canais oficiais, proponha encaminhamento consentido e acompanhe resultados agregados com revisão humana.",
+    "indicador": "Acompanhe encaminhamentos concluídos e prazo de retorno sem publicar casos individuais.",
+    "limite": "Não faça triagem clínica, não receba dinheiro ou dados pessoais, não contate terceiros em nome de ninguém; respeite o escopo informativo do piloto.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
