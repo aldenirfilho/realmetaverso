@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v176-retidao-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v177-nexus-identidade-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'nexus-360x/identidade/', 'en/nexus-360x/identidade/', 'assets/nexus-360x/identidade.css', 'assets/nexus-360x/nexus-360x-logo.svg', 'assets/nexus-360x/nexus-360x-horizontal.svg', 'assets/nexus-360x/nexus-360x-icone.svg', 'assets/nexus-360x/nexus-360x-monocromatico.svg', 'assets/nexus-360x/nexus-360x-fundo-escuro.svg', 'assets/nexus-360x/nexus-360x-horizontal-escuro.svg', 'assets/nexus-360x/nexus-360x-icone-escuro.svg', 'assets/nexus-360x/nexus-360x-3d.webp', 'assets/nexus-360x/nexus-360x-original.webp', 'assets/nexus-360x/manual-identidade-nexus-360x.md',
   'retidao-360x/', 'en/retidao-360x/', 'retidao-360x/manual.html', 'retidao-360x/style.css', 'retidao-360x/calculadoras.js', 'retidao-360x/painel.js',
   'mente-360x/', 'en/mente-360x/', 'mente-360x/mente.css', 'mente-360x/mente.js',
   'vigia-dark-360x/', 'en/vigia-dark-360x/', 'vigia-dark-360x/vigia.css', 'vigia-dark-360x/vigia.js', 'vigia-dark-360x/boletins.js',

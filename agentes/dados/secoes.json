@@ -1408,5 +1408,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-nexus-identidade",
+    "nome": "Revisão da identidade visual · NEXUS 360X",
+    "fonte": "nexus-360x/identidade/",
+    "missao": "Preservar a marca aprovada e orientar a aplicação consistente da identidade visual NEXUS 360X.",
+    "pergunta": "A identidade visual aplicada corresponde ao design aprovado, apresenta contraste acessível e respeita as orientações de uso?",
+    "acao": "Confira os arquivos SVG, os nomes de marca, o contraste aplicado e as referências aos arquivos oficiais; registre as divergências para revisão humana.",
+    "indicador": "Conte os arquivos de marca e os links públicos verificados, registrando separadamente divergências de nome, contraste e uso.",
+    "limite": "Não atribua certificação, autorização comercial nem registro de marca a esta identidade visual.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
