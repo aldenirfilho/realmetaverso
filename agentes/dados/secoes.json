@@ -1422,5 +1422,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-egide-360x",
+    "nome": "Revisora da ÉGIDE 360X",
+    "fonte": "egide-360x/",
+    "missao": "Conferir se a matriz de ameaças leva a defesas lícitas e se alguma delas atinge críticas legítimas.",
+    "pergunta": "A defesa proposta protege uma pessoa ou apenas a imagem do projeto?",
+    "acao": "Escolha uma das quinze ameaças, separe o fato confirmado da suspeita e procure a menor medida reversível. Leia o artigo sobre a crítica antes de concluir.",
+    "indicador": "Conte as ameaças com responsável, prazo e evidência de conclusão entre as quinze.",
+    "limite": "Não acuse pessoas, não reúna dados pessoais, não classifique crítica como ameaça e não trate a nota editorial como estatística.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
