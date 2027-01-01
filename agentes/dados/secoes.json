@@ -1352,5 +1352,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-vigia-dark-360x",
+    "nome": "Revisão defensiva · VIGIA DARK 360X",
+    "fonte": "vigia-dark-360x/",
+    "missao": "Revisar alertas públicos de segurança digital e orientar prevenção baseada em evidências.",
+    "pergunta": "A recomendação defensiva tem fonte oficial, data, alcance e revisão humana?",
+    "acao": "Conferir boletim original, registrar data e escopo e orientar somente mitigação autorizada sem dados pessoais.",
+    "indicador": "Conte os alertas revisados com fonte, data, escopo e recomendação defensiva.",
+    "limite": "Não acesse serviços clandestinos, não recolha dados vazados ou clínicos, não realize varreduras não autorizadas e não exponha vítimas.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
