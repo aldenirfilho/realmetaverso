@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Oficina educativa da ÉGIDE 360X para reconhecer cobranças falsas em nome da UTI, compreender os efeitos da violência e praticar decisões seguras em família ou na escola.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; img-src data:">
+<title>Oficina de prevenção • ÉGIDE 360X</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102c43;--text:#213f53;--muted:#476275;--sea:#006960;--lime:#83ebd4;--mist:#e2f4ef;--paper:#f6f9f8;--rule:#bccfd1;--warm:#fff1df;--rust:#824211;--white:#fff}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--text);font:1rem/1.56 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main,.wrap{max-width:1110px;margin:auto;padding:0 36px}
+header,footer{background:var(--ink);color:white}
+header .wrap{padding-block:18px 32px}
+header a,footer a{color:var(--lime)}
+a{color:var(--sea);text-underline-offset:.18em;text-decoration-thickness:.09em}
+a:hover{text-decoration-thickness:.15em}
+a,button{touch-action:manipulation}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #c47520;outline-offset:5px}
+.skip{position:absolute;top:-10rem;left:8px;background:white;color:var(--ink);padding:12px;z-index:2}
+.skip:focus{top:8px}
+h1,h2,h3,h4,p{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.13;font-weight:400;letter-spacing:-.02em}
+h1{font-size:clamp(2.2rem,5vw,3.45rem);margin:28px 0 12px}
+h2{color:var(--ink);font-size:clamp(1.7rem,3.6vw,2.35rem);margin:.3em 0}
+h3{font-size:1.13rem;color:var(--ink);line-height:1.32}
+p+p{margin-top:10px}
+ul,ol{padding-left:1.25em}
+nav,.actions,.head{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.head{justify-content:space-between;padding-bottom:14px;border-bottom:1px solid #426277}
+.head a{font-weight:700}
+.tag{font-size:.78rem;color:var(--sea);font-weight:740;letter-spacing:.09em;text-transform:uppercase}
+header .tag{color:var(--lime)}
+header p{max-width:47rem;color:#d4e5eb;font-size:1.1rem}
+nav{margin-top:24px}
+nav a,.secondary,button{display:inline-flex;align-items:center;justify-content:center;color:var(--white);background:var(--sea);padding:10px 16px;border:1px solid transparent;border-radius:7px;min-height:46px;font:inherit;font-weight:670;cursor:pointer;text-decoration:none}
+nav a{border-color:#7798a5;background:transparent}
+nav a:hover{background:#23485d}
+.secondary{color:var(--sea);border:1px solid var(--sea);background:var(--white)}
+button:hover{box-shadow:0 0 0 2px var(--sea)}
+main>section{padding-block:32px;border-bottom:1px solid var(--rule)}
+main>section:last-child{border:0}
+.intro{max-width:51rem;font-size:1.06rem;margin-bottom:20px}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;margin:0 0 20px;padding:0}
+.panel,.triptych>li,.case{padding:22px;border:1px solid var(--rule);border-radius:12px;background:var(--white);break-inside:avoid}
+.triptych>li>span{display:grid;place-items:center;width:36px;height:36px;margin-bottom:14px;color:var(--sea);border-radius:50%;background:var(--mist);font-weight:750}
+.triptych h3,.case h3{margin-bottom:8px}
+.box{background:var(--mist);border-left:4px solid var(--sea);padding:16px 19px;margin-top:16px;border-radius:0 7px 7px 0;break-inside:avoid}
+.care{background:var(--warm);border-color:var(--rust)}
+.box strong{color:var(--sea)}
+.care strong{color:var(--rust)}
+.clue{margin-top:18px;font-size:.93rem;color:var(--muted)}
+.box+.actions{margin-top:18px}
+.atlas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+figure{margin:0}
+figure.panel{padding:0;overflow:hidden}
+figure svg{display:block;width:100%;height:auto;background:#e1f2ed;color:var(--ink);fill:none;stroke:currentColor;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round}
+figure:nth-child(2) svg,figure:nth-child(3) svg{background:#e6eef5}
+figcaption{padding:20px}
+figcaption h3{margin-bottom:8px}
+figcaption p:last-child{padding-top:10px;border-top:1px solid var(--rule);font-size:.95rem}
+figcaption strong{color:var(--sea)}
+.round{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;margin-bottom:15px}
+progress{width:100%;height:12px;accent-color:var(--sea)}
+.quiz .case{margin-bottom:10px}
+.quiz .case>ol{margin:14px 0;list-style-type:upper-alpha}
+.quiz .case>ol li{margin-bottom:8px}
+.quiz .case>ol li::marker{font-weight:bold;color:var(--sea)}
+.quiz .case>p{max-width:56rem}
+.quiz .case .answer{background:var(--mist);color:var(--ink);padding:15px;border-radius:6px;border-left:3px solid var(--sea)}
+.js .case>ol{list-style:none;margin:18px 0;padding:0}
+.choice{background:var(--paper);border:1px solid var(--rule);color:var(--ink);display:flex;gap:12px;text-align:left;width:100%;justify-content:flex-start;font-weight:500}
+.choice span:first-child{color:var(--sea);font-weight:750}
+.choice[disabled]{opacity:1;cursor:default;box-shadow:none}
+.choice.chosen{border:2px solid var(--ink)}
+.choice.right{background:var(--mist);border:2px solid var(--sea)}
+.choice.chosen:not(.right){background:var(--warm);border:2px solid var(--rust)}
+.quiz .answer strong{display:block;margin-bottom:4px}
+#final{padding:20px 0}
+#final h3{font:normal 1.6rem/1.3 Georgia,serif;margin-bottom:10px}
+#final li{margin:6px 0}
+#continue{margin-left:auto}
+#links li{margin:9px 0;break-inside:avoid}
+#links a{overflow-wrap:anywhere}
+footer .wrap{padding-block:25px;font-size:.94rem;color:#dedfe8}
+footer a{font-weight:bold}
+[hidden]{display:none!important}
+@media(max-width:760px){
+main,.wrap{padding-inline:18px}
+header .wrap{padding-block:14px 22px}
+header p,.intro{font-size:1rem}
+nav{gap:8px}nav a{font-size:.91rem;padding:9px 12px}
+.triptych,.atlas{grid-template-columns:1fr;gap:12px}
+.triptych>li,.panel,.case,figcaption{padding:16px}
+.triptych>li>span{float:left;width:28px;height:28px;margin:0 10px 2px 0}
+.triptych h3{padding-top:2px}
+.triptych p{clear:both}
+main>section{padding-block:26px}
+button{padding:10px 12px}
+.actions{gap:10px}
+.actions button:not(.choice){flex:1}
+}
+@media(max-width:390px){#continue{margin-left:0;min-width:100%}nav a{flex:1;text-align:center}}
+@page{size:A4;margin:14mm}
+@media print{
+body{font:10.5pt/1.34 Arial,sans-serif;color:black;background:white}
+header,footer{background:white;color:black}
+main,.wrap,header .wrap,footer .wrap{padding:0;max-width:none}
+header .head,nav,button,.actions,.round,#final,.skip,footer{display:none!important}
+header h1{font-size:23pt;margin:0 0 3mm}
+header p,.intro{font-size:11pt;color:black}
+main>section{padding:5mm 0 0;border:0}
+h2{font-size:19pt}h3{font-size:12pt}.tag{font-size:9pt}
+#atlas,#simulador,#links{break-before:page}
+.triptych{display:block}
+.triptych>li,.panel,.case,figcaption{padding:3mm}
+.triptych>li{margin-top:3mm}.triptych>li>span{float:left;width:6mm;height:6mm;margin:0 3mm 1mm 0}
+.atlas{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+figure.panel{overflow:visible}
+figure svg{max-height:28mm}
+figcaption p:last-child,.clue{font-size:9.5pt}
+.box{padding:3mm;margin-top:3mm}
+.case[hidden],.answer[hidden]{display:block!important}
+.quiz .case{padding:2.5mm 3mm;margin:0 0 3mm}
+.quiz .case>ol{display:block;list-style:upper-alpha;padding-left:5mm;margin:2mm 0}
+.quiz .case>ol li{margin-bottom:1mm}
+.quiz .case .choice,.quiz .case .choice[disabled]{display:inline!important;background:white;color:black;border:0;font:inherit;padding:0;min-height:0;box-shadow:none}
+.choice span:first-child,.quiz .answer .result,.quiz #summary{display:none!important}
+.quiz .case .answer{padding:2mm 3mm;font-size:9.5pt}
+.quiz .case:nth-child(4){break-before:page}
+#links a{color:black}
+#links a::after{content:"  " attr(href);color:#394e5b;font-size:8.5pt;overflow-wrap:anywhere}
+a{color:black}
+}
+</style>
+<link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/egide/oficina.html">
+</head>
+<body>
+<a href="#uti" class="skip">Ir para a orientação de proteção</a>
+<header>
+<div class="wrap">
+<div class="head"><a href="index.html">← Observatório ÉGIDE 360X</a><span class="tag">Realmetaverso · Oficina</span></div>
+<h1>Uma pausa antes do Pix</h1>
+<p>Um telefonema sobre alguém internado pode deixar qualquer família assustada. Treine como conferir a informação e pedir ajuda com segurança.</p>
+<nav aria-label="Módulos da oficina">
+<a href="#uti">01 &nbsp; UTI</a><a href="#atlas">02 &nbsp; Atlas social</a><a href="#simulador">03 &nbsp; Simulador</a><a href="#links">Fontes</a>
+</nav>
+</div>
+</header>
+<main>
+<section id="uti" aria-labelledby="titulo-uti">
+<div class="tag">01 &nbsp; • &nbsp; Cartão para famílias e equipes</div>
+<h2 id="titulo-uti">Pediram dinheiro para liberar um exame na UTI?</h2>
+<p class="intro">Uma pessoa pode saber o nome do paciente e ainda assim estar se passando pelo hospital. Se o pedido chegou por telefone ou mensagem, siga estes três passos.</p>
+<ol class="triptych">
+<li><span aria-hidden="true">1</span><h3>Interrompa o contato</h3><p>Desligue e não faça a transferência. Não abra links, instale aplicativos ou informe senhas, códigos, documentos e dados de saúde.</p></li>
+<li><span aria-hidden="true">2</span><h3>Confirme com o hospital</h3><p>Procure a equipe presencialmente ou telefone para o número que consta no site oficial ou no material recebido na admissão. Evite o número enviado na cobrança.</p></li>
+<li><span aria-hidden="true">3</span><h3>Divida a preocupação</h3><p>Chame uma pessoa de confiança e avise o hospital da tentativa. Preserve em privado mensagens e comprovantes já recebidos. Não os publique em grupos.</p></li>
+</ol>
+<p><strong>O atendimento pelo SUS é gratuito.</strong> Em hospital particular, confirme qualquer questão financeira diretamente com o setor responsável. Uma preocupação sobre o estado do paciente deve ser comunicada de imediato à equipe assistencial. <a href="#hospital">Orientações hospitalares</a>.</p>
+<div class="box care"><p><strong>Já fez o Pix?</strong> Conteste imediatamente a transação no aplicativo oficial do banco para solicitar o Mecanismo Especial de Devolução (MED). Se precisar, procure o canal oficial da instituição. A recuperação do dinheiro depende da análise e dos recursos disponíveis. <a href="#pix">Banco Central</a>.</p></div>
+<div class="box"><p><strong>Frase para ensaiar com a família</strong></p><p>“Vou desligar e falar diretamente com a equipe do hospital. Não autorizo pagamentos por esta ligação.”</p></div>
+<p class="clue">Em perigo imediato, procure um local seguro e acione a emergência policial. No Brasil, ligue <strong>190</strong>. No exterior, use o serviço de emergência local. <a href="#urgencia">Quando ligar</a>.</p>
+<div class="actions"><button id="print" class="secondary" type="button" hidden>Imprimir oficina e gabarito</button><a href="#simulador">Praticar em seis situações</a></div>
+</section>
+<section id="atlas" aria-labelledby="titulo-atlas">
+<div class="tag">02 &nbsp; • &nbsp; Atlas ilustrado</div>
+<h2 id="titulo-atlas">O que muda na rotina de uma comunidade?</h2>
+<p class="intro">Quatro caminhos possíveis entre fraude, exploração, violência e acesso a serviços. As setas descrevem hipóteses para discussão. Uma interrupção ou um pedido de ajuda, isoladamente, não demonstra crime organizado nem identifica responsáveis.</p>
+<div class="atlas">
+<figure class="panel">
+<svg viewBox="0 0 400 120" role="img" aria-label="Uma ligação que exige pagamento pode causar perda de dinheiro e atrasar a compra de itens essenciais.">
+<g transform="translate(41 19)"><rect width="46" height="82" rx="9"/><path d="M16 8h14M20 73h6M23 23V44m0 10v1" stroke="#006960"/><path d="M55 23q15 16 0 32M64 15q20 23 0 48"/></g>
+<g stroke="#006960"><path d="M130 60h43l-9-9m9 9-9 9M245 60h37l-9-9m9 9-9 9"/></g>
+<g transform="translate(210 60)"><circle r="25" fill="#fff"/><path d="M-8 7q15 8 15-1t-8-8q-8 0-8-7t16-1M0-15v30"/><path d="M-19-35v-9m-7 7 7 7 7-7" stroke="#824211"/></g>
+<g transform="translate(301 22)"><path d="M0 23h63l-5 50H5ZM15 22v-7a16 16 0 0 1 32 0v7"/><path d="M32 36v23M20 48h24" stroke="#006960"/></g>
+</svg>
+<figcaption><h3>Fraude e orçamento familiar</h3><p>Uma cobrança falsa pode comprometer o dinheiro reservado para transporte, alimentação ou medicamentos. A culpa pela fraude é de quem a pratica.</p><p><strong>Como acolher</strong> &nbsp; Ajude a pessoa a contatar o banco sem constrangê-la. <a href="#pix">Ver orientação</a>.</p></figcaption>
+</figure>
+<figure class="panel">
+<svg viewBox="0 0 400 120" role="img" aria-label="Uma oferta de trabalho enganosa pode levar à perda de autonomia. Uma rede de apoio pode ajudar a pessoa.">
+<g transform="translate(31 30)"><rect x="0" y="9" width="74" height="50" rx="6"/><path d="M22 8V0h30v8M1 25q36 17 72 0M37 30v12"/></g>
+<path d="M123 60h40l-9-9m9 9-9 9M236 60h41l-9-9m9 9-9 9" stroke="#006960"/>
+<g transform="translate(201 57)"><rect x="-22" y="-5" width="44" height="36" rx="5" fill="#fff"/><path d="M-13-5v-12a13 13 0 0 1 26 0v12M0 7v11" stroke="#824211"/></g>
+<g transform="translate(332 58)"><circle r="35"/><circle r="17"/><path d="M-24-24l11 11M13 13l11 11M-24 24l11-11M13-13l11-11" stroke="#006960" stroke-width="9"/></g>
+</svg>
+<figcaption><h3>Trabalho e liberdade</h3><p>Promessas de emprego no exterior podem ocultar exploração. A INTERPOL relata que algumas pessoas são forçadas a aplicar fraudes. A participação aparente exige cautela.</p><p><strong>Como acolher</strong> &nbsp; Ofereça apoio seguro e evite confrontar terceiros. <a href="#trabalho">Consultar canais</a>.</p></figcaption>
+</figure>
+<figure class="panel">
+<svg viewBox="0 0 400 120" role="img" aria-label="Uma barreira de circulação pode interromper o acesso à escola. A escola pode oferecer uma oportunidade para retomar a aprendizagem.">
+<g transform="translate(25 34)"><path d="M0 24l32-24 32 24M8 20v34h48V20M25 54V33h14v21"/></g>
+<path d="M107 60h42m74 0h39l-9-9m9 9-9 9" stroke="#006960" stroke-dasharray="6 7"/>
+<g transform="translate(156 36)" stroke="#824211"><path d="M0 0h51v25H0ZM8 25v25M43 25v25M0 13L13 0M9 25L34 0M30 25L51 4"/></g>
+<g transform="translate(281 33)"><path d="M0 4q21-11 42 4 21-15 42-4v50q-21-11-42 3-21-14-42-3ZM42 8v49" fill="#fff"/><path d="M10 17q8-3 22 3m-22 9q8-3 22 3m20-12q12-6 22-3m-22 15q12-6 22-3" stroke="#006960"/></g>
+</svg>
+<figcaption><h3>Escola e convivência</h3><p>Quando a violência armada restringe os deslocamentos, aulas e encontros podem ser interrompidos. Uma falta escolar pode ter muitas explicações.</p><p><strong>Como acolher</strong> &nbsp; Combine uma oportunidade de reposição com a escola, sem exigir um relato da criança. <a href="#infancia">Ler estudo</a>.</p></figcaption>
+</figure>
+<figure class="panel">
+<svg viewBox="0 0 400 120" role="img" aria-label="Uma interrupção pode fazer uma família perder uma consulta. O serviço de saúde pode oferecer remarcação.">
+<g transform="translate(30 25)"><rect width="70" height="64" y="6" rx="8"/><path d="M17 0v14M53 0v14M0 23h70"/><path d="M24 36l22 22M46 36L24 58" stroke="#824211"/></g>
+<path d="M118 60h39l-9-9m9 9-9 9M243 60h39l-9-9m9 9-9 9" stroke="#006960"/>
+<g transform="translate(200 60)"><circle r="28" fill="#fff"/><path d="M0-16V0l12 9"/></g>
+<g transform="translate(302 27)"><path d="M0 65h65M5 65V0h55v65M23 65V45h19v20"/><path d="M32 10v22M21 21h22" stroke="#006960" stroke-width="6"/></g>
+</svg>
+<figcaption><h3>Saúde e continuidade</h3><p>O medo e a interrupção de serviços podem adiar consultas e vacinação. Um estudo local do UNICEF e da Redes da Maré documentou barreiras de acesso à saúde infantil.</p><p><strong>Como acolher</strong> &nbsp; Verifique com a unidade como retomar o cuidado. Os achados locais não podem ser generalizados. <a href="#infancia">Ver fonte</a>.</p></figcaption>
+</figure>
+</div>
+</section>
+<section id="simulador" aria-labelledby="titulo-quiz">
+<div class="tag">03 &nbsp; • &nbsp; Simulador para escolas e famílias</div>
+<h2 id="titulo-quiz">Qual seria o próximo passo?</h2>
+<p class="intro">Seis histórias inventadas. Escolha uma resposta por vez e converse sobre o motivo. Você pode pular qualquer situação. Ninguém precisa contar uma experiência pessoal. As respostas ficam apenas na memória desta página.</p>
+<noscript><p>Com o JavaScript desativado, leia as alternativas e cubra o gabarito até terminar cada pergunta.</p></noscript>
+<div class="round" id="round" hidden><progress max="6" value="0" id="bar" aria-label="Situações concluídas"></progress><span id="count" class="tag"></span></div>
+<div class="quiz" id="quiz">
+<article class="case" data-correct="1">
+<h3 tabindex="-1">1. A ligação da UTI</h3>
+<p>Uma pessoa cita o nome de alguém internado e diz que é preciso pagar um exame em cinco minutos. O que você faz?</p>
+<ol><li>Peço que a pessoa confirme o número do leito e pago se ela acertar.</li><li>Desligo e procuro a equipe pelo contato oficial que obtive no hospital.</li><li>Peço ao grupo da família que pague por mim.</li></ol>
+<p class="answer"><strong class="result"></strong><b>Resposta B.</b> Conhecer detalhes não comprova a identidade de quem liga. Confira por um canal independente e evite compartilhar dados do paciente. <a href="#hospital">Fonte hospitalar</a>.</p>
+</article>
+<article class="case" data-correct="0">
+<h3 tabindex="-1">2. O pagamento já saiu</h3>
+<p>Uma pessoa da família fez um Pix e percebe que a cobrança pode ser falsa. O que fazer primeiro?</p>
+<ol><li>Contestar imediatamente no aplicativo oficial do banco.</li><li>Esperar a próxima fatura para decidir.</li><li>Pagar uma taxa a quem promete recuperar o valor.</li></ol>
+<p class="answer"><strong class="result"></strong><b>Resposta A.</b> A contestação permite pedir a análise pelo MED. A devolução é incerta. Apoie a pessoa sem culpá-la e preserve os comprovantes em privado. <a href="#pix">Banco Central</a>.</p>
+</article>
+<article class="case" data-correct="2">
+<h3 tabindex="-1">3. Uma vaga fora do país</h3>
+<p>Um anúncio promete viagem paga e exige a entrega de documentos antes de mostrar o contrato. Qual é a atitude mais segura?</p>
+<ol><li>Encaminhar a oferta aos colegas antes de conferir.</li><li>Viajar e ler o contrato na chegada.</li><li>Parar, conversar com alguém de confiança e verificar a empresa e as condições por meios independentes.</li></ol>
+<p class="answer"><strong class="result"></strong><b>Resposta C.</b> Não entregue documentos às pressas. Se você for menor de idade, peça auxílio a um adulto de confiança. No Brasil, o Disque 100 recebe comunicações de possíveis violações de direitos humanos. <a href="#trabalho">Ver orientações</a>.</p>
+</article>
+<article class="case" data-correct="1">
+<h3 tabindex="-1">4. A colega que faltou</h3>
+<p>Uma colega perdeu aulas e parece preocupada. Qual seria uma forma respeitosa de ajudar?</p>
+<ol><li>Publicar o endereço dela no grupo para perguntar o que aconteceu.</li><li>Oferecer ajuda com as atividades e indicar um adulto de confiança na escola.</li><li>Exigir que ela explique o motivo diante da turma.</li></ol>
+<p class="answer"><strong class="result"></strong><b>Resposta B.</b> A ausência tem várias explicações possíveis. Acolher sem expor a pessoa facilita a retomada das atividades. <a href="#atlas">Rever o atlas</a>.</p>
+</article>
+<article class="case" data-correct="2">
+<h3 tabindex="-1">5. Uma ameaça em andamento</h3>
+<p>Você percebe uma situação de perigo imediato. Qual é a prioridade?</p>
+<ol><li>Chegar perto para filmar e descobrir os envolvidos.</li><li>Aguardar o resultado deste exercício.</li><li>Procurar segurança e acionar a emergência local. No Brasil, 190 para emergência policial.</li></ol>
+<p class="answer"><strong class="result"></strong><b>Resposta C.</b> Não confronte terceiros nem se arrisque para obter provas. Crianças devem procurar um adulto seguro para ajudá-las sempre que possível. <a href="#urgencia">Orientação de emergência</a>.</p>
+</article>
+<article class="case" data-correct="0">
+<h3 tabindex="-1">6. A interpretação de um número</h3>
+<p>Durante uma campanha educativa, os pedidos de orientação passaram de 10 para 20. O que esses números demonstram?</p>
+<ol><li>Houve mais pedidos. É preciso conferir a cobertura do serviço e o efeito da campanha.</li><li>O número de vítimas necessariamente dobrou.</li><li>O dado identifica quem cometeu um crime.</li></ol>
+<p class="answer"><strong class="result"></strong><b>Resposta A.</b> A campanha pode ter facilitado a procura por ajuda. Contagens de pedidos, pessoas atendidas e violações confirmadas medem coisas diferentes. O exemplo é fictício.</p>
+</article>
+</div>
+<div id="final" hidden><h3 id="finishTitle" tabindex="-1">Fim da rodada</h3><p id="summary"></p><ol id="review"></ol><p>Para encerrar a conversa, combinem como localizar o telefone oficial do hospital ou da escola sem usar o número de uma mensagem recebida.</p></div>
+<div id="actions" class="actions" hidden><button id="restart" class="secondary" type="button">Recomeçar</button><button id="skip" class="secondary" type="button">Pular situação</button><button id="continue" type="button" hidden>Próxima situação</button></div>
+</section>
+<section id="links" aria-labelledby="titulo-fontes">
+<div class="tag">Referências para consulta</div>
+<h2 id="titulo-fontes">Fontes e canais de orientação</h2>
+<p class="intro">A oficina funciona sem internet. Os links abaixo abrem páginas externas quando você os seleciona.</p>
+<ol>
+<li id="hospital"><a href="https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-centro-oeste/humap-ufms/comunicacao/noticias/humap-ufms-alerta-sobre-golpes-e-reforca-gratuidade-do-sus">HU Brasil · Como reconhecer cobranças falsas em nome de hospitais</a>.</li>
+<li><a href="https://www.pmerechim.rs.gov.br/noticia/21673/nota-oficial-do-hospital-santa-terezinha-sobre-tentativa-de-golpe">Hospital Santa Terezinha · Alerta sobre tentativa de golpe a familiares de pacientes internados</a>.</li>
+<li id="pix"><a href="https://www.bcb.gov.br/estabilidadefinanceira/pix-seguranca">Banco Central do Brasil · Segurança no Pix e Mecanismo Especial de Devolução</a>.</li>
+<li id="trabalho"><a href="https://www.gov.br/mj/pt-br/assuntos/noticias/dia-contra-o-trafico-de-pessoas-reforca-importancia-da-prevencao-e-da-informacao/">Portal do governo federal · Prevenção ao tráfico de pessoas e Disque 100</a>.</li>
+<li><a href="https://www.interpol.int/en/News-and-Events/News/2026/INTERPOL-report-warns-of-increasingly-sophisticated-global-financial-fraud-threat">INTERPOL · Fraude financeira e exploração de pessoas, em inglês</a>.</li>
+<li id="infancia"><a href="https://www.unicef.org/brazil/innocenti/comunicados-de-imprensa/vacinacao-infantil-cai-90-em-dias-de-operacoes-policiais-na-mare-revela-estudo-do-unicef-e-redes-da-mare">UNICEF e Redes da Maré · Estudo local sobre violência armada e acesso à vacinação</a>.</li>
+<li><a href="https://www.unicef.org/brazil/media/33696/file/Educa%C3%A7%C3%A3o-Sob-Cerco-Relatorio2-GENI-UNICEF-Caracterizacao-FINAL.pdf">UNICEF e GENI · Educação sob cerco, relatório em PDF</a>.</li>
+<li id="urgencia"><a href="https://www.pmpr.pr.gov.br/servicos/Seguranca/Emergencia/Acionar-emergencia-policial-190-4EoVn5on">Polícia Militar do Paraná · Emergência policial 190 no Brasil</a>.</li>
+</ol>
+<p class="clue">Edição educativa de 01/01/2027 com assistência de IA. Os desenhos e as situações são ilustrativos. Esta página não recebe denúncias, não faz atendimento médico e não envia respostas. A consulta dos canais externos depende de acesso à internet.</p>
+</section>
+</main>
+<footer><div class="wrap"><a href="index.html">Voltar ao Observatório ÉGIDE 360X</a> &nbsp; · &nbsp; Realmetaverso</div></footer>
+<script>
+(function(){
+'use strict';
+const byId=id=>document.getElementById(id);
+const quiz=byId('quiz'), cards=Array.from(quiz.querySelectorAll('.case'));
+const restart=byId('restart'), advance=byId('continue'), skip=byId('skip');
+const letters='ABC';
+let current=0, answers=[];
+function question(focus){
+  const done=current===cards.length;
+  cards.forEach((card,i)=>{card.hidden=i!==current;});
+  byId('bar').value=current;
+  byId('count').textContent=done?'Fim da rodada':(current+1)+' de '+cards.length;
+  advance.hidden=true;
+  skip.hidden=done;
+  byId('final').hidden=!done;
+  if(done){
+    const answered=answers.filter(n=>n!==null).length;
+    byId('summary').textContent='Situações respondidas nesta rodada — '+answered+' de '+cards.length+'. Reveja os temas e converse em grupo sobre as alternativas.';
+    byId('review').replaceChildren();
+    cards.forEach((card,i)=>{
+      const li=document.createElement('li');
+      li.textContent=card.querySelector('h3').textContent.replace(/^\d+\. /,'')+' • '+(answers[i]===null?'Pulada.':'Você escolheu '+letters[answers[i]]+'.')+' Resposta '+letters[Number(card.dataset.correct)]+'.';
+      byId('review').appendChild(li);
+    });
+    if(focus)byId('finishTitle').focus();
+  }else if(focus)cards[current].querySelector('h3').focus();
+}
+function next(){current+=1;question(true);}
+function reset(focus){
+  answers=[];current=0;
+  byId('summary').textContent='';byId('review').replaceChildren();
+  cards.forEach(card=>{
+    card.querySelector('.answer').hidden=true;
+    card.querySelector('.result').textContent='';
+    card.querySelectorAll('button').forEach(btn=>{btn.className='choice';btn.disabled=false;});
+  });
+  question(focus);
+}
+cards.forEach((card,i)=>{
+  const info=card.querySelector('.answer');
+  info.tabIndex=-1;
+  const key=Number(card.dataset.correct);
+  card.querySelectorAll('ol li').forEach((li,n)=>{
+    const btn=document.createElement('button'), letter=document.createElement('span'), msg=document.createElement('span');
+    letter.textContent=letters[n]+'.';msg.textContent=li.textContent;
+    btn.type='button';btn.className='choice';btn.append(letter,msg);li.replaceChildren(btn);
+    btn.addEventListener('click',()=>{
+      if(current!==i||answers.length!==i)return;
+      answers.push(n);btn.classList.add('chosen');
+      card.querySelectorAll('button').forEach((button,j)=>{button.disabled=true;if(key===j)button.classList.add('right');});
+      info.querySelector('.result').textContent=n===key?'Você escolheu a alternativa indicada.':'Você escolheu '+letters[n]+'. Vamos conferir a indicação.';
+      info.hidden=false;
+      skip.hidden=true;
+      advance.textContent=current===cards.length-1?'Concluir rodada':'Próxima situação';
+      advance.hidden=false;
+      byId('bar').value=current+1;
+      info.focus();
+    });
+  });
+});
+advance.addEventListener('click',()=>{if(answers.length===current+1)next();});
+skip.addEventListener('click',()=>{if(current<cards.length&&answers.length===current){answers.push(null);next();}});
+restart.addEventListener('click',()=>reset(true));
+byId('print').addEventListener('click',()=>window.print());
+['print','actions','round'].forEach(id=>{byId(id).hidden=false;});
+quiz.classList.add('js');
+reset(false);
+})();
+</script>
+</body>
+</html>

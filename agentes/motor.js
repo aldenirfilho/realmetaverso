@@ -1,7 +1,7 @@
 /* Motor local compartilhado pelo site, pelos perfis do Codex e pela verificação no GitHub. */
 (function (root) {
   'use strict';
-  const arquivos = ['paradoxos', 'oficinas', 'secoes', 'frentes', 'ideias',
+  const arquivos = ['paradoxos', 'oficinas', 'egide', 'secoes', 'frentes', 'ideias',
     'ensaios-01-33', 'ensaios-34-61', 'ensaios-62-81', 'contraprovas'];
   const origem = 'https://aldenirfilho.github.io/realmetaverso/';
   const romano = ['','I','II','III','IV','V','VI','VII','VIII','IX'];
@@ -59,6 +59,7 @@
     }
     for (const o of dados.oficinas) add({...o, grupo:'Oficinas', id:'oficina-' + o.volume});
     for (const f of dados.frentes) add(f);
+    for (const p of dados.egide) add({...p,grupo:'ÉGIDE 360X'});
     for (const s of dados.secoes) add({...s, grupo:'Seções'});
     for (const r of rede.agentes) add({...r, grupo:'Rede de Restauração', id:'rede-'+r.id,
       fonte:'paradoxos/equilibrio/#agentes', acao:r.tarefa, indicador:r.entrega});
@@ -103,6 +104,7 @@
   }
 
   function instrucao(index, p, lente) {
+    if(p.grupo==='ÉGIDE 360X') return p.texto+'\n\nPainel de referência para leitura humana · '+origem+p.fonte;
     const grupo = p.n ? equipe(index,p,lente) : [p];
     const tarefas = grupo.map((g,i) => {
       if (i && g.grupo === 'Oficinas') return 'Oficina relacionada, com outro recorte do volume — ' + g.nome + '. ' +
@@ -181,7 +183,7 @@
   function toml(index,p,lente) {
     // Textos do livro são dados citados. Cada perfil tem escopo de análise, sem configuração de permissões.
     return 'name = "rmv_' + p.id.replaceAll('-', '_') + '"\n' +
-      'description = ' + JSON.stringify((p.grupo+' · '+p.nome).slice(0,195)) + '\n' +
+      'description = ' + JSON.stringify(p.descricao && p.grupo==='ÉGIDE 360X' ? p.descricao : (p.grupo+' · '+p.nome).slice(0,195)) + '\n' +
       'developer_instructions = ' + JSON.stringify(instrucao(index,p,lente)) + '\n';
   }
   const api={arquivos,origem,romano,norm,montar,equipe,instrucao,ficha,comparar,padronizar,exemplo,toml};

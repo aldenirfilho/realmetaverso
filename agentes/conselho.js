@@ -283,7 +283,7 @@
     $('grupo').value='';
     $('volume').innerHTML=opt('','Todos os volumes')+dados.oficinas.map(o=>opt(o.volume,M.romano[o.volume]+' · '+o.titulo)).join('');
     $('frente').innerHTML=opt('','Todas as frentes')+dados.frentes.map((f,i)=>opt(i+1,f.nome)).join('');
-    $('resumo').textContent=items.length+' perfis disponíveis. São '+dados.paradoxos.length+' paradoxos dos livros, '+dados.contraprovas.length+' contraprovas, '+dados.oficinas.length+' oficinas, '+dados.secoes.length+' seções, '+dados.frentes.length+' frentes da Arca, '+window.REDE_360X.agentes.length+' revisores da Rede e '+dados.ideias.length+' agentes de leitura.';
+    $('resumo').textContent=items.length+' perfis disponíveis, incluindo '+dados.egide.length+' da ÉGIDE 360X. As demais famílias incluem '+dados.paradoxos.length+' paradoxos dos livros, '+dados.contraprovas.length+' contraprovas, '+dados.oficinas.length+' oficinas, '+dados.secoes.length+' seções, '+dados.frentes.length+' frentes da Arca, '+window.REDE_360X.agentes.length+' revisores da Rede e '+dados.ideias.length+' agentes de leitura.';
     $('painel').hidden=true;
     $('grupo').onchange=()=>listar();
     $('frente').onchange=$('volume').onchange=()=>listar();
