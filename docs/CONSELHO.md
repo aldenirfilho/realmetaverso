@@ -48,9 +48,9 @@ O Legado 360° permite revisar [a reserva familiar](../legado-360/#simulador), [
 | Casos suplementares da Rede | 3 | Testar composição de grupos, interrupção digital e consumo de energia |
 | Oficinas | 9 | Organizar um exercício de cada volume com responsável e etapas |
 | Arca | 6 | Conferir o problema do ponto de vista de uma frente de trabalho |
-| Seções em português | 99 | Traduzir a pergunta de cada página em tarefa de revisão |
+| Seções em português | 105 | Traduzir a pergunta de cada página em tarefa de revisão |
 | Rede de Restauração | 12 | Reutilizar os revisores existentes, seis por caso |
-| Leituras | 877 | Consultar Atos, artigos, conceitos, Legislação, Essências, guildas e outras ideias individualmente |
+| Leituras | 878 | Consultar Atos, artigos, conceitos, Legislação, Essências, guildas e outras ideias individualmente |
 
 As fichas 32 e 48 usam as tábuas dos volumes. Nos cinco primeiros volumes, a ordem do texto fornece a numeração. As contraprovas 82 a 84 ficam separadas dos 81 paradoxos. A associação entre cada caso, seu Ato e sua frente é uma proposta de leitura. A seleção de um estudo de caso tem prioridade sobre coincidências de vocabulário. As Essências são escolhas narrativas voluntárias. Não atribua habilidades ou direitos a uma pessoa com base em signos, números ou outros símbolos.
 
