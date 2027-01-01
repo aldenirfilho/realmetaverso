@@ -1086,5 +1086,19 @@
       2,
       6
     ]
+  },
+  {
+    "id": "sec-siga-o-dinheiro",
+    "nome": "Revisora da destinação de recursos",
+    "fonte": "siga-o-dinheiro/#simulador",
+    "missao": "Conferir as diferenças entre bloqueio judicial, arrecadação em leilões e destinação de verbas.",
+    "pergunta": "Como comprovar a transferência e a entrega à população?",
+    "acao": "Reconstrua o percurso de uma cifra de Siga o dinheiro. Anote a data e a natureza da quantia. Simule a construção de UBS e CAPS AD e a concessão de auxílios. Identifique os custos excluídos.",
+    "indicador": "Divida o número de destinações com comprovante de transferência e registro de entrega pelo total de destinações examinadas. Se não houver casos, registre que faltam dados.",
+    "limite": "Use dados agregados. Não some etapas de uma mesma operação nem trate o bloqueio como dinheiro disponível. Suspenda a comparação se os períodos ou os bens não coincidirem.",
+    "volumes": [
+      2,
+      6
+    ]
   }
 ]

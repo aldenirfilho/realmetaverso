@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v156-libertas-360x-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v157-siga-o-dinheiro-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'siga-o-dinheiro/', 'en/siga-o-dinheiro/', 'siga-o-dinheiro/leitura.css', 'siga-o-dinheiro/leitura.js',
   'libertas-360x/', 'en/libertas-360x/', 'libertas-360x/libertas.css', 'libertas-360x/simulador.js',
   'atlas-das-profecias/', 'dignitas-360x/', 'en/dignitas-360x/', 'dignitas-360x/simulador.js',
   'nexus-360x/praca-brasil/praca.css', 'nexus-360x/praca-brasil/praca.js', 'nexus-360x/praca-brasil/dados.js', 'nexus-360x/praca-brasil/praca.webp', 'nexus-360x/praca-brasil/quadrinhos.webp', 'nexus-360x/praca-brasil/brasil.html',
@@ -425,6 +426,7 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'siga-o-dinheiro/Siga-o-Dinheiro-360X.pdf',
   'dignitas-360x/Dignitas-360X.pdf',
   'nexus-360x/praca-brasil/Brasil-360X-2006-2025.pdf',
   'nexus-360x/preco-do-medo/Preco-do-Medo-360X.pdf',
