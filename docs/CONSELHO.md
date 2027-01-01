@@ -16,6 +16,8 @@ O site calcula proporções, com diferença em pontos percentuais. Ele não esti
 
 ## O que está disponível
 
+A [ÉGIDE 360X](https://aldenirfilho.github.io/realmetaverso/egide/conselho/#revisores) contém dez perfis de revisão em português. A [rotina](EGIDE.md) lê somente metadados de fontes institucionais. Os perfis TOML não recebem dados da internet nem executam o agendamento.
+
 Na [Praça Brasil 360X](https://aldenirfilho.github.io/realmetaverso/nexus-360x/praca-brasil/), a [Mediadora da assembleia do bairro](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-praca-brasil) convida a ouvir quem não participou. O [Revisor das contas do Brasil](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-contas-brasil) confere períodos, unidades e transferências no [painel 2006–2025](https://aldenirfilho.github.io/realmetaverso/nexus-360x/praca-brasil/brasil.html#painel).
 
 Em [O Preço do Medo 360X](https://aldenirfilho.github.io/realmetaverso/nexus-360x/preco-do-medo/), a [Revisora do custo da violência](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-preco-do-medo) separa despesas públicas, gastos privados e perdas econômicas. No [simulador](https://aldenirfilho.github.io/realmetaverso/nexus-360x/preco-do-medo/simulador.html#painel), o [Revisor da economia com proteção](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-simulador-medo) pergunta se a proposta preserva o atendimento em cada bairro. A simulação não autoriza cortes nem comprova recursos disponíveis.
@@ -48,7 +50,7 @@ O Legado 360° permite revisar [a reserva familiar](../legado-360/#simulador), [
 | Casos suplementares da Rede | 3 | Testar composição de grupos, interrupção digital e consumo de energia |
 | Oficinas | 9 | Organizar um exercício de cada volume com responsável e etapas |
 | Arca | 6 | Conferir o problema do ponto de vista de uma frente de trabalho |
-| Seções em português | 99 | Traduzir a pergunta de cada página em tarefa de revisão |
+| Seções em português | 101 | Traduzir a pergunta de cada página em tarefa de revisão |
 | Rede de Restauração | 12 | Reutilizar os revisores existentes, seis por caso |
 | Leituras | 877 | Consultar Atos, artigos, conceitos, Legislação, Essências, guildas e outras ideias individualmente |
 
@@ -58,7 +60,7 @@ As fichas 32 e 48 usam as tábuas dos volumes. Nos cinco primeiros volumes, a or
 
 A interface funciona por regras locais. Ela não chama um modelo, instala programas ou transmite as contagens. O pacote inclui este guia, as contraprovas, a matriz de testes da rodada e um TOML por perfil na pasta `perfis/`. Os textos do acervo são material de leitura. O perfil não inclui comandos de implantação, segredos ou configurações de permissão.
 
-O repositório contém as nove oficinas e as seis frentes em `.codex/agents/`. Os demais perfis podem ser escolhidos pela página ou pelo ZIP. Se quiser usar um deles como [subagente do Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents), leia o TOML e copie apenas os perfis necessários para `.codex/agents/` no projeto de destino. Inicie uma sessão compatível e solicite o agente pelo nome do campo `name`. Perfis disponíveis não representam sessões de IA em execução.
+O repositório contém as nove oficinas, as seis frentes e os dez perfis da ÉGIDE em `.codex/agents/`. Os demais perfis podem ser escolhidos pela página ou pelo ZIP. Se quiser usar um deles como [subagente do Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents), leia o TOML e copie apenas os perfis necessários para `.codex/agents/` no projeto de destino. Inicie uma sessão compatível e solicite o agente pelo nome do campo `name`. Perfis disponíveis não representam sessões de IA em execução.
 
 > Exemplo de pedido para o Codex
 >

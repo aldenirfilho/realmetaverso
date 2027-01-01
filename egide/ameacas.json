@@ -1,0 +1,293 @@
+{
+  "titulo": "ÉGIDE 360X · Matriz de ameaças",
+  "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
+  "data": "2027-01-01",
+  "metodo": "Nota editorial = probabilidade (1–5) × impacto (1–5). Sem base estatística.",
+  "ameacas": [
+    {
+      "id": "A01",
+      "baluarte": "antigolpe",
+      "probabilidade": 4,
+      "impacto": 5,
+      "nota": 20,
+      "pt": {
+        "nome": "Golpes em nome do 360X",
+        "ataque": "Alguém cobra por título, XP, amuleto, curso ou acesso que é gratuito, ou pede Pix para uma causa falsa.",
+        "sinal": "Pressa, segredo, chave Pix enviada por mensagem.",
+        "defesa": "Conferir o endereço oficial e recusar cobrança que só existe em mensagem."
+      },
+      "en": {
+        "name": "Scams in the name of 360X",
+        "attack": "Someone charges for a title, XP, amulet, course or access that is free, or asks for a transfer to a fake cause.",
+        "signal": "Urgency, secrecy, payment details sent by message.",
+        "defense": "Check the official address and refuse charges that exist only in a message."
+      }
+    },
+    {
+      "id": "A02",
+      "baluarte": "antigolpe",
+      "probabilidade": 4,
+      "impacto": 4,
+      "nota": 16,
+      "pt": {
+        "nome": "Clonagem do site, da voz ou do rosto",
+        "ataque": "Uma cópia do site ou um vídeo sintético fala como se fosse o autor.",
+        "sinal": "Endereço parecido, vídeo que não aparece em nenhum canal oficial.",
+        "defesa": "Confirmar por outro canal já conhecido; denunciar a cópia à plataforma."
+      },
+      "en": {
+        "name": "Cloned site, voice or face",
+        "attack": "A copy of the site or a synthetic video speaks as if it were the author.",
+        "signal": "A lookalike address, or a video found on no official channel.",
+        "defense": "Confirm through another known channel; report the copy to the platform."
+      }
+    },
+    {
+      "id": "A03",
+      "baluarte": "antigolpe",
+      "probabilidade": 3,
+      "impacto": 5,
+      "nota": 15,
+      "pt": {
+        "nome": "Tomada de contas",
+        "ataque": "Quem controla a conta publica, apaga e cobra com a identidade verdadeira.",
+        "sinal": "Aviso de login desconhecido, publicação que ninguém reconhece.",
+        "defesa": "Chave de acesso ou segundo fator, códigos de recuperação fora da nuvem, acesso mínimo para cada ferramenta."
+      },
+      "en": {
+        "name": "Account takeover",
+        "attack": "Whoever controls the account can publish, delete and charge under the real identity.",
+        "signal": "An unknown login alert, or a post nobody recognizes.",
+        "defense": "Passkey or second factor, recovery codes kept offline, minimum access for each tool."
+      }
+    },
+    {
+      "id": "A04",
+      "baluarte": "constituicao",
+      "probabilidade": 3,
+      "impacto": 4,
+      "nota": 12,
+      "pt": {
+        "nome": "Captura comercial",
+        "ataque": "Patrocínio ou venda passa a decidir o que se publica e fecha o que era aberto.",
+        "sinal": "Conteúdo elogioso sem aviso de interesse; parte do acervo vira paga.",
+        "defesa": "Declarar o interesse no próprio texto e manter a leitura gratuita."
+      },
+      "en": {
+        "name": "Commercial capture",
+        "attack": "Sponsorship or sales start deciding what gets published and close what was open.",
+        "signal": "Flattering content with no disclosure; part of the collection goes behind a paywall.",
+        "defense": "Disclose the interest in the text itself and keep reading free."
+      }
+    },
+    {
+      "id": "A05",
+      "baluarte": "constituicao",
+      "probabilidade": 2,
+      "impacto": 5,
+      "nota": 10,
+      "pt": {
+        "nome": "Culto à personalidade e censura da crítica",
+        "ataque": "Discordar vira ofensa e o projeto perde quem aponta os erros.",
+        "sinal": "Crítica apagada sem resposta; autoridade usada no lugar do argumento.",
+        "defesa": "Responder ao mérito, registrar a correção e garantir saída livre."
+      },
+      "en": {
+        "name": "Personality cult and silenced criticism",
+        "attack": "Disagreement becomes an offense and the project loses the people who point out errors.",
+        "signal": "Criticism deleted without an answer; authority used instead of argument.",
+        "defense": "Answer on the merits, record the correction and keep the exit open."
+      }
+    },
+    {
+      "id": "A06",
+      "baluarte": "constituicao",
+      "probabilidade": 3,
+      "impacto": 4,
+      "nota": 12,
+      "pt": {
+        "nome": "Uso dos princípios para excluir",
+        "ataque": "Fé, honra ou mérito são citados para humilhar ou perseguir alguém.",
+        "sinal": "Texto que divide pessoas em dignas e indignas.",
+        "defesa": "Aplicar a regra da dignidade antes de publicar e retirar o que fere pessoas."
+      },
+      "en": {
+        "name": "Principles used to exclude",
+        "attack": "Faith, honor or merit are quoted to humiliate or persecute someone.",
+        "signal": "Text that sorts people into worthy and unworthy.",
+        "defense": "Apply the dignity rule before publishing and withdraw what harms people."
+      }
+    },
+    {
+      "id": "A07",
+      "baluarte": "legado",
+      "probabilidade": 4,
+      "impacto": 5,
+      "nota": 20,
+      "pt": {
+        "nome": "Dependência de uma só pessoa",
+        "ataque": "Uma ausência do autor interrompe publicação, renovação e resposta a incidentes.",
+        "sinal": "Só uma pessoa sabe entrar, publicar ou restaurar.",
+        "defesa": "Nomear dois guardiões, escrever o roteiro de sucessão e ensaiar uma restauração."
+      },
+      "en": {
+        "name": "Reliance on a single person",
+        "attack": "If the author is away, publishing, renewals and incident response stop.",
+        "signal": "Only one person can log in, publish or restore.",
+        "defense": "Name two custodians, write the succession guide and rehearse a restoration."
+      }
+    },
+    {
+      "id": "A08",
+      "baluarte": "legado",
+      "probabilidade": 3,
+      "impacto": 4,
+      "nota": 12,
+      "pt": {
+        "nome": "Perda do acervo",
+        "ataque": "Uma plataforma encerra, um endereço expira ou um arquivo é sobrescrito.",
+        "sinal": "Link quebrado, hospedagem temporária, cópia que nunca foi testada.",
+        "defesa": "Três cópias em dois meios, uma fora do local, e teste anual de restauração."
+      },
+      "en": {
+        "name": "Loss of the collection",
+        "attack": "A platform shuts down, an address expires or a file is overwritten.",
+        "signal": "Broken link, temporary hosting, a backup nobody has tested.",
+        "defense": "Three copies on two media, one off site, and a yearly restoration test."
+      }
+    },
+    {
+      "id": "A09",
+      "baluarte": "legado",
+      "probabilidade": 3,
+      "impacto": 4,
+      "nota": 12,
+      "pt": {
+        "nome": "Plágio e direitos de terceiros",
+        "ataque": "A obra é copiada sem crédito, ou o próprio acervo usa marca e imagem alheias sem permissão.",
+        "sinal": "Arquivo sem autor, fonte ou licença.",
+        "defesa": "Escolher uma licença, registrar a autoria e revisar imagens e marcas de terceiros."
+      },
+      "en": {
+        "name": "Plagiarism and third-party rights",
+        "attack": "The work is copied without credit, or the collection itself uses others’ marks and images without permission.",
+        "signal": "A file with no author, source or license.",
+        "defense": "Choose a license, record authorship and review third-party images and marks."
+      }
+    },
+    {
+      "id": "A10",
+      "baluarte": "conselho",
+      "probabilidade": 4,
+      "impacto": 4,
+      "nota": 16,
+      "pt": {
+        "nome": "Erro de IA aceito como fato",
+        "ataque": "Uma IA inventa fonte ou número, e outra repete o mesmo erro.",
+        "sinal": "Citação sem endereço; várias IAs concordam, mas ninguém abriu a fonte.",
+        "defesa": "Abrir a fonte primária. O acordo entre IAs não conta como prova."
+      },
+      "en": {
+        "name": "AI error accepted as fact",
+        "attack": "One AI invents a source or a figure and another repeats the same mistake.",
+        "signal": "A citation with no address; several AIs agree, yet nobody opened the source.",
+        "defense": "Open the primary source. Agreement between AIs does not count as proof."
+      }
+    },
+    {
+      "id": "A11",
+      "baluarte": "conselho",
+      "probabilidade": 3,
+      "impacto": 5,
+      "nota": 15,
+      "pt": {
+        "nome": "Conteúdo médico errado ou vencido",
+        "ataque": "Uma dose, um critério ou uma conduta desatualizada chega a quem está decidindo.",
+        "sinal": "Página clínica sem data de revisão ou sem diretriz citada.",
+        "defesa": "Revisão por médico, data de validade visível e retirada imediata diante de dúvida de segurança."
+      },
+      "en": {
+        "name": "Wrong or outdated medical content",
+        "attack": "An outdated dose, criterion or recommendation reaches someone making a decision.",
+        "signal": "A clinical page with no review date or cited guideline.",
+        "defense": "Review by a physician, a visible expiry date and immediate withdrawal if safety is in doubt."
+      }
+    },
+    {
+      "id": "A12",
+      "baluarte": "conselho",
+      "probabilidade": 3,
+      "impacto": 4,
+      "nota": 12,
+      "pt": {
+        "nome": "Ficção lida como lei, ciência ou medicina",
+        "ataque": "Uma norma do Realmetaverso é tomada como conselho jurídico ou de saúde.",
+        "sinal": "Trecho compartilhado sem o aviso de ficção.",
+        "defesa": "Aviso no início de cada obra e separação entre ficção, axioma, hipótese e evidência."
+      },
+      "en": {
+        "name": "Fiction read as law, science or medicine",
+        "attack": "A Realmetaverso rule is taken as legal or health advice.",
+        "signal": "An excerpt shared without the fiction notice.",
+        "defense": "A notice at the top of each work, keeping fiction, axiom, hypothesis and evidence apart."
+      }
+    },
+    {
+      "id": "A13",
+      "baluarte": "observatorio",
+      "probabilidade": 3,
+      "impacto": 5,
+      "nota": 15,
+      "pt": {
+        "nome": "Exposição de dados pessoais",
+        "ataque": "Dados de paciente, família ou processo entram em página, imagem ou arquivo público.",
+        "sinal": "Nome, rosto, prontuário, endereço ou metadado em material publicado.",
+        "defesa": "Anonimizar antes de escrever, revisar imagens e metadados, retirar e registrar se algo escapar."
+      },
+      "en": {
+        "name": "Exposure of personal data",
+        "attack": "Patient, family or court data ends up in a public page, image or file.",
+        "signal": "A name, face, medical record, address or metadata in published material.",
+        "defense": "Anonymize before writing, review images and metadata, withdraw and record if anything slips through."
+      }
+    },
+    {
+      "id": "A14",
+      "baluarte": "observatorio",
+      "probabilidade": 5,
+      "impacto": 3,
+      "nota": 15,
+      "pt": {
+        "nome": "Dispersão de projetos",
+        "ataque": "Muitas frentes abertas deixam páginas repetidas, sem dono e sem revisão.",
+        "sinal": "Projeto novo criado antes de encerrar o anterior.",
+        "defesa": "Regra da Fase Raízes: um projeto-bandeira por vez e até dois em preparação."
+      },
+      "en": {
+        "name": "Scattered projects",
+        "attack": "Too many open fronts leave duplicate pages with no owner and no review.",
+        "signal": "A new project begins before the previous one is closed.",
+        "defense": "The Roots Phase rule: one flagship project at a time and up to two in preparation."
+      }
+    },
+    {
+      "id": "A15",
+      "baluarte": "observatorio",
+      "probabilidade": 3,
+      "impacto": 3,
+      "nota": 9,
+      "pt": {
+        "nome": "Mudança de lei ou de plataforma",
+        "ataque": "Uma regra nova torna inadequado o que antes era permitido.",
+        "sinal": "Aviso de mudança de termos; norma nova de saúde, dados ou IA.",
+        "defesa": "Revisão trimestral das regras que atingem o acervo, com data e fonte."
+      },
+      "en": {
+        "name": "Changes in law or platform rules",
+        "attack": "A new rule makes something previously allowed inappropriate.",
+        "signal": "A terms-of-service notice; a new health, data or AI regulation.",
+        "defense": "A quarterly review of rules affecting the collection, with date and source."
+      }
+    }
+  ]
+}

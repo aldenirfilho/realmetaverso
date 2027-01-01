@@ -1,0 +1,102 @@
+name: ÉGIDE 360X · Fontes públicas
+on:
+  schedule:
+    - cron: "23 14 * * *" # Diariamente às 11h23 em Fortaleza, sujeito à fila do GitHub.
+  workflow_dispatch:
+  pull_request:
+    paths: ["egide/**", "scripts/egide.py", "scripts/teste_egide.py", ".github/workflows/egide.yml"]
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/egide.yml"
+      - "scripts/egide.py"
+      - "scripts/teste_egide.py"
+      - "egide/boletim.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dados-egide-360x
+  cancel-in-progress: false
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/egide.py
+            /scripts/teste_egide.py
+            /egide/boletim.json
+      - run: |
+          python3 -B scripts/teste_egide.py
+          python3 -B scripts/egide.py --validar
+  boletim:
+    needs: conferir
+    permissions:
+      contents: write
+    if: github.ref == 'refs/heads/main' && github.repository == 'aldenirfilho/realmetaverso'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      RAMO: dados-egide-360x
+      ARQUIVO: egide/boletim.json
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/egide.py
+            /scripts/teste_egide.py
+            /egide/boletim.json
+
+      - name: Testar a cópia de segurança e as regras de seleção
+        run: |
+          python3 -B scripts/teste_egide.py
+          python3 -B scripts/egide.py --validar
+
+      # A cópia da main continua disponível no Pages. Só o JSON do ramo de dados
+      # é atualizado. O código executado vem sempre da main, nunca desse ramo.
+      - name: Recuperar a última seleção ou iniciar o ramo de dados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY"
+          gh api "$api/git/matching-refs/heads/$RAMO" > "$RUNNER_TEMP/refs.json"
+          if ! jq -e --arg ref "refs/heads/$RAMO" 'any(.[]; .ref == $ref)' "$RUNNER_TEMP/refs.json" >/dev/null; then
+            gh api -X POST "$api/git/refs" -f ref="refs/heads/$RAMO" -f sha="$GITHUB_SHA" --silent
+          fi
+          gh api "$api/contents/$ARQUIVO?ref=$RAMO" > "$RUNNER_TEMP/arquivo.json"
+          jq -e '.type == "file" and .encoding == "base64" and .size < 18000 and (.sha|test("^[a-f0-9]{40}$"))' "$RUNNER_TEMP/arquivo.json" >/dev/null
+          jq -r '.content' "$RUNNER_TEMP/arquivo.json" | base64 --decode > "$RUNNER_TEMP/anterior.json"
+          cp "$RUNNER_TEMP/anterior.json" "$ARQUIVO"
+
+      - name: Consultar oito fontes públicas sem credenciais e validar os metadados
+        run: |
+          set -euo pipefail
+          python3 -B scripts/egide.py --validar
+          python3 -B scripts/egide.py
+          python3 -B scripts/egide.py --validar
+
+      - name: Publicar apenas os dados no ramo exclusivo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! cmp -s "$RUNNER_TEMP/anterior.json" "$ARQUIVO"; then
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/$ARQUIVO" \
+              -f message="Atualiza as contagens de prevenção da ÉGIDE 360X" \
+              -f branch="$RAMO" -f sha="$(jq -r '.sha' "$RUNNER_TEMP/arquivo.json")" \
+              -f content="$(base64 -w0 "$ARQUIVO")" --silent
+          fi
+          if ! jq -e '.agents.fontes[0] == .agents.fontes[1]' "$ARQUIVO" >/dev/null; then
+            echo "::warning::Há fontes indisponíveis. Foram preservadas as leituras válidas. Conferir datas no boletim."
+            exit 1
+          fi

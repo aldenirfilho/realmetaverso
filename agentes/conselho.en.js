@@ -3,7 +3,7 @@
   const M=window.ConselhoRMV, $=id=>document.getElementById(id);
   const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
   const opt=(key,name)=>`<option value="${esc(key)}">${esc(name)}</option>`;
-  const link=(path,name)=>`<a href="../${esc(path)}">${esc(name)}</a>`;
+  const link=(path,name)=>`<a href="${path.startsWith('egide/')?'../../':'../'}${esc(path)}">${esc(name)}</a>`;
   const interno=(id,name)=>`<a href="#${esc(id)}">${esc(name)}</a>`;
   const botao=(id,name)=>`<button type="button" id="${id}">${name}</button>`;
   const item=(nome,t)=>t ? `<dt>${nome}</dt><dd>${esc(t)}</dd>` : '';
@@ -283,7 +283,7 @@
     $('grupo').value='';
     $('volume').innerHTML=opt('','All volumes')+dados.oficinas.map(o=>opt(o.volume,M.romano[o.volume]+' · '+o.titulo)).join('');
     $('frente').innerHTML=opt('','All fronts')+dados.frentes.map((f,i)=>opt(i+1,f.nome)).join('');
-    $('resumo').textContent=items.length+' profiles available. They are '+dados.paradoxos.length+' paradoxes from the books, '+dados.contraprovas.length+' counter-checks, '+dados.oficinas.length+' workshops, '+dados.secoes.length+' sections, '+dados.frentes.length+' Ark fronts, '+window.REDE_360X.agentes.length+' Network reviewers and '+dados.ideias.length+' reading agents.';
+    $('resumo').textContent=items.length+' profiles available, including '+dados.egide.length+' ÉGIDE 360X profiles in Portuguese. Other groups include '+dados.paradoxos.length+' paradoxes from the books, '+dados.contraprovas.length+' counter-checks, '+dados.oficinas.length+' workshops, '+dados.secoes.length+' sections, '+dados.frentes.length+' Ark fronts, '+window.REDE_360X.agentes.length+' Network reviewers and '+dados.ideias.length+' reading agents.';
     $('painel').hidden=true;
     $('grupo').onchange=()=>listar();
     $('frente').onchange=$('volume').onchange=()=>listar();

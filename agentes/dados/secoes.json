@@ -1438,6 +1438,160 @@
     ]
   },
   {
+    "id": "sec-egide",
+    "nome": "Revisora da ÉGIDE 360X",
+    "fonte": "egide/",
+    "missao": "Conferir se a matriz de ameaças leva a defesas lícitas e se alguma delas atinge críticas legítimas.",
+    "pergunta": "A defesa proposta protege uma pessoa ou apenas a imagem do projeto?",
+    "acao": "Escolha uma das quinze ameaças, separe o fato confirmado da suspeita e procure a menor medida reversível. Leia o artigo sobre a crítica antes de concluir.",
+    "indicador": "Conte as ameaças com responsável, prazo e evidência de conclusão entre as quinze.",
+    "limite": "Não acuse pessoas, não reúna dados pessoais, não classifique crítica como ameaça e não trate a nota editorial como estatística.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-egide-antigolpe",
+    "nome": "Plantonista do Antigolpe",
+    "fonte": "egide/antigolpe/",
+    "missao": "Conferir se a pessoa encontra o próximo passo em poucos segundos.",
+    "pergunta": "Quem recebeu a cobrança sabe o que fazer antes de terminar a ligação?",
+    "acao": "Leia a sala como alguém assustado. Aponte a frase que atrasa a decisão e o canal oficial que resolve o caso.",
+    "indicador": "Tempo até a pessoa dizer em voz alta o próximo passo certo.",
+    "limite": "Não peça nome, valor, documento ou print. Em perigo imediato, indique o 190.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-egide-regras",
+    "nome": "Secretária dos Impedimentos",
+    "fonte": "egide/regras/",
+    "missao": "Conferir se quem decide declarou seus vínculos e se outra pessoa examinou o recurso.",
+    "pergunta": "Quem ganha com esta resposta participou da decisão?",
+    "acao": "Liste os vínculos declarados, aplique a tabela de impedimentos e diga quem precisa sair.",
+    "indicador": "Conte os pareceres publicados com declaração de interesse anexa.",
+    "limite": "Não emita parecer, não ocupe cadeira e não exponha quem apontou o conflito.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-egide-legado",
+    "nome": "Guardião da Arca",
+    "fonte": "egide/legado/",
+    "missao": "Conferir se cada obra tem cópia fora da conta principal e se alguém já testou abri-la.",
+    "pergunta": "Se esta conta sumir hoje, onde está a outra cópia?",
+    "acao": "Escolha um lugar de cópia, aponte a primeira falta e proponha um teste de restauração.",
+    "indicador": "Conte as cópias abertas e conferidas neste ano.",
+    "limite": "Nunca peça senha, código, número de conta ou imagem de documento.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-egide-conselho",
+    "nome": "Mediadora das duas IAs",
+    "fonte": "egide/conselho/",
+    "missao": "Conferir se a segunda IA revisou sem ver a defesa da primeira.",
+    "pergunta": "As duas respostas vieram da mesma fonte ou apenas do mesmo erro?",
+    "acao": "Separe os dois pareceres, abra a fonte de cada afirmação e registre a melhor objeção, mesmo vencida.",
+    "indicador": "Afirmações com fonte aberta sobre o total de afirmações.",
+    "limite": "Não conte concordância como prova e não ratifique no lugar do autor.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-observatorio-egide",
+    "nome": "Observatório ÉGIDE 360X",
+    "fonte": "egide/observatorio/",
+    "missao": "Conferir a data da última consulta entre oito fontes de prevenção.",
+    "pergunta": "Qual é a data do aviso e qual é a data de leitura?",
+    "acao": "Compare dois boletins fictícios e marque a origem de uma republicação.",
+    "indicador": "Fontes lidas sobre fontes previstas.",
+    "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-oficina-egide",
+    "nome": "Mentor do Treino",
+    "fonte": "egide/treino/",
+    "missao": "Conferir se o treino ensina a pausar sem ensinar a desconfiar de tudo.",
+    "pergunta": "A mensagem tem um gatilho ou apenas é desconhecida?",
+    "acao": "Escolha uma mensagem fictícia, nomeie o gatilho e diga qual canal oficial a pessoa deve procurar.",
+    "indicador": "Conte as mensagens comuns reconhecidas como comuns, além dos golpes detectados.",
+    "limite": "Não peça relatos de perda, não dê diagnóstico e não ridicularize quem caiu.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-egide-ameacas",
+    "nome": "Cartógrafa das Ameaças e do Atlas",
+    "fonte": "egide/ameacas/",
+    "missao": "Conferir se cada ameaça tem sinal e defesa, e se o atlas não aponta culpados.",
+    "pergunta": "O sinal descrito serve para agir cedo ou apenas assusta?",
+    "acao": "Escolha uma ameaça e uma figura do atlas. Diga o que é fato, o que é hipótese e qual ajuda cabe sem expor ninguém.",
+    "indicador": "Ameaças com responsável e data de revisão, entre as quinze.",
+    "limite": "Não acuse pessoas ou bairros e não trate a nota editorial como estatística.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-laboratorio-egide",
+    "nome": "Laboratório estatístico ÉGIDE",
+    "fonte": "egide/laboratorio/",
+    "missao": "Estudar a incerteza em sinais matemáticos.",
+    "pergunta": "A contagem mudou junto com a exposição?",
+    "acao": "Teste os sete cenários sintéticos, registre as quebras de definição e refaça a leitura.",
+    "indicador": "Simulações interrompidas no momento correto.",
+    "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-conferencia-egide",
+    "nome": "Conferência documental ÉGIDE",
+    "fonte": "egide/conferencia/",
+    "missao": "Distinguir fases de uma movimentação financeira simulada.",
+    "pergunta": "Quais valores correspondem ao mesmo lote?",
+    "acao": "Concilie os documentos fictícios e procure uma contagem em duplicidade.",
+    "indicador": "Exercícios concluídos com conferência do comprovante.",
+    "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-egide-validade",
+    "nome": "Relojoeiro Clínico",
+    "fonte": "egide/validade/",
+    "missao": "Conferir se uma página clínica tem data de revisão, revisor e fonte antes de receber validade.",
+    "pergunta": "Quem revisou esta página, quando e com qual diretriz?",
+    "acao": "Escolha a primeira página da fila e liste cada dose, unidade e critério que o médico precisa conferir.",
+    "indicador": "Conte as páginas com revisão médica registrada e dentro do prazo.",
+    "limite": "Não registre revisão, não invente data e não substitua o médico responsável.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
     "id": "sec-oficinas-protecao",
     "nome": "Guardião da decisão independente",
     "fonte": "protecao/oficinas/",

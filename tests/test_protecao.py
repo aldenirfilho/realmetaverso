@@ -24,7 +24,7 @@ def test_protecao_discovery_and_map(prefix, language):
     assert {"golpes", "mapa", "legado", "constituicao", "conselho", "observatorio", "plano"} <= set(ids)
     assert all(a["href"][1:] in ids for a in page.matching("a") if a["href"].startswith("#"))
     assert len(page.matching("a", **{"class": "m-rota"})) == 5
-    assert len(page.matching("details")) == 22
+    assert len(page.matching("details")) == 27  # 15 artigos + 12 riscos
     assert not page.matching("form")
     assert len(page.matching("input", type="checkbox")) == 18
     urls = [r.text for r in ET.parse(RAIZ / "sitemap.xml").findall("s:url/s:loc", NS)]

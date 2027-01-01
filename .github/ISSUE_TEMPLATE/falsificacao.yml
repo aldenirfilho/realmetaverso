@@ -1,0 +1,42 @@
+name: Falsificação ou golpe em nome do 360X
+description: Site, perfil, vídeo ou cobrança que se passa pelo projeto
+title: "[Falsificação] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Este registro é público.** Não escreva CPF, telefone, dado bancário, senha nem nome de suspeito.
+        Se você já pagou, fale primeiro com o seu banco: https://aldenirfilho.github.io/realmetaverso/egide/#socorro
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: O que você viu?
+      options: [Site copiado, Perfil falso, Vídeo ou voz falsa, Cobrança falsa, Outro]
+    validations:
+      required: true
+  - type: input
+    id: endereco
+    attributes:
+      label: Endereço da página ou do perfil
+      description: Troque "https" por "hxxps" para ninguém abrir sem querer.
+  - type: input
+    id: data
+    attributes:
+      label: Quando você viu?
+      placeholder: 01/01/2027
+    validations:
+      required: true
+  - type: textarea
+    id: relato
+    attributes:
+      label: O que aconteceu?
+      description: Conte só o que você viu. Diga o que é suspeita.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacidade
+    attributes:
+      label: Privacidade
+      options:
+        - label: Conferi que não há dados pessoais neste relato nem nas imagens.
+          required: true

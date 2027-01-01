@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Conferir recursos públicos · ÉGIDE 360X</title>
+<meta name="description" content="Quatro exercícios fictícios de auditoria cidadã: previsão, bloqueio, venda, pagamento e entrega não são a mesma coisa.">
+<meta name="author" content="ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X">
+<meta name="theme-color" content="#0a0d16">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Conferir recursos públicos · ÉGIDE 360X">
+<meta property="og:description" content="Quatro exercícios fictícios de auditoria cidadã: previsão, bloqueio, venda, pagamento e entrega não são a mesma coisa.">
+<meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/egide/conferencia/">
+<meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/egide/mapa.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/egide/conferencia/">
+<link rel="icon" href="../../assets/brasao-oraculo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../egide.css">
+<link rel="stylesheet" href="../salas.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Conferir recursos públicos · ÉGIDE 360X", "description": "Quatro exercícios fictícios de auditoria cidadã: previsão, bloqueio, venda, pagamento e entrega não são a mesma coisa.", "url": "https://aldenirfilho.github.io/realmetaverso/egide/conferencia/", "inLanguage": "pt-BR", "isAccessibleForFree": true, "datePublished": "2027-01-01", "author": {"@type": "Person", "name": "Aldenir Rocha de Oliveira Filho"}, "isPartOf": {"@id": "https://aldenirfilho.github.io/realmetaverso/#website"}}</script>
+<script src="../egide.js" defer></script>
+<script src="../conferencia.js" defer></script>
+</head>
+<body class="sala-conferencia">
+<a class="pular" href="#conteudo">Ir ao conteúdo</a>
+<header class="topo"><a class="marca" href="../">ÉGIDE 360X</a>
+<button class="btn" type="button" id="b-pele" aria-pressed="false">📜 Pergaminho</button>
+<button class="btn" type="button" id="b-fonte" aria-pressed="false">🔤 Fonte de leitura</button></header>
+<main id="conteudo">
+<section class="abre"><h1>Conferir recursos públicos</h1><p class="lema">Quanto entrou e o que foi entregue?</p><p>Reconstrua o saldo de uma conta inventada e confira os documentos de uma compra. Dá para resolver aqui ou imprimir a ficha.</p></section>
+<nav class="menu" aria-label="Salas da ÉGIDE"><a href="../antigolpe/">🛡️ Antigolpe</a><a href="../regras/">📜 Regras</a><a href="../legado/">🧬 Legado</a><a href="../conselho/">🤖 Conselho</a><a href="../observatorio/">📊 Observatório</a><a href="../treino/">🎓 Treino</a><a href="../ameacas/">⚔️ Ameaças</a><a href="../laboratorio/">🧪 Laboratório</a><a href="../conferencia/" aria-current=page>🧾 Documentos</a><a href="../validade/">⏳ Validade clínica</a></nav>
+<div class="oficina-doc"><noscript><p>O exercício precisa de JavaScript. As fontes continuam no fim da página.</p></noscript>
+<section class="selector" aria-label="Exercícios">
+<label for="case">Escolha uma rodada
+<select id="case">
+<option value="0">01 · Mesma competência</option>
+<option value="1">02 · Pagamento de outro mês</option>
+<option value="2">03 · Falta um comprovante</option>
+<option value="3">04 · Saldo divergente</option>
+</select></label>
+<div><div class="kicker">Dados inteiramente fictícios</div><p id="context"></p></div>
+</section>
+<section class="panel" aria-labelledby="records">
+<div class="kicker">01 / Classificar</div>
+<h2 id="records">Leia cada documento pela sua função</h2>
+<p class="note">O lote de venda e a conta de movimentação estão vinculados apenas neste exercício. O bloqueio pertence a outro conjunto. A ordem das linhas serve à leitura e não define uma sequência jurídica.</p>
+<div id="ledger"></div>
+<p class="note">Os números entre colchetes indicam referências para as categorias. Os valores e quantidades foram inventados exclusivamente para esta oficina.</p>
+</section>
+<section class="panel" aria-labelledby="calc">
+<div class="kicker">02 / Conciliar o caixa</div>
+<h2 id="calc">Reconstitua o fechamento</h2>
+<p>Considere apenas os movimentos da mesma conta no mês A. O exercício pressupõe que a entrada e o pagamento são os únicos tipos de movimento e que não há tarifas ou estornos.</p>
+<div class="balance" id="balance"></div>
+<fieldset><legend>Qual saldo final os documentos permitem calcular?</legend>
+<div class="answers" id="choices"></div></fieldset>
+<div id="feedback" aria-live="polite"></div>
+<div id="result" class="box" hidden>
+<h2 id="verdict"></h2><div id="formula"></div>
+<p id="check"></p><p id="delivery"></p>
+</div>
+</section>
+<div class="acoes">
+<button type="button" id="show" class="btn forte">Ver resolução</button>
+<button type="button" id="paper" class="btn">Imprimir ficha da rodada</button>
+<button type="button" id="new" class="btn">Recomeçar</button>
+</div>
+<p class="note">A ficha impressa deixa o cálculo em aberto. A resolução fica na tela. Nenhuma resposta é gravada, enviada ou usada para identificar alguém.</p>
+<section class="panel" aria-labelledby="limits">
+<div class="kicker">03 / Delimitar a conclusão</div>
+<h2 id="limits">A evidência que falta</h2>
+<p>Uma previsão de arrecadação, uma venda e seu recebimento podem descrever o mesmo conjunto em momentos diferentes. Somá-los duplicaria valores. Um bloqueio também é distinto de uma transferência [1–3].</p>
+<p>A liquidação de uma despesa com fornecimento considera documentos de entrega. Para conferir a quantidade, procure o comprovante de recebimento correspondente e verifique período e unidade [4]. O pagamento sozinho não permite contar os itens recebidos.</p>
+<div class="box"><strong>Se os dados não fecharem</strong><p>Registre a diferença com o sinal correto. Verifique a data, o conjunto de documentos e a unidade. Quando um dado estiver ausente, marque “indeterminado”. A diferença isolada não estabelece irregularidade, autoria ou dano.</p></div>
+</section>
+<section aria-labelledby="sources">
+<h2 id="sources">Fontes institucionais</h2>
+<p class="note">O exercício funciona sem internet. Somente a abertura voluntária destes links exige conexão.</p>
+<ol class="sources">
+<li id="s1"><a rel="noreferrer noopener" href="https://www.gov.br/mj/pt-br/assuntos/noticias/bens-apreendidos-do-crime-tem-potencial-de-gerar-ate-r-795-milhoes-para-financiar-politicas-publicas">Senad · Potencial de arrecadação com alienação de bens</a></li>
+<li id="s2"><a rel="noreferrer noopener" href="https://www.cnj.jus.br/sistemas/Sisbajud/">CNJ · Bloqueio, desbloqueio e transferência de ativos</a></li>
+<li id="s3"><a rel="noreferrer noopener" href="https://www.gov.br/mj/pt-br/assuntos/sua-protecao/politicas-sobre-drogas/subcapas-senad/repasse-de-valores-arrecadados">Senad · Repasse de valores arrecadados</a></li>
+<li id="s4"><a rel="noreferrer noopener" href="https://www.planalto.gov.br/ccivil_03/leis/l4320.htm">Lei nº 4.320/1964 · Arts. 62 a 65, liquidação e pagamento</a></li>
+<li id="s5"><a rel="noreferrer noopener" href="https://portaldatransparencia.gov.br/download-de-dados/despesas">Portal da Transparência · Documentos de despesa e dicionários</a></li>
+<li id="s6"><a rel="noreferrer noopener" href="https://www.gov.br/pncp/pt-br">Portal Nacional de Contratações Públicas · Consulta institucional</a></li>
+</ol>
+</section></div>
+<section id="printbox" aria-label="Ficha para impressão"></section>
+</main>
+<footer><p><strong>ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</strong></p><p>Ideia e autoria: Aldenir Rocha. Construção com duas IAs, GPT e Claude, unidas em 01/01/2027. Sobral, Ceará.</p>
+<p>Perigo imediato no Brasil: procure um lugar seguro e ligue 190. Esta página educa. Ela não substitui banco, polícia, advogado ou equipe de saúde.</p><p>Grato desde já, em nome de Jesus Cristo, amém.</p></footer>
+</body>
+</html>
