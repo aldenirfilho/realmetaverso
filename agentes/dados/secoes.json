@@ -1100,5 +1100,19 @@
       2,
       6
     ]
+  },
+  {
+    "id": "sec-cinema-360x",
+    "nome": "Curadora das buscas no YouTube",
+    "fonte": "cinema-360x/#radar",
+    "missao": "Conferir a origem e o período das buscas que inspiram as pautas do CINEMA 360X.",
+    "pergunta": "A busca ficou entre as mais populares ou teve um dos maiores crescimentos da semana?",
+    "acao": "Escolha duas consultas do Radar. Registre o país, o período e a fonte. Para cada busca, confira o índice de interesse e a variação em relação à semana anterior. Anote em separado a fonte da concorrência, quando disponível.",
+    "indicador": "Divida o número de pautas com fonte, período e métrica conferidos pelo total de pautas examinadas. Sem pautas, deixe o resultado em aberto.",
+    "limite": "Use dados agregados. Não converta o índice relativo em número de buscas nem prometa audiência. Se faltar uma medida comparável da concorrência, suspenda a classificação de oportunidade.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]

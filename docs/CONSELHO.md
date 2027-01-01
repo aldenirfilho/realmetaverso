@@ -26,7 +26,9 @@ A [Revisora de Apoios à Aprendizagem](https://aldenirfilho.github.io/realmetave
 
 A [Revisora da dívida pública](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-libertas) compara cenários de quitação da dívida. Em [Siga o dinheiro](https://aldenirfilho.github.io/realmetaverso/siga-o-dinheiro/#simulador), a [Revisora da destinação de recursos](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-siga-o-dinheiro) distingue o bloqueio judicial, a arrecadação de leilões e a entrega de serviços à população. O simulador compara obras de saúde e auxílios com um orçamento hipotético.
 
-O Conselho reúne 1.064 perfis em 30 famílias. [Cruze a ficha 82 com o revisor de previsões e acesso à biblioteca](https://aldenirfilho.github.io/realmetaverso/agentes/#p-82+sec-paradoxos-desfechos) para estudar a composição dos turnos. [Cruze a ficha 41 com a revisora das decisões e das charges](https://aldenirfilho.github.io/realmetaverso/agentes/#p-41+sec-paradoxos-diarreia) para verificar autoria, datas e limites de uma estimativa. [Cruze a ficha 66 com a Guardiã do Acaraú](https://aldenirfilho.github.io/realmetaverso/agentes/#p-66+sec-preservacao-360x) para decidir o que registrar no boletim de água quando um sensor falha no [caso fictício do Preservação 360X](https://aldenirfilho.github.io/realmetaverso/preservacao-360x/). O relatório da rodada indica os totais da versão gerada. As versões em português e inglês de uma mesma página compartilham o perfil de seção.
+No [Radar do CINEMA 360X](https://aldenirfilho.github.io/realmetaverso/cinema-360x/#radar), a [Curadora das buscas no YouTube](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-cinema-360x) distingue as consultas mais populares das que mais cresceram na semana. Para avaliar uma oportunidade, confira também a origem da medida de concorrência.
+
+O Conselho reúne 1.065 perfis em 30 famílias. [Cruze a ficha 82 com o revisor de previsões e acesso à biblioteca](https://aldenirfilho.github.io/realmetaverso/agentes/#p-82+sec-paradoxos-desfechos) para estudar a composição dos turnos. [Cruze a ficha 41 com a revisora das decisões e das charges](https://aldenirfilho.github.io/realmetaverso/agentes/#p-41+sec-paradoxos-diarreia) para verificar autoria, datas e limites de uma estimativa. [Cruze a ficha 66 com a Guardiã do Acaraú](https://aldenirfilho.github.io/realmetaverso/agentes/#p-66+sec-preservacao-360x) para decidir o que registrar no boletim de água quando um sensor falha no [caso fictício do Preservação 360X](https://aldenirfilho.github.io/realmetaverso/preservacao-360x/). O relatório da rodada indica os totais da versão gerada. As versões em português e inglês de uma mesma página compartilham o perfil de seção.
 
 Em [Como transformar a fé em cuidado?](https://aldenirfilho.github.io/realmetaverso/nexus-360x/fe-e-discernimento/), o [Guardião da escuta e do cuidado](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-nexus-fe-e-discernimento) propõe um exercício de sete dias. A dupla combina um gesto e acolhe a resposta de quem o recebeu. A recusa encerra a oferta. O silêncio deixa o resultado em aberto.
 
@@ -42,7 +44,7 @@ O Legado 360° permite revisar [a reserva familiar](../legado-360/#simulador), [
 | Casos suplementares da Rede | 3 | Testar composição de grupos, interrupção digital e consumo de energia |
 | Oficinas | 9 | Organizar um exercício de cada volume com responsável e etapas |
 | Arca | 6 | Conferir o problema do ponto de vista de uma frente de trabalho |
-| Seções em português | 76 | Traduzir a pergunta de cada página em tarefa de revisão |
+| Seções em português | 77 | Traduzir a pergunta de cada página em tarefa de revisão |
 | Rede de Restauração | 12 | Reutilizar os revisores existentes, seis por caso |
 | Leituras | 877 | Consultar Atos, artigos, conceitos, Legislação, Essências, guildas e outras ideias individualmente |
 

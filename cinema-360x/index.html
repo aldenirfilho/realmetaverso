@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0d141a" />
+    <meta
+      name="description"
+      content="Acompanhe as buscas no YouTube Brasil, compare interesse e concorrência e transforme uma tendência em roteiro com os projetos do Realmetaverso."
+    />
+    <title>Radar de Tendências Audiovisuais 360X · CINEMA 360X</title>
+    <link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/cinema-360x/" />
+    <link rel="stylesheet" href="radar.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#radar"><span class="aperture" aria-hidden="true"></span>CINEMA <b>360X</b></a>
+      <nav aria-label="Navegação principal">
+        <a href="#radar">Radar</a><a href="#oficina">Roteiros</a><a href="#producao">Produção</a
+        ><a href="#biblioteca">Projetos</a><a href="#divisoes">Estúdios</a>
+      </nav>
+      <a class="portal" href="https://aldenirfilho.github.io/realmetaverso/">Realmetaverso →</a>
+    </header>
+    <main id="radar">
+      <noscript>Ative o JavaScript para comparar as consultas e criar roteiros localmente.</noscript>
+      <section class="mast">
+        <div>
+          <div class="eyebrow"><span class="yt" aria-hidden="true"></span> YouTube Brasil <i></i> 7 dias</div>
+          <h1>Radar de tendências <em>audiovisuais</em> <span>360X</span></h1>
+          <p>Escolha uma busca e descubra como ela pode virar uma história.</p>
+        </div>
+        <div class="scope" aria-hidden="true"><div></div></div>
+        <button id="feat" class="feature" title="Ver maior alta da edição">
+          <span class="eyebrow">Maior alta</span><strong id="growth">—</strong><span id="hot"></span>
+        </button>
+      </section>
+      <section class="strip">
+        <div><span class="light"></span><span id="date"></span><small id="source"></small></div>
+        <div class="flex">
+          <a
+            class="link"
+            id="live"
+            href="https://trends.google.com/trends/explore?date=now%207-d&amp;geo=BR&amp;gprop=youtube&amp;hl=pt-BR"
+            target="_blank"
+            rel="noopener"
+            >Ver no Google Trends →</a
+          >
+          <button id="load" class="secondary">↓ Importar edição</button>
+        </div>
+      </section>
+      <p id="notice" role="status" hidden></p>
+      <div class="layout" id="painel">
+        <section class="box results">
+          <div class="boxpad">
+            <div class="eyebrow">01 &nbsp; / &nbsp; Descoberta</div>
+            <h2>O que o Brasil procura</h2>
+            <div id="tabs" class="flex tabs" role="group" aria-label="Listas de buscas">
+              <button data-view="indice" aria-pressed="true">Mais buscadas</button>
+              <button data-view="alta" aria-pressed="false">Em ascensão</button>
+              <button data-view="op" aria-pressed="false">Oportunidades</button>
+            </div>
+            <form id="find" class="flex">
+              <input
+                id="query"
+                type="search"
+                maxlength="90"
+                placeholder="Buscar ou criar pauta"
+                aria-label="Filtrar termos ou inserir uma nova busca"
+              />
+              <button class="secondary">Usar termo</button>
+            </form>
+            <p id="metric" class="note"></p>
+          </div>
+          <div id="list"></div>
+          <button id="more" class="subtle">Ver mais</button>
+        </section>
+        <aside class="box boxpad" id="choice">
+          <div class="eyebrow">02 &nbsp; / &nbsp; Conexão com o Realmetaverso</div>
+          <h2 id="term"></h2>
+          <div id="reading"></div>
+          <details id="assess">
+            <summary>Avaliar concorrência</summary>
+            <p class="note">
+              Use uma nota de concorrência de 0 a 100 para o mesmo termo, local e período. Na falta de
+              medição, deixe em branco.
+            </p>
+            <form class="flex" id="stats">
+              <label
+                >Interesse<input id="idx" type="number" min="0" max="100" step="any" placeholder="0–100"
+              /></label>
+              <label
+                >Concorrência<input id="comp" type="number" min="0" max="100" step="any" placeholder="0–100"
+              /></label>
+              <button class="secondary">Aplicar</button>
+            </form>
+            <a class="link" id="ytSearch" target="_blank" rel="noopener">Explorar vídeos sobre o termo →</a>
+          </details>
+          <div class="divider"></div>
+          <label for="project">Projeto sugerido</label>
+          <select id="project"></select>
+          <p id="why"></p>
+          <a class="link" id="visit" target="_blank" rel="noopener">Explorar o projeto →</a>
+          <div class="sample">
+            <span class="eyebrow">Pergunta de abertura</span>
+            <p id="pitch"></p>
+          </div>
+          <a class="primary" href="#oficina">Montar roteiro <span>↓</span></a>
+        </aside>
+      </div>
+      <details id="metodo" class="box boxpad">
+        <summary>Como ler os dados e atualizar o Radar</summary>
+        <div class="grid">
+          <article>
+            <h3>Mais buscadas</h3>
+            <p>
+              O Google Trends atribui 100 à consulta líder. Os demais números indicam interesse relativo na
+              mesma amostra. O índice não equivale a visualizações ou ao número de buscas. Grafias com e sem
+              acento permanecem separadas.
+            </p>
+          </article>
+          <article>
+            <h3>Em ascensão</h3>
+            <p>
+              Variação sobre os sete dias anteriores. O Radar destaca altas de pelo menos 100%, quando o
+              interesse dobra. O rótulo “Grande aumento” segue a classificação da fonte. Um termo pode crescer
+              sem aparecer entre os mais buscados.
+            </p>
+          </article>
+          <article>
+            <h3>Oportunidades</h3>
+            <p>
+              Critério editorial experimental. Interesse a partir de 50 e concorrência até 35, ambos na escala
+              de 0 a 100. O Trends não mede concorrência. Use dados comparáveis em “Avaliar concorrência”. A
+              classificação não prevê audiência.
+            </p>
+          </article>
+        </div>
+        <p>
+          A primeira edição registra as consultas do YouTube Brasil observadas em 31/12/2026. Para atualizar,
+          abra o Google Trends, confira o filtro de pesquisa do YouTube e baixe o CSV das consultas ou importe
+          um boletim. Cada edição registra uma janela móvel de sete dias. O painel guarda a última importação
+          neste navegador.
+        </p>
+        <div class="flex">
+          <a href="https://support.google.com/trends/answer/4355000?hl=pt-BR" target="_blank" rel="noopener"
+            >Entender os índices →</a
+          ><a href="https://support.google.com/trends/answer/4365538?hl=pt-BR" target="_blank" rel="noopener"
+            >Exportar dados →</a
+          ><button id="reset" class="secondary">Restaurar edição inicial</button>
+        </div>
+      </details>
+      <section id="oficina" class="box boxpad">
+        <div class="eyebrow">03 &nbsp; / &nbsp; Oficina de roteiros</div>
+        <div class="flex two">
+          <h2 id="episode"></h2>
+          <a href="#painel">Mudar busca ↑</a>
+        </div>
+        <p class="note" id="context"></p>
+        <div id="formats" class="tabs flex" role="group" aria-label="Formato do roteiro">
+          <button data-format="short" aria-pressed="true">Short · 45 s</button>
+          <button data-format="video" aria-pressed="false">Vídeo · 3 min</button>
+          <button data-format="doc" aria-pressed="false">Documentário · 10 min</button>
+        </div>
+        <div class="draft">
+          <div>
+            <h3>Escolha o título</h3>
+            <div id="titles"></div>
+            <button class="secondary" id="shuffle">Outra abordagem</button>
+            <p class="note">
+              Sugestões locais de cenas e falas. Complete a narração e confira as fontes antes de gravar.
+            </p>
+          </div>
+          <div>
+            <h3>Plano de cenas</h3>
+            <div id="scenes"></div>
+            <p id="review"></p>
+          </div>
+        </div>
+        <div class="flex">
+          <button id="send">Levar à produção ↓</button
+          ><button id="saveDraft" class="secondary">Salvar na biblioteca</button
+          ><button id="download" class="secondary">Baixar roteiro TXT</button>
+        </div>
+        <p role="status" id="saveStatus"></p>
+      </section>
+      <div class="eyebrow marker">CINEMA 360X &nbsp; / &nbsp; Estúdio de criação</div>
+      <section id="producao">
+        <h2>Central de produção</h2>
+        <div class="grid">
+          <form class="card" id="form">
+            <label>Título<input id="titulo" placeholder="Minha produção" required="" /></label
+            ><label
+              >Gênero<select id="genero">
+                <option>Fantasia</option>
+                <option>Ficção científica</option>
+                <option>Documentário</option>
+                <option>Educação</option>
+                <option>Animação</option>
+              </select></label
+            ><label
+              >Duração<select id="duracao">
+                <option>30 segundos</option>
+                <option>45 segundos</option>
+                <option>60 segundos</option>
+                <option>3 minutos</option>
+                <option>10 minutos</option>
+              </select></label
+            ><label
+              >Formato<select id="formato">
+                <option>16:9</option>
+                <option>9:16</option>
+                <option>21:9</option>
+              </select></label
+            ><label
+              >Áudio<select id="audio">
+                <option>Narração, trilha e efeitos</option>
+                <option>Diálogos e ambiente</option>
+                <option>Som ambiente</option>
+              </select></label
+            ><label>Sinopse<textarea id="sinopse" required="" rows="6"></textarea></label
+            ><button>Gerar plano e salvar</button>
+          </form>
+          <div class="card">
+            <h3>Plano audiovisual</h3>
+            <pre id="output">Preencha o formulário para criar um plano.</pre>
+            <button disabled="" id="export" type="button">Exportar plano TXT</button>
+            <p id="localStatus" role="status"></p>
+            <p><small>Geração local de planejamento, sem renderização de vídeo ou chamada de IA.</small></p>
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2>Acompanhamento da produção</h2>
+        <div class="card">
+          <progress id="progress" max="10" value="0"></progress>
+          <p id="count"></p>
+          <div id="checks"></div>
+        </div>
+      </section>
+      <section id="biblioteca">
+        <h2>Biblioteca local de projetos</h2>
+        <div class="grid" id="library"></div>
+      </section>
+      <section id="divisoes">
+        <h2>Estúdios</h2>
+        <div class="grid" id="studios"></div>
+      </section>
+      <section id="catalogo">
+        <h2>Catálogo inaugural</h2>
+        <label
+          >Filtrar por gênero<select id="filter">
+            <option>Todos</option>
+            <option>Fantasia</option>
+            <option>Ficção científica</option>
+            <option>Documentário</option>
+          </select></label
+        >
+        <div class="grid" id="films"></div>
+      </section>
+      <section id="nexus">
+        <h2>Ecossistema conectado</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Realmetaverso</h3>
+            <p>Universo ficcional, histórias, guardiões e preservação ambiental.</p>
+            <a href="https://aldenirfilho.github.io/realmetaverso/">Visitar o Realmetaverso →</a>
+          </article>
+          <article class="card">
+            <h3>NEXUS 360X</h3>
+            <p>
+              Governança proposta: VERITAS para fatos, THEMIS para ética e HIPÓCRATES para revisão científica.
+              Revisão humana antes da publicação.
+            </p>
+            <a href="https://aldenirfilho.github.io/realmetaverso/nexus-360x/">Conhecer o NEXUS 360X →</a>
+          </article>
+          <article class="card">
+            <h3>Ferramentas externas</h3>
+            <p>
+              <a href="https://flow.google/">Flow</a> · <a href="https://runwayml.com/">Runway</a> ·
+              <a href="https://elevenlabs.io/">ElevenLabs</a>
+            </p>
+            <small>Links de referência, sem integração de API.</small>
+          </article>
+        </div>
+      </section>
+      <section>
+        <h2>Carta ética</h2>
+        <div class="card">
+          Identificar mídia sintética; respeitar consentimento, privacidade e direitos autorais; distinguir
+          ciência, ficção e fé; revisar conteúdo educacional; promover dignidade humana e acesso responsável.
+        </div>
+      </section>
+    </main>
+    <footer>
+      CINEMA 360X &nbsp; / &nbsp; Acesso gratuito · Projetos salvos neste navegador
+      <a href="#radar">Topo ↑</a>
+    </footer>
+    <dialog id="import" aria-labelledby="importTitle">
+      <div class="flex two">
+        <h2 id="importTitle">Importar edição</h2>
+        <button class="secondary" id="close" aria-label="Fechar">×</button>
+      </div>
+      <p>
+        Cole o boletim do Radar ou carregue o CSV de consultas do
+        <a
+          href="https://trends.google.com/trends/explore?date=now%207-d&amp;geo=BR&amp;gprop=youtube&amp;hl=pt-BR"
+          target="_blank"
+          rel="noopener"
+          >Google Trends →</a
+        >. Use YouTube Brasil, últimos 7 dias, todas as categorias.
+      </p>
+      <form id="importForm">
+        <label>Data da coleta<input type="date" id="day" required /></label>
+        <label>Arquivo CSV ou TXT<input type="file" id="csv" accept=".csv,.txt,text/csv,text/plain" /></label>
+        <label
+          >Dados do boletim<textarea
+            id="raw"
+            required
+            maxlength="120000"
+            rows="5"
+            placeholder="termo;indice;alta;concorrencia"
+          ></textarea>
+        </label>
+        <details>
+          <summary>Formato de importação</summary>
+          <p>
+            Uma linha por termo. Separe com ponto e vírgula os campos termo, interesse (0–100), crescimento em
+            % e concorrência (0–100). Deixe em branco o que não foi medido.
+          </p>
+          <p>Exemplo fictício</p>
+          <code>assunto exemplo;70;120;25</code>
+          <p>
+            O boletim compacto começa com a data no formato AAAA-MM-DD e separa as linhas com |. A data do
+            boletim prevalece. Aceita também as seções TOP e RISING de consultas do Trends.
+          </p>
+        </details>
+        <p id="feedback" role="status"></p>
+        <button id="apply">Carregar edição</button>
+      </form>
+      <p class="note">
+        A edição substitui apenas a tabela local e suas avaliações. Seus roteiros continuam salvos. Confira
+        dados recebidos por link antes de importar.
+      </p>
+    </dialog>
+    <script src="dados.js"></script>
+    <script src="pautas.js"></script>
+    <script src="estudio.js"></script>
+    <script src="radar.js"></script>
+  </body>
+</html>
