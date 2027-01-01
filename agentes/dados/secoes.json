@@ -1422,5 +1422,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-neurogamer-360x",
+    "nome": "Revisão neuroinclusiva e ética · NEUROGAMER 360X",
+    "fonte": "neurogamer-360x/",
+    "missao": "Revisar a curadoria de jogos e a auditoria de produtoras, preservando autonomia, acessibilidade, honra e humanidade.",
+    "pergunta": "A avaliação distingue preferências individuais, opinião editorial, evidência observável e compromisso declarado?",
+    "acao": "Confira as 100 fichas, as fontes por título e plataforma, as sete dimensões e as ressalvas. Separe a crítica à obra da avaliação de práticas comerciais; registre lacunas e proponha revisão humana.",
+    "indicador": "Conte fichas com crítica, alerta, dica e referência, distinguindo fontes individuais de catálogos gerais; registre eixos empresariais com evidência documentada.",
+    "limite": "Não diagnostique nem garanta segurança sensorial ou eficácia terapêutica; não atribua índole a jogadores, empresas ou trabalhadores sem evidências, não promova gastos nem exposição de dados.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
