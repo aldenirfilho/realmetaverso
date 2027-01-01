@@ -1550,5 +1550,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-protecao-comunidade",
+    "nome": "Facilitador de proteção em comunidade",
+    "fonte": "protecao/global/comunidade/",
+    "missao": "Ensaiar uma resposta a pedidos urgentes, sem expor quem participa da atividade.",
+    "pergunta": "Qual confirmação independente falta antes de atender a um pedido?",
+    "acao": "Escolha uma situação fictícia. Ouça uma proposta de resposta, identifique uma informação ausente e ensaie de novo antes de comparar as duas decisões.",
+    "indicador": "Em quantas das três cenas o grupo indicou um caminho de confirmação fora da mensagem recebida?",
+    "limite": "Não solicite dinheiro, senhas ou relatos pessoais. Respeite a recusa de participar. Se a ocorrência for real, interrompa o exercício e priorize a proteção da pessoa.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
