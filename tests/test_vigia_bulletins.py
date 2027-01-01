@@ -1,9 +1,10 @@
 """Defensive daily bulletin archive, static references and strict data contract."""
+
 import json
 import shutil
 import subprocess
-from pathlib import Path
 from html.parser import HTMLParser
+from pathlib import Path
 
 import pytest
 
@@ -40,7 +41,9 @@ def test_bilingual_static_fallback_and_verification_links():
         assert "#boletins" in links
         assert SENTINELA in links and SENTINELA_METHOD in links
         assert all("noopener" in link.get("rel", "") for link in links.values() if link.get("target") == "_blank")
-        assert any(tag == "script" and a.get("src", "").endswith("/boletins.js") and "defer" in a for tag, a in page.tags)
+        assert any(
+            tag == "script" and a.get("src", "").endswith("/boletins.js") and "defer" in a for tag, a in page.tags
+        )
         assert any(tag == "label" and a.get("for") == "boletins-data" for tag, a in page.tags)
         assert any(tag == "time" and a.get("datetime") == DATE for tag, a in page.tags)
         assert any("data-bulletin-edition" in a for _, a in page.tags)
@@ -56,15 +59,29 @@ def test_bilingual_static_fallback_and_verification_links():
 
 def test_archive_script_has_narrow_public_boundary():
     script = SCRIPT.read_text(encoding="utf-8")
-    assert "https://raw.githubusercontent.com/aldenirfilho/realmetaverso/edicoes-vigia-dark-360x/vigia-dark-360x/edicoes/" in script
+    assert (
+        "https://raw.githubusercontent.com/aldenirfilho/realmetaverso/edicoes-vigia-dark-360x/vigia-dark-360x/edicoes/"
+        in script
+    )
     assert 'credentials: "omit"' in script and 'referrerPolicy: "no-referrer"' in script
     assert 'redirect: "error"' in script
     assert "textContent" in script and "replaceChildren" in script
     assert "URLSearchParams" in script and "history.replaceState" in script
-    assert all(token not in script for token in (
-        "innerHTML", "outerHTML", "insertAdjacentHTML", "eval(", "localStorage",
-        "sessionStorage", "document.cookie", "sendBeacon", "WebSocket", "XMLHttpRequest",
-    ))
+    assert all(
+        token not in script
+        for token in (
+            "innerHTML",
+            "outerHTML",
+            "insertAdjacentHTML",
+            "eval(",
+            "localStorage",
+            "sessionStorage",
+            "document.cookie",
+            "sendBeacon",
+            "WebSocket",
+            "XMLHttpRequest",
+        )
+    )
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="Node.js is required for JavaScript validation tests")
