@@ -84,3 +84,13 @@ O treino familiar propõe quatro cenas em dez minutos. O relógio opcional pausa
 A leitura simples oferece cinco roteiros com uma ação por tela. O áudio é opcional e só utiliza uma voz que o navegador identifica como local e compatível com o idioma da página. A locução utiliza somente o texto fixo da etapa escolhida. O áudio pode estar indisponível mesmo que haja suporte à leitura em voz alta no aparelho.
 
 O conteúdo essencial faz parte da cópia offline. Para impressão sem rede, baixe antes o [kit em português](global/comunidade/kit-pt.pdf) ou [em inglês](global/comunidade/kit-en.pdf). Cada kit tem duas páginas, com roteiro de perda de celular e oficina. Os links de ajuda externa precisam de internet. Em revisões, atualize o texto nas duas línguas, as duas listas de impressão e a versão do service worker. Confira as orientações do Ministério da Justiça, da Anatel, dos fabricantes e do Banco Central antes de mudar os passos de resposta.
+
+## Proteção no dia a dia 360X
+
+As páginas [em português](global/cotidiano/) e [em inglês](../en/protecao/global/cotidiano/) usam os mesmos recursos locais. Os seis atalhos permitem treinar compras, entregas, proteção de mensagens, prevenção de falsas cobranças jurídicas no Brasil, ajustes de leitura e revisão em sete dias.
+
+São 13 situações fictícias por idioma. As listas de WhatsApp e Telegram distinguem prevenção e recuperação. A consulta de uma inscrição na OAB não valida o remetente de uma cobrança. O site não acessa contas, identifica pessoas, autentica lojas ou processa pagamentos. As fontes oficiais ficam junto de cada atividade.
+
+Use Tab, Shift + Tab, Enter e Espaço. Confira o foco após escolher uma opção e mudar de ferramenta. Teste o texto até 200%, o contraste e o espaçamento. As respostas e preferências ficam somente na página. Com scripts desativados, os roteiros, comentários e cartões continuam disponíveis. Baixe o PDF antes de desconectar.
+
+A revisão oferece quatro situações novas. O arquivo .ics opcional usa a data local de hoje mais sete dias e sugere um alerta às 9h. A importação e o comportamento dos avisos dependem do calendário escolhido. Nenhum lembrete é enviado pelo site. Para conferir a integração execute `pytest -q tests/test_cotidiano.py` e `realmetaverso verificar`.

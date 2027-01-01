@@ -1564,5 +1564,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-protecao-cotidiano",
+    "nome": "Orientador de proteção no dia a dia",
+    "fonte": "protecao/global/cotidiano/",
+    "missao": "Ajudar a reconhecer decisões que exigem uma pausa e uma conferência por outro canal.",
+    "pergunta": "Como confirmar uma cobrança sem depender de quem a enviou?",
+    "acao": "Compare as três ofertas fictícias, identifique os sinais de pressão e pratique uma resposta. Volte aos quatro casos de revisão em sete dias.",
+    "indicador": "Quantas das quatro decisões de revisão você consegue justificar sem olhar as pistas?",
+    "limite": "Use só os exemplos fictícios. Não envie identificadores, códigos ou documentos. A atividade não verifica a identidade de terceiros nem altera contas.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
