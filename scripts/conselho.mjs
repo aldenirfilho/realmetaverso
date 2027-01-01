@@ -24,7 +24,7 @@ const urls=new Set(indice.map(x=>x[1]));
 const mapa=new Set([...ler('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]));
 const local=path=>new URL(path,M.origem);
 const chaves=new Set(rows.map(p=>p.id));
-const perfis=rows.filter(p=>['Oficinas','Frentes da Arca'].includes(p.grupo));
+const perfis=rows.filter(p=>['Oficinas','Frentes da Arca','ÉGIDE 360X'].includes(p.grupo));
 const nome=p=>'rmv_'+p.id.replaceAll('-','_')+'.toml';
 
 function verificarDestino(path) {
@@ -72,6 +72,8 @@ function rodada(){
   assert.deepEqual(rede.casos.map(x=>x.id),rows.filter(p=>p.n).map(p=>p.n));
   assert.equal(index.size,rows.length);
   assert.equal(dados.oficinas.length,9);
+  assert.equal(dados.egide.length,10);
+  for(const p of dados.egide)assert.ok(urls.has('agentes/#'+p.id),'Falta na busca '+p.id);
   assert.equal(dados.frentes.length,6);
   const atos=JSON.parse(ler('numeracao.json')).ultima_publicada.ato;
   const sw=ler('sw.js');

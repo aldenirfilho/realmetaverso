@@ -1478,5 +1478,49 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-observatorio-egide",
+    "nome": "Observatório ÉGIDE 360X",
+    "fonte": "egide/",
+    "missao": "Conferir a data da última consulta entre oito fontes de prevenção.",
+    "pergunta": "Qual é a data do aviso e qual é a data de leitura?",
+    "acao": "Compare dois boletins fictícios e marque a origem de uma republicação.",
+    "indicador": "Fontes lidas sobre fontes previstas.",
+    "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
+    "volumes": []
+  },
+  {
+    "id": "sec-oficina-egide",
+    "nome": "Oficinas e atlas da ÉGIDE",
+    "fonte": "egide/oficina.html",
+    "missao": "Oferecer um ensaio seguro para famílias e escolas.",
+    "pergunta": "Como verificar uma cobrança hospitalar inesperada?",
+    "acao": "Simule uma ligação sem usar nomes ou pagamentos. Consulte o cartão de orientação.",
+    "indicador": "Escolhas explicadas no exercício voluntário.",
+    "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
+    "volumes": []
+  },
+  {
+    "id": "sec-conferencia-egide",
+    "nome": "Conferência documental ÉGIDE",
+    "fonte": "egide/conferencia.html",
+    "missao": "Distinguir fases de uma movimentação financeira simulada.",
+    "pergunta": "Quais valores correspondem ao mesmo lote?",
+    "acao": "Concilie os documentos fictícios e procure uma contagem em duplicidade.",
+    "indicador": "Exercícios concluídos com conferência do comprovante.",
+    "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
+    "volumes": []
+  },
+  {
+    "id": "sec-laboratorio-egide",
+    "nome": "Laboratório estatístico ÉGIDE",
+    "fonte": "egide/laboratorio.html",
+    "missao": "Estudar a incerteza em sinais matemáticos.",
+    "pergunta": "A contagem mudou junto com a exposição?",
+    "acao": "Teste os sete cenários sintéticos, registre as quebras de definição e refaça a leitura.",
+    "indicador": "Simulações interrompidas no momento correto.",
+    "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
+    "volumes": []
   }
 ]
