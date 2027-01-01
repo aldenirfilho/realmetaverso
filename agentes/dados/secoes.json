@@ -1240,5 +1240,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-resgate-360x",
+    "nome": "Revisão da solidariedade ativa",
+    "fonte": "resgate-360x/",
+    "missao": "Verificar se o guia educativo orienta redes de apoio com autonomia, segurança, dignidade e referências oficiais.",
+    "pergunta": "Uma pessoa encontra um próximo passo concreto sem expor dados pessoais?",
+    "acao": "Leia uma situação fictícia, confira o serviço oficial indicado e verifique se a pessoa pode recusar a ajuda, sem perder sua autonomia.",
+    "indicador": "Orientações com destino oficial e limites claros ÷ orientações auditadas × 100.",
+    "limite": "Não recolha dados de pessoas, não investigue casos reais, não prometa resgate ou atendimento e nunca substitua serviços competentes.",
+    "volumes": [
+      1,
+      4
+    ]
   }
 ]

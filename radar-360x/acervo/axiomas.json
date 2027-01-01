@@ -510,5 +510,13 @@
     "href": "libertas-360x/#axioma",
     "grupo": "Projetos 360X",
     "destaque": true
+  },
+  {
+    "id": "resgate",
+    "titulo": "Axioma da solidariedade ativa · RESGATE 360X",
+    "texto": "a pessoas mandam cartas para ajudar e mensagem de boa sorte; mas não montam redes para resgatar quem está passando por dificuldades e sofrendo injustiças crônicas ; pq não percebem o que importa de verdade",
+    "href": "resgate-360x/#axioma",
+    "grupo": "Projetos 360X",
+    "destaque": true
   }
 ]
