@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v183-empresas-universitarias-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v195-empresas-universitarias';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,13 +32,26 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
-  'empresas-universitarias-360x/', 'empresas-universitarias-360x/brasil/', 'empresas-universitarias-360x/mapa-do-aluno/', 'empresas-universitarias-360x/salas.css',
+  'protecao/global/cotidiano/', 'en/protecao/global/cotidiano/',
+  'protecao/global/cotidiano/cotidiano.css', 'protecao/global/cotidiano/cotidiano.js',
+  'protecao/global/cotidiano/cotidiano.webp',
+  'protecao/global/comunidade/', 'en/protecao/global/comunidade/', 'protecao/global/offline.js',
+  'protecao/global/comunidade/comunidade.css', 'protecao/global/comunidade/comunidade.js',
+  'protecao/global/comunidade/praticas.js', 'protecao/global/comunidade/encontro.webp',
+  'assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2', 'assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2',
+  'assets/fonts/cinzel-latin-700-normal.woff2', 'assets/brasao-oraculo.svg',
+  'protecao/global/', 'en/protecao/global/', 'protecao/global/app.webmanifest', 'en/protecao/global/app.webmanifest',
+  'protecao/global/global.css', 'protecao/global/global.js', 'protecao/global/cofre.js', 'protecao/global/treino.js',
+  'protecao/global/escudo-192.webp', 'protecao/global/escudo-512.webp', 'protecao/global/rede.webp', 'protecao/global.json',
+  'protecao/defesa/', 'en/protecao/defesa/', 'protecao/defesa/defesa.css', 'protecao/defesa/defesa.js', 'protecao/defesa/simulador.js', 'protecao/americas.json', 'protecao/defesa/media/04.webp', 'protecao/defesa/media/05.webp', 'protecao/defesa/media/06.webp',
+  'egide/', 'egide/oficina.html', 'egide/conferencia.html', 'egide/laboratorio.html', 'egide/boletim.json', 'egide/series.css', 'egide/series.js', 'egide/ia.js', 'egide/perfis-ia.json', 'agentes/dados/egide.json',
+  'empresas-universitarias-360x/', 'empresas-universitarias-360x/mente-e-corpo.html', 'empresas-universitarias-360x/simulador.html', 'empresas-universitarias-360x/brasil/', 'empresas-universitarias-360x/mapa-do-aluno/', 'empresas-universitarias-360x/salas.css',
   'guia-301/', 'en/guia-301/', 'guia-301/plugin.js', 'guia-301/aulas/01.webp', 'guia-301/aulas/02.webp', 'guia-301/aulas/03.webp',
   'guia-301/aulas/en/01.webp', 'guia-301/aulas/en/02.webp', 'guia-301/aulas/en/03.webp',
   'guia-301/aulas/fr/01.webp', 'guia-301/aulas/fr/02.webp', 'guia-301/aulas/fr/03.webp',
   'guia-301/aulas/de/01.webp', 'guia-301/aulas/de/02.webp', 'guia-301/aulas/de/03.webp',
   'guia-301/aulas/ru/01.webp', 'guia-301/aulas/ru/02.webp', 'guia-301/aulas/ru/03.webp',
-  'protecao/oficinas/', 'en/protecao/oficinas/', 'protecao/oficinas/oficinas.css', 'protecao/oficinas/oficinas.js', 'protecao/oficinas/painel.js', 'protecao/internacional.json', 'protecao/oficinas/media/01.webp', 'protecao/oficinas/media/02.webp', 'protecao/oficinas/media/03.webp',
+  'protecao/oficinas/', 'en/protecao/oficinas/', 'protecao/oficinas/oficinas.css', 'protecao/oficinas/oficinas.js', 'protecao/oficinas/painel.js', 'protecao/oficinas/player.js', 'protecao/internacional.json', 'protecao/oficinas/media/01.webp', 'protecao/oficinas/media/02.webp', 'protecao/oficinas/media/03.webp',
   'protecao/', 'en/protecao/', 'protecao/estilo.css', 'protecao/app.js', 'protecao/avisos.json',
   'nexus-360x/identidade/', 'en/nexus-360x/identidade/', 'assets/nexus-360x/identidade.css', 'assets/nexus-360x/nexus-360x-logo.svg', 'assets/nexus-360x/nexus-360x-horizontal.svg', 'assets/nexus-360x/nexus-360x-icone.svg', 'assets/nexus-360x/nexus-360x-monocromatico.svg', 'assets/nexus-360x/nexus-360x-fundo-escuro.svg', 'assets/nexus-360x/nexus-360x-horizontal-escuro.svg', 'assets/nexus-360x/nexus-360x-icone-escuro.svg', 'assets/nexus-360x/nexus-360x-3d.webp', 'assets/nexus-360x/nexus-360x-original.webp', 'assets/nexus-360x/manual-identidade-nexus-360x.md',
   'retidao-360x/', 'en/retidao-360x/', 'retidao-360x/manual.html', 'retidao-360x/style.css', 'retidao-360x/calculadoras.js', 'retidao-360x/painel.js',
@@ -437,12 +450,12 @@ const EXTRAS = [
   'codice/assets/rmv-cena-119-luta-marajoara-800.webp',
   'codice/assets/rmv-cena-120-mma-800.webp',
   'en/arca/', 'en/biblia365/', 'en/brasil-2040/', 'en/cubo/', 'en/diversamente/', 'en/gratuidade/', 'en/paradoxos/', 'en/patrimonio-vivo/', 'en/pocus/',
-  'assets/brasao-oraculo.svg', 'codice/assets/memoria-800.webp', 'codice/assets/elo-800.webp', 'codice/assets/cacador-800.webp', 'codice/assets/cubo-dentro-800.webp', 'codice/assets/duas-rodas-800.webp', 'codice/assets/estrela-manha-800.webp', 'codice/assets/academias-800.webp', 'codice/assets/academias-1672.webp', 'codice/assets/linhagens-800.webp', 'codice/assets/insignias-800.webp', 'codice/assets/querubins-fases-800.webp', 'codice/assets/querubins-escada-800.webp', 'codice/assets/querubins-restauracao-800.webp', 'codice/assets/querubins-samurai-800.webp', 'codice/assets/polaridade-v-800.webp', 'en/codice/publicacoes/manifesto.html',
+  'codice/assets/memoria-800.webp', 'codice/assets/elo-800.webp', 'codice/assets/cacador-800.webp', 'codice/assets/cubo-dentro-800.webp', 'codice/assets/duas-rodas-800.webp', 'codice/assets/estrela-manha-800.webp', 'codice/assets/academias-800.webp', 'codice/assets/academias-1672.webp', 'codice/assets/linhagens-800.webp', 'codice/assets/insignias-800.webp', 'codice/assets/querubins-fases-800.webp', 'codice/assets/querubins-escada-800.webp', 'codice/assets/querubins-restauracao-800.webp', 'codice/assets/querubins-samurai-800.webp', 'codice/assets/polaridade-v-800.webp', 'en/codice/publicacoes/manifesto.html',
   'codice/assets/academias-en-800.webp', 'codice/assets/bussola-en-800.webp', 'codice/assets/cacador-en-800.webp', 'codice/assets/chamas-en-800.webp', 'codice/assets/cubo-dentro-en-800.webp', 'codice/assets/duas-rodas-en-800.webp', 'codice/assets/elo-en-800.webp', 'codice/assets/estrela-manha-en-800.webp', 'codice/assets/insignias-en-800.webp', 'codice/assets/linhagens-en-800.webp', 'codice/assets/memoria-en-800.webp', 'codice/assets/polaridade-v-en-800.webp', 'codice/assets/querubins-escada-en-800.webp', 'codice/assets/querubins-fases-en-800.webp', 'codice/assets/querubins-restauracao-en-800.webp', 'codice/assets/querubins-samurai-en-800.webp', 'codice/assets/racas-en-800.webp',
   'assets/fonts/OpenDyslexic-Italic.woff2', 'assets/fonts/OpenDyslexic-BoldItalic.woff2',
-  'assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2', 'assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2',
-  'assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2', 'assets/fonts/atkinson-hyperlegible-latin-700-italic.woff2',
-  'assets/fonts/cinzel-latin-500-normal.woff2', 'assets/fonts/cinzel-latin-700-normal.woff2',
+  'assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2',
+  'assets/fonts/atkinson-hyperlegible-latin-700-italic.woff2',
+  'assets/fonts/cinzel-latin-500-normal.woff2',
   'assets/fonts/lexend-latin-400-normal.woff2', 'assets/fonts/lexend-latin-600-normal.woff2',
   'codice/assets/brasao.svg', 'codice/assets/app/apple-touch-icon.png', 'codice/publicacoes/manifesto.html',
   'codice/assets/hero-800.webp', 'codice/assets/hero-1200.webp', 'codice/assets/hero-friso.webp', 'codice/assets/hero-selo.webp',
@@ -466,6 +479,8 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'protecao/global/cotidiano/cartao-pt.pdf', 'protecao/global/cotidiano/cartao-en.pdf',
+  'protecao/global/comunidade/kit-pt.pdf', 'protecao/global/comunidade/kit-en.pdf',
   'empresas-universitarias-360x/Diario-068-Ato-98.pdf',
   'empresas-universitarias-360x/brasil/Empresas-Universitarias-projeto-de-lei.pdf',
   'empresas-universitarias-360x/brasil/Bolsa-Mente-e-Corpo-projeto-de-lei.pdf',
@@ -756,7 +771,18 @@ self.addEventListener('message', e => {
   const d = e.data || {};
   const responder = m => { if (e.source) e.source.postMessage(m); };
   const doSite = lista => (Array.isArray(lista) ? lista : []).filter(u => typeof u === 'string');
-  if (d.tipo === 'aquecer') {
+  if (d.tipo === 'verificar-global' && e.ports[0]) {
+    e.waitUntil((async () => {
+      const c = await aCopia();
+      const urls = ESSENCIAIS.filter(u => u.includes('protecao/global') || u.includes('protecao/defesa/') ||
+        u === 'protecao/estilo.css' || u === 'protecao/oficinas/oficinas.css' || u === 'protecao/oficinas/painel.js' ||
+        u === 'protecao/oficinas/player.js' || u === 'assets/brasao-oraculo.svg' ||
+        /^assets\/fonts\/(atkinson|cinzel)/.test(u)).map(u => new URL(u, RAIZ).href);
+      await guardarLista(c, urls, null);
+      const respostas = await Promise.all(urls.map(url => c.match(url, { ignoreVary: true })));
+      e.ports[0].postMessage({ community: true, daily: true, complete: respostas.every(r => r && r.ok) });
+    })());
+  } else if (d.tipo === 'aquecer') {
     e.waitUntil((async () => {
       const c = await aCopia();
       /* PDFs só entram aqui pelo "Guardar tudo": aquecer não gasta os dados de quem não pediu */

@@ -42,6 +42,22 @@
           "data": "2024-10-11"
         }
       ]
+    },
+    {
+      "id": "bde",
+      "fonte": "Banco de España",
+      "idioma": "es",
+      "origem": "https://clientebancario.bde.es/pcb/es/blog/como-en-el-padel-la-calma-gana-el-punto.html",
+      "tentativa": "2027-01-01",
+      "atualizado": "2027-01-01",
+      "estado": "ok",
+      "avisos": [
+        {
+          "titulo": "Tómate un tiempo antes de hacer click",
+          "url": "https://clientebancario.bde.es/pcb/es/blog/como-en-el-padel-la-calma-gana-el-punto.html",
+          "data": "2026-07-09"
+        }
+      ]
     }
   ]
 }

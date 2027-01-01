@@ -5,10 +5,32 @@
   const t = (pt, eng) => en ? eng : pt;
   const showDate = date => en ? date : date.split('-').reverse().join('/');
   const today = () => new Date().toISOString().slice(0, 10);
-  const endpoint = 'https://raw.githubusercontent.com/aldenirfilho/realmetaverso/dados-internacionais-360x/protecao/internacional.json';
-  const sources = [
+  const globalPanel = Boolean($('news-za'));
+  const americas = Boolean($('news-us'));
+  const endpoint = 'https://raw.githubusercontent.com/aldenirfilho/realmetaverso/dados-internacionais-360x/protecao/' +
+    (globalPanel ? 'global.json' : americas ? 'americas.json' : 'internacional.json');
+  const titles = {
+    za: 'Be vigilant against cybercrime this festive season',
+    sg: 'Advisory on Detecting and Responding to Deepfake Scams',
+    au: 'Spotting and avoiding scams',
+    us: 'Identity theft',
+    ca: 'Spotting fraud in a changing digital landscape',
+    ar: 'Recomendaciones para evitar estafas en internet',
+    bde: 'Tómate un tiempo antes de hacer click',
+    gb: 'Avoid and report internet scams and phishing'
+  };
+  const sources = globalPanel ? [
+    {id: 'za', fonte: 'SAnews', idioma: 'en', origem: 'https://www.sanews.gov.za/south-africa/be-vigilant-against-cybercrime-festive-season'},
+    {id: 'sg', fonte: 'CSA', idioma: 'en', origem: 'https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2024-006/'},
+    {id: 'au', fonte: 'NSW Government', idioma: 'en', origem: 'https://www.nsw.gov.au/education-and-training/digital-citizenship/online-safety/scams'}
+  ] : americas ? [
+    {id:'us', fonte:'USA.gov', idioma:'en', origem:'https://www.usa.gov/identity-theft'},
+    {id:'ca', fonte:'CAFC', idioma:'en', origem:'https://antifraudcentre-centreantifraude.ca/features-vedette/2026/10/spotting-fraud-reperer-fraude-eng.htm'},
+    {id:'ar', fonte:'Argentina.gob.ar', idioma:'es', origem:'https://www.argentina.gob.ar/seguridad/ciberdelito/recomendaciones-para-evitar-estafas-en-internet'}
+  ] : [
     {id: 'es', fonte: 'INCIBE', idioma: 'es', origem: 'https://www.incibe.es/ciudadania/avisos'},
-    {id: 'gb', fonte: 'GOV.UK', idioma: 'en', origem: 'https://www.gov.uk/report-suspicious-emails-websites-phishing'}
+    {id: 'gb', fonte: 'GOV.UK', idioma: 'en', origem: 'https://www.gov.uk/report-suspicious-emails-websites-phishing'},
+    {id:'bde', fonte:'Banco de España', idioma:'es', origem:'https://clientebancario.bde.es/pcb/es/blog/como-en-el-padel-la-calma-gana-el-punto.html'}
   ];
 
   function fields(obj, keys) {
@@ -22,8 +44,8 @@
   function validArticle(item, feed) {
     if (!fields(item, ['data', 'titulo', 'url']) || !validDate(item.data) || item.data > feed.atualizado ||
         typeof item.url !== 'string' || typeof item.titulo !== 'string') return false;
-    if (feed.id === 'gb') {
-      return item.url === feed.origem && item.titulo === 'Avoid and report internet scams and phishing';
+    if (feed.id !== 'es') {
+      return item.url === feed.origem && item.titulo === titles[feed.id];
     }
     return /^https:\/\/www\.incibe\.es\/ciudadania\/avisos\/[a-z][a-z0-9-]{10,150}$/.test(item.url) &&
       !/\d{4}/.test(item.url) && /^[\p{L} ,'-]{10,120}$/u.test(item.titulo) &&
@@ -60,7 +82,8 @@
       link.lang = source.idioma;
       link.referrerPolicy = 'no-referrer';
       link.textContent = item.titulo;
-      info.textContent = (source.id === 'gb' ? t('Revisado', 'Reviewed') : t('Publicado', 'Published')) +
+      info.textContent = (americas ? t('Data do texto', 'Article date') :
+        source.id !== 'es' ? t('Revisado', 'Reviewed') : t('Publicado', 'Published')) +
         ' · ' + showDate(item.data);
       row.append(link, info);
       list.append(row);
@@ -108,6 +131,12 @@
       try {
         const feeds = await read(controller.signal);
         const failed = sources.filter((source, index) => !update(feeds[index], source));
+        if (!americas && !globalPanel && failed.length === 1 && ['es','bde'].includes(failed[0].id)) {
+          const current = failed[0].id === 'es' ? 'Banco de España' : 'INCIBE';
+          result.textContent = t('Espanha · consulta válida em ', 'Spain · successful check via ') + current +
+            t('. Última edição válida mantida para ', '. Last valid edition retained for ') + failed[0].fonte + '.';
+          return;
+        }
         result.textContent = failed.length ?
           t('Última edição válida mantida para ', 'Last valid edition retained for ') + failed.map(f => f.fonte).join(', ') + '.' :
           t('Boletim semanal consultado. Confira as datas de cada fonte.', 'Weekly bulletin loaded. Check the dates for each source.');
@@ -121,7 +150,8 @@
     }
     sources.forEach(source => describe($('date-' + source.id)));
     button.addEventListener('click', refresh);
-    refresh();
+    // The vault and exercises need no external request. The global bulletin is opt-in.
+    if (!globalPanel) refresh();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup, {once: true});
   else setup();

@@ -1,0 +1,92 @@
+{
+  "escopo": {
+    "name": "Guardião do escopo",
+    "mission": "Que ressalva de escopo mais protege o leitor de uma conclusão indevida sobre a rodada?",
+    "choices": {
+      "A": "Explicar que a disponibilidade mede o acesso às fontes e não permite estimar crimes.",
+      "B": "Delimitar as conclusões às fontes que responderam e aos dias observados.",
+      "C": "Restringir a análise a totais técnicos e evitar atribuir risco a pessoas ou grupos."
+    }
+  },
+  "fontes": {
+    "name": "Cartógrafo de fontes",
+    "mission": "Considerando cobertura, falhas e possível repetição de conteúdo, qual conferência das fontes priorizar?",
+    "choices": {
+      "A": "Separar falha de leitura de uma consulta válida sem itens no tema.",
+      "B": "Sinalizar possíveis republicações antes de somar itens de origens diferentes.",
+      "C": "Distinguir a data da coleta da data editorial de cada guia ou boletim."
+    }
+  },
+  "linha_de_base": {
+    "name": "Linha de base",
+    "mission": "Pelos meses encerrados e dias observados, qual requisito da comparação de taxas merece revisão?",
+    "choices": {
+      "A": "Conferir se há 12 meses de referência e um mês posterior completo e comparável.",
+      "B": "Verificar se lacunas ou mudanças de fontes interrompem a série comparável.",
+      "C": "Conferir as tentativas de cada período antes de comparar falhas por 10 mil."
+    }
+  },
+  "sentinela": {
+    "name": "Sentinela",
+    "mission": "Com as falhas técnicas e o indicador CUSUM disponíveis, qual cautela orientar ao revisor?",
+    "choices": {
+      "A": "Verificar se houve falhas no período de referência antes de interpretar o CUSUM.",
+      "B": "Conferir se uma interrupção comum afetou várias fontes ao mesmo tempo.",
+      "C": "Se o CUSUM cruzar o limiar, encaminhar o primeiro cruzamento para revisão técnica."
+    }
+  },
+  "prisma": {
+    "name": "Prisma",
+    "mission": "Qual condição merece destaque ao avaliar a composição das falhas no Brasil e no exterior?",
+    "choices": {
+      "A": "Suspender a comparação de proporções se algum período não tiver falhas.",
+      "B": "Conferir se o conjunto de fontes de cada região permaneceu estável entre os períodos.",
+      "C": "Apresentar o total de falhas junto às proporções regionais para distinguir composição e volume."
+    }
+  },
+  "contraprova": {
+    "name": "Contraprova",
+    "mission": "Qual verificação ajudaria a distinguir uma mudança de cobertura de uma mudança no conteúdo selecionado?",
+    "choices": {
+      "A": "Comparar apenas as fontes presentes nos dois períodos sob os mesmos critérios.",
+      "B": "Verificar se a repetição de guias pode explicar o volume de itens selecionados.",
+      "C": "Examinar se uma queda na seleção coincide com falhas de acesso às fontes."
+    }
+  },
+  "brasil": {
+    "name": "Brasil",
+    "mission": "Qual aspecto da contagem brasileira conferir antes de usá-la em material de prevenção?",
+    "choices": {
+      "A": "Conferir quantas fontes brasileiras responderam antes de interpretar o total de itens.",
+      "B": "Separar guias permanentes de novos avisos na apresentação das fontes brasileiras.",
+      "C": "Evitar contar o mesmo item mais de uma vez se aparecer em várias categorias."
+    }
+  },
+  "mundo": {
+    "name": "Mundo",
+    "mission": "Que limite de comparabilidade das fontes internacionais merece prioridade nesta rodada?",
+    "choices": {
+      "A": "Explicitar a cobertura das instituições consultadas antes de generalizar para outros países.",
+      "B": "Conferir diferenças de idioma e período de publicação ao comparar listas internacionais.",
+      "C": "Distinguir itens publicados de pedidos de orientação sobre ofertas de trabalho."
+    }
+  },
+  "amparo": {
+    "name": "Amparo",
+    "mission": "Dada a disponibilidade das orientações públicas, que medida favorece acesso seguro e voluntário?",
+    "choices": {
+      "A": "Conferir se há alternativa presencial acessível quando um guia estiver indisponível.",
+      "B": "Revisar se a orientação pode ser consultada sem identificação pública ou denúncia.",
+      "C": "Manter visíveis os caminhos de apoio mesmo quando nenhum item for selecionado."
+    }
+  },
+  "memoria": {
+    "name": "Memória",
+    "mission": "Pelo estágio do mês e pela cobertura da coleta, que registro facilita a revisão independente?",
+    "choices": {
+      "A": "Identificar a prévia do mês em curso e registrar a data de corte em UTC.",
+      "B": "Registrar lacunas e denominadores para que outra pessoa possa reproduzir as taxas.",
+      "C": "Se houver correção, preservar a versão anterior e documentar o motivo da mudança."
+    }
+  }
+}

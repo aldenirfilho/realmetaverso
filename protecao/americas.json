@@ -1,0 +1,53 @@
+{
+  "versao": 1,
+  "fontes": [
+    {
+      "id": "us",
+      "fonte": "USA.gov",
+      "idioma": "en",
+      "origem": "https://www.usa.gov/identity-theft",
+      "tentativa": "2027-01-01",
+      "atualizado": "2027-01-01",
+      "estado": "ok",
+      "avisos": [
+        {
+          "titulo": "Identity theft",
+          "url": "https://www.usa.gov/identity-theft",
+          "data": "2025-07-22"
+        }
+      ]
+    },
+    {
+      "id": "ca",
+      "fonte": "CAFC",
+      "idioma": "en",
+      "origem": "https://antifraudcentre-centreantifraude.ca/features-vedette/2026/10/spotting-fraud-reperer-fraude-eng.htm",
+      "tentativa": "2027-01-01",
+      "atualizado": "2027-01-01",
+      "estado": "ok",
+      "avisos": [
+        {
+          "titulo": "Spotting fraud in a changing digital landscape",
+          "url": "https://antifraudcentre-centreantifraude.ca/features-vedette/2026/10/spotting-fraud-reperer-fraude-eng.htm",
+          "data": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "id": "ar",
+      "fonte": "Argentina.gob.ar",
+      "idioma": "es",
+      "origem": "https://www.argentina.gob.ar/seguridad/ciberdelito/recomendaciones-para-evitar-estafas-en-internet",
+      "tentativa": "2027-01-01",
+      "atualizado": "2027-01-01",
+      "estado": "ok",
+      "avisos": [
+        {
+          "titulo": "Recomendaciones para evitar estafas en internet",
+          "url": "https://www.argentina.gob.ar/seguridad/ciberdelito/recomendaciones-para-evitar-estafas-en-internet",
+          "data": "2022-04-20"
+        }
+      ]
+    }
+  ]
+}

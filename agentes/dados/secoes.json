@@ -1506,5 +1506,105 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-observatorio-egide",
+    "nome": "Observatório ÉGIDE 360X",
+    "fonte": "egide/",
+    "missao": "Conferir a última consulta, o histórico e os relatórios mensais das fontes de prevenção.",
+    "pergunta": "Qual é a data do aviso e qual é a data de leitura?",
+    "acao": "Compare dois boletins fictícios e marque a origem de uma republicação.",
+    "indicador": "Fontes lidas sobre fontes previstas.",
+    "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
+    "volumes": []
+  },
+  {
+    "id": "sec-oficina-egide",
+    "nome": "Oficinas e atlas da ÉGIDE",
+    "fonte": "egide/oficina.html",
+    "missao": "Oferecer um ensaio seguro para famílias e escolas.",
+    "pergunta": "Como verificar uma cobrança hospitalar inesperada?",
+    "acao": "Simule uma ligação sem usar nomes ou pagamentos. Consulte o cartão de orientação.",
+    "indicador": "Escolhas explicadas no exercício voluntário.",
+    "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
+    "volumes": []
+  },
+  {
+    "id": "sec-conferencia-egide",
+    "nome": "Conferência documental ÉGIDE",
+    "fonte": "egide/conferencia.html",
+    "missao": "Distinguir fases de uma movimentação financeira simulada.",
+    "pergunta": "Quais valores correspondem ao mesmo lote?",
+    "acao": "Concilie os documentos fictícios e procure uma contagem em duplicidade.",
+    "indicador": "Exercícios concluídos com conferência do comprovante.",
+    "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
+    "volumes": []
+  },
+  {
+    "id": "sec-laboratorio-egide",
+    "nome": "Laboratório estatístico ÉGIDE",
+    "fonte": "egide/laboratorio.html",
+    "missao": "Estudar a incerteza em sinais matemáticos.",
+    "pergunta": "A contagem mudou junto com a exposição?",
+    "acao": "Teste os sete cenários sintéticos, registre as quebras de definição e refaça a leitura.",
+    "indicador": "Simulações interrompidas no momento correto.",
+    "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
+    "volumes": []
+  },
+  {
+    "id": "sec-defesa-digital",
+    "nome": "Guardião do apoio voluntário",
+    "fonte": "protecao/defesa/",
+    "missao": "Examinar quando a segunda opinião ajuda a decidir sem atrasar uma resposta urgente a fraude.",
+    "pergunta": "É seguro esperar por uma opinião quando a conta já está sendo usada por outra pessoa?",
+    "acao": "Simule uma oferta que pode esperar e uma perda em curso. Para cada caso, identifique o primeiro canal de ajuda, diga o que precisa ficar em segredo e pratique como recusar um pedido de acesso à conta.",
+    "indicador": "Em quantos dos dois cenários o grupo respeitou a autonomia e identificou corretamente a primeira ação?",
+    "limite": "Não peça relatos pessoais, contatos, credenciais ou dinheiro real. Pare o exercício diante de perigo ou perda real e procure o canal de resposta apropriado.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-protecao-global",
+    "nome": "Guardião da recuperação familiar",
+    "fonte": "protecao/global/",
+    "missao": "Testar se uma família consegue reconhecer a pressão e encontrar seu plano de recuperação durante uma queda de internet.",
+    "pergunta": "Como confirmar um pedido de dinheiro por outro canal quando a voz parece familiar?",
+    "acao": "Use um pedido fictício. Pratique a confirmação independente e abra uma ficha de teste sem conexão. Compare os passos com a resposta a uma perda em curso.",
+    "indicador": "Quantas das três tarefas foram concluídas sem repassar dados de acesso ou adiar a resposta urgente?",
+    "limite": "Use apenas dados inventados. Nunca solicite arquivos do cofre, frases, códigos ou pagamentos. Encerre o exercício em caso de risco real.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-protecao-comunidade",
+    "nome": "Facilitador de proteção em comunidade",
+    "fonte": "protecao/global/comunidade/",
+    "missao": "Ensaiar uma resposta a pedidos urgentes, sem expor quem participa da atividade.",
+    "pergunta": "Qual confirmação independente falta antes de atender a um pedido?",
+    "acao": "Escolha uma situação fictícia. Ouça uma proposta de resposta, identifique uma informação ausente e ensaie de novo antes de comparar as duas decisões.",
+    "indicador": "Em quantas das três cenas o grupo indicou um caminho de confirmação fora da mensagem recebida?",
+    "limite": "Não solicite dinheiro, senhas ou relatos pessoais. Respeite a recusa de participar. Se a ocorrência for real, interrompa o exercício e priorize a proteção da pessoa.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-protecao-cotidiano",
+    "nome": "Orientador de proteção no dia a dia",
+    "fonte": "protecao/global/cotidiano/",
+    "missao": "Ajudar a reconhecer decisões que exigem uma pausa e uma conferência por outro canal.",
+    "pergunta": "Como confirmar uma cobrança sem depender de quem a enviou?",
+    "acao": "Compare as três ofertas fictícias, identifique os sinais de pressão e pratique uma resposta. Volte aos quatro casos de revisão em sete dias.",
+    "indicador": "Quantas das quatro decisões de revisão você consegue justificar sem olhar as pistas?",
+    "limite": "Use só os exemplos fictícios. Não envie identificadores, códigos ou documentos. A atividade não verifica a identidade de terceiros nem altera contas.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
