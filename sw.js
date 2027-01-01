@@ -32,6 +32,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'egide/', 'egide/oficina.html', 'egide/conferencia.html', 'egide/laboratorio.html', 'egide/boletim.json', 'agentes/dados/egide.json',
   'egide-360x/', 'en/egide-360x/', 'egide-360x/egide.css', 'egide-360x/egide.js', 'egide-360x/ameacas.json', 'egide-360x/manifesto-sha256.txt',
   'egide-360x/oficina/', 'egide-360x/capsula/', 'egide-360x/etica/', 'egide-360x/validade/', 'egide-360x/serie/',
   'egide-360x/frentes.css', 'egide-360x/frentes.js', 'egide-360x/validade.json', 'egide-360x/capsula/arca-2027-01-01.txt', 'protecao/constituicao-1.0.md',
