@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v171-farol-360x-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v172-honra-esportiva-360x-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'honra-esportiva-360x/', 'en/honra-esportiva-360x/',
   'farol-360x/', 'en/farol-360x/', 'farol-360x/farol.css', 'farol-360x/farol.js', 'farol-360x/dados/auditoria.json',
   'ar/', 'ar/axiomas/', 'ar/comece/', 'ar/ecossistema/', 'ar/gratuidade/', 'ar/radar/',
   'resgate-360x/', 'en/resgate-360x/',

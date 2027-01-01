@@ -1338,5 +1338,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-honra-esportiva-360x",
+    "nome": "Revisão de integridade esportiva · HONRA ESPORTIVA 360X",
+    "fonte": "honra-esportiva-360x/",
+    "missao": "Examinar o rendimento profissional de atletas e clubes pelos três pilares talento, dedicação e honra, com documentação verificável e revisão humana.",
+    "pergunta": "As avaliações distinguem condutas profissionais documentadas de julgamentos sobre caráter e tratam os três pilares sem permitir que a média oculte problemas éticos?",
+    "acao": "Compare períodos, contextos e critérios equivalentes; confira a fonte, a data, o emissor e o estado de cada evidência; use cenários fictícios, reconheça lacunas e ofereça direito de resposta.",
+    "indicador": "Conte os pilares com evidência suficiente e as avaliações que satisfazem os critérios de excelência sem alerta ético pendente; mantenha separados os casos inconclusivos.",
+    "limite": "Não rotule pessoas, não infira intenções, não pontue rumores ou alegações pendentes nem penalize afastamentos justificados; não publique dados pessoais e não automatize sanções ou contratações.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
