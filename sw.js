@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v-global-360x-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v162-global-360x-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -40,6 +40,7 @@ const ESSENCIAIS = [
   'radar-360x/metodo/',
   'radar-360x/edicoes/2026-12-31.json',
   'radar-360x/edicoes/indice.json',
+  'radar-360x/chamada.js',
   'radar-360x/jornal.css',
   'radar-360x/pautas/pautas.css',
   'radar-360x/pautas/pautas.js',

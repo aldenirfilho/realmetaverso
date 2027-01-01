@@ -3,6 +3,37 @@
   'use strict';
   const $ = (id) => document.getElementById(id);
 
+  // The Daily Radar draft may retain the Portuguese source text.
+  const duration=$('duracao');
+  if(![...duration.options].some(o=>o.value==='8 minutes')){
+    duration.add(new Option('8 minutes','8 minutes'),duration.options.length-1);
+  }
+  function receiveDraft() {
+    if(location.hash!=='#producao'||new URLSearchParams(location.search).get('origem')!=='radar')return;
+    const id='rmv-radar-pauta-v1';
+    let draft;
+    try {
+      draft=JSON.parse(sessionStorage.getItem(id));
+      sessionStorage.removeItem(id);
+    }catch{}
+    try{history.replaceState(null,'',location.pathname+'#producao')}catch{}
+    if(!draft||!Number.isFinite(draft.criado)||draft.criado>Date.now()||Date.now()-draft.criado>600000||
+       !['doc','short'].includes(draft.formato)||typeof draft.titulo!=='string'||draft.titulo.length>300||
+       typeof draft.texto!=='string'||!draft.texto.trim()||draft.texto.length>15000) {
+      $('localStatus').textContent='The draft is not available in this tab. Return to the Radar story workshop and try again.';
+      return;
+    }
+    if(($('titulo').value||$('sinopse').value)&&!confirm('Replace the form fields with the Radar draft?'))return;
+    const doc=draft.formato==='doc';
+    $('titulo').value=draft.titulo;
+    $('sinopse').value=draft.texto;
+    $('genero').value=doc?'Documentary':'Education';
+    $('formato').value=doc?'16:9':'9:16';
+    duration.value=doc?'8 minutes':'45 seconds';
+    $('output').textContent=draft.texto;
+    $('export').disabled=false;
+    $('localStatus').textContent='Radar 360X preview. The original draft may be in Portuguese. Review its synopsis and sources. The project is saved only when you generate the plan.';
+  }
   const studios = [
     ['REALMETAVERSO FILMS', 'Fantasy and narrative worlds'],
     ['NEXUS FILMS', 'Science and technological dilemmas'],
@@ -156,5 +187,6 @@
   });
   update();
   globalThis.CineEstudio = { adicionar };
+  receiveDraft();
 })();
 
