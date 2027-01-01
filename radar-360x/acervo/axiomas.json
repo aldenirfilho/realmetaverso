@@ -518,5 +518,13 @@
     "href": "resgate-360x/#axioma",
     "grupo": "Projetos 360X",
     "destaque": true
+  },
+  {
+    "id": "dominio-interior",
+    "titulo": "Axioma do Domínio Interior",
+    "texto": "A verdadeira grandeza do ser humano não começa no domínio sobre outras pessoas, mas na capacidade de compreender, educar e governar a própria mente, subordinando seus pensamentos, impulsos e talentos à honra, ao amor e à dignidade.",
+    "href": "mente-360x/#axioma",
+    "grupo": "Projetos 360X",
+    "destaque": true
   }
 ]
