@@ -47,6 +47,8 @@ O acervo reúne **19 livros, 116 artigos do Códice da Magia Branca e 21 artigos
 
 ## 🌐 Dois idiomas e preferências de leitura
 
+O [360X Global](https://aldenirfilho.github.io/realmetaverso/global-360x/) reúne os projetos por idioma, o CINEMA 360X em inglês e a tradução da edição inaugural do Jornal Radar Diário. As edições seguintes do jornal e documentos originais continuam disponíveis em português.
+
 A [edição em inglês](https://aldenirfilho.github.io/realmetaverso/en/codice/) inclui o Códice e as páginas complementares. Para os Atos 94 a 97, o índice aponta aos originais em português. Os **PDFs originais vinculados continuam em português**. As referências a fontes externas conservam seus destinos originais.
 
 Na barra de leitura, escolha **Português** ou **English**, ative ou desative **Pergaminho** e escolha **OpenDyslexic**. A fonte está incluída no site e não exige instalação no aparelho. Tema e fonte são preferências independentes, guardadas localmente. A troca de idioma conserva o trecho indicado no endereço.

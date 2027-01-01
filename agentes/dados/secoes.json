@@ -1198,5 +1198,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-global-360x",
+    "nome": "Curadoria da tradução e do acesso internacional",
+    "fonte": "global-360x/",
+    "missao": "Verificar a correspondência entre o diretório bilingue, as rotas reais e a indicação dos conteúdos em português.",
+    "pergunta": "O visitante encontra o projeto e consegue distinguir a tradução do documento original?",
+    "acao": "Abra os pares de páginas em ambos os idiomas. Confira títulos, links, datas, fontes, termos de busca e sinalização de conteúdo não traduzido; registre divergências para revisão editorial.",
+    "indicador": "Conte os pares de rotas válidos, os links originais sinalizados e as pendências, sem tomar o número de páginas como proporção do texto traduzido.",
+    "limite": "Não publicar dados pessoais, não inventar traduções, não prometer indexação, alcance ou adesão de terceiros.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]

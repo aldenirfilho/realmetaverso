@@ -47,6 +47,8 @@ The collection comprises **19 books, 116 articles of the White Magic Codex, and 
 
 ## 🌐 Two languages and reading preferences
 
+Visit [360X Global](https://aldenirfilho.github.io/realmetaverso/en/global-360x/) to browse projects by language, the English CINEMA 360X radar and the translated launch edition of the Daily Radar newspaper. Later news editions and original documents remain in Portuguese unless marked otherwise.
+
 The [English edition](https://aldenirfilho.github.io/realmetaverso/en/codice/) includes the Codex and companion pages. The index links to the Portuguese originals for Acts 94–97. **Linked original PDFs remain in Portuguese.** External source references retain their original destinations.
 
 Use the reading bar to choose **Português** or **English**, turn **Parchment** on or off, and select **OpenDyslexic**. The font is bundled with the website and does not need to be installed on your device. Theme and font are independent preferences saved locally. Switching languages preserves the passage identified in the address.

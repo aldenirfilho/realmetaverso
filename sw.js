@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v161-radar-integrado-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v162-global-360x-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,19 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'global-360x/',
+  'en/global-360x/',
+  'en/cinema-360x/',
+  'en/cinema-360x/dados.js',
+  'en/cinema-360x/radar.js',
+  'en/cinema-360x/estudio.js',
+  'en/cinema-360x/pautas.js',
+  'en/radar-360x/',
+  'en/radar-360x/buscas/',
+  'en/radar-360x/pautas/',
+  'en/radar-360x/arquivo/',
+  'en/radar-360x/metodo/',
+
   'radar-360x/',
   'radar-360x/buscas/',
   'radar-360x/pautas/',

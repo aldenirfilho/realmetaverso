@@ -58,6 +58,8 @@ The English index links to the Portuguese originals for Acts 94–97. **Linked o
 
 ## 🌟 Compartilhe a descoberta / Share the discovery
 
+**360X Global:** [Português](https://aldenirfilho.github.io/realmetaverso/global-360x/) · [English](https://aldenirfilho.github.io/realmetaverso/en/global-360x/). Links oficiais, idiomas, Radar e Cinema. / Official links, languages, Radar and Cinema.
+
 Leia, compartilhe o link com quem gosta de fantasia e worldbuilding e, se a obra for útil ou inspiradora, deixe uma ⭐ no repositório. Sugestões de navegação, tradução e leitura são bem-vindas nas [Issues](https://github.com/aldenirfilho/realmetaverso/issues).
 
 Read, share the link with people who enjoy fantasy and worldbuilding, and give the repository a ⭐ if you find the work useful or inspiring. Navigation, translation, and reading feedback is welcome in [Issues](https://github.com/aldenirfilho/realmetaverso/issues).
