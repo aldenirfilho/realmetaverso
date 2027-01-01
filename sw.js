@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v185-defesa-360x-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v186-egide-historico';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -33,7 +33,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
   'protecao/defesa/', 'en/protecao/defesa/', 'protecao/defesa/defesa.css', 'protecao/defesa/defesa.js', 'protecao/defesa/simulador.js', 'protecao/americas.json', 'protecao/defesa/media/04.webp', 'protecao/defesa/media/05.webp', 'protecao/defesa/media/06.webp',
-  'egide/', 'egide/oficina.html', 'egide/conferencia.html', 'egide/laboratorio.html', 'egide/boletim.json', 'agentes/dados/egide.json',
+  'egide/', 'egide/oficina.html', 'egide/conferencia.html', 'egide/laboratorio.html', 'egide/boletim.json', 'egide/series.css', 'egide/series.js', 'agentes/dados/egide.json',
   'empresas-universitarias-360x/', 'empresas-universitarias-360x/mente-e-corpo.html', 'empresas-universitarias-360x/simulador.html',
   'guia-301/', 'en/guia-301/', 'guia-301/plugin.js', 'guia-301/aulas/01.webp', 'guia-301/aulas/02.webp', 'guia-301/aulas/03.webp',
   'guia-301/aulas/en/01.webp', 'guia-301/aulas/en/02.webp', 'guia-301/aulas/en/03.webp',

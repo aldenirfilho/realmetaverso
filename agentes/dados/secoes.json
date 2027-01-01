@@ -1483,7 +1483,7 @@
     "id": "sec-observatorio-egide",
     "nome": "Observatório ÉGIDE 360X",
     "fonte": "egide/",
-    "missao": "Conferir a data da última consulta entre oito fontes de prevenção.",
+    "missao": "Conferir a última consulta, o histórico e os relatórios mensais das fontes de prevenção.",
     "pergunta": "Qual é a data do aviso e qual é a data de leitura?",
     "acao": "Compare dois boletins fictícios e marque a origem de uma republicação.",
     "indicador": "Fontes lidas sobre fontes previstas.",
