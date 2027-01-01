@@ -10,6 +10,12 @@
 
 [Bolsa de Estudos e Empresas Universitárias 360X](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/) · [PDF oficial](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/Diario-068-Ato-98.pdf) · [Calcular a bolsa](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/#simulador) · [Leilão acadêmico](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/#leilao) · [Códice Vivo](https://aldenirfilho.github.io/realmetaverso/codice/#diario--do-068)
 
+## 🔭 Ciência 360X de Desafios Acadêmicos
+
+Estudo em guildas durante seis semanas, com XP de honra e prêmios pequenos. Projeto em desenho, com inscrições fechadas.
+
+[Abrir o site](https://aldenirfilho.github.io/realmetaverso/ciencia-360x/) · [Jogar a missão de amostra](https://aldenirfilho.github.io/realmetaverso/ciencia-360x/#missao) · [Simular a temporada](https://aldenirfilho.github.io/realmetaverso/ciencia-360x/#simulador)
+
 ## 🌎 360X GLOBAL — Conhecimento sem fronteiras / Knowledge Without Borders
 
 [Diretório internacional (PT-BR)](https://aldenirfilho.github.io/realmetaverso/global-360x/) · [International directory (EN)](https://aldenirfilho.github.io/realmetaverso/en/global-360x/) · [简体中文目录 (ZH)](https://aldenirfilho.github.io/realmetaverso/zh/global-360x/) · [中文简介](https://aldenirfilho.github.io/realmetaverso/zh/)

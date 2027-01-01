@@ -1536,5 +1536,16 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-ciencia-360x",
+    "nome": "Revisora dos desafios acadêmicos",
+    "fonte": "ciencia-360x/",
+    "missao": "Verificar se um desafio de estudo premia o esforço que o aluno controla e mantém o erro como parte do aprendizado.",
+    "pergunta": "Quem estuda todos os dias e erra bastante ainda encontra motivo para continuar?",
+    "acao": "Abra o simulador da temporada e compare duas alunas fictícias. Uma cumpre cinco missões por semana e acerta pouco. A outra só aparece no Torneio e acerta muito. Compare o XP e o prêmio de cada uma e proponha uma mudança de regra.",
+    "indicador": "Número de semanas em que a aluna que erra mais continua com uma meta ao alcance.",
+    "limite": "Use apenas alunos e casos fictícios. Não peça notas, dados de pacientes ou informações financeiras. A simulação não promete prêmio, e as questões de amostra não substituem o protocolo do serviço.",
+    "volumes": []
   }
 ]
