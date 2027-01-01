@@ -8,6 +8,7 @@
   const launch = '2026-12-31';
   const now = new Intl.DateTimeFormat('sv-SE', {timeZone:'America/Fortaleza'}).format(new Date());
   const area = ['Brasil','Ceará e Sobral','Mundo','Economia','Saúde','Tecnologia e IA','Flamengo'];
+  const slugs=['brasil','ceara','mundo','economia','saude','tecnologia','flamengo'];
   const query = new URLSearchParams(location.search);
   const selectedDate = query.get('data');
   const fmt = date => date.split('-').reverse().join('/');
@@ -44,7 +45,7 @@
   $('share').onclick = async () => {
     let url = new URL(location.href);
     if ($('data')) url.searchParams.set('data',$('data').dateTime);
-    if (page==='pautas') url.search = '';
+    if (page==='pautas' && !query.has('nota')) url.search = '';
     try {
       if (navigator.share) await navigator.share({title:document.title,url:url.href});
       else {
@@ -55,7 +56,7 @@
     } catch(err) { if (err.name!=='AbortError') window.prompt('Copie este endereço', url.href) }
   };
   $('opcoes').hidden=false;
-  if(!['jornal','buscas','arquivo'].includes(page))return;
+  if(!['jornal','buscas','arquivo','pautas'].includes(page))return;
   function dateOK(s) {
     return typeof s==='string' && /^\d{4}-\d\d-\d\d$/.test(s) && Number.isFinite(Date.parse(s)) &&
       new Date(s).toISOString().slice(0,10)===s && s<=now;
@@ -111,6 +112,36 @@
     $('limpar').onclick=()=>{$('quando').value=$('termo').value='';filter()};
     $('arq-controles').hidden=false;filter();
   }
+  if(page==='pautas'){
+    // A oficina recebe somente uma referência de edição, sem importar HTML de terceiros.
+    if(dateOK(selectedDate)&&selectedDate>=launch&&/^(?:[1-9]|1[0-9]|20)$/.test(query.get('nota'))){
+      document.addEventListener('DOMContentLoaded',async()=>{
+        const i=Number(query.get('nota'));
+        const box=$('pt-origem');
+        try{
+          const d=await read(raw+selectedDate+'.json').catch(()=>selectedDate===launch?read('../edicoes/'+launch+'.json'):null);
+          if(!valid(d)||d.data!==selectedDate||!d.noticias[i-1])throw Error();
+          const x=d.noticias[i-1];
+          box.replaceChildren(tag('p','Jornal Radar Diário · '+fmt(d.data),'eyebrow'),tag('h2',x.titulo),tag('p',x.resumo));
+          const refs=tag('p',null,'row');
+          refs.append(link(x.url,x.fonte+' ↗'));
+          if(x.link)refs.append(link(x.link,x.apoio+' ↗'));
+          refs.append(link('../?data='+d.data+'#nota-'+i,'Voltar à notícia →'));
+          box.append(refs);
+          box.hidden=false;
+          document.dispatchEvent(new CustomEvent('radar-nota',{detail:{
+            titulo:x.titulo,editoria:x.editoria,nota:x.titulo+' — '+x.resumo,
+            fonte:x.fonte+' ('+fmt(x.publicada)+') '+x.url+(x.link?' · '+x.apoio+' '+x.link:''),
+            edicao:refs.lastChild.href
+          }}));
+        }catch{
+          box.textContent='A notícia de origem não está disponível. Consulte a edição antes de elaborar a pauta.';
+          box.hidden=false;
+        }
+      },{once:true});
+    }
+    return;
+  }
   if(page==='arquivo'){archive();return}
   function trends(rows) {
     const render=()=>{
@@ -140,14 +171,28 @@
     p.append(d,link(n.url,n.fonte+' ↗'));
     if(n.link)p.append(link(n.link,n.apoio+' ↗'));
     a.append(tag('p',n.editoria,'eyebrow'),tag(main?'h2':'h3',n.titulo),tag('p',n.resumo),p);
+    const paths=tag('p',null,'story-tools');
+    const date=$('data').dateTime;
+    const full=link('?data='+date+'#nota-'+(i+1),'Link da notícia');
+    const pauta=link('pautas/?data='+date+'&nota='+(i+1),'Criar pauta →');
+    paths.append(full,pauta);
+    a.append(paths);
     return a;
   }
   function news(rows) {
-    let active='Todas';
-    const categories=[active,...area.filter(x=>rows.some(n=>n.editoria===x))];
+    let active=area[slugs.indexOf(query.get('editoria'))]||'Todas';
+    const categories=['Todas',...area.filter(x=>x===active||rows.some(n=>n.editoria===x))];
     const buttons=categories.map(name=>{
       const b=tag('button',name);
-      b.onclick=()=>{active=name;render()};
+      b.onclick=()=>{
+        active=name;
+        const u=new URL(location.href);
+        u.hash='';
+        if(name==='Todas')u.searchParams.delete('editoria');
+        else u.searchParams.set('editoria',slugs[area.indexOf(name)]);
+        try{history.replaceState(null,'',u.href)}catch{}
+        render();
+      };
       return b;
     });
     $('filtros').replaceChildren(...buttons);
@@ -155,7 +200,7 @@
       const q=normalize($('procura').value);
       const all=active==='Todas'&&!q;
       $('lead').hidden=!all;
-      $('chamada').textContent=all?'Nesta edição':'Resultados';
+      $('chamada').textContent=all?'Nesta edição':(q?'Resultados':active);
       buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===active)));
       const match=rows.filter(x=>(active==='Todas'||x.editoria===active)&&normalize([x.titulo,x.resumo,x.editoria,x.fonte].join(' ')).includes(q));
       $('noticias').replaceChildren(...match.slice(all?1:0).map(n=>article(n,rows.indexOf(n),false)));
@@ -163,6 +208,7 @@
       else $('principal').replaceChildren(article(rows[0],0,true));
       $('total').textContent=all?'':match.length+(match.length===1?' notícia':' notícias');
       $('vazio').hidden=match.length>0;
+      $('vazio').textContent=q?'Nenhuma notícia encontrada. Tente outro termo ou limpe a busca.':'Sem notas nesta editoria na data escolhida. Consulte todas as notícias ou o arquivo.';
     }
     $('procura').oninput=render;
     $('ferramentas').hidden=false;render();

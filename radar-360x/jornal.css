@@ -114,3 +114,11 @@ html.dys{--serif:OpenDyslexic,sans-serif;--mono:OpenDyslexic,sans-serif;font-fam
 .dys :is(h1,h2,h3,blockquote,.mark){line-height:1.42;letter-spacing:0}
 .dys .utility .wrap{padding:.25rem 0}
 @media(max-width:540px){.utility .row{gap:.55rem}.utility .wrap{gap:0 .4rem}.utility button,.utility a{font-size:.73rem;min-height:2.7rem;display:inline-flex;align-items:center}.utility .long{display:none}.dys .utility a{display:none}.dys .mark{font-size:1.35rem}.dys .hero h2{font-size:1.5rem}.dys #capa h1,.dys h1{font-size:1.9rem}}
+
+.story-tools{display:flex;flex-wrap:wrap;gap:.5rem 1rem;font:600 .82rem/1.5 system-ui,sans-serif!important}
+.story-tools a{padding:.28rem 0;color:var(--muted);text-underline-offset:.18em}
+.story-tools a:last-child{color:var(--accent)}
+#pt-origem{margin-bottom:1.25rem;border-left:4px solid var(--accent)}
+#pt-origem h2{font-size:1.55rem}
+#pt-origem .row{font-size:.86rem}
+@media print{.story-tools{display:none}}
