@@ -62,3 +62,18 @@ def test_wiki_sitemap_and_cache():
     assert records.count(BASE + "wiki/") == records.count(BASE + "en/wiki/") == 1
     sw = (RAIZ / "sw.js").read_text(encoding="utf-8")
     assert all(repr(p) in sw for p in ("wiki/", "en/wiki/", "wiki/wiki.css", "wiki/wiki.js"))
+
+
+def test_wiki_search_global_and_review_profile():
+    sections = json.loads((RAIZ / "agentes/dados/secoes.json").read_text(encoding="utf-8"))
+    profile = [row for row in sections if row["id"] == "sec-wiki-360x"]
+    assert len(profile) == 1 and profile[0]["fonte"] == "wiki/"
+    for prefix in ("", "en/"):
+        rows = json.loads((RAIZ / prefix / "busca/indice.json").read_text(encoding="utf-8"))
+        assert any(row[1] == "wiki/" for row in rows)
+        if not prefix:
+            assert any(row[1] == "agentes/#sec-wiki-360x" for row in rows)
+    for prefix in ("", "en/", "zh/"):
+        tags = Tags((RAIZ / prefix / "global-360x/index.html").read_text(encoding="utf-8"))
+        links = {d.get("href", "") for d in tags.matching("a")}
+        assert {"/realmetaverso/wiki/", "/realmetaverso/en/wiki/"}.issubset(links)

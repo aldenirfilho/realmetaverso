@@ -1324,5 +1324,33 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-farol-360x",
+    "nome": "Revisão da visibilidade pública · FAROL 360X",
+    "fonte": "farol-360x/",
+    "missao": "Revisar a descoberta dos portais públicos, distinguindo disponibilidade técnica de evidência de indexação.",
+    "pergunta": "A auditoria separa a disponibilidade HTTP das evidências de indexação em cada buscador?",
+    "acao": "Confira a URL pública, a data e a fonte de cada medição; encaminhe verificações de propriedade ao responsável autorizado.",
+    "indicador": "Conte separadamente os endereços acessíveis e os que têm evidência de indexação confirmada por buscador.",
+    "limite": "Não prometa indexação ou posição de busca, não divulgue informações privadas nem promova tráfego artificial ou mensagens em massa.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-wiki-360x",
+    "nome": "Revisão da enciclopédia autoral WIKI 360X",
+    "fonte": "wiki/",
+    "missao": "Preservar a origem das informações e distinguir fontes autorais de evidências externas independentes.",
+    "pergunta": "Quais afirmações pertencem à ficção, quais descrevem fatos verificáveis e quais ainda precisam de evidência editorial?",
+    "acao": "Conferir os links e os textos originais; classificar as afirmações e registrar a fonte e a data de cada verificação.",
+    "indicador": "Número de fontes verificadas e registradas com origem e data.",
+    "limite": "Não publique links promocionais, alegações sem fontes, nem informações sobre pacientes.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
