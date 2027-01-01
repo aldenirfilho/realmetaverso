@@ -1522,5 +1522,19 @@
     "indicador": "Simulações interrompidas no momento correto.",
     "limite": "Interrompa se houver dado individual ou risco concreto. Não faça contato nem envie relatos.",
     "volumes": []
+  },
+  {
+    "id": "sec-defesa-digital",
+    "nome": "Guardião do apoio voluntário",
+    "fonte": "protecao/defesa/",
+    "missao": "Examinar quando a segunda opinião ajuda a decidir sem atrasar uma resposta urgente a fraude.",
+    "pergunta": "É seguro esperar por uma opinião quando a conta já está sendo usada por outra pessoa?",
+    "acao": "Simule uma oferta que pode esperar e uma perda em curso. Para cada caso, identifique o primeiro canal de ajuda, diga o que precisa ficar em segredo e pratique como recusar um pedido de acesso à conta.",
+    "indicador": "Em quantos dos dois cenários o grupo respeitou a autonomia e identificou corretamente a primeira ação?",
+    "limite": "Não peça relatos pessoais, contatos, credenciais ou dinheiro real. Pare o exercício diante de perigo ou perda real e procure o canal de resposta apropriado.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
