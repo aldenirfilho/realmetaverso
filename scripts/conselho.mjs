@@ -55,7 +55,15 @@ function verificarDestino(path) {
 }
 
 function rodada(){
-  const todos=[...mapa].filter(x=>!x.startsWith(M.origem+'en/'));
+  // Traduções são edições do mesmo acervo; só as seções em português exigem perfil canônico.
+  const secaoPortuguesa=URL=>!['en/','zh/'].some(locale=>URL.startsWith(M.origem+locale));
+  assert.ok(secaoPortuguesa(M.origem));
+  assert.ok(secaoPortuguesa(M.origem+'enigma/')); // prefixo semelhante continua sendo seção PT.
+  for(const locale of ['en/','zh/']){
+    assert.ok(!secaoPortuguesa(M.origem+locale));
+    assert.ok(!secaoPortuguesa(M.origem+locale+'comece/'));
+  }
+  const todos=[...mapa].filter(secaoPortuguesa);
   const selecionadas=new Set(dados.secoes.map(s=>local(s.fonte).href.split('#')[0]));
   assert.deepEqual(selecionadas,new Set(todos),'Toda seção PT precisa de um perfil com fonte.');
   assert.equal(selecionadas.size,dados.secoes.length);
@@ -176,3 +184,4 @@ if (flag('--caso')) {
   for(const p of perfis)assert.ok(ler('.codex/agents/'+nome(p))===M.toml(index,p),'Perfil desatualizado: '+p.id);
   if(flag('--exportar'))gravar(rows,resolve(param('--exportar')));
 }
+
