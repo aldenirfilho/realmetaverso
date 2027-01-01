@@ -9,6 +9,7 @@ on:
       - ".github/workflows/monitor-egide.yml"
       - ".github/workflows/egide.yml"
       - "scripts/egide.py"
+      - "scripts/egide_ia.py"
       - "scripts/monitor_egide.py"
       - "scripts/teste_monitor_egide.py"
       - "egide/boletim.json"
@@ -18,6 +19,7 @@ on:
       - ".github/workflows/monitor-egide.yml"
       - ".github/workflows/egide.yml"
       - "scripts/egide.py"
+      - "scripts/egide_ia.py"
       - "scripts/monitor_egide.py"
       - "scripts/teste_monitor_egide.py"
       - "egide/boletim.json"
@@ -28,7 +30,7 @@ permissions:
 
 jobs:
   verificar:
-    name: Testes offline e monitoramento do boletim
+    name: Testes offline e monitoramento do boletim e da IA
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
@@ -38,12 +40,13 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /scripts/egide.py
+            /scripts/egide_ia.py
             /scripts/monitor_egide.py
             /scripts/teste_monitor_egide.py
             /egide/boletim.json
       - name: Ensaiar disponibilidade, falhas e recuperação sem rede
         run: python3 -I -B scripts/teste_monitor_egide.py
       # O GitHub Pages e o coletor podem ainda estar publicando durante o push.
-      - name: Conferir o conteúdo público e o fluxo de coleta
+      - name: Conferir as fontes públicas, as dez revisões por IA e a coleta
         if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         run: python3 -I -B scripts/monitor_egide.py

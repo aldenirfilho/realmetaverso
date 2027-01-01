@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v192-jornada-escalas';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v193-egide-ia';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -41,7 +41,7 @@ const ESSENCIAIS = [
   'protecao/global/global.css', 'protecao/global/global.js', 'protecao/global/cofre.js', 'protecao/global/treino.js',
   'protecao/global/escudo-192.webp', 'protecao/global/escudo-512.webp', 'protecao/global/rede.webp', 'protecao/global.json',
   'protecao/defesa/', 'en/protecao/defesa/', 'protecao/defesa/defesa.css', 'protecao/defesa/defesa.js', 'protecao/defesa/simulador.js', 'protecao/americas.json', 'protecao/defesa/media/04.webp', 'protecao/defesa/media/05.webp', 'protecao/defesa/media/06.webp',
-  'egide/', 'egide/oficina.html', 'egide/conferencia.html', 'egide/laboratorio.html', 'egide/boletim.json', 'egide/series.css', 'egide/series.js', 'agentes/dados/egide.json',
+  'egide/', 'egide/oficina.html', 'egide/conferencia.html', 'egide/laboratorio.html', 'egide/boletim.json', 'egide/series.css', 'egide/series.js', 'egide/ia.js', 'egide/perfis-ia.json', 'agentes/dados/egide.json',
   'empresas-universitarias-360x/', 'empresas-universitarias-360x/mente-e-corpo.html', 'empresas-universitarias-360x/simulador.html',
   'guia-301/', 'en/guia-301/', 'guia-301/plugin.js', 'guia-301/aulas/01.webp', 'guia-301/aulas/02.webp', 'guia-301/aulas/03.webp',
   'guia-301/aulas/en/01.webp', 'guia-301/aulas/en/02.webp', 'guia-301/aulas/en/03.webp',

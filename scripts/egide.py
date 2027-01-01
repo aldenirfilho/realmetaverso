@@ -526,7 +526,7 @@ def proportion(ok, n):
     return f"{ok}/{n} ({100 * ok / n:.1f}%)".replace(".", ",")
 
 
-def monthly(doc, month):
+def monthly(doc, month, ai=None):
     """Versão para arquivo. O painel também oferece impressão e exportação."""
     rep = doc["reports"][month]
     label = "Mês encerrado" if rep["closed"] else "Prévia do mês em curso"
@@ -595,17 +595,18 @@ def monthly(doc, month):
         "```text",
     ]
     lines.extend(f"{day} {row}" for day, row in doc["history"].items() if day[:7] == month)
-    return "\n".join(lines + ["```", ""])
+    import egide_ia
+    return "\n".join(lines + ["```", ""]) + egide_ia.monthly_section(month,ai)
 
 
-def write_reports(doc, directory):
+def write_reports(doc, directory, ai=None):
     validate(doc)
     directory.mkdir(parents=True, exist_ok=True)
     for m, r in doc["reports"].items():
         target = directory / (m + ".md")
         if r["closed"] and not target.exists():
             tmp = target.with_suffix(".md.new")
-            tmp.write_text(monthly(doc, m), encoding="utf8")
+            tmp.write_text(monthly(doc, m, ai), encoding="utf8")
             os.replace(tmp, target)
 
 
@@ -620,6 +621,7 @@ def main():
     ap.add_argument("--validar", action="store_true")
     ap.add_argument("--local", action="store_true")
     ap.add_argument("--relatorios", type=Path)
+    ap.add_argument("--ia",type=Path)
     args = ap.parse_args()
     old = checked(json.loads(TARGET.read_text())) if TARGET.exists() else None
     if args.validar:
@@ -630,7 +632,10 @@ def main():
     doc = collect(old)
     save(TARGET, doc)
     if args.relatorios or args.local:
-        write_reports(doc, args.relatorios or TARGET.parent / "relatorios")
+        if str(ROOT/"scripts") not in sys.path:
+            sys.path.insert(0,str(ROOT/"scripts"))
+        ai=json.loads(args.ia.read_text()) if args.ia and args.ia.exists() else None
+        write_reports(doc, args.relatorios or TARGET.parent / "relatorios", ai)
     if args.local:
         html = (TARGET.parent / "modelo.html").read_text()
         assert html.count("<!--BOLETIM-->") == 1

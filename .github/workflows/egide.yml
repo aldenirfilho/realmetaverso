@@ -1,10 +1,10 @@
-name: ÉGIDE 360X · Fontes públicas
+name: ÉGIDE 360X · Fontes públicas e dez revisões por IA
 on:
   schedule:
     - cron: "23 14 * * *" # Diariamente às 11h23 em Fortaleza, sujeito à fila do GitHub.
   workflow_dispatch:
   pull_request:
-    paths: ["egide/**", "scripts/egide.py", "scripts/teste_egide.py", ".github/workflows/egide.yml"]
+    paths: [".codex/agents/rmv_egide_*.toml", "scripts/*egide_ia.*", "egide/**", "scripts/egide.py", "scripts/teste_egide.py", ".github/workflows/egide.yml"]
   push:
     branches: [main]
     paths:
@@ -12,6 +12,9 @@ on:
       - "scripts/egide.py"
       - "scripts/teste_egide.py"
       - "egide/boletim.json"
+      - "scripts/*egide_ia.*"
+      - "egide/perfis-ia.json"
+      - ".codex/agents/rmv_egide_*.toml"
 
 permissions:
   contents: read
@@ -31,12 +34,19 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /scripts/egide.py
+            /scripts/monitor_egide.py
+            /scripts/*egide_ia.*
+            /egide/perfis-ia.json
+            /.codex/agents/rmv_egide_*.toml
             /scripts/teste_egide.py
             /egide/boletim.json
       - run: |
           python3 -B scripts/teste_egide.py
+          python3 -I -B scripts/teste_egide_ia.py
           python3 -B scripts/egide.py --validar
   boletim:
+    outputs:
+      gravado: ${{ steps.gravar.outputs.gravado }}
     needs: conferir
     permissions:
       contents: write
@@ -53,12 +63,17 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /scripts/egide.py
+            /scripts/monitor_egide.py
+            /scripts/*egide_ia.*
+            /egide/perfis-ia.json
+            /.codex/agents/rmv_egide_*.toml
             /scripts/teste_egide.py
             /egide/boletim.json
 
       - name: Testar a cópia de segurança e as regras de seleção
         run: |
           python3 -B scripts/teste_egide.py
+          python3 -I -B scripts/teste_egide_ia.py
           python3 -B scripts/egide.py --validar
 
       # A cópia da main continua disponível no Pages. O JSON do ramo de dados
@@ -77,15 +92,17 @@ jobs:
           jq -e '.type == "file" and .encoding == "base64" and .size < 220000 and (.sha|test("^[a-f0-9]{40}$"))' "$RUNNER_TEMP/arquivo.json" >/dev/null
           jq -r '.content' "$RUNNER_TEMP/arquivo.json" | base64 --decode > "$RUNNER_TEMP/anterior.json"
           cp "$RUNNER_TEMP/anterior.json" "$ARQUIVO"
+          python3 -I -B scripts/dados_egide_ia.py anterior "$RUNNER_TEMP/anterior-ia.json"
 
       - name: Consultar treze fontes públicas sem credenciais e validar os metadados
         run: |
           set -euo pipefail
           python3 -B scripts/egide.py --validar
-          python3 -B scripts/egide.py --relatorios "$RUNNER_TEMP/relatorios"
+          python3 -B scripts/egide.py --relatorios "$RUNNER_TEMP/relatorios" --ia "$RUNNER_TEMP/anterior-ia.json"
           python3 -B scripts/egide.py --validar
 
       - name: Publicar boletim e arquivar meses encerrados no ramo de dados
+        id: gravar
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -98,6 +115,7 @@ jobs:
               '{message:"Atualiza a disponibilidade das fontes da ÉGIDE",branch:$branch,sha:$sha,content:$content}' |
               gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/$ARQUIVO" --input - --silent
           fi
+          echo "gravado=sim" >> "$GITHUB_OUTPUT"
           # Repetir após falha não sobrepõe arquivos fechados. Não publicar o mês em curso.
           shopt -s nullglob
           reports=("$RUNNER_TEMP"/relatorios/*.md)
@@ -124,3 +142,84 @@ jobs:
             echo "::warning::Há fontes indisponíveis. Foram preservadas as leituras válidas. Conferir datas no boletim."
             exit 1
           fi
+
+  ia:
+    name: Revisar as métricas com os dez perfis de IA
+    needs: [conferir, boletim]
+    if: >-
+      always() && !cancelled() && needs.conferir.result == 'success' &&
+      github.repository == 'aldenirfilho/realmetaverso' &&
+      (needs.boletim.outputs.gravado == 'sim' ||
+       (github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    outputs:
+      rodada: ${{ steps.inferencia.outputs.rodada }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/egide.py
+            /scripts/monitor_egide.py
+            /scripts/*egide_ia.*
+            /egide/perfis-ia.json
+            /.codex/agents/rmv_egide_*.toml
+      - name: Ler apenas o boletim técnico e o histórico de revisões
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I -B scripts/dados_egide_ia.py ler "$RUNNER_TEMP"
+      - name: Conferir integridade do motor e dos pesos abertos
+        timeout-minutes: 8
+        continue-on-error: true
+        run: bash scripts/preparar_egide_ia.sh "$RUNNER_TEMP"
+      - name: Executar dez inferências locais sem ferramentas ou credenciais
+        id: inferencia
+        run: python3 -I -B scripts/rodar_egide_ia.py "$RUNNER_TEMP" --run "$GITHUB_RUN_ID"
+      - name: Verificar a cobertura da revisão e o monitor em modo de leitura
+        if: always() && steps.inferencia.outputs.rodada != ''
+        run: |
+          python3 -I -B - <<'PY_CHECK'
+          import datetime, json, os, pathlib, sys
+          sys.path.insert(0, str(pathlib.Path("scripts").resolve()))
+          import monitor_egide as mon
+          path = pathlib.Path(os.environ["RUNNER_TEMP"])
+          now = datetime.datetime.now(datetime.timezone.utc)
+          state, issues = mon.empty_state(now), set()
+          mon.check_data(json.loads((path / "boletim.json").read_text()), now, issues, state)
+          mon.check_ai(json.loads((path / "ia.json").read_text()), now, issues, state)
+          mon.match_ai(now, issues, state, False)
+          print("Monitor da rodada", state["cobertura"], "fontes", state["ia"]["cobertura"], "agentes", sorted(issues))
+          if issues:
+              raise SystemExit(1)
+          PY_CHECK
+          jq -e '(.latest.results|length)==10 and (.latest.errors|length)==0' "$RUNNER_TEMP/ia.json" >/dev/null
+
+  registrar:
+    name: Registrar somente as escolhas validadas
+    needs: [ia, boletim]
+    if: >-
+      always() && !cancelled() && github.ref == 'refs/heads/main' &&
+      github.repository == 'aldenirfilho/realmetaverso' &&
+      needs.boletim.outputs.gravado == 'sim' && needs.ia.outputs.rodada != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/egide.py
+            /scripts/egide_ia.py
+            /scripts/dados_egide_ia.py
+      - name: Validar novamente e manter o registro em ramo exclusivo
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RODADA: ${{ needs.ia.outputs.rodada }}
+        run: python3 -I -B scripts/dados_egide_ia.py publicar
