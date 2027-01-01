@@ -1,0 +1,162 @@
+{
+  "data": "2027-01-01",
+  "hora": "08:18",
+  "noticias": [
+    {
+      "editoria": "Brasil",
+      "titulo": "Salário mínimo sobe R$ 122 e passa a R$ 1.743 nesta sexta-feira",
+      "resumo": "O novo piso nacional vale a partir de 1º de janeiro, conforme o Decreto nº 13.219 de 2026. O reajuste de 7,53% incide sobre os R$ 1.621 em vigor até dezembro.",
+      "fonte": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/novo-salario-minimo-de-r-1-743-entra-em-vigor-nesta-sexta-1",
+      "publicada": "2026-12-31",
+      "apoio": "Diário Oficial da União",
+      "link": "https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372"
+    },
+    {
+      "editoria": "Ceará e Sobral",
+      "titulo": "VLT de Sobral fica sem viagens nas duas linhas no feriado",
+      "resumo": "As linhas Norte e Sul do Veículo Leve sobre Trilhos (VLT) de Sobral não circulam nesta sexta-feira, 1º de janeiro. A suspensão de Ano-Novo vale também para as demais linhas da Metrofor no Ceará.",
+      "fonte": "iBand CE",
+      "url": "https://ibandce.com.br/metrofor-horarios-especiais-natal-ano-novo-24-31-dezembro/",
+      "publicada": "2026-12-23",
+      "apoio": "Sobral Online",
+      "link": "https://sobralonline.com.br/metrofor-fecha-mais-cedo-nas-vesperas-e-para-nos-feriados/"
+    },
+    {
+      "editoria": "Economia",
+      "titulo": "Começa o perdão automático de dívidas previdenciárias do MEI",
+      "resumo": "A medida abrange contribuições previdenciárias do microempreendedor individual (MEI) vencidas até 13 de outubro de 2026 e dispensa pedido ou taxa. Para manter o benefício, quem segue ativo precisa pagar em dia as guias de janeiro a junho de 2027, e quem contesta a dívida na Justiça deve desistir da ação.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+      "publicada": "2026-12-31",
+      "apoio": "Procuradoria-Geral da Fazenda Nacional",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico/"
+    },
+    {
+      "editoria": "Saúde",
+      "titulo": "Anvisa amplia liberação de detergentes e desinfetantes Ypê",
+      "resumo": "Com novos laudos sobre a produção de janeiro a outubro de 2025, a Anvisa liberou os lava-louças e desinfetantes da lista oficial fabricados a partir de janeiro de 2025. Entre os fabricados até dezembro de 2024, os lotes com numeração terminada em 1 continuam suspensos.",
+      "fonte": "Anvisa",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-libera-lava-loucas-e-desinfetantes-ype-fabricados-a-partir-de-janeiro-de-2025",
+      "publicada": "2026-12-31",
+      "apoio": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025"
+    },
+    {
+      "editoria": "Tecnologia e IA",
+      "titulo": "Alerta Pri prevê avisos gratuitos por celular na região de desaparecimentos",
+      "resumo": "A Lei nº 15.619 obriga operadoras a avisar usuários da região quando desaparecer uma criança, um adolescente, uma pessoa idosa ou uma pessoa com deficiência. A lei atribui ao Executivo a escolha da autoridade que vai coordenar os alertas e não especifica a tecnologia de envio.",
+      "fonte": "Tecnoblog",
+      "url": "https://tecnoblog.net/noticias/operadoras-terao-de-enviar-alerta-de-pessoas-desaparecidas/",
+      "publicada": "2026-12-31",
+      "apoio": "Câmara dos Deputados",
+      "link": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15619-29-dezembro-2026-800607-publicacaooriginal-182722-pl.html"
+    },
+    {
+      "editoria": "Ceará e Sobral",
+      "titulo": "Sobral abre programação de Bois e Reisados no Dia de Reis",
+      "resumo": "A primeira apresentação dos grupos locais está marcada para 6 de janeiro, às 19h, no Boulevard do Arco. A programação é aberta ao público e volta ao mesmo local nos dias 27 e 28, também às 19h.",
+      "fonte": "Prefeitura de Sobral",
+      "url": "https://sobral.ce.gov.br/informes/principais/bois-e-reisados-movimentam-a-programacao-cultural-de-sobral-em-janeiro",
+      "publicada": "2026-12-28"
+    },
+    {
+      "editoria": "Mundo",
+      "titulo": "Lituânia assume a presidência do Conselho da União Europeia até junho",
+      "resumo": "A Irlanda passou à Lituânia a presidência rotativa do Conselho para o primeiro semestre de 2027. Entre as cinco prioridades apresentadas ao Parlamento lituano estão a ampliação do bloco e a segurança interna.",
+      "fonte": "Presidência irlandesa do Conselho da União Europeia",
+      "url": "https://irish-presidency.consilium.europa.eu/en/news/ireland-marks-handover-of-eu-presidency-to-lithuania/",
+      "publicada": "2026-12-31",
+      "apoio": "Presidência lituana do Conselho da União Europeia",
+      "link": "https://lithuanian-presidency.consilium.europa.eu/en/news/policy-programme-for-the-lithuanian-presidency-of-the-council-of-the-eu-presented-at-the-parliament/"
+    },
+    {
+      "editoria": "Brasil",
+      "titulo": "Quinze distribuidoras têm até 15 de janeiro para enviar planos de controle de excedentes de energia",
+      "resumo": "O Operador Nacional do Sistema Elétrico prepara um mecanismo para reduzir automaticamente a geração em situações excepcionais de excesso de energia. As distribuidoras deverão informar o que já implantaram e como pretendem concluir o trabalho até 31 de março.",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
+      "publicada": "2026-12-31",
+      "apoio": "Operador Nacional do Sistema Elétrico",
+      "link": "https://www.ons.org.br/paginas/noticias/details.aspx?i=13728"
+    },
+    {
+      "editoria": "Mundo",
+      "titulo": "Estados Unidos passam a cobrar tarifa de 15% sobre cobre refinado importado",
+      "resumo": "A cobrança começou em 1º de janeiro para os produtos de cobre refinado especificados no ato presidencial de 30 de dezembro. O texto prevê que a alíquota suba para 30% em janeiro de 2028.",
+      "fonte": "Reuters via Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado",
+      "publicada": "2026-12-31",
+      "apoio": "Casa Branca",
+      "link": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+    },
+    {
+      "editoria": "Flamengo",
+      "titulo": "Léo Nannetti será a terceira opção do Flamengo no gol em 2027",
+      "resumo": "Segundo o ge, o goleiro da base passa ao elenco profissional após a saída de Dyogo Alves. A participação no Sul-Americano Sub-20 deve adiar a apresentação de Nannetti ao clube.",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/31/entenda-por-que-leo-nannetti-promovido-ao-profissional-do-flamengo-carrega-tanta-expectativa-para-2027.ghtml",
+      "publicada": "2026-12-31"
+    }
+  ],
+  "buscas": [
+    {
+      "termo": "resultado da mega da virada 2026",
+      "volume": "1 mi+",
+      "alta": 1000
+    },
+    {
+      "termo": "clima para amanhã",
+      "volume": "1 mi+",
+      "alta": 50
+    },
+    {
+      "termo": "ubatuba",
+      "volume": "50 mil+",
+      "alta": 1000
+    },
+    {
+      "termo": "rio de janeiro",
+      "volume": "50 mil+",
+      "alta": 800
+    },
+    {
+      "termo": "frases de feliz ano novo",
+      "volume": "50 mil+",
+      "alta": 500
+    },
+    {
+      "termo": "contagem regressiva para 2027",
+      "volume": "50 mil+",
+      "alta": 1000
+    },
+    {
+      "termo": "chatgpt",
+      "volume": "50 mil+",
+      "alta": 50
+    },
+    {
+      "termo": "antónio damásio",
+      "volume": "20 mil+",
+      "alta": 1000
+    },
+    {
+      "termo": "peter walker marlboro",
+      "volume": "20 mil+",
+      "alta": 1000
+    },
+    {
+      "termo": "ana julia okada tang",
+      "volume": "20 mil+",
+      "alta": 1000
+    }
+  ],
+  "reflexao": {
+    "axioma": "corpus-52",
+    "texto": "Quem lê que um detergente foi liberado pode ficar com uma dúvida bem concreta. A decisão vale para o frasco que está ao lado da pia? Ao rever a restrição com base em novos laudos, a Anvisa indicou também quais lotes continuam suspensos. Para nós, rever uma decisão com responsabilidade inclui dar a quem vive com suas consequências um jeito simples de conferir o que mudou.",
+    "pergunta": "Que informação você colocaria em destaque no rótulo para facilitar a conferência de um alerta sanitário?",
+    "notas": [
+      4
+    ]
+  }
+}
