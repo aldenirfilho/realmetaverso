@@ -1242,6 +1242,76 @@
     ]
   },
   {
+    "id": "sec-ecossistema",
+    "nome": "Revisão da descoberta pública",
+    "fonte": "ecossistema/",
+    "missao": "Revisar material editorial público. Os links abrem páginas editoriais públicas nos idiomas indicados?",
+    "pergunta": "Os links abrem páginas editoriais públicas nos idiomas indicados?",
+    "acao": "Confira os links, títulos, versões de idioma e disponibilidade.",
+    "indicador": "Conte os destinos públicos com acesso confirmado.",
+    "limite": "Não liste registros privados, painéis clínicos ou pessoais.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-plano-d",
+    "nome": "Revisão do PLANO D",
+    "fonte": "plano-d/",
+    "missao": "Revisar material editorial público. A proposta de cuidado está separada de ações já realizadas?",
+    "pergunta": "A proposta de cuidado está separada de ações já realizadas?",
+    "acao": "Compare a apresentação, fontes e atividades propostas.",
+    "indicador": "Conte as ações cuja natureza e fonte estão claras.",
+    "limite": "Não atribua atividades previstas a pessoas ou instituições sem confirmação.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-plano-d-sobral",
+    "nome": "Revisão do piloto de Sobral",
+    "fonte": "plano-d/sobral/",
+    "missao": "Revisar material editorial público. O piloto descreve responsabilidades e limites sem expor pessoas?",
+    "pergunta": "O piloto descreve responsabilidades e limites sem expor pessoas?",
+    "acao": "Leia o método e as propostas e confira o caráter de cada etapa.",
+    "indicador": "Conte as propostas com etapa e fonte identificadas.",
+    "limite": "Não divulgue dados pessoais ou informações enviadas por participantes.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-plano-d-hq",
+    "nome": "Revisão da HQ do PLANO D",
+    "fonte": "plano-d/hq/",
+    "missao": "Revisar material editorial público. A narrativa distingue ficção de realidade e preserva dignidade?",
+    "pergunta": "A narrativa distingue ficção de realidade e preserva dignidade?",
+    "acao": "Compare as cenas e mensagens de cuidado e inclusão.",
+    "indicador": "Conte as mensagens cuja interpretação é apoiada pela narrativa.",
+    "limite": "Não infira características de pessoas reais a partir de personagens.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-plano-d-realmetaverso",
+    "nome": "Revisão da ponte entre projetos",
+    "fonte": "plano-d/realmetaverso/",
+    "missao": "Revisar material editorial público. A ponte entre ficção e cuidado é apresentada sem confundir os dois?",
+    "pergunta": "A ponte entre ficção e cuidado é apresentada sem confundir os dois?",
+    "acao": "Confira as referências cruzadas e o propósito das histórias.",
+    "indicador": "Conte os vínculos editoriais que levam à obra citada.",
+    "limite": "Não prometa resultados sociais sem evidência.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
     "id": "sec-resgate-360x",
     "nome": "Rede de solidariedade · RESGATE 360X",
     "fonte": "resgate-360x/",
