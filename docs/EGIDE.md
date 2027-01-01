@@ -29,9 +29,17 @@ O [fluxo ÉGIDE](../.github/workflows/egide.yml) roda testes sem rede para o col
 
 O horário é uma previsão. O [GitHub documenta possíveis atrasos e desativação após inatividade em repositórios públicos](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule). Para pausar, desative somente o fluxo da ÉGIDE na aba Actions. Ao reativá-lo, rode manualmente e confira as datas no painel. Não há integração automática com os outros agendamentos do site.
 
-## Dez agentes
+## Dez perfis de IA
 
-Os perfis TOML em `.codex/agents/rmv_egide_*.toml` e na seção ÉGIDE do Conselho são instruções para revisão por solicitação. A integração conserva o nome dos dez perfis e acrescenta o endereço do painel ao roteiro. A execução periódica é feita por dez funções lógicas do programa Python, sem invocar provedores de IA. A página expõe o resultado de cada função e seu limite. O laboratório de sete cenários é autônomo e usa exclusivamente séries artificiais.
+A [revisão diária](../egide/index.html#ia) ocorre depois da coleta das 14h23 UTC, às 11h23 de Fortaleza. O coletor calcula dez indicadores determinísticos. Em seguida o modelo lê, em dez contextos separados, as instruções dos perfis do Conselho em `.codex/agents/rmv_egide_*.toml` e uma [pergunta de revisão por perfil](../egide/perfis-ia.json). Cada perfil escolhe uma de três sugestões de prioridade. As escolhas não mudam contagens ou alertas, não atestam a acurácia das fontes e precisam de revisão humana.
+
+O modelo recebe somente métricas produzidas pelo próprio observatório. Nenhuma mensagem, texto integral de notícia, URL extraída das fontes, relato, identificador individual ou chave de serviço é fornecido. Ele opera sem ferramentas e sem persistir conversas. Os perfis interativos do Conselho e o laboratório de cenários fictícios continuam disponíveis.
+
+Usamos [Qwen2.5-1.5B-Instruct na versão GGUF Q4_K_M](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9) com [llama.cpp b13895](https://github.com/ggml-org/llama.cpp/releases/tag/b13895) em CPU de um executor Linux padrão. O [preparo](../scripts/preparar_egide_ia.sh) confere as duas versões por SHA-256 a cada execução. A comunicação com o modelo é restrita ao próprio executor. A inferência roda em uma tarefa com permissão de leitura. Uma tarefa separada confere a rodada e só então grava os códigos aceitos no arquivo `egide/ia.json` do ramo de dados. Nenhuma resposta livre do modelo é exibida. O teste por disparo manual em uma branch de trabalho lê o boletim público sem alterar dados de produção.
+
+O registro inclui a identificação da execução, a data do boletim, a data da revisão e um código de resposta ou erro por perfil. Cada dia UTC tem no máximo dez resultados na série. O histórico preserva até 36 meses de máscaras de sucesso por agente. Uma leitura posterior no mesmo dia substitui a anterior. A repetição de um boletim com as dez respostas válidas no histórico reutiliza o registro concluído. Uma tentativa parcial pode ser substituída por nova execução. Nunca se atribui aprovação a um perfil sem resposta.
+
+A disponibilidade técnica e a pertinência de uma sugestão são conceitos diferentes. As dez inferências usam um modelo comum e têm limitações compartilhadas, incluindo sensibilidade à formulação e à posição das alternativas. O total de respostas válidas não é uma votação nem uma medida de concordância independente. A decisão final cabe à revisão humana.
 
 ## Histórico de disponibilidade
 
@@ -43,13 +51,15 @@ O painel calcula duas frações. A cobertura de calendário divide os dias obser
 
 ## Relatório científico mensal
 
+O relatório considera separadamente as tentativas de leitura das fontes e a cobertura de IA. São dez respostas possíveis por rodada registrada. Um dia sem registro de IA permanece separado de uma tentativa com erro. O mês em curso é provisório. As exportações CSV permitem inspecionar cada perfil e os dois denominadores. O arquivo em Markdown inclui a soma por agente no fechamento, usando o histórico anterior à primeira coleta do mês novo.
+
 O [relatório](../egide/index.html#relatorio) é uma análise descritiva, automatizada e sujeita a revisão humana. Oferece seleção de mês, CSV mensal, CSV diário por instituição, impressão e Markdown. A prévia identifica o mês em curso. O fechamento ocorre na primeira coleta gravada no mês UTC seguinte. O programa gera um relatório por mês encerrado da janela, mesmo após uma interrupção de vários dias. Um período totalmente vazio recebe a indicação de ausência de observações.
 
 O fluxo publica arquivos novos em [egide/relatorios/AAAA-MM.md no ramo de dados](https://github.com/aldenirfilho/realmetaverso/tree/dados-egide-360x/egide). O diretório surge no primeiro fechamento. Arquivos já existentes são preservados. Para corrigir uma edição fechada, manter o original e propor uma retificação datada com explicação e nova revisão. A cópia local conserva os relatórios em sua própria pasta e tem horários e histórico independentes.
 
 ## Monitor de falhas
 
-O [monitor remoto](../.github/workflows/monitor-egide.yml) opera em um fluxo separado e somente de leitura. Consulta a página, o estado do coletor, as execuções da main e o JSON publicado. Roda às 03h47 e 15h47 UTC e pode ser acionado manualmente. Um push ou PR executa só os testes sem rede. Uma falha do monitor aparece como execução com erro e resumo na aba Actions. A visibilidade de notificações do GitHub segue as preferências do usuário.
+O [monitor remoto](../.github/workflows/monitor-egide.yml) opera em um fluxo separado e somente de leitura. Consulta a página, o estado do coletor, as execuções da main, o boletim e o registro diário dos dez perfis. Confere se a revisão corresponde ao mesmo boletim, se está atualizada e quais respostas faltaram. Uma execução ativa dispõe de até 45 minutos para concluir a revisão da nova coleta. Uma falha identificada na própria revisão é sinalizada sem aguardar o fim dessa janela. Roda às 03h47 e 15h47 UTC e pode ser acionado manualmente. Um push ou PR executa só os testes sem rede. Uma falha do monitor aparece como execução com erro e resumo na aba Actions. A visibilidade de notificações do GitHub segue as preferências do usuário.
 
 O monitor local usa o mesmo código em agendamento independente do GitHub, com o Mac ligado e sessão aberta. O comando é `python3 -I -B scripts/monitor_egide.py --estado /caminho/estado.json --notificar` em um diretório de estado existente. Grava o estado local e solicita aviso do macOS apenas quando há uma falha nova, uma mudança nas falhas ou uma recuperação. O sistema pode silenciar notificações. O monitor aceita a versão anterior durante a transição. Os dois monitores compartilham o validador e dependem de acesso à internet.
 
@@ -57,6 +67,6 @@ Se houver alerta, conferir a data da última coleta e os códigos do monitor. Um
 
 ## Conferência
 
-Na raiz, execute `python3 -I -B scripts/teste_monitor_egide.py`, `python3 -B scripts/teste_egide.py`, `python3 -B scripts/egide.py --validar` e `node scripts/conselho.mjs`. Para testar a consulta pública em ambiente de desenvolvimento use uma cópia de trabalho isolada. `python3 -B scripts/egide.py` substitui o boletim nessa cópia. Uma mudança de definição ou de fontes requer nova série técnica e revisão humana dos rótulos, dos testes e da documentação.
+Os ensaios da IA usam Python 3.11 ou superior. Na raiz, execute `python3 -I -B scripts/teste_egide_ia.py`, `python3 -I -B scripts/teste_monitor_egide.py`, `python3 -B scripts/teste_egide.py`, `python3 -B scripts/egide.py --validar` e `node scripts/conselho.mjs`. Para testar a consulta pública em ambiente de desenvolvimento use uma cópia de trabalho isolada. `python3 -B scripts/egide.py` substitui o boletim nessa cópia. Uma mudança de definição ou de fontes requer nova série técnica e revisão humana dos rótulos, dos testes e da documentação.
 
 Desenvolvimento assistido por IA. Os materiais são educativos e a revisão final cabe às pessoas responsáveis.

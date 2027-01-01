@@ -125,7 +125,56 @@
     download(filename, '\ufeff' + rows.map(row => row.map(quote).join(';')).join('\r\n') + '\r\n', 'text/csv');
   }
 
-  function report(month, doc, files, stamp) {
+  // A data de referência é a do boletim técnico. A inferência pode terminar no dia seguinte.
+  function reviewDay(day, doc, record) {
+    const data = record?.data;
+    const none = (state, text) => ({state, text, bits: '', valid: 0});
+    if (!data) return none('indisponivel', 'Sem dados');
+    if (day < data.start) return none('antes_do_inicio', 'Antes do início');
+    const today = doc.utc.slice(0, 10);
+    const bits = data.days[day];
+    if (day === today && (!bits || data.latest.bulletin !== doc.utc)) {
+      return none('pendente', 'Pendente');
+    }
+    if (!bits) return none('sem_registro', 'Sem registro');
+    const valid = bits.split('1').length - 1;
+    return {state: 'registrado', bits, valid, text: ratio(valid, 10)};
+  }
+
+  function reviewMonth(month, doc, record) {
+    if (!record?.data) {
+      const message = window.egideIA?.statusText[record?.state] || 'Sem registro de IA disponível nesta edição.';
+      return {text: message, cell: 'Sem dados', csv: ['indisponivel', '', '', '', '', '', '', '']};
+    }
+    const counts = {registered: 0, missed: 0, pending: 0, valid: 0};
+    const agents = record.data.order.map(() => 0);
+    for (const {stamp} of daily(month, doc.reports[month].expected, doc)) {
+      const item = reviewDay(stamp, doc, record);
+      if (item.state === 'pendente') counts.pending++;
+      if (item.state === 'sem_registro') counts.missed++;
+      if (!item.bits) continue;
+      counts.registered++;
+      counts.valid += item.valid;
+      item.bits.split('').forEach((bit, i) => { agents[i] += Number(bit); });
+    }
+    const {registered, valid, missed, pending} = counts;
+    const eligible = registered + missed + pending;
+    const total = registered * 10;
+    if (!eligible) {
+      return {text: 'Este período precede o início das revisões de IA.', cell: 'Antes do início',
+        csv: ['antes_do_inicio', 0, 0, 0, 0, '', '', '']};
+    }
+    const result = total ? `Respostas válidas nas rodadas registradas · ${valid} de ${total} (${pct(valid, total)}). Falhas · ${total - valid}.`
+      : 'Sem rodada de IA confirmada para o período.';
+    const detail = `Dias com registro no período ativo · ${registered} de ${eligible}. Sem registro · ${missed}. Pendentes · ${pending}.`;
+    const delayed = Date.now() - Date.parse(record.data.latest.utc) > 36 * 3600000;
+    const text = `${result} ${detail}` + (delayed ? ' Último registro de IA com mais de 36 horas.' : '');
+    return {text, cell: total ? ratio(valid, total) : (pending ? 'Pendente' : 'Sem registro'),
+      csv: [delayed ? 'atrasado' : pending ? 'pendente' : 'disponivel', eligible, registered, missed, pending,
+        total ? valid : '', total ? total - valid : '', total || ''], registered, agents};
+  }
+
+  function report(month, doc, files, stamp, record, review) {
     const r = doc.reports[month];
     const valid = pct(r.ok, r.attempts);
     const missed = r.attempts - r.ok;
@@ -159,6 +208,16 @@
     for (const [title, text] of sections) {
       fragment.append(n('h3', title), n('p', text));
       markdown.push('## ' + title, text);
+    }
+    const aiTitle = 'Cobertura das revisões de IA';
+    const noteIA = (record?.data ? 'Modelo ' + record.data.model + '. ' : '') +
+      'Cada rodada reúne dez perfis. A validação confere o formato da resposta. A qualidade requer revisão humana.';
+    fragment.append(n('h3', aiTitle), n('p', review.text + ' ' + noteIA, '', 'serie-ia-relatorio'));
+    markdown.push('## ' + aiTitle, review.text, noteIA);
+    if (review.registered) {
+      const perAgent = record.data.order.map((key, i) =>
+        '| ' + record.catalog[key].name + ' | ' + review.agents[i] + ' | ' + (review.registered - review.agents[i]) + ' |');
+      markdown.push(['| Perfil de IA | Válidas | Falhas |', '| --- | ---: | ---: |', ...perAgent].join('\n'));
     }
     const sourceTitle = 'Fontes institucionais e leituras do mês';
     const headers = ['Fonte', 'País ou região', 'Válidas / tentativas', 'Falhas', 'Disponibilidade'];
@@ -203,25 +262,33 @@
     const inspect = n('details', null, '', 'serie-ver-dia');
     inspect.append(n('summary', 'Consultar os dias e as falhas do mês'), n('div', null, '', 'serie-dias'),
       action('Baixar dias por fonte · CSV', 'serie-csv-dia', () => {
-        const {doc, days, month} = current;
+        const {doc, days, month, record} = current;
         const codes = {1: 'valida', 0: 'falha', '-': 'fora_do_painel'};
-        const rows = days.map(d => [d.stamp, d.ok, d.total, ...doc.order.map((_, i) => codes[d.bits[i]] || 'sem_observacao')]);
-        csv(`egide-dias-${month}.csv`, [['dia_utc', 'validas', 'tentativas', ...doc.order], ...rows]);
+        const ids = Object.keys(doc.agents || {});
+        const rows = days.map(d => {
+          const ai = reviewDay(d.stamp, doc, record);
+          return [d.stamp, d.ok, d.total, ...doc.order.map((_, i) => codes[d.bits[i]] || 'sem_observacao'),
+            ai.state, ai.bits ? ai.valid : '', ai.bits ? 10 - ai.valid : '',
+            ...ids.map((_, i) => codes[ai.bits[i]] || '')];
+        });
+        csv(`egide-dias-${month}.csv`, [['dia_utc', 'validas', 'tentativas', ...doc.order, 'ia_estado',
+          'ia_validas', 'ia_falhas', ...ids.map(key => 'ia_' + key)], ...rows]);
       }));
     const files = n('div', null, 'flex sr-actions');
     files.append(action('Baixar histórico · CSV', 'serie-csv', () => {
-      const {doc, months} = current;
+      const {doc, months, record} = current;
       csv('egide-historico.csv', [
-        ['mes_utc','encerrado','dias_observados','dias_previstos','validas','tentativas','br_validas','br_tentativas','exterior_validas','exterior_tentativas','painel_estavel_sem_lacunas'],
+        ['mes_utc','encerrado','dias_observados','dias_previstos','validas','tentativas','br_validas','br_tentativas','exterior_validas','exterior_tentativas','painel_estavel_sem_lacunas',
+          'ia_estado','ia_dias_previstos','ia_dias_registrados','ia_dias_sem_registro','ia_dias_pendentes','ia_validas','ia_falhas','ia_total_registrado'],
         ...months.map(month => {
           const r = doc.reports[month];
-          return [month, Number(r.closed), r.days, r.expected, r.ok, r.attempts, ...r.br, ...r.world, Number(r.comparable)];
+          return [month, Number(r.closed), r.days, r.expected, r.ok, r.attempts, ...r.br, ...r.world, Number(r.comparable), ...reviewMonth(month, doc, record).csv];
         })
       ]);
     }));
     history.replaceChildren(n('div', 'Disponibilidade técnica', 'tag'), n('h2', 'Histórico das fontes', '', 'serie-titulo'),
       n('p', 'O histórico reúne todas as fontes, independentemente do filtro da rodada. Cada dia segue o calendário UTC.'),
-      n('p', null, 'small', 'serie-corte'), controls, summary, n('div', null, '', 'serie-visual'), inspect,
+      n('p', null, 'small', 'serie-corte'), controls, summary, n('div', null, '', 'serie-visual'), n('div', null, '', 'serie-ia'), inspect,
       n('div', null, '', 'serie-meses'), files);
     const print = () => {
       document.body.classList.add('sr-print');
@@ -243,7 +310,7 @@
     const focus = document.activeElement || document.body;
     const focusedTable = focus.closest('.sr-scroll')?.querySelector('table')?.id;
     const href = focus.closest('#serie-fontes a')?.href;
-    const {doc, files, stamp, months} = current;
+    const {doc, files, stamp, months, record} = current;
     const month = id('serie-mes').value;
     const r = doc.reports[month];
     const days = daily(month, r.expected, doc);
@@ -261,18 +328,21 @@
       return block;
     }));
     id('serie-visual').replaceChildren(chart(month, days));
+    const review = reviewMonth(month, doc, record);
+    id('serie-ia').replaceChildren(n('h3', 'Revisões de IA · ' + label(month)), n('p', review.text));
     id('serie-dias').replaceChildren(table('serie-diaria', 'Detalhe por dia UTC · ' + label(month),
-      ['Dia', 'Válidas / tentativas', 'Disponibilidade', 'Falhas por fonte'],
+      ['Dia', 'Válidas / tentativas', 'Disponibilidade', 'Falhas por fonte', 'IA · válidas / total'],
       days.map(d => [String(d.day), ratio(d.ok, d.total), pct(d.ok, d.total),
-        !d.total ? 'Sem observação' : doc.order.filter((_, i) => d.bits[i] === '0').map(k => files[k][0]).join(', ') || 'Nenhuma'])));
+        !d.total ? 'Sem observação' : doc.order.filter((_, i) => d.bits[i] === '0').map(k => files[k][0]).join(', ') || 'Nenhuma',
+        reviewDay(d.stamp, doc, record).text])));
     id('serie-meses').replaceChildren(table('serie-mensal', 'Leituras válidas por mês e cobertura do calendário',
-      ['Mês', 'Dias observados / previstos', 'Brasil', 'Exterior', 'Total', 'Disponibilidade'],
+      ['Mês', 'Dias observados / previstos', 'Brasil', 'Exterior', 'Total', 'Disponibilidade', 'IA · válidas / total'],
       months.map(key => {
         const row = doc.reports[key];
         return [label(key) + (row.closed ? '' : ' · Prévia'), `${row.days} / ${row.expected}`,
-          ratio(...row.br), ratio(...row.world), ratio(row.ok, row.attempts), pct(row.ok, row.attempts)];
-      })), n('p', 'Cada fração de leituras mostra o total válido sobre as tentativas registradas. Um dia sem coleta fica fora dessas frações.', 'small'));
-    const {fragment, text} = report(month, doc, files, stamp);
+          ratio(...row.br), ratio(...row.world), ratio(row.ok, row.attempts), pct(row.ok, row.attempts), reviewMonth(key, doc, record).cell];
+      })), n('p', 'As frações de fontes medem leituras válidas por tentativa. A última coluna conta respostas de IA válidas nas rodadas registradas. Dias sem registro ficam fora dessas frações.', 'small'));
+    const {fragment, text} = report(month, doc, files, stamp, record, review);
     id('serie-corpo').replaceChildren(fragment);
     current.markdown = text;
     if (focusedTable) {
@@ -303,6 +373,12 @@
     id('serie-corte').textContent = stamp;
     id('serie-corte').className = late || origin.includes('indisponível') ? 'strip warn' : 'small';
     current = {doc, files, stamp, months};
+    const view = current;
+    view.record = window.egideIA?.init(doc, record => {
+      if (view !== current) return;
+      view.record = record;
+      draw();
+    });
     draw();
   };
 } )();
