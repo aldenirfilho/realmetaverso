@@ -1464,5 +1464,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-empresas-universitarias-360x",
+    "nome": "Revisor da bolsa e dos patrocínios",
+    "fonte": "empresas-universitarias-360x/",
+    "missao": "Identificar as virtudes e as dificuldades de uma estudante fictícia, preservando o piso e a liberdade de escolha.",
+    "pergunta": "Qual apoio ajuda a estudante a avançar e quais direitos sobrevivem ao fim do patrocínio?",
+    "acao": "Simule as propostas A e B durante quatro meses. Encerre o apoio e compare o uso da versão catalogada antes e depois do diploma, do início do serviço estatal e da liberação dos embargos.",
+    "indicador": "Número de decisões corretas de acesso ao catálogo entre os cenários simulados.",
+    "limite": "Use apenas exemplos fictícios. Não peça diagnósticos, dados genéticos, notas reais ou criações privadas. A simulação não gera obrigação contratual.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
