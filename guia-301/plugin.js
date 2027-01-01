@@ -24,6 +24,8 @@
     });
    }
    add('a',f('Abrir simulador →','Open simulator →')).href=new URL(path+'#treino',base).href;
+   add('a',f('Treinar em equipe','Team practice')).href=new URL(path+'#equipe',base).href;
+   add('a',f('Meu progresso','My progress')).href=new URL(path+'#progresso',base).href;
    add('a',f('Consultar R002','Read R002')).href=new URL(path+'#R002',base).href;
    root.appendChild(box);
   }
