@@ -41,6 +41,7 @@ def test_public_directory_languages_links_and_cache():
     sitemap = ET.parse(RAIZ / "sitemap.xml")
     records = {u.find("s:loc", NS).text: u for u in sitemap.findall("s:url", NS)}
     alternatives = {"pt-BR": BASE + "ecossistema/", "en": BASE + "en/ecossistema/", "x-default": BASE + "ecossistema/"}
+    alternatives["ar"] = BASE + "ar/ecossistema/"
     for prefix, lang in [("", "pt-BR"), ("en/", "en")]:
         url = BASE + prefix + "ecossistema/"
         page = RAIZ / prefix / "ecossistema/index.html"

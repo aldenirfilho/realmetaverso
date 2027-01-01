@@ -21,6 +21,7 @@ def test_farol_360x_languages_and_discovery():
         page = RAIZ / prefix / "farol-360x/index.html"
         tags = Tags(page)
         assert tags.matching("html", lang=language)
+        assert BASE + "ar/ecossistema/" in {tag.get("href") for tag in tags.matching("a", hreflang="ar")}
         assert [tag["href"] for tag in tags.matching("link", rel="canonical")] == [url]
         assert {tag["hreflang"]: tag["href"] for tag in tags.matching("link", rel="alternate")} == alternatives
         assert {
