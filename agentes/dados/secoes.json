@@ -1452,6 +1452,34 @@
     ]
   },
   {
+    "id": "sec-guia-301",
+    "nome": "Revisor da origem dos relatos",
+    "fonte": "guia-301/",
+    "missao": "Distinguir fontes independentes de cópias ao revisar um relato fictício.",
+    "pergunta": "Quantas gravações independentes existem em dois reenvios do mesmo arquivo?",
+    "acao": "Compare o exemplo R002 com um segundo caso que contenha duas gravações diferentes. Discuta a origem de cada uma e explique por que a quantidade de arquivos não prova a veracidade do relato.",
+    "indicador": "Quantas vezes foi possível separar a origem da informação do número de compartilhamentos?",
+    "limite": "Use apenas casos fictícios. Não solicite áudios pessoais nem identifique terceiros. Em perigo real, interrompa o treino e busque ajuda imediata.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-empresas-universitarias-360x",
+    "nome": "Revisor da bolsa e dos patrocínios",
+    "fonte": "empresas-universitarias-360x/",
+    "missao": "Identificar as virtudes e as dificuldades de uma estudante fictícia, preservando o piso e a liberdade de escolha.",
+    "pergunta": "Qual apoio ajuda a estudante a avançar e quais direitos sobrevivem ao fim do patrocínio?",
+    "acao": "Simule as propostas A e B durante quatro meses. Encerre o apoio e compare o uso da versão catalogada antes e depois do diploma, do início do serviço estatal e da liberação dos embargos.",
+    "indicador": "Número de decisões corretas de acesso ao catálogo entre os cenários simulados.",
+    "limite": "Use apenas exemplos fictícios. Não peça diagnósticos, dados genéticos, notas reais ou criações privadas. A simulação não gera obrigação contratual.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
     "id": "sec-observatorio-egide",
     "nome": "Observatório ÉGIDE 360X",
     "fonte": "egide/",

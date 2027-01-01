@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "067",
-    "ato": 97
+    "edicao": "068",
+    "ato": 98
   },
   "edicoes": [
     {
@@ -456,6 +456,15 @@
       ],
       "titulo": "Dos Sete Livros dos Guardiões: Código de Honra, Estatuto, Universidade e Carteiras Arcanas",
       "onde": "sete-livros/",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "068",
+      "atos": [
+        98
+      ],
+      "titulo": "Da Bolsa de Estudos e das Empresas Universitárias 360X",
+      "onde": "empresas-universitarias-360x/",
       "estado": "publicada"
     }
   ],
