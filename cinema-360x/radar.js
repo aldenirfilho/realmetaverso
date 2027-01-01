@@ -72,12 +72,68 @@
       }
     };
   }
+  function resumoDia(r) {
+    if (r.dia == null) return '';
+    let t = 'Média de 24 h no grupo · ' + num(r.dia);
+    const rit = D.ritmo(r.blocos);
+    if (rit) t += ' · Blocos de 6 h · ' + r.blocos.map(num).join(' → ') +
+      (rit.acelerou ? ' · Alta acelerada' : '');
+    return t;
+  }
+  function sinal(r) {
+    return [
+      r.evidence ? 'Fonte da nota · ' + r.evidence : '',
+      r.gap ? 'Lacuna em Shorts assinalada no Studio · 28 dias · sem efeito na nota' : '',
+    ].filter(Boolean).join(' · ');
+  }
+  function acompanhar(r) {
+    const box = $('movement');
+    box.replaceChildren();
+    box.hidden = r.dia == null;
+    if (box.hidden) return;
+    box.append(n('span', '24 h no grupo · média ' + num(r.dia), 'eyebrow'));
+    const rit = D.ritmo(r.blocos);
+    if (!rit) return;
+    const delta = (x) => (x > 0 ? '+' : '') + num(x);
+    const graph = n('div', null, 'steps');
+    graph.setAttribute('aria-label', 'Três médias consecutivas de seis horas');
+    r.blocos.forEach((value, i) => {
+      const d = n('div');
+      const bar = n('div');
+      bar.style.height = Math.max(1, value * 0.52) + 'px';
+      d.append(n('strong', num(value)), bar, n('small', 'Bloco ' + (i + 1)));
+      graph.append(d);
+    });
+    box.append(graph, n('strong', rit.acelerou ? 'Alta acelerada' : 'Variação entre blocos'),
+      n('small', delta(rit.antes) + ' → ' + delta(rit.agora) + ' pontos · blocos de 6 h'));
+  }
+  function fila(titulo, texto, rows) {
+    const encontrados = rows.filter((r) => D.limpar(r.termo).includes(D.limpar($('query').value)));
+    if (!encontrados.length) return;
+    const box = n('div', null, 'queue');
+    box.append(n('h3', titulo), n('p', texto, 'note'));
+    for (const r of encontrados) {
+      const b = n('button', null, 'secondary');
+      b.append(n('span', r.termo), n('span', 'Interesse ' + num(r.indice) + ' →'));
+      b.onclick = () => {
+        select(r);
+        $('assess').open = true;
+        $('choice').scrollIntoView();
+        $('assess').querySelector('summary').focus({ preventScroll: true });
+      };
+      box.append(b);
+    }
+    $('list').append(box);
+  }
   function results() {
     const allRows = D.ranking(ed.dados, view);
     const items = allRows
       .map((r, i) => [r, i + 1])
       .filter(([r]) => D.limpar(r.termo).includes(D.limpar($('query').value)));
-    const measured = ed.dados.filter((r) => r.indice != null && r.indice >= 50);
+    const measured = D.ranking(ed.dados, 'indice').filter((r) => r.indice >= 50);
+    const link = D.comparar(ed.dados);
+    $('comparison').hidden = view !== 'dia' || !link;
+    if (link) $('comparison').href = link;
     const unknown = measured.filter((r) => r.conc == null);
     $('metric').textContent =
       view === 'indice'
@@ -89,13 +145,19 @@
             ' de ' +
             measured.length +
             ' termos com alta procura ainda sem avaliação.';
+    if (view === 'dia') {
+      $('metric').textContent = allRows.length
+        ? 'Média de interesse entre ' + allRows.length +
+          ' buscas comparadas na data da coleta. O grupo não representa todo o YouTube.'
+        : 'Esta edição não inclui a comparação de 24 horas.';
+    }
     $('list').replaceChildren();
     for (const [r, rank] of items.slice(0, max)) {
       const b = n('button', null, 'line');
       b.setAttribute('aria-pressed', String(r === row));
       const bar = n('span', null, 'track'),
         fill = n('span');
-      let value = r.indice;
+      let value = view === 'dia' ? r.dia : r.indice;
       if (view === 'alta')
         value =
           r.alta === 'salto'
@@ -105,10 +167,12 @@
       bar.append(fill);
       bar.setAttribute('aria-hidden', 'true');
       const metric =
-        view === 'alta' ? alta(r.alta) : view === 'op' ? num(r.indice) + ' / ' + num(r.conc) : num(r.indice);
+        view === 'alta' ? alta(r.alta) : view === 'op' ? num(r.indice) + ' / ' + num(r.conc) : num(value);
       const count = n('strong', metric);
       if (view === 'alta' && (r.alta === 'salto' || r.alta >= 100)) count.className = 'up';
       b.append(n('span', String(rank).padStart(2, '0'), 'rank'), n('span', r.termo, 'name'), bar, count);
+      if (view === 'dia' && D.ritmo(r.blocos)?.acelerou)
+        b.querySelector('.name').append(n('small', 'Alta acelerada', 'pulse'));
       b.onclick = () => {
         select(r);
         if (matchMedia('(max-width:820px)').matches) $('choice').scrollIntoView();
@@ -128,16 +192,18 @@
             : 'Use o campo acima para criar uma pauta livre ou troque de lista.',
         ),
       );
-      if (op && unknown.length) {
-        const b = n('button', 'Avaliar “' + unknown[0].termo + '”', 'secondary');
-        b.onclick = () => {
-          select(unknown[0]);
-          $('assess').open = true;
-          $('comp').focus();
-        };
-        card.append(b);
+      if (view === 'dia' && !allRows.length) {
+        card.replaceChildren(n('h3', 'Compare as buscas da semana'),
+          n('p', 'Importe um boletim com médias de 24 h. A classificação semanal permanece disponível.'));
       }
       $('list').append(card);
+    }
+    if (view === 'op') {
+      fila('Lacunas de Shorts', 'Sinais do Studio registrados por você. A classificação numérica é independente.',
+        ed.dados.filter((r) => r.gap));
+      fila('Alta procura · falta medir a concorrência',
+        'Escolha uma busca para registrar a nota ou conferir lacunas de Shorts.',
+        unknown.filter((r) => !r.gap));
     }
     $('more').hidden = items.length <= 7;
     $('more').textContent =
@@ -158,11 +224,16 @@
     $('assess').open = false;
     $('idx').value = r.indice ?? '';
     $('comp').value = r.conc ?? '';
+    $('gap').checked = Boolean(r.gap);
+    $('evidence').value = r.evidence || '';
+    $('validation').textContent = sinal(r);
+    $('validation').hidden = !sinal(r);
+    acompanhar(r);
     $('idx').readOnly = r.indice != null && !r.manualIndex;
     $('reading').replaceChildren();
     const readings = [
-      ['Interesse', num(r.indice)],
-      ['Alta', r.alta == null ? '—' : alta(r.alta)],
+      ['Interesse 7 dias', num(r.indice)],
+      ['Alta 7 dias', r.alta == null ? '—' : alta(r.alta)],
       ['Concorrência', num(r.conc)],
     ];
     for (const [k, x] of readings) {
@@ -208,7 +279,9 @@
     row.indice = val('idx');
     row.conc = val('comp');
     row.manual = true;
-    if (!ed.dados.includes(row) && (row.indice != null || row.conc != null)) ed.dados.push(row);
+    row.gap = $('gap').checked;
+    row.evidence = row.conc == null ? '' : $('evidence').value.trim();
+    if (!ed.dados.includes(row) && (row.indice != null || row.conc != null || row.gap)) ed.dados.push(row);
     persist();
     const previous = $('project').value;
     select(row);
@@ -306,6 +379,8 @@
         (row.alta == null ? '—' : alta(row.alta)) +
         ' · Concorrência ' +
         num(row.conc),
+      ...(row.dia == null ? [] : [resumoDia(row), D.comparar(ed.dados) || '']),
+      ...(sinal(row) ? [sinal(row)] : []),
       '',
       'ABERTURA',
       plan.gancho,
@@ -383,7 +458,7 @@
         ptDate(d.data) +
         ' · ' +
         d.dados.length +
-        ' termos. ' +
+        ' termos · ' + D.ranking(d.dados, 'dia').length + ' com média de 24 h. ' +
         d.dados
           .slice(0, 3)
           .map((x) => x.termo)

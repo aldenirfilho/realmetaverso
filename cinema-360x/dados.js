@@ -6,42 +6,45 @@
     data: '2026-12-31',
     origem: 'Google Trends · YouTube Brasil',
     dados: [
-      ['música', 100],
-      ['desenho', 65],
-      ['filme', 62],
-      ['resenha', 51],
-      ['mc', 50],
-      ['musica', 47],
-      ['funk', 40],
-      ['amor', 36],
-      ['vídeo', 33],
+      ['música', 100, null, 68, [63, 81.7, 88]],
+      ['desenho', 66, null, 37, [41.1, 46, 37.9]],
+      ['filme', 63, null, 32, [25.4, 34.1, 28.6]],
+      ['mc', 52, null, 45, [35.2, 41.7, 56.4]],
+      ['resenha', 51, null, 44, [33.3, 47, 67.4]],
+      ['musica', 50],
+      ['funk', 42],
+      ['amor', 38],
+      ['vídeo', 34],
       ['animadinhos', 27],
       ['filmes', 27],
+      ['musicas', 26],
       ['natal', 26],
-      ['musicas', 25],
       ['roblox', 23],
+      ['resenha dos amigos', 20],
       ['minecraft', 19],
-      ['resenha dos amigos', 18],
-      ['karaoke', 17],
-      ['forro', 16],
+      ['resenha 011', 18],
+      ['karaoke', 18],
+      ['forro', 17],
       ['músicas', 15],
-      ['jazzghost', 14],
+      ['jazzghost', 15],
       ['pagode', 14],
-      ['terror', 14],
-      ['sertanejo', 13],
-      ['gta 6', 13],
-      ['gospel', 13],
+      ['gta 6', 14],
+      ['sertanejo', 14],
+      ['gospel', 14],
       ['cuba', null, 650],
-      ['ano novo', null, 500],
-      ['harry potter', null, 200],
-      ['saiko', null, 170],
-      ['banheiristas', null, 80],
-      ['roupa nova', null, 80],
+      ['ano novo', null, 550],
+      ['harry potter', null, 250],
+      ['saiko', null, 160],
+      ['banheiristas', null, 90],
       ['365 dias mc marks', null, 80],
-      ['banheiristas fc', null, 70],
-      ['cnn brasil ao vivo', null, 50],
+      ['banheiristas fc', null, 80],
+      ['cnn brasil ao vivo', null, 60],
+      ['roupa nova', null, 50],
+      ['brawl stars', null, 50],
       ['felipe amorim', null, 40],
-    ].map(([termo, indice, alta = null]) => ({ termo, indice, alta, conc: null })),
+    ].map(([termo, indice, alta = null, dia, blocos]) => ({
+      termo, indice, alta, conc: null, ...(dia == null ? {} : { dia, blocos }),
+    })),
   };
   const chave = (s) => s.trim().toLowerCase().normalize('NFC');
   const limpar = (s) =>
@@ -77,6 +80,22 @@
       throw Error('Valor inválido. Confira os índices (0 a 100) e a alta em %.');
     return Number(s);
   }
+  // Três médias de seis horas, da mais antiga à mais recente, na mesma escala.
+  function ritmo(blocos) {
+    if (!Array.isArray(blocos) || blocos.length !== 3 ||
+        !blocos.every((x) => Number.isFinite(x) && x >= 0 && x <= 100)) return null;
+    const [a, b, c] = blocos;
+    const antes = Math.round((b - a) * 10) / 10;
+    const agora = Math.round((c - b) * 10) / 10;
+    return { antes, agora, acelerou: antes > 0 && agora > antes };
+  }
+  function comparar(dados) {
+    const medidas = dados.filter((r) => Number.isFinite(r.dia));
+    const grupo = medidas.length ? medidas : ranking(dados, 'indice').slice(0, 5);
+    if (grupo.length < 2 || grupo.some((r) => r.termo.includes(','))) return null;
+    return url.replace('now%207-d', 'now%201-d') + '&q=' +
+      grupo.map((r) => encodeURIComponent(r.termo)).join(',');
+  }
   function campos(line) {
     const unquoted = line.replace(/"(?:""|[^"])*"/g, '');
     const sep = unquoted.includes('\t') ? '\t' : unquoted.includes(';') ? ';' : ',';
@@ -111,7 +130,11 @@
       if (!/^\d{4}-\d\d-\d\d\|/.test(raw)) throw Error('Confira a data do boletim.');
     }
     const packet = /^\d{4}-\d\d-\d\d\|/.test(raw);
+    let diario;
     if (packet) {
+      const partes = raw.split('|@24h|');
+      if (partes.length > 2) throw Error('Use uma única comparação de 24 horas.');
+      [raw, diario] = partes;
       date = raw.slice(0, 10);
       raw = raw.slice(11).split('|').join('\n');
     }
@@ -174,6 +197,24 @@
     }
     if (!map.size || map.size > 150)
       throw Error('Use de 1 a 150 termos com dados numéricos. Confira o formato indicado.');
+    // O bloco de 24h, quando presente, vem de um único gráfico de comparação.
+    if (diario !== undefined) {
+      const linhas = diario.split('|');
+      if (linhas.length < 2 || linhas.length > 5)
+        throw Error('Compare de 2 a 5 consultas no mesmo gráfico de 24 horas.');
+      for (const linha of linhas) {
+        const [termo, media, ...blocos] = campos(linha);
+        const r = map.get(chave(termo));
+        const dia = numero(media, 100);
+        if (!r || r.dia != null || dia == null || termo.includes(','))
+          throw Error('Confira os termos e médias de 24 horas. Use grafias da lista semanal sem repetir.');
+        r.dia = dia;
+        if (blocos.length) {
+          r.blocos = blocos.map((x) => numero(x, 100));
+          if (!ritmo(r.blocos)) throw Error('Informe as três médias de 6 horas ou omita os três campos.');
+        }
+      }
+    }
     return {
       dados: [...map.values()],
       data: date,
@@ -193,5 +234,5 @@
       .filter((r) => r[tipo] != null && (tipo !== 'alta' || val(r) > 0))
       .sort((a, b) => val(b) - val(a));
   }
-  globalThis.CineDados = { url, seed, chave, limpar, checar, hoje, dataValida, ler, oportunidade, ranking };
+  globalThis.CineDados = { url, seed, chave, limpar, checar, hoje, dataValida, ler, oportunidade, ranking, ritmo, comparar };
 })();
