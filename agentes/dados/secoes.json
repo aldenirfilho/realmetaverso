@@ -1450,5 +1450,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-guia-301",
+    "nome": "Revisor da origem dos relatos",
+    "fonte": "guia-301/",
+    "missao": "Distinguir fontes independentes de cópias ao revisar um relato fictício.",
+    "pergunta": "Quantas gravações independentes existem em dois reenvios do mesmo arquivo?",
+    "acao": "Compare o exemplo R002 com um segundo caso que contenha duas gravações diferentes. Discuta a origem de cada uma e explique por que a quantidade de arquivos não prova a veracidade do relato.",
+    "indicador": "Quantas vezes foi possível separar a origem da informação do número de compartilhamentos?",
+    "limite": "Use apenas casos fictícios. Não solicite áudios pessoais nem identifique terceiros. Em perigo real, interrompa o treino e busque ajuda imediata.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
