@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v175-vigia-boletins-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v176-retidao-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'retidao-360x/', 'en/retidao-360x/', 'retidao-360x/manual.html', 'retidao-360x/style.css', 'retidao-360x/calculadoras.js', 'retidao-360x/painel.js',
   'mente-360x/', 'en/mente-360x/', 'mente-360x/mente.css', 'mente-360x/mente.js',
   'vigia-dark-360x/', 'en/vigia-dark-360x/', 'vigia-dark-360x/vigia.css', 'vigia-dark-360x/vigia.js', 'vigia-dark-360x/boletins.js',
   'vigia-dark-360x/edicoes/indice.json', 'vigia-dark-360x/edicoes/2027-01-01.json',
