@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v192-jornada-escalas';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v193-cotidiano';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,9 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'protecao/global/cotidiano/', 'en/protecao/global/cotidiano/',
+  'protecao/global/cotidiano/cotidiano.css', 'protecao/global/cotidiano/cotidiano.js',
+  'protecao/global/cotidiano/cotidiano.webp',
   'protecao/global/comunidade/', 'en/protecao/global/comunidade/', 'protecao/global/offline.js',
   'protecao/global/comunidade/comunidade.css', 'protecao/global/comunidade/comunidade.js',
   'protecao/global/comunidade/praticas.js', 'protecao/global/comunidade/encontro.webp',
@@ -476,6 +479,7 @@ const EXTRAS = [
 /* Os PDFs que "Guardar tudo" leva para a cópia. Um PDF novo do site entra aqui (e também é achado sozinho
    se a página aberta tiver link para ele). */
 const PDFS = [
+  'protecao/global/cotidiano/cartao-pt.pdf', 'protecao/global/cotidiano/cartao-en.pdf',
   'protecao/global/comunidade/kit-pt.pdf', 'protecao/global/comunidade/kit-en.pdf',
   'empresas-universitarias-360x/Diario-068-Ato-98.pdf',
   'guia-301/atlas-301.pdf',
@@ -774,7 +778,7 @@ self.addEventListener('message', e => {
         /^assets\/fonts\/(atkinson|cinzel)/.test(u)).map(u => new URL(u, RAIZ).href);
       await guardarLista(c, urls, null);
       const respostas = await Promise.all(urls.map(url => c.match(url, { ignoreVary: true })));
-      e.ports[0].postMessage({ community: true, complete: respostas.every(r => r && r.ok) });
+      e.ports[0].postMessage({ community: true, daily: true, complete: respostas.every(r => r && r.ok) });
     })());
   } else if (d.tipo === 'aquecer') {
     e.waitUntil((async () => {
