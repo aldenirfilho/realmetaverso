@@ -1198,5 +1198,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-global-360x",
+    "nome": "Curadoria do 360X Global",
+    "fonte": "global-360x/#directory",
+    "missao": "Verificar a navegação pública bilíngue do ecossistema 360X, distinguindo traduções completas, guias em inglês e originais em português.",
+    "pergunta": "O leitor encontra a mesma seção no idioma escolhido, com o alcance real da tradução identificado?",
+    "acao": "Selecione cinco links do diretório global, confira os destinos em português e inglês, anote os guias parciais e confirme que os originais em português estão rotulados.",
+    "indicador": "Destinos corretos e com idioma identificado ÷ destinos examinados × 100.",
+    "limite": "Interrompa a divulgação de uma tradução que leve a uma página ausente, privada ou com escopo de tradução incorreto.",
+    "volumes": [
+      4,
+      6
+    ]
   }
 ]
