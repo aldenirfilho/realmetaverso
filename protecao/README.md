@@ -37,10 +37,28 @@ A Fortaleza registra 12 marcações declaradas, sem conexão às contas. O Escud
 
 A Arca contém uma seleção de materiais públicos em PDF e texto UTF-8. Confira o ZIP recuperado no próprio aparelho e guarde a referência SHA-256 separadamente. Para uma nova edição, revise os textos nas duas línguas, atualize as transcrições, a ficha e o manifesto SHA256SUMS.txt antes de recalcular o resumo do ZIP nas duas páginas. Mantenha cópias anteriores. A distribuição geográfica, restauração e sucessão dependem de responsáveis humanos.
 
-### Consulta internacional
+### Consulta internacional e continental
 
-Às quartas-feiras às 13h17 UTC, na atualização dos arquivos do coletor na main ou por execução manual, internacional.yml lê o feed público do INCIBE e os metadados de um guia do GOV.UK. A atualização grava apenas protecao/internacional.json no ramo dados-internacionais-360x. Títulos e endereços passam por filtros antes da publicação e no navegador. Consulte o [histórico](https://github.com/aldenirfilho/realmetaverso/actions/workflows/internacional.yml) mensalmente, inclusive para detectar agendamentos inativos. Em caso de falha, a última seleção válida é preservada por país. A data da consulta pode ser muito mais recente que a publicação. Restaure a coleta após conferir as fontes e, por PR, atualize a cópia de contingência das duas páginas junto com o JSON.
+O [fluxo de monitoramento](https://github.com/aldenirfilho/realmetaverso/actions/workflows/internacional.yml) roda às quartas-feiras às 13h17 UTC, quando mudam os arquivos relevantes na main ou sob demanda. Ele verifica a data editorial e a origem de seis fontes em cinco países. O boletim brasileiro do Procon-SP continua independente.
+
+- Espanha. O INCIBE publica alertas. Se o RSS não responder, a página oficial de avisos é a segunda via. O Banco de España mantém um guia de prevenção com verificação separada. A data de um nunca atualiza a do outro.
+- Reino Unido. O coletor confere o guia do GOV.UK sobre golpes digitais.
+- Estados Unidos, Canadá e Argentina. O painel continental confere três guias específicos sobre identidade, fraude digital e prevenção. A data da consulta pode ser posterior à edição de cada texto. Não há varredura de todos os casos desses países.
+
+O primeiro executor em macOS lê os JSON anteriores como dados. Na migração inicial, adiciona a referência do banco espanhol já verificada no código e inicia a edição americana a partir do arquivo versionado. Nenhum código vem do ramo de dados. As consultas externas não recebem credenciais. Em caso de falha, o Ubuntu tenta novamente apenas as fontes pendentes. Em ramos de desenvolvimento, o disparo manual é somente para leitura e teste. O job de publicação roda exclusivamente na main. Ele verifica o esquema, a origem e as datas antes de atualizar os dois JSON no ramo dados-internacionais-360x.
+
+Uma leitura inválida mantém a edição anterior da respectiva fonte e registra a tentativa. Se só um canal espanhol falhar, o histórico sinaliza a falha por fonte e indica se houve cobertura pelo outro. Se algum país ficar sem nenhuma leitura válida no dia, o fluxo informa erro depois de guardar os avanços dos demais. O critério estrito de todas as fontes continua disponível em `--exigir-sucesso`. A saída da validação de um arquivo local mostra os dados ali registrados. Para consultar as fontes é preciso executar o comando sem `--validar`.
+
+Reveja mensalmente o histórico, inclusive para detectar agendamentos inativos. Quando um portal alterar endereço, formato ou título, confira o novo conteúdo e atualize por PR as regras do coletor, as listas permitidas do painel, os testes, as datas e as duas edições estáticas. A página usa apenas texto e links validados e avisa após dez dias sem consulta válida. Não inclua denúncias, credenciais ou dados pessoais nos arquivos.
 
     python3 scripts/teste_internacional.py
     python3 scripts/internacional_360x.py --validar
-    pytest -q tests/test_oficinas.py
+    pytest -q tests/test_oficinas.py tests/test_defesa.py
+
+## Escola de Autodefesa Digital
+
+O SOS está disponível em [português](https://aldenirfilho.github.io/realmetaverso/protecao/defesa/#sos) e [inglês](https://aldenirfilho.github.io/realmetaverso/en/protecao/defesa/#sos). Serve de referência educativa para o Brasil. As instruções baixadas são iguais para todos. Nenhuma opção liga para serviços, registra uma denúncia ou envia dados.
+
+A rede de confiança usa os papéis A e B com consentimento, possibilidade de recusa e impedimento por interesse. Não permite delegar acesso a contas. O simulador de engenharia social usa nove decisões em histórias fictícias com revisão por nível. O plano de sucessão distingue ausência temporária e falecimento, separa conservação e publicação e permite exportar uma ficha JSON sem nomes e um lembrete ICS para 90 dias. O arquivo de calendário requer importação voluntária. Nenhum recurso constitui designação jurídica, autorização de acesso ou transferência de direitos.
+
+As três aulas adicionais em MP4 têm legendas em português e inglês, exercícios e transcrições. O cache inicial contém as páginas, capas, scripts e estilos. Baixe o MP4 antes de estudar sem internet. Cada exercício só mantém o progresso durante a sessão de página. As respostas e arquivos selecionados não são enviados ao servidor.

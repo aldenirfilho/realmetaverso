@@ -43,6 +43,7 @@ Catálogo de fontes primárias, documentação dos projetos, idiomas e critério
 | Ver as artes / Explore the artwork | [Galeria](https://aldenirfilho.github.io/realmetaverso/codice/#inicio--rv-galeria) | [Gallery](https://aldenirfilho.github.io/realmetaverso/en/codice/#inicio--rv-galeria) |
 | Arena | [20 esportes de combate](https://aldenirfilho.github.io/realmetaverso/ordens/#arena-combate) | [20 combat sports](https://aldenirfilho.github.io/realmetaverso/en/ordens/#arena-combate) |
 | NEXUS 360X | [A primeira vaga · IA e futuro do trabalho](https://aldenirfilho.github.io/realmetaverso/nexus-360x/) | [Book Two interlude and work simulator · Portuguese](https://aldenirfilho.github.io/realmetaverso/nexus-360x/#oficina) |
+| Autodefesa digital | [SOS e escola gratuita](https://aldenirfilho.github.io/realmetaverso/protecao/defesa/) | [SOS and free school](https://aldenirfilho.github.io/realmetaverso/en/protecao/defesa/) |
 | Antes de agir | [Oficinas e três episódios](https://aldenirfilho.github.io/realmetaverso/protecao/oficinas/) | [Workshops and three episodes](https://aldenirfilho.github.io/realmetaverso/en/protecao/oficinas/) |
 | Proteção 360X | [Golpes, Constituição e Observatório](https://aldenirfilho.github.io/realmetaverso/protecao/) | [Scam prevention, Charter and Observatory](https://aldenirfilho.github.io/realmetaverso/en/protecao/) |
 | Legado 360° | [Simulador de contribuições e ensaio](https://aldenirfilho.github.io/realmetaverso/legado-360/) | [Legado 360° · Portuguese](https://aldenirfilho.github.io/realmetaverso/legado-360/) |
