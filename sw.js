@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v179-antes-de-agir-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v180-codice-301-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'codice-301/', 'codice-301/codice-301.css', 'codice-301/codice-301.js', 'codice-301/dados.js', 'assets/fonts/noto-serif-jp-codice-301.woff2',
   'protecao/oficinas/', 'en/protecao/oficinas/', 'protecao/oficinas/oficinas.css', 'protecao/oficinas/oficinas.js', 'protecao/oficinas/painel.js', 'protecao/internacional.json', 'protecao/oficinas/media/01.webp', 'protecao/oficinas/media/02.webp', 'protecao/oficinas/media/03.webp',
   'protecao/', 'en/protecao/', 'protecao/estilo.css', 'protecao/app.js', 'protecao/avisos.json',
   'nexus-360x/identidade/', 'en/nexus-360x/identidade/', 'assets/nexus-360x/identidade.css', 'assets/nexus-360x/nexus-360x-logo.svg', 'assets/nexus-360x/nexus-360x-horizontal.svg', 'assets/nexus-360x/nexus-360x-icone.svg', 'assets/nexus-360x/nexus-360x-monocromatico.svg', 'assets/nexus-360x/nexus-360x-fundo-escuro.svg', 'assets/nexus-360x/nexus-360x-horizontal-escuro.svg', 'assets/nexus-360x/nexus-360x-icone-escuro.svg', 'assets/nexus-360x/nexus-360x-3d.webp', 'assets/nexus-360x/nexus-360x-original.webp', 'assets/nexus-360x/manual-identidade-nexus-360x.md',
