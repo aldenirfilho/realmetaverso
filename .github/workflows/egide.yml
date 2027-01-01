@@ -61,7 +61,7 @@ jobs:
           python3 -B scripts/teste_egide.py
           python3 -B scripts/egide.py --validar
 
-      # A cópia da main continua disponível no Pages. Só o JSON do ramo de dados
+      # A cópia da main continua disponível no Pages. O JSON do ramo de dados
       # é atualizado. O código executado vem sempre da main, nunca desse ramo.
       - name: Recuperar a última seleção ou iniciar o ramo de dados
         env:
@@ -74,27 +74,51 @@ jobs:
             gh api -X POST "$api/git/refs" -f ref="refs/heads/$RAMO" -f sha="$GITHUB_SHA" --silent
           fi
           gh api "$api/contents/$ARQUIVO?ref=$RAMO" > "$RUNNER_TEMP/arquivo.json"
-          jq -e '.type == "file" and .encoding == "base64" and .size < 18000 and (.sha|test("^[a-f0-9]{40}$"))' "$RUNNER_TEMP/arquivo.json" >/dev/null
+          jq -e '.type == "file" and .encoding == "base64" and .size < 220000 and (.sha|test("^[a-f0-9]{40}$"))' "$RUNNER_TEMP/arquivo.json" >/dev/null
           jq -r '.content' "$RUNNER_TEMP/arquivo.json" | base64 --decode > "$RUNNER_TEMP/anterior.json"
           cp "$RUNNER_TEMP/anterior.json" "$ARQUIVO"
 
-      - name: Consultar oito fontes públicas sem credenciais e validar os metadados
+      - name: Consultar treze fontes públicas sem credenciais e validar os metadados
         run: |
           set -euo pipefail
           python3 -B scripts/egide.py --validar
-          python3 -B scripts/egide.py
+          python3 -B scripts/egide.py --relatorios "$RUNNER_TEMP/relatorios"
           python3 -B scripts/egide.py --validar
 
-      - name: Publicar apenas os dados no ramo exclusivo
+      - name: Publicar boletim e arquivar meses encerrados no ramo de dados
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           if ! cmp -s "$RUNNER_TEMP/anterior.json" "$ARQUIVO"; then
-            gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/$ARQUIVO" \
-              -f message="Atualiza as contagens de prevenção da ÉGIDE 360X" \
-              -f branch="$RAMO" -f sha="$(jq -r '.sha' "$RUNNER_TEMP/arquivo.json")" \
-              -f content="$(base64 -w0 "$ARQUIVO")" --silent
+            # Não transportar o JSON longo em um único argumento da linha de comando.
+            base64 -w0 "$ARQUIVO" > "$RUNNER_TEMP/conteudo"
+            jq -n --arg branch "$RAMO" --arg sha "$(jq -r '.sha' "$RUNNER_TEMP/arquivo.json")" \
+              --rawfile content "$RUNNER_TEMP/conteudo" \
+              '{message:"Atualiza a disponibilidade das fontes da ÉGIDE",branch:$branch,sha:$sha,content:$content}' |
+              gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/$ARQUIVO" --input - --silent
+          fi
+          # Repetir após falha não sobrepõe arquivos fechados. Não publicar o mês em curso.
+          shopt -s nullglob
+          reports=("$RUNNER_TEMP"/relatorios/*.md)
+          if (( ${#reports[@]} )); then
+            api="repos/$GITHUB_REPOSITORY/contents/egide"
+            gh api "$api?ref=$RAMO" > "$RUNNER_TEMP/dir.json"
+            if jq -e 'any(.[]; .name == "relatorios" and .type == "dir")' "$RUNNER_TEMP/dir.json" >/dev/null; then
+              gh api "$api/relatorios?ref=$RAMO" > "$RUNNER_TEMP/lista.json"
+            else
+              echo '[]' > "$RUNNER_TEMP/lista.json"
+            fi
+            for file in "${reports[@]}"; do
+              name="$(basename "$file")"
+              [[ "$name" =~ ^[0-9]{4}-(0[1-9]|1[0-2])\.md$ ]] || exit 1
+              if jq -e --arg n "$name" 'any(.[]; .name==$n and .type=="file")' "$RUNNER_TEMP/lista.json" >/dev/null; then
+                continue
+              fi
+              gh api -X PUT "$api/relatorios/$name" -f branch="$RAMO" \
+                -f message="Arquiva o relatório mensal da ÉGIDE $name" \
+                -f content="$(base64 -w0 "$file")" --silent
+            done
           fi
           if ! jq -e '.agents.fontes[0] == .agents.fontes[1]' "$ARQUIVO" >/dev/null; then
             echo "::warning::Há fontes indisponíveis. Foram preservadas as leituras válidas. Conferir datas no boletim."
