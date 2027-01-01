@@ -1,0 +1,17 @@
+const assert = require("node:assert/strict");
+const { calc } = require("./painel.js");
+const d = {revenue:50000, expenses:42500, adSpend:2000, newClients:20,dueOrders:200,completeOnTime:180,waterBefore:1.2,waterAfter:1,trained:12,targetTraining:20};
+const r = calc(d);
+assert.equal(r.surplus,7500);
+assert.equal(r.margin,15);
+assert.equal(r.cac,100);
+assert.equal(r.otif,90);
+assert.ok(Math.abs(r.waterReduction-16.66666667)<1e-6);
+assert.equal(r.trainingProgress,60);
+assert.equal(calc({...d,revenue:0,newClients:0,dueOrders:0,completeOnTime:0,waterBefore:0,targetTraining:0}).margin,null);
+assert.equal(calc({...d,newClients:0}).cac,null);
+assert.throws(()=>calc({...d,completeOnTime:201}));
+assert.throws(()=>calc({...d,newClients:2.5}));
+assert.throws(()=>calc({...d,revenue:NaN}));
+assert.throws(()=>calc({...d,waterAfter:-1}));
+console.log("Painel de metas: 12 asserções passaram.");

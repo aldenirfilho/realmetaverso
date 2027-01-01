@@ -48,7 +48,7 @@ O Legado 360° permite revisar [a reserva familiar](../legado-360/#simulador), [
 | Casos suplementares da Rede | 3 | Testar composição de grupos, interrupção digital e consumo de energia |
 | Oficinas | 9 | Organizar um exercício de cada volume com responsável e etapas |
 | Arca | 6 | Conferir o problema do ponto de vista de uma frente de trabalho |
-| Seções em português | 95 | Traduzir a pergunta de cada página em tarefa de revisão |
+| Seções em português | 98 | Traduzir a pergunta de cada página em tarefa de revisão |
 | Rede de Restauração | 12 | Reutilizar os revisores existentes, seis por caso |
 | Leituras | 877 | Consultar Atos, artigos, conceitos, Legislação, Essências, guildas e outras ideias individualmente |
 

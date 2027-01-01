@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Manual operacional de consultoria | Retidão Empresarial 360X</title>
+  <meta name="description" content="Roteiro prático para o primeiro cliente da Retidão Empresarial 360X: diagnóstico, plano de 90 dias, indicadores, contratação, melhorias e reconhecimento independente.">
+  <link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/retidao-360x/manual.html">
+  <meta property="og:title" content="Manual operacional · RETIDÃO EMPRESARIAL 360X">
+  <meta property="og:description" content="Como estruturar, contratar e conduzir uma consultoria empresarial ética com metas, evidências e entregas verificáveis.">
+  <meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/retidao-360x/manual.html">
+  <meta property="og:type" content="article">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .manual-shell{width:min(1050px,calc(100% - 2.5rem));margin:0 auto;padding-block:1.5rem 4rem;line-height:1.65}
+    .manual-shell h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1;max-width:24ch;margin:.7rem 0 1rem}
+    .manual-shell h2{font-size:clamp(1.6rem,3vw,2.1rem);margin:0 0 1rem;line-height:1.2}
+    .manual-shell h3{line-height:1.3;margin:1.25rem 0 .55rem}
+    .manual-shell section{margin-block:2.5rem;scroll-margin-top:2rem}
+    .manual-shell p,.manual-shell li{max-width:86ch}
+    .manual-shell a{overflow-wrap:anywhere}
+    .manual-topnav{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1.25rem;padding-block:1rem;border-bottom:1px solid currentColor}
+    .manual-topnav strong{margin-right:auto}
+    .manual-toc{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.45rem 1rem}
+    .manual-toc li{padding:.55rem .65rem;border-bottom:1px solid currentColor;display:flex;align-items:center;gap:.4rem}
+    .manual-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-block:1.5rem}
+    .manual-card,.manual-note{border:1px solid currentColor;border-radius:.8rem;padding:1.1rem 1.25rem}
+    .manual-card h3,.manual-note h3{margin-top:0}
+    .manual-note{border-left-width:5px;max-width:84ch;margin-block:1.2rem}
+    .manual-note p:last-child,.manual-card p:last-child{margin-bottom:0}
+    .table-scroll{width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+    .manual-shell table{width:100%;border-collapse:collapse;text-align:left;min-width:620px;margin-block:1rem}
+    .manual-shell th,.manual-shell td{padding:.65rem .8rem;vertical-align:top;border-bottom:1px solid currentColor}
+    .manual-shell th{font-weight:750}
+    .manual-shell tbody th{max-width:20ch}
+    .manual-shell .formula{font-size:1.08rem;font-weight:650;display:block;margin:.7rem 0}
+    .manual-steps{padding-left:1.4rem}
+    .manual-steps li{padding-left:.25rem;margin-bottom:.9rem}
+    .manual-checklist{list-style:none;padding:0}
+    .manual-checklist li{margin-bottom:.65rem}
+    .manual-checklist label{display:flex;gap:.7rem;align-items:baseline}
+    .manual-checklist input{flex:0 0 auto;accent-color:#20796e;width:1.1rem;height:1.1rem}
+    .manual-meta{font-size:.92rem;opacity:.85}
+    .manual-back{margin-top:2.5rem}
+    @media(max-width:599px){.manual-shell{width:calc(100% - 1.75rem)}.manual-toc{display:block}.manual-toc li{padding:.5rem 0}}
+    @media print{
+      body{color:#000!important;background:#fff!important;font:10.5pt/1.45 system-ui,sans-serif}
+      .manual-shell{width:100%;padding:0;max-width:none}
+      .manual-shell h1{font-size:24pt}
+      .manual-shell h2{font-size:16pt}
+      .manual-shell section{margin-block:1.25rem}
+      .manual-topnav,.manual-toc,.manual-back,.manual-screen-only,.skip{display:none!important}
+      .manual-card,.manual-note,.manual-shell tr{break-inside:avoid}
+      .manual-shell h2,.manual-shell h3{break-after:avoid}
+      .table-scroll{overflow:visible}
+      .manual-shell table{min-width:0;font-size:9pt}
+      .manual-shell td,.manual-shell th{padding:5pt}
+      .manual-grid{grid-template-columns:1fr 1fr}
+      .manual-shell a{color:#000!important}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <main id="conteudo" class="manual-shell">
+    <header class="manual-topnav">
+      <strong>RETIDÃO EMPRESARIAL 360X</strong>
+      <a href="index.html">Início do projeto</a>
+      <a href="index.html#laboratorio">Laboratório</a>
+      <a href="../ecossistema/">Ecossistema 360X</a>
+    </header>
+    <p class="manual-meta">Manual operacional público · Proposta v1.0 · 01/01/2027</p>
+    <h1>Do primeiro contato à transformação empresarial</h1>
+    <p>Um roteiro para o fundador, consultores e empresas interessadas em transformar organização, eficiência, resultados econômicos, condições de trabalho e impacto socioambiental em entregas verificáveis. Nasce inspirado na honra, na dignidade e no serviço ao próximo, em respeito à liberdade de consciência.</p>
+    <aside class="manual-note">
+      <strong>Situação do projeto:</strong> proposta de empreendimento em desenvolvimento, sem afirmar que uma pessoa jurídica, equipe profissional, clientes contratados ou sistema de certificação já existam. Esta página oferece educação e método de trabalho. Não é oferta de investimento financeiro, parecer jurídico, contábil, trabalhista ou de valores mobiliários, auditoria profissional com asseguração, promessa de resultado financeiro ou de recompensa divina.
+    </aside>
+    <nav aria-label="Sumário do manual" class="manual-screen-only">
+      <h2>Sumário</h2>
+      <ol class="manual-toc">
+        <li><a href="#implantacao">Implantação do empreendimento</a></li>
+        <li><a href="#primeiro-cliente">Roteiro do primeiro cliente</a></li>
+        <li><a href="#diagnostico">Dados e diagnóstico</a></li>
+        <li><a href="#plano">Plano de 90 dias</a></li>
+        <li><a href="#indicadores">Metas e indicadores</a></li>
+        <li><a href="#economia">Preço e remuneração dignos</a></li>
+        <li><a href="#inovacao">Inovação e marketing logístico</a></li>
+        <li><a href="#humanitario">Portfólio humanitário</a></li>
+        <li><a href="#reconhecimento">Reconhecimento NEXUS</a></li>
+        <li><a href="#exemplo">Exemplo fictício</a></li>
+        <li><a href="#checklist">Checklist imprimível</a></li>
+      </ol>
+    </nav>
+
+    <section id="implantacao">
+      <h2>1. Como começar a executar o projeto</h2>
+      <p>Comece enxuto, com um piloto voluntário e sem publicidade de resultados não demonstrados. O conteúdo educacional do Ecossistema 360X continua gratuito; a remuneração da consultoria, se constituída e contratada, corresponderá a trabalho e entregas específicos, não a vantagens em avaliação independente.</p>
+      <ol class="manual-steps">
+        <li><strong>Semana 1 — Fundamentos:</strong> aprovar propósito, nome proposto, oferta inicial, limites de atuação e código de conduta; verificar disponibilidade do nome e marca e os requisitos de formalização com assessoria competente.</li>
+        <li><strong>Semana 2 — Equipe e processos:</strong> definir responsáveis pelo comercial, coordenação, dados, qualidade e ética; selecionar parceiros com formação adequada em contabilidade, direito, segurança do trabalho, processos, ambiente e tecnologia quando necessários.</li>
+        <li><strong>Semana 3 — Pacotes claros:</strong> organizar uma proposta de diagnóstico, um projeto de implementação e serviço contínuo. Precificar por escopo, horas, custos, risco e entregáveis, sem prometer lucro, reconhecimento ou captação de investimentos.</li>
+        <li><strong>Semana 4 — Preparar operação:</strong> revisar minuta de prestação de serviços, termo de confidencialidade, política de tratamento de informações, regras de conflitos, controle de acesso e plano de resposta a incidentes com profissionais competentes.</li>
+        <li><strong>Semanas 5 a 12 — Piloto:</strong> convidar organizações voluntárias, mediante autorização e contato responsável, para entender seus problemas reais; iniciar com escopo e equipe pequenos e revisar viabilidade econômica e operacional do próprio empreendimento.</li>
+      </ol>
+      <div class="manual-grid">
+        <article class="manual-card"><h3>Oferta A · Diagnóstico</h3><p>Diagnóstico qualitativo, mapeamento de evidências, linha de base, riscos e plano de melhoria priorizado. Contratação por escopo e entregas.</p></article>
+        <article class="manual-card"><h3>Oferta B · Transformação</h3><p>Projeto de implementação, treinamento e acompanhamento de 90 dias com metas, responsáveis, verificações e relatório final.</p></article>
+        <article class="manual-card"><h3>Oferta C · Acompanhamento</h3><p>Rotina contratual de melhoria contínua, atualização de indicadores, revisão de processos e escuta das partes afetadas, sem garantia de crescimento.</p></article>
+      </div>
+      <h3>Limites de atuação financeira</h3>
+      <p>Podem ser trabalhados orçamento empresarial, custos, fluxo de caixa, comparação de cenários de capital de giro, recebíveis e obrigações, concentração de fornecedores, preços, riscos e organização de informações para o contador. Investimentos, dívida, câmbio, tributos ou produtos financeiros exigem avaliação específica de custos, riscos, alternativas e adequação por profissionais competentes. Orientações individualizadas sobre valores mobiliários pertencem ao escopo dos consultores autorizados pela Comissão de Valores Mobiliários (CVM). A consultoria não capta nem custodia recursos do cliente, não recomenda ativos específicos e não recebe pagamentos em nome de terceiros.</p>
+    </section>
+
+    <section id="primeiro-cliente">
+      <h2>2. Uma empresa nos procurou. E agora?</h2>
+      <p>O primeiro atendimento começa com perguntas, não com uma nota de índole. Identifique o problema, verifique se o escopo é permitido e aceite somente projetos que a equipe consiga entregar com responsabilidade.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Fluxo de atendimento">
+        <table>
+          <thead><tr><th scope="col">Etapa</th><th scope="col">Ação da equipe</th><th scope="col">Entregável ou condição</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1. Recepção</th><td>Entender setor, porte, unidade, problema, objetivo e prazo percebido. Não receber arquivos com informações pessoais ou segredos desnecessários.</td><td>Registro de oportunidade e responsável pelo contato.</td></tr>
+            <tr><th scope="row">2. Triagem</th><td>Checar capacidade, conflitos de interesse e competência técnica. Recusar pedido de fraude, propaganda enganosa, discriminação, ocultação de danos ou compra de avaliação.</td><td>Decisão de aceitar o escopo, adaptar ou encaminhar a especialista.</td></tr>
+            <tr><th scope="row">3. Reunião de descoberta</th><td>Ouvir direção e interlocutores relevantes, compreender dificuldades, efeitos sobre trabalhadores, clientes e fornecedores.</td><td>Resumo das necessidades e perguntas abertas para confirmação do cliente.</td></tr>
+            <tr><th scope="row">4. Proposta</th><td>Listar atividades, entregas, cronograma, equipe, responsabilidades, limites, preço e critérios de aceite.</td><td>Proposta documentada, sem prometer lucro, selo ou visibilidade comercial.</td></tr>
+            <tr><th scope="row">5. Pré-contrato</th><td>Revisar contrato, confidencialidade, hipóteses e responsabilidades de tratamento de dados, autorização de acesso, pagamento, encerramento e resolução de divergências.</td><td>Documentos revisados pelos profissionais competentes, aceitos pelas partes; não começar coleta antes da autorização.</td></tr>
+            <tr><th scope="row">6. Início</th><td>Nomear responsáveis, identificar unidades, aprovar canal de trabalho e calendário. Levantar a linha de base com dados necessários e evidências autorizadas.</td><td>Plano de trabalho e registros iniciais.</td></tr>
+            <tr><th scope="row">7. Implementação</th><td>Priorizar riscos e ganhos concretos, treinar equipes, registrar mudanças e verificar o efeito.</td><td>Registro de ações, entregas e reuniões.</td></tr>
+            <tr><th scope="row">8. Revisão e encerramento</th><td>Comparar indicadores, ouvir resposta do cliente, corrigir inconsistências, registrar limitações e decidir continuidade.</td><td>Relatório privado, prestação de contas e aceite das entregas.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Roteiro da reunião inicial — 60 minutos sugeridos</h3>
+      <ul>
+        <li><strong>0–10 min:</strong> finalidade, expectativas e escopo; esclarecer que não existe aprovação moral à venda.</li>
+        <li><strong>10–25 min:</strong> produtos, clientes, processos, equipe, gargalos, custos e condições de trabalho.</li>
+        <li><strong>25–40 min:</strong> riscos, registros existentes, reclamações, desperdícios, obrigações e impacto social e ambiental.</li>
+        <li><strong>40–50 min:</strong> prioridades, capacidade de implementação e referências de sucesso.</li>
+        <li><strong>50–60 min:</strong> confirmar dúvidas, próximos passos, responsabilidades e prazo da proposta.</li>
+      </ul>
+      <aside class="manual-note"><strong>Não começar sem contrato:</strong> escopo, entregáveis, critérios de aceite, calendário, orçamento, confidencialidade e responsabilidades precisam ser definidos. Uma minuta ou estimativa não equivale a contratação. Preço e instrumento contratual deverão ser revisados antes da assinatura.</aside>
+    </section>
+
+    <section id="diagnostico">
+      <h2>3. Diagnóstico, privacidade e linha de base</h2>
+      <p>Solicitar somente dados necessários ao objetivo acordado, preferencialmente agregados ou anonimizados. Esta página e o laboratório demonstrativo não cadastram empresas. Documentos reais não devem ser inseridos em ferramentas públicas ou compartilhados com sistemas de IA sem avaliação e autorização adequadas, incluindo práticas de segurança, retenção e descarte.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Insumos mínimos para diagnóstico">
+        <table>
+          <thead><tr><th scope="col">Área</th><th scope="col">Dados mínimos possíveis, conforme o escopo</th><th scope="col">O que verificar</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Econômica</th><td>Receita, custos, despesas, caixa, volume e composição de preços em dados consolidados.</td><td>Período comparável, reconciliação e distinção entre receita, lucro e caixa.</td></tr>
+            <tr><th scope="row">Operacional</th><td>Fluxos, capacidade, lead time, estoque e perdas.</td><td>Bottlenecks, retrabalho, qualidade do produto e desperdícios.</td></tr>
+            <tr><th scope="row">Trabalhista</th><td>Faixas remuneratórias agregadas, jornada, absenteísmo, segurança, treinamento e escuta protegida.</td><td>Práticas, adequação e riscos; não inferir caráter nem pontuar empregados.</td></tr>
+            <tr><th scope="row">Comercial</th><td>Oferta, pedidos, preços, prazos, retornos e reclamações.</td><td>Correspondência entre publicidade e entrega; transparência e qualidade.</td></tr>
+            <tr><th scope="row">Socioambiental</th><td>Consumo, resíduos, fornecedores, projetos, recursos e entregas documentadas.</td><td>Perímetro, destino, beneficiários, impacto e reparação de danos.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Em cada constatação registrar: entidade e unidade, período, fonte e data, responsável pela apuração, evidências e contraevidências, alcance e limites. Diferenciar informação relatada, documentada, corroborada, contestada, insuficiente ou não avaliada. Dado ausente não vale zero e uma denúncia não é comprovação de culpa.</p>
+      <aside class="manual-note"><strong>Prioridade crítica:</strong> se houver risco grave em curso, priorizar contenção, proteção das pessoas e encaminhamento responsável a especialistas. Não aguardar o relatório de fechamento nem utilizar ações positivas para compensar violações graves.</aside>
+    </section>
+
+    <section id="plano">
+      <h2>4. Plano de ação inicial — 90 dias</h2>
+      <p>O calendário abaixo começa após a contratação e pode ser ajustado conforme o porte, a urgência, a complexidade e as responsabilidades acordadas.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Cronograma de noventa dias">
+        <table>
+          <thead><tr><th scope="col">Período</th><th scope="col">Ação</th><th scope="col">Produção verificável</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">D1–D10</th><td>Reunião de abertura, mapa de partes interessadas e processos, linha de base preliminar, ações urgentes quando pertinentes.</td><td>Escopo, inventário de evidências, riscos e indicadores validados ou lacunas explícitas.</td></tr>
+            <tr><th scope="row">D11–D30</th><td>Diagnóstico consolidado; definir prioridades, responsáveis, orçamento, metas realistas e cronograma.</td><td>Relatório privado e plano aprovado pelo cliente.</td></tr>
+            <tr><th scope="row">D31–D60</th><td>Executar melhorias-piloto, formar equipe, revisar rotinas operacionais e comerciais, escutar trabalhadores.</td><td>Registros de execução e resultados intermediários.</td></tr>
+            <tr><th scope="row">D61–D90</th><td>Medir novamente, avaliar efeitos adversos, ajustar e definir próximos ciclos.</td><td>Comparação com linha de base, limitações, pendências, relatório final e compromisso de manutenção.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Modelo de registro de ação</h3>
+      <p>Para cada tarefa utilizar um identificador; descrever problema e evidência; prioridade (crítica, urgente, estrutural ou oportunidade); intervenção; responsável acordado; recursos; prazo; indicador, método e critério de aceite; prova de execução; risco residual; revisão.</p>
+      <p>Comunicação sugerida: resumo semanal de entregas, reunião quinzenal de acompanhamento e relatório mensal. Riscos graves e impedimentos relevantes devem ser encaminhados sem esperar a cadência. O cliente terá oportunidade de corrigir fatos inexatos, apresentar resposta e indicar limitações.</p>
+    </section>
+
+    <section id="indicadores">
+      <h2>5. Metas econômicas, corporativas e socioambientais</h2>
+      <p>Medir três conjuntos em paralelo: desempenho financeiro; qualidade e dignidade do trabalho; responsabilidade social e ambiental. Estabelecer a meta com base em dados históricos, capacidade, riscos e orçamento. Não confundir correlação com causalidade ou comparar períodos e unidades incompatíveis.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Indicadores de desempenho">
+        <table>
+          <thead><tr><th scope="col">Dimensão</th><th scope="col">Indicador ilustrativo</th><th scope="col">Como acompanhar</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Financeira</th><td>Margem operacional, fluxo de caixa e custo unitário.</td><td>Lucro operacional ÷ receita líquida × 100 (se receita positiva); saldo de caixa e custo comparável por unidade.</td></tr>
+            <tr><th scope="row">Operacional</th><td>Entrega no prazo e retrabalho.</td><td>Entregas no prazo ÷ entregas registradas; unidades retrabalhadas ÷ unidades produzidas.</td></tr>
+            <tr><th scope="row">Comercial</th><td>Taxa de resolução de reclamações e recorrência.</td><td>Reclamações resolvidas ÷ reclamações elegíveis; retenção de clientes em coortes comparáveis.</td></tr>
+            <tr><th scope="row">Trabalho digno</th><td>Faixas salariais adequadas às referências aplicáveis; segurança e formação.</td><td>Verificação agregada, análise de riscos, ações corretivas, treinamentos e escuta voluntária. Evitar metas que desestimulem registro de ocorrências.</td></tr>
+            <tr><th scope="row">Ambiental</th><td>Intensidade de energia, água e resíduos.</td><td>Consumo ou perda ÷ unidade funcional produzida; observar também totais absolutos e destino dos resíduos.</td></tr>
+            <tr><th scope="row">Social</th><td>Recursos e entregas verificadas; qualidade da resposta.</td><td>Registros de orçamento, desembolso, entrega, beneficiários sem duplicação e resultados, com limites de atribuição.</td></tr>
+            <tr><th scope="row">Integridade</th><td>Correções executadas e informação confiável.</td><td>Rastrear ações vencidas e concluídas, evidência de efetividade e recorrência; manter pendências e danos em aberto visíveis.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <aside class="manual-note"><strong>Regra das metas:</strong> quando dados ou denominador estiverem ausentes, o indicador fica não avaliado. Princípios de integridade não são convertidos em nota de caráter, ranking de empregados ou algoritmo automatizado de crédito, remuneração, promoção ou contratação.</aside>
+    </section>
+
+    <section id="economia">
+      <h2>6. Preço digno e remuneração adequada</h2>
+      <h3>Preço do produto — transparência e viabilidade</h3>
+      <p>Um preço responsável busca conciliar qualidade, custos reais, remuneração adequada do trabalho, sustentabilidade, capacidade do consumidor e viabilidade do negócio. Não existe um único “preço moral” universal. Cada empresa define seus preços de forma independente, sem coordenação com concorrentes e sem omitir condições.</p>
+      <p>Para um exercício simplificado, somar custo de insumos, mão de obra, custos indiretos alocados e reserva unitária justificada. Se tributos/taxas e margem forem percentuais do preço final e sua soma for inferior a 100%, pode-se calcular a referência:</p>
+      <span class="formula">Preço de referência = custo unitário completo ÷ [1 − taxas proporcionais − margem-alvo]</span>
+      <p><strong>Exemplo fictício:</strong> custo unitário completo de R$ 50,00, taxas calculadas sobre o preço de 12% e margem-alvo de 18%: R$ 50,00 ÷ 0,70 = aproximadamente R$ 71,43. A margem é uma hipótese, não lucro garantido. Verificar alíquotas, descontos, devoluções, volume, impostos efetivos e custos com assessoria contábil antes de aplicar.</p>
+      <h3>Remuneração adequada — nunca o valor da pessoa</h3>
+      <p>A dignidade humana é incondicional; não tem preço. O que se avalia é a adequação da remuneração e das condições de trabalho a referências profissionais e ao contexto. Comparar piso aplicável informado, referências de mercado, remuneração de funções equivalentes, custo de vida e benefícios relevantes, jornada, riscos ocupacionais, inclusão e oportunidades de desenvolvimento. Fazer comparações justas e não utilizar informações pessoais desnecessárias.</p>
+      <p><strong>Exemplo fictício:</strong> piso aplicável informado de R$ 2.100, referência de mercado de R$ 2.500 e referência independente de orçamento digno de R$ 2.700. Com remuneração-base de R$ 2.300, há lacuna de R$ 400 em relação à maior referência utilizada no exercício. Benefícios e custo empregador são identificados separadamente e não substituem o piso aplicável. Essas quantias são apenas exemplos, não valores legais atuais nem recomendação salarial automática.</p>
+      <p>Consultar representantes e profissionais competentes, verificar o piso e instrumentos aplicáveis, estudar equidade interna e sustentabilidade do orçamento, e criar um plano de ajustes, segurança, capacitação e bem-estar com revisão humana. Não usar um algoritmo para tomar decisões de emprego ou atribuir valor moral a pessoas.</p>
+      <p><a href="index.html#laboratorio">Abrir os simuladores educacionais de preço e remuneração</a>.</p>
+    </section>
+
+    <section id="inovacao">
+      <h2>7. Marketing logístico, inovação e renda</h2>
+      <p>Transformar problemas reais em projetos com tese clara, evidência, experimento limitado, indicadores e salvaguardas. Não recolher informações identificáveis de clientes ou trabalhadores em sistemas públicos.</p>
+      <div class="manual-grid">
+        <article class="manual-card"><h3>Marketing responsável</h3><p>Definir público e proposta de valor, comparar promessa com entrega, revisar publicidade e condições, melhorar atendimento e avaliar devoluções. Não publicar depoimentos inventados nem alegações ambientais sem comprovação.</p></article>
+        <article class="manual-card"><h3>Logística e qualidade</h3><p>Mapear compras, estoques, rastreabilidade, entregas, devoluções e resíduos. Monitorar rupturas, tempo de ciclo, perdas, segurança e qualidade por unidade. Estabelecer responsabilidade por reparação.</p></article>
+        <article class="manual-card"><h3>Renda e novos produtos</h3><p>Explorar serviços complementares, manutenção, aproveitamento responsável de excedentes, melhorias de durabilidade e novos canais. Testar demanda, custos, capacidade e risco em piloto, sem prometer renda nem precarizar trabalho.</p></article>
+        <article class="manual-card"><h3>Tecnologia e IA</h3><p>Aplicar ferramentas para organizar documentos, prever rotinas de reposição, identificar gargalos e apoiar decisões humanas. Testar vieses, erros, privacidade e segurança; limitar permissões; permitir correção e revisão.</p></article>
+      </div>
+      <p>Um roteiro de inovação útil: definir a dor; propor duas ou três hipóteses; estimar custo, efeito e riscos; testar em escala pequena; comparar com a linha de base; verificar possíveis danos; expandir somente após aprovação e evidência.</p>
+    </section>
+
+    <section id="humanitario">
+      <h2>8. Portfólio humanitário e orçamento de impacto</h2>
+      <p>Cada projeto proposto recebe um identificador interno, por exemplo <strong>HUM-2027-001</strong>. Registrar finalidade, problema local, público, critérios de seleção transparentes, parceiro responsável, autorização, orçamento, fontes de recursos, cronograma, riscos, critérios de encerramento, evidência de entrega e forma de acompanhar resultados.</p>
+      <p>O orçamento voluntário de impacto deve ser separado e acordado após avaliação de obrigações, sustentabilidade financeira e necessidades reais. Reparar danos causados pela organização e cumprir obrigações não são doações extraordinárias. Separar recursos prometidos, reservados, desembolsados, entregues e resultados observados; evitar contar um beneficiário duas vezes ou atribuir à empresa todo resultado de parceiros.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Exemplo de alocação de orçamento de impacto">
+        <table>
+          <thead><tr><th scope="col">Área</th><th scope="col">Possível projeto</th><th scope="col">Cenário fictício</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Ambiente</th><td>Redução de resíduos, restauração ou eficiência hídrica com acompanhamento.</td><td>20% · R$ 2.000</td></tr>
+            <tr><th scope="row">Esporte</th><td>Atividades de inclusão e esporte seguro.</td><td>10% · R$ 1.000</td></tr>
+            <tr><th scope="row">Educação</th><td>Formação profissional e inclusão digital.</td><td>20% · R$ 2.000</td></tr>
+            <tr><th scope="row">Tecnologia</th><td>Ferramentas acessíveis, segurança e soluções comunitárias.</td><td>15% · R$ 1.500</td></tr>
+            <tr><th scope="row">Produto</th><td>Durabilidade, qualidade, acessibilidade e menor desperdício, contabilizados separadamente de doações.</td><td>20% · R$ 2.000</td></tr>
+            <tr><th scope="row">Ação humanitária</th><td>Parceiros e iniciativas verificadas de apoio a populações vulneráveis.</td><td>15% · R$ 1.500</td></tr>
+            <tr><th scope="row">Total</th><td>Orçamento ilustrativo, não um padrão de avaliação.</td><td>100% · R$ 10.000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Escolher projetos pela necessidade, capacidade, viabilidade e impacto plausível — não pelo valor bruto doado nem pela publicidade. Não prometer impacto, reconhecimento de mercado ou vantagem espiritual proporcional ao gasto. Resultados públicos devem ser autorizados, verificáveis, respeitar privacidade e distinguir contribuição, efeito e limites.</p>
+      <p><a href="index.html#laboratorio">Experimentar o simulador de distribuição orçamentária</a>.</p>
+    </section>
+
+    <section id="reconhecimento">
+      <h2>9. Reconhecimento NEXUS 360X — proposta, sem emissão nesta fase</h2>
+      <p>O reconhecimento futuro de qualidade e práticas responsáveis é uma intenção institucional a ser desenvolvida, com regras, escopo e revisão independente antes de qualquer concessão. Um diagnóstico da consultoria, contratação de serviços, publicidade, patrocínio, doação ou compra de produto não concede selo, aprovação, visibilidade garantida, idoneidade ou certificação.</p>
+      <ol class="manual-steps">
+        <li>Definir publicamente o escopo do reconhecimento, a entidade e unidade avaliadas, período, critérios verificáveis, validade, conflitos, direitos de resposta, critérios de revisão e suspensão.</li>
+        <li>Manter a avaliação separada comercialmente da consultoria; identificar e tratar conflitos de interesse, inclusive quando o cliente remunerar a consultoria.</li>
+        <li>Solicitar evidências favoráveis e desfavoráveis, registrar lacunas e verificar critérios com o mesmo rigor e revisão humana competente.</li>
+        <li>Se houver indício crítico, pedir esclarecimentos e proteger os afetados; investigação, denúncia e decisão definitiva são diferentes. Uma pendência crítica relevante bloqueia eventual endosso global até revisão. Aplicam-se regras específicas do SIGMA-360 ao seu próprio escopo, inclusive contraditório formal e revisão humana.</li>
+        <li>Permitir correção, recurso, reavaliação e suspensão; divulgar somente com autorização, revisão apropriada, limites e evidências verificáveis. Nunca publicar dados pessoais desnecessários.</li>
+      </ol>
+      <p><strong>Limite da versão atual:</strong> diagnóstico qualitativo, sem novas notas, Auras, XP, selos ou endosso global. Não é acreditação, auditoria profissional com asseguração, marca oficial de conformidade ou garantia de qualidade. Não utilizar o nome de órgãos públicos como chancela do NEXUS. Um possível reconhecimento independente não deve ser vendido ou usado para ocultar dano; efeitos comerciais seriam incertos e dependeriam da confiança real dos consumidores.</p>
+      <p>Integração proposta com <a href="../guildas/#ato91">SIGMA-360 e Junta das Guildas</a> e com <a href="../honra-acima-do-poder/">A Honra Acima do Poder</a>; preservar os métodos existentes e a <a href="../gratuidade/">política de acesso livre</a>. A consultoria é braço de capacitação e implementação, sem modificar os critérios independentes.</p>
+    </section>
+
+    <section id="exemplo">
+      <h2>10. Exemplo fictício de primeiro projeto</h2>
+      <p><strong>Empresa simulada:</strong> Empresa Alfa (entidade fictícia).
+
+      Uma pequena distribuidora registra atraso em pedidos, excesso de perdas, queixas de atendimento e desconhece seu custo unitário completo. A direção busca melhorar rentabilidade, qualidade, jornada de trabalho e gestão de resíduos. O diagnóstico utiliza dados agregados, não julga caráter pessoal e não pressupõe clientes reais.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Plano fictício de melhoria">
+        <table>
+          <thead><tr><th scope="col">Linha de base simulada</th><th scope="col">Ação proposta</th><th scope="col">Meta hipotética para D90</th><th scope="col">Responsável sugerido</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">80% das entregas no prazo</th><td>Revisar promessa comercial, estoque e rotas.</td><td>90% no prazo, mantendo segurança.</td><td>Coordenação logística.</td></tr>
+            <tr><th scope="row">8% de devoluções</th><td>Conferência de pedidos e embalagem; apurar causas.</td><td>5% de devoluções.</td><td>Qualidade e atendimento.</td></tr>
+            <tr><th scope="row">Custo unitário incompleto</th><td>Validar custos, taxas, perdas e preço com contador.</td><td>Ficha de custos conciliada para produtos-piloto.</td><td>Financeiro e contador.</td></tr>
+            <tr><th scope="row">Remunerações sem comparação documentada</th><td>Revisar referências e condições, com escuta protegida.</td><td>Plano de adequação e ações de segurança com responsáveis.</td><td>RH e especialistas competentes.</td></tr>
+            <tr><th scope="row">Resíduos sem linha de base</th><td>Mapear e medir tipo, volume e destino.</td><td>Inventário inicial e ação de prevenção.</td><td>Operações e ambiente.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Só após a execução a equipe compara resultados e descreve fatores externos, pendências e efeitos adversos. Os números acima não são resultados reais ou projeções garantidas e não fundamentam selo. O cliente recebe plano, fluxo documentado, treinamento, evidências de execução e relatório, conforme o contrato.</p>
+    </section>
+
+    <section id="checklist">
+      <h2>11. Checklist imprimível de atendimento</h2>
+      <p>Marque os itens para acompanhamento da fase atual. Use a função Imprimir do navegador para guardar uma versão em papel ou PDF. As marcações não são enviadas nem mantidas como cadastro pela página; não inserir dados reais.</p>
+      <h3>Preparação do empreendimento</h3>
+      <ul class="manual-checklist">
+        <li><label><input type="checkbox"> Nome, formalização, regras, escopo e capacidade revisados.</label></li>
+        <li><label><input type="checkbox"> Equipe e parceiros competentes definidos; conflitos tratados.</label></li>
+        <li><label><input type="checkbox"> Método de consultoria, oferta, custos e contrato revisados.</label></li>
+        <li><label><input type="checkbox"> Privacidade, segurança, canal de escuta e plano de incidentes organizados.</label></li>
+      </ul>
+      <h3>Primeiro cliente</h3>
+      <ul class="manual-checklist">
+        <li><label><input type="checkbox"> Reunião de descoberta e objetivos confirmados.</label></li>
+        <li><label><input type="checkbox"> Proposta, preço, entregas, confidencialidade e critérios de aceite acordados.</label></li>
+        <li><label><input type="checkbox"> Contrato e autorização de acesso a dados definidos.</label></li>
+        <li><label><input type="checkbox"> Linha de base, lacunas, riscos e responsáveis documentados.</label></li>
+        <li><label><input type="checkbox"> Plano de 90 dias e metas realistas aceitos pelo cliente.</label></li>
+        <li><label><input type="checkbox"> Execução, treinamento, correções e indicadores acompanhados.</label></li>
+        <li><label><input type="checkbox"> Relatório privado, resposta, limitações e aceite das entregas registrados.</label></li>
+        <li><label><input type="checkbox"> Nenhuma promessa ou concessão de selo ligada ao pagamento.</label></li>
+      </ul>
+      <aside class="manual-note"><strong>Revisão final:</strong> o trabalho termina com entregas verificáveis e visão clara das pendências, não com uma impressão de aprovação moral. Uma empresa não precisa aderir a uma crença religiosa para contratar, trabalhar ou participar do projeto.</aside>
+    </section>
+
+    <section id="referencias">
+      <h2>12. Referências institucionais e limites</h2>
+      <ul>
+        <li><a href="https://www.gov.br/cvm/pt-br/assuntos/regulados/consultas-por-participante/consultores-de-valores-mobiliarios/consultores-de-valores-mobiliarios">CVM — Consultores de valores mobiliários</a>: escopo da orientação individualizada e autorização profissional.</li>
+        <li><a href="https://www.gov.br/cgu/pt-br/assuntos/integridade-privada/avaliacao-e-promocao-da-integridade-privada/empresa-pro-etica/saiba-mais/">CGU — Programa Empresa Pró-Ética</a>: referência de reconhecimento de integridade; o reconhecimento não equivale a certificação de idoneidade.</li>
+        <li><a href="https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_lgpd_final.pdf">ANPD — Guia de proteção de dados pessoais</a>: finalidade, necessidade e tratamento responsável.</li>
+        <li><a href="../guildas/#ato91">Realmetaverso — SIGMA-360, Ato 91</a>: continuidade documental e preservação dos métodos de avaliação do projeto.</li>
+      </ul>
+      <p class="manual-meta">Referências oficiais consultadas em 01/01/2027. Os endereços são referências informativas, não parceiros, endossos ou certificadores do empreendimento. Revalidar normas e requisitos com profissionais responsáveis no momento de iniciar cada serviço.</p>
+    </section>
+    <footer class="manual-back">
+      <p><a href="index.html">Voltar ao portal RETIDÃO EMPRESARIAL 360X</a> · <a href="../ecossistema/">Diretório do Ecossistema 360X</a> · <a href="../gratuidade/">Acesso livre</a></p>
+      <p>Honra para construir. Eficiência para crescer. Dignidade para prosperar.</p>
+    </footer>
+  </main>
+</body>
+</html>

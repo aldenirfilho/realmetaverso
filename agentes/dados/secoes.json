@@ -1380,5 +1380,33 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-retidao-360x",
+    "nome": "Revisão da RETIDÃO EMPRESARIAL 360X",
+    "fonte": "retidao-360x/",
+    "missao": "Apoiar a revisão de práticas empresariais e ferramentas educativas, preservando trabalho digno, integridade e eficiência.",
+    "pergunta": "O portal distingue cenários, resultados verificados e reconhecimento independente sem comprar aprovação?",
+    "acao": "Confira os limites das calculadoras, a demonstração dos benefícios, a liberdade de escolha e a separação entre consultoria e avaliação.",
+    "indicador": "Conte práticas com evidências e ações corretivas verificáveis; não calcule nota moral.",
+    "limite": "Não atribua valor moral a pessoas, emita selo, exponha dados privados ou garanta retorno financeiro.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-retidao-360x-manual",
+    "nome": "Revisão do manual operacional da Retidão",
+    "fonte": "retidao-360x/manual.html",
+    "missao": "Verificar a execução do diagnóstico empresarial, seus limites de atuação e a melhoria de processos com responsabilidade.",
+    "pergunta": "As etapas, responsáveis, prazos e indicadores são verificáveis e distinguem proposta de execução?",
+    "acao": "Leia o plano de 90 dias e o caso fictício; separe metas, evidências, lacunas, reparação e revisão humana independente.",
+    "indicador": "Conte ações com escopo, responsável, prazo e evidência de conclusão.",
+    "limite": "Não faça avaliação nominativa sem autorização, não exponha trabalhadores ou documentos e não substitua profissionais habilitados.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
