@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v170-radar-arabe-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v171-wiki-360x-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -32,6 +32,7 @@ const ESPERA = 3500;               // ms à espera do servidor antes de abrir a 
 
 /* As páginas principais e o código do Códice: os atalhos do aplicativo também funcionam sem rede. */
 const ESSENCIAIS = [
+  'wiki/', 'en/wiki/', 'wiki/wiki.css', 'wiki/wiki.js',
   'ar/', 'ar/axiomas/', 'ar/comece/', 'ar/ecossistema/', 'ar/gratuidade/', 'ar/radar/',
   'resgate-360x/', 'en/resgate-360x/',
   'ecossistema/', 'en/ecossistema/', 'ecossistema/diretorio.css',
