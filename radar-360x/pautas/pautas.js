@@ -4,6 +4,19 @@
   const tema = el('tema'), formato = el('formato'), form = el('form');
   const a = el('interesse'), b = el('concorrencia'), fonte = el('fonte');
   const limpar = t => t.replace(/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/g, ' ').replace(/\s+/g,' ').trim().slice(0,100);
+  let origem=null, mexeu=false;
+  form.addEventListener('input',()=>{mexeu=true});
+  form.querySelectorAll('[data-tema]').forEach(b=>b.addEventListener('click',()=>{mexeu=true}));
+  document.addEventListener('radar-nota',event=>{
+    if(mexeu)return;
+    origem=event.detail;
+    tema.value=limpar(origem.titulo);
+    montar();
+  });
+  function roteiro() {
+    const creditos=origem?'\n\nNOTÍCIA DE ORIGEM\n'+origem.nota+'\n'+origem.fonte+'\n'+origem.edicao:'';
+    return el('texto').innerText+'\n'+el('projeto').href+creditos;
+  }
   const projetos = {
     nexus: ['NEXUS 360X','../../nexus-360x/'],
     honra: ['A honra acima do poder','../../honra-acima-do-poder/'],
@@ -63,8 +76,11 @@
   function invalidar() {
     el('aviso').textContent = 'Dados alterados. Use “Montar roteiro” para atualizar o rascunho.';
     el('copiar').disabled = true;
+    el('produzir').disabled = true;
   }
   function editarTema() {
+    origem=null;
+    el('origem').hidden=true;
     a.value = b.value = fonte.value = '';
     atualizarLinks();
     invalidar();
@@ -73,7 +89,15 @@
     const t = limpar(tema.value);
     if (!t) { tema.focus(); return; }
     const chave = t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-    const [,projeto,gancho,cena,p1,p2,continua] = temas.find(([rx]) => rx.test(chave));
+    let [,projeto,gancho,cena,p1,p2,continua] = temas.find(([rx]) => rx.test(chave));
+    if(origem){
+      projeto=({'Tecnologia e IA':'nexus','Flamengo':'honra','Economia':'nexus'})[origem.editoria]||'paradoxo';
+      gancho='o que muda para quem vive essa situação?';
+      cena='Abra a publicação de '+origem.fonte.split(' (')[0]+'. Mostre a data e explique um fato em linguagem simples.';
+      p1='Quem é diretamente afetado e o que já foi confirmado?';
+      p2='Qual informação ainda depende de confirmação ou de uma nova medição?';
+      continua='Acompanhe uma atualização da fonte e verifique se ela muda a conclusão da primeira reportagem.';
+    }
     const doc = formato.value === 'doc';
     el('duracao').textContent = formato.selectedOptions[0].textContent + ' · Rascunho';
     el('titulo').textContent = t + ' — ' + gancho;
@@ -110,12 +134,25 @@
     el('projeto').textContent = projetos[projeto][0];
     el('projeto').href = projetos[projeto][1];
     el('copiar').disabled = false;
+    el('produzir').disabled = false;
     el('aviso').textContent = '';
     atualizarLinks();
   }
+  el('produzir').addEventListener('click',()=>{
+    const plano={
+      criado:Date.now(),titulo:el('titulo').textContent,
+      texto:roteiro(),formato:formato.value
+    };
+    try{
+      sessionStorage.setItem('rmv-radar-pauta-v1',JSON.stringify(plano));
+      location.assign('../../cinema-360x/?origem=radar#producao');
+    }catch{
+      el('aviso').textContent='O navegador impediu a transferência. Copie o roteiro e cole na sinopse do CINEMA 360X.';
+    }
+  });
   el('copiar').addEventListener('click', async () => {
     try {
-      await navigator.clipboard.writeText(el('texto').innerText + '\n' + el('projeto').href);
+      await navigator.clipboard.writeText(roteiro());
       el('aviso').textContent = 'Roteiro copiado.';
     } catch {
       const range = document.createRange();

@@ -3,6 +3,38 @@
   'use strict';
   const $ = (id) => document.getElementById(id);
 
+  // O roteiro documental do Radar Diário tem oito minutos. Mantenha a opção
+  // também ao reabrir projetos locais sem parâmetros na URL.
+  const duracao=$('duracao');
+  if(![...duracao.options].some(o=>o.value==='8 minutos')){
+    duracao.add(new Option('8 minutos','8 minutos'),duracao.options.length-1);
+  }
+  function receberPauta() {
+    if(location.hash!=='#producao'||new URLSearchParams(location.search).get('origem')!=='radar')return;
+    const id='rmv-radar-pauta-v1';
+    let pauta;
+    try {
+      pauta=JSON.parse(sessionStorage.getItem(id));
+      sessionStorage.removeItem(id);
+    }catch{}
+    try{history.replaceState(null,'',location.pathname+'#producao')}catch{}
+    if(!pauta||!Number.isFinite(pauta.criado)||pauta.criado>Date.now()||Date.now()-pauta.criado>600000||
+       !['doc','short'].includes(pauta.formato)||typeof pauta.titulo!=='string'||pauta.titulo.length>300||
+       typeof pauta.texto!=='string'||!pauta.texto.trim()||pauta.texto.length>15000) {
+      $('localStatus').textContent='O rascunho não está disponível nesta aba. Volte à oficina de pautas e tente novamente.';
+      return;
+    }
+    if(($('titulo').value||$('sinopse').value)&&!confirm('Substituir os campos do formulário pelo rascunho do Radar?'))return;
+    const doc=pauta.formato==='doc';
+    $('titulo').value=pauta.titulo;
+    $('sinopse').value=pauta.texto;
+    $('genero').value=doc?'Documentário':'Educação';
+    $('formato').value=doc?'16:9':'9:16';
+    duracao.value=doc?'8 minutos':'45 segundos';
+    $('output').textContent=pauta.texto;
+    $('export').disabled=false;
+    $('localStatus').textContent='Prévia do Radar 360X. Revise a sinopse e as fontes. O projeto só será salvo ao gerar o plano.';
+  }
   const studios = [
     ['REALMETAVERSO FILMS', 'Fantasia e mundos narrativos'],
     ['NEXUS FILMS', 'Ciência e dilemas tecnológicos'],
@@ -156,4 +188,5 @@
   });
   update();
   globalThis.CineEstudio = { adicionar };
+  receberPauta();
 })();
