@@ -1,0 +1,46 @@
+name: FAROL 360X · Auditoria pública
+# Cada execução gera um relatório, nunca publica ou modifica a branch main.
+# A publicação de um novo retrato no site requer revisão e PR.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'farol-360x/**'
+      - 'en/farol-360x/**'
+      - 'scripts/farol_auditoria.py'
+      - 'tests/*farol*'
+      - '.github/workflows/farol-360x.yml'
+  schedule:
+    # Segunda-feira, 08h em Fortaleza (UTC−03).
+    - cron: "0 11 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  auditoria:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testar interface sem rede
+        run: node --test tests/farol-360x.test.cjs
+      - name: Auditar endereços públicos e sitemap
+        if: github.event_name != 'pull_request'
+        run: python scripts/farol_auditoria.py --output "$RUNNER_TEMP/farol-auditoria.json"
+      - name: Preservar relatório
+        if: always() && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: farol-auditoria-${{ github.run_id }}
+          path: ${{ runner.temp }}/farol-auditoria.json
+          if-no-files-found: warn
+          retention-days: 90
