@@ -1366,5 +1366,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-mente-360x",
+    "nome": "Revisão científica e ética do MENTE 360X",
+    "fonte": "mente-360x/",
+    "missao": "Distinguir evidências em neurociência e psicologia de reflexões filosóficas e espirituais, preservando autonomia e dignidade.",
+    "pergunta": "O conteúdo distingue resultados científicos, hipóteses, práticas educacionais e convicções de fé, sem prometer controle mental ou cura?",
+    "acao": "Confira as fontes, a qualidade das evidências, a prudência das afirmações e os limites de cada exercício; proponha correções com revisão humana.",
+    "indicador": "Conte as afirmações científicas apoiadas por fonte identificável e as reflexões reconhecidas explicitamente como filosóficas ou espirituais.",
+    "limite": "Não diagnostique, prescreva, avalie a índole das pessoas por condições de saúde, divulgue dados pessoais nem substitua cuidado profissional.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
