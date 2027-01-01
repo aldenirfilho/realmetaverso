@@ -29,6 +29,10 @@
   ],
   "shortcuts": [
     {
+      "name": "Celular perdido",
+      "url": "./comunidade/#celular"
+    },
+    {
       "name": "Antes de pagar",
       "url": "./#decisao"
     },
