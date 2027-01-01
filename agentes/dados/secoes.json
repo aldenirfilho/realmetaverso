@@ -1338,5 +1338,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-wiki-360x",
+    "nome": "Revisão da enciclopédia autoral WIKI 360X",
+    "fonte": "wiki/",
+    "missao": "Preservar a origem das informações e distinguir fontes autorais de evidências externas independentes.",
+    "pergunta": "Quais afirmações pertencem à ficção, quais descrevem fatos verificáveis e quais ainda precisam de evidência editorial?",
+    "acao": "Conferir os links e os textos originais; classificar as afirmações e registrar a fonte e a data de cada verificação.",
+    "indicador": "Número de fontes verificadas e registradas com origem e data.",
+    "limite": "Não publique links promocionais, alegações sem fontes, nem informações sobre pacientes.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
