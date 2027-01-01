@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v194-egide-ia';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v195-empresas-universitarias';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -45,7 +45,7 @@ const ESSENCIAIS = [
   'protecao/global/escudo-192.webp', 'protecao/global/escudo-512.webp', 'protecao/global/rede.webp', 'protecao/global.json',
   'protecao/defesa/', 'en/protecao/defesa/', 'protecao/defesa/defesa.css', 'protecao/defesa/defesa.js', 'protecao/defesa/simulador.js', 'protecao/americas.json', 'protecao/defesa/media/04.webp', 'protecao/defesa/media/05.webp', 'protecao/defesa/media/06.webp',
   'egide/', 'egide/oficina.html', 'egide/conferencia.html', 'egide/laboratorio.html', 'egide/boletim.json', 'egide/series.css', 'egide/series.js', 'egide/ia.js', 'egide/perfis-ia.json', 'agentes/dados/egide.json',
-  'empresas-universitarias-360x/', 'empresas-universitarias-360x/mente-e-corpo.html', 'empresas-universitarias-360x/simulador.html',
+  'empresas-universitarias-360x/', 'empresas-universitarias-360x/mente-e-corpo.html', 'empresas-universitarias-360x/simulador.html', 'empresas-universitarias-360x/brasil/', 'empresas-universitarias-360x/mapa-do-aluno/', 'empresas-universitarias-360x/salas.css',
   'guia-301/', 'en/guia-301/', 'guia-301/plugin.js', 'guia-301/aulas/01.webp', 'guia-301/aulas/02.webp', 'guia-301/aulas/03.webp',
   'guia-301/aulas/en/01.webp', 'guia-301/aulas/en/02.webp', 'guia-301/aulas/en/03.webp',
   'guia-301/aulas/fr/01.webp', 'guia-301/aulas/fr/02.webp', 'guia-301/aulas/fr/03.webp',
@@ -482,6 +482,8 @@ const PDFS = [
   'protecao/global/cotidiano/cartao-pt.pdf', 'protecao/global/cotidiano/cartao-en.pdf',
   'protecao/global/comunidade/kit-pt.pdf', 'protecao/global/comunidade/kit-en.pdf',
   'empresas-universitarias-360x/Diario-068-Ato-98.pdf',
+  'empresas-universitarias-360x/brasil/Empresas-Universitarias-projeto-de-lei.pdf',
+  'empresas-universitarias-360x/brasil/Bolsa-Mente-e-Corpo-projeto-de-lei.pdf',
   'guia-301/atlas-301.pdf',
   'protecao/ficha.pdf',
   'siga-o-dinheiro/Siga-o-Dinheiro-360X.pdf',

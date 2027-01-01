@@ -8,7 +8,7 @@
 
 ## 🎓 Diário Oficial nº 068 · Ato nº 98 · 01/01/2027
 
-[Bolsa de Estudos e Empresas Universitárias 360X](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/) · [PDF oficial](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/Diario-068-Ato-98.pdf?v=art39-5) · [Calcular a bolsa](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/#simulador) · [Leilão acadêmico](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/#leilao) · [Códice Vivo](https://aldenirfilho.github.io/realmetaverso/codice/#diario--do-068)
+[Bolsa de Estudos e Empresas Universitárias 360X](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/) · [PDF oficial](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/Diario-068-Ato-98.pdf?v=art39-5) · [Calcular a bolsa](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/#simulador) · [Leilão acadêmico](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/#leilao) · [Proposta para o Brasil](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/brasil/) · [Mapa do Aluno](https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/mapa-do-aluno/) · [Códice Vivo](https://aldenirfilho.github.io/realmetaverso/codice/#diario--do-068)
 
 ## 🌎 360X GLOBAL — Conhecimento sem fronteiras / Knowledge Without Borders
 

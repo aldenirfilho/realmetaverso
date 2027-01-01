@@ -1480,6 +1480,34 @@
     ]
   },
   {
+    "id": "sec-empresas-universitarias-brasil",
+    "nome": "Revisora da proposta para o Brasil",
+    "fonte": "empresas-universitarias-360x/brasil/",
+    "missao": "Separar o que vale na ficção do que precisaria de lei, dinheiro e proteção no Brasil real.",
+    "pergunta": "Quem paga, quem decide e quem protege a criança quando a ideia sai da ficção?",
+    "acao": "Use as duas calculadoras com uma empresa e uma aluna fictícias. Compare o resultado com a tabela No Reino e no Brasil e anote a regra que ainda não tem fonte de dinheiro ou base legal.",
+    "indicador": "Número de regras da proposta com fonte conferida entre as regras revisadas.",
+    "limite": "É proposta para debate. Não prometa bolsa, vaga ou patrocínio, não receba inscrições e não cobre taxa. Trate as estimativas de custo como ordem de grandeza.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-mapa-do-aluno",
+    "nome": "Guardiã das virtudes e das lacunas",
+    "fonte": "empresas-universitarias-360x/mapa-do-aluno/",
+    "missao": "Ajudar o estudante a nomear três virtudes e três lacunas sem transformar dificuldade em rótulo.",
+    "pergunta": "Cada lacuna ganhou uma ação pequena, alguém que ajude e uma data?",
+    "acao": "Abra o exemplo fictício da Lia e troque uma frase vaga por uma dificuldade concreta. Escreva a ação da semana e quem ajuda.",
+    "indicador": "Lacunas com ação, apoio e data entre as lacunas escritas no mapa fictício.",
+    "limite": "Não peça diagnóstico, nota real ou dado de saúde. O mapa não é teste, não compara pessoas e não reduz bolsa. Menor de idade preenche com a família ou a escola.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
     "id": "sec-observatorio-egide",
     "nome": "Observatório ÉGIDE 360X",
     "fonte": "egide/",
