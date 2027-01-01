@@ -1,0 +1,73 @@
+{
+  "edition": "2027-01-01",
+  "timezone": "America/Fortaleza",
+  "method": "Busca pública por termos exatos, aliases, URLs e combinação com reportagem/notícia; exclusão de fontes mantidas pelo titular e espelhos. Amostra não exaustiva; não comprova ausência global.",
+  "queries": [
+    "\"Realmetaverso\"",
+    "\"AldenirMed89\"",
+    "\"AldenirMed 360X\"",
+    "\"https://aldenirfilho.github.io/realmetaverso/\"",
+    "\"https://aldenirfilho.github.io/aldenirmed89/\"",
+    "\"Realmetaverso\" \"Sobral\" notícia",
+    "\"AldenirMed89\" medicina reportagem"
+  ],
+  "projects": [
+    {
+      "name": "Realmetaverso",
+      "qualifying_count": 0,
+      "status": "Não localizado nesta busca",
+      "primary": [
+        "https://aldenirfilho.github.io/realmetaverso/",
+        "https://github.com/aldenirfilho/realmetaverso"
+      ]
+    },
+    {
+      "name": "AldenirMed89",
+      "qualifying_count": 0,
+      "status": "Não localizado nesta busca",
+      "primary": [
+        "https://aldenirfilho.github.io/aldenirmed89/",
+        "https://github.com/aldenirfilho/aldenirmed89"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "type": "Espelho de repositório",
+      "url": "https://githubhelp.com/aldenirfilho/aldenirmed89",
+      "observacao": "Reprodução da documentação, não análise independente.",
+      "verificacao": "Página aberta diretamente; não qualifica como cobertura dos projetos."
+    },
+    {
+      "type": "Diretório de tópicos",
+      "url": "https://github.hotdogc.org/topics/uti",
+      "observacao": "Listagem de repositórios, não cobertura substancial.",
+      "verificacao": "Resultado da busca; abertura direta indisponível nesta sessão. Não contado como fonte qualificada."
+    },
+    {
+      "type": "Diretório de tópicos",
+      "url": "https://opencode.terrychan.org/topics/temi",
+      "observacao": "Listagem de repositórios, não cobertura substancial.",
+      "verificacao": "Resultado da busca; abertura direta indisponível nesta sessão. Não contado como fonte qualificada."
+    },
+    {
+      "type": "Contexto acadêmico institucional",
+      "url": "https://repositorio.ufc.br/handle/riufc/65769",
+      "observacao": "Documenta atividade acadêmica do autor anterior ao projeto, não cobertura do portal.",
+      "verificacao": "Página aberta diretamente; não qualifica como cobertura dos projetos."
+    }
+  ],
+  "limits": "Não é submissão, aprovação ou certificação da Wikipédia. Não usar páginas mantidas pelo titular, espelhos ou diretórios como evidência de notoriedade. Não publicar dados pessoais nem material clínico identificável.",
+  "review_fields": [
+    "projeto",
+    "título",
+    "autor",
+    "veículo",
+    "data de publicação",
+    "URL pública",
+    "relação financeira/autoral",
+    "natureza e escopo",
+    "data de verificação",
+    "decisão e justificativa"
+  ]
+}

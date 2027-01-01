@@ -57,9 +57,12 @@ def xml(*urls):
 
 def test_public_urls_are_a_small_valid_allowlist():
     assert len(farol.PUBLIC_URLS) == len(set(farol.PUBLIC_URLS))
-    assert 10 <= len(farol.PUBLIC_URLS) <= 30
+    assert 10 <= len(farol.PUBLIC_URLS) <= 40
     assert all(url.startswith(farol.ORIGIN + "/") for url in farol.PUBLIC_URLS)
-    assert farol.SITEMAP_URL not in farol.PUBLIC_URLS
+    assert all(url not in farol.PUBLIC_URLS for url, _scope in farol.SITEMAPS.values())
+    assert len(farol.WIKI_URLS) == len(set(farol.WIKI_URLS)) == 12
+    assert set(farol.WIKI_URLS).issubset(farol.PUBLIC_URLS)
+    assert all(len(urls) == 6 for urls in farol.WIKI_URLS_BY_PORTAL.values())
 
 
 def test_status_probe_does_not_read_html():
@@ -195,3 +198,44 @@ def test_cli_writes_report_without_claiming_indexation(monkeypatch, tmp_path):
     output = tmp_path / "audit.json"
     assert farol.main(["--output", str(output)]) == 0
     assert json.loads(output.read_text()) == report
+
+
+def test_each_sitemap_has_its_own_scope():
+    medical = farol.ALDENIRMED89
+    assert farol.count_sitemap(xml(medical, medical + "ecossistema/wiki-360x/"), medical) == 2
+    with pytest.raises(ValueError, match="out_of_scope_url"):
+        farol.count_sitemap(xml(medical, URL), medical)
+    with pytest.raises(ValueError, match="out_of_scope_url"):
+        farol.count_sitemap(xml(URL, medical), URL)
+    with pytest.raises(ValueError, match="unapproved_sitemap_scope"):
+        farol.count_sitemap(xml(URL), farol.ORIGIN + "/unapproved/")
+
+
+@pytest.mark.parametrize("medical_ok", [True, False])
+def test_extended_audit_keeps_legacy_sitemap_and_unknown_official_metrics(monkeypatch, medical_ok):
+    def audit(url):
+        return farol.check_result(url, 200, True, url)
+
+    def fake_sitemap(url, scope):
+        name = "realmetaverso" if scope == farol.REALMETAVERSO else "aldenirmed89"
+        urls = set(farol.WIKI_URLS_BY_PORTAL[name])
+        if name == "aldenirmed89" and not medical_ok:
+            return {"url": url, "count": None, "ok": False, "error": "timeout"}, None
+        return {"url": url, "count": len(urls), "ok": True, "error": None}, urls
+
+    monkeypatch.setattr(farol, "audit_url", audit)
+    monkeypatch.setattr(farol, "audit_scoped_sitemap", fake_sitemap)
+    report = farol.perform_audit()
+    assert report["sitemap"] == report["sitemaps"]["realmetaverso"]
+    assert report["sitemaps"]["aldenirmed89"]["ok"] is medical_ok
+    assert report["wiki"]["checked_routes"] == report["wiki"]["reachable_routes"] == 12
+    assert report["wiki"]["sitemap_listed_routes"] == (12 if medical_ok else None)
+    assert report["wiki"]["by_portal"]["realmetaverso"]["sitemap_listed_routes"] == 6
+    assert all(
+        item["status"] == "not_checked" and item["indexed_urls"] is None and item["clicks"] is None
+        for item in report["indexation"].values()
+    )
+    assert all(
+        item["status"] == "not_checked" and item["qualifying_sources"] is None
+        for item in report["independent_coverage"].values()
+    )
