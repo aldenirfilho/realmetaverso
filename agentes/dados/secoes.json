@@ -1478,33 +1478,5 @@
       3,
       4
     ]
-  },
-  {
-    "id": "sec-bolsa-mente-corpo",
-    "nome": "Revisor da Bolsa Mente e Corpo",
-    "fonte": "empresas-universitarias-360x/mente-e-corpo.html",
-    "missao": "Examinar a proposta original de dez parcelas e o apoio pedagógico.",
-    "pergunta": "Como preservar a base e adaptar a avaliação ao estudante?",
-    "acao": "Compare os critérios do projeto com os arts. 3º e 9º da edição 068.",
-    "indicador": "Critérios de apoio identificados e diferenças entre as duas tabelas.",
-    "limite": "O texto de formação mantém a numeração original e valores próprios.",
-    "volumes": [
-      3,
-      4
-    ]
-  },
-  {
-    "id": "sec-bolsa-dez-parcelas",
-    "nome": "Revisor da simulação em dez parcelas",
-    "fonte": "empresas-universitarias-360x/simulador.html",
-    "missao": "Reproduzir o cálculo do modelo original sem misturar os regimes.",
-    "pergunta": "Quais valores entram no teto público?",
-    "acao": "Teste notas zero e cem com índices zerados e compare os patrocínios.",
-    "indicador": "Piso de 700 e teto de 1600 antes da correção, sem patrocínios.",
-    "limite": "Trabalhe com números fictícios e mantenha a simulação separada do art. 9º.",
-    "volumes": [
-      3,
-      4
-    ]
   }
 ]
