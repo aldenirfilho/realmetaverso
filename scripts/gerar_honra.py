@@ -42,6 +42,7 @@ PT = dict(
                         ('mesquinhez', '🤲', 'A mesquinhez e a grandeza de espírito'),
                         ('mesquinhez-civilizatoria', '⚖️', 'A Mesquinhez Civilizatória'),
                         ('corolario-ii', '🌱', 'II · Riqueza e responsabilidade moral'),
+                        ('honra-seletiva', '⚖️', 'Corolário III · O Paradoxo da Honra Seletiva'),
                         ('prosperidade-honrada', '🏅', 'Axioma da Prosperidade Honrada'),
                         ('projetos', '🧭', 'Aplicação nos projetos'), ('raizes', '🌳', 'Raízes no Códice'),
                         ('curiosidades', '🤓', 'Curiosidades'), ('natureza', '✍️', 'Sobre este axioma')],
@@ -82,6 +83,14 @@ PT = dict(
 <p>A maior contradição da prosperidade humana ocorre quando um indivíduo enriquece materialmente enquanto empobrece moralmente.</p>
 <p class="maxima">Quanto mais um homem possuir, maior deverá ser sua grandeza de espírito. Que sua honra cresça mais rapidamente que sua fortuna, sua humanidade mais rapidamente que seu poder e sua generosidade mais rapidamente que sua capacidade de acumular.</p>
 <p>Na tradição cristã, Lucas 12,48 associa o que recebemos à responsabilidade que assumimos.</p>''',
+    terceiro=(
+        'Aquele que protege sua família enquanto destrói outras famílias pratica uma lealdade limitada.',
+        'Aquele que enriquece seus aliados mediante a exploração dos demais transforma a solidariedade em privilégio.',
+        'Aquele que ama os seus, mas despreza a dignidade dos desconhecidos, ainda possui uma humanidade a desenvolver.',
+        'A honra alcança sua maior expressão quando o indivíduo possui o poder de prejudicar alguém, poderia fazê-lo impunemente e, ainda assim, escolhe preservar sua dignidade.',
+        'Que o amor aos nossos jamais se transforme em autorização para destruir os outros.',
+    ),
+    ensaio_gta='Leia o ensaio sobre GTA 6 e a honra seletiva',
     prosperidade=(
         'Quanto maior for a capacidade econômica, intelectual, tecnológica e produtiva de uma organização, maior deverá ser sua responsabilidade perante a humanidade.',
         'O mérito de uma empresa será reconhecido pela excelência de suas realizações, pela dignidade proporcionada aos seus trabalhadores, pelos benefícios entregues à sociedade e pela preservação da vida.',
@@ -102,9 +111,10 @@ PT = dict(
          '<b>Mateus 6:24</b> trata do mesmo conflito: ninguém pode servir a dois senhores, a Deus e às riquezas.',
          '<b>O índice de Gini</b> mede a desigualdade de renda: 0 é igualdade total e 1 é tudo nas mãos de uma só pessoa. Ele não mede honra, e por isso o axioma não se prova com ele.'],
     nat=[('Palavra do autor', 'O axioma, a hierarquia, a máxima e a coluna de aplicações são de Aldenir Rocha, 23/12/2026.'),
-         ('Redação do redator', 'A reflexão sobre a mesquinhez, os dois corolários, as perguntas dos projetos, as raízes no Códice e as curiosidades foram escritas com apoio de IA (ChatGPT e Claude). O autor pode ajustar ou retirar qualquer uma.'),
+         ('Redação do redator', 'A reflexão sobre a mesquinhez, os três corolários, as perguntas dos projetos, as raízes no Códice e as curiosidades foram escritas com apoio de IA. ChatGPT e Claude auxiliaram na redação original. O autor pode ajustar ou retirar qualquer uma.'),
          ('Natureza', 'Não é Ato nem Diário Oficial. Não cria norma, não dá XP e não altera a Carta das Pétreas.')],
-    rodape='Obra de ficção, filosofia e worldbuilding. Em nome de Jesus Cristo, amém.', equipe='Edição: Equipe 360X, com Claude. Sobral, Ceará, 23 de dezembro de 2026.')
+    rodape='Obra de ficção, filosofia e worldbuilding. Em nome de Jesus Cristo, amém.',
+    equipe='Edição original da Equipe 360X, com Claude. Sobral, Ceará, 23 de dezembro de 2026. A edição de 31 de dezembro de 2026 acrescentou o Corolário III com apoio de IA (ChatGPT).')
 
 EN = dict(
     lang='en', saida='en/' + CAMINHO, par=CAMINHO, sobe='../../', locale='en_US',
@@ -121,6 +131,7 @@ EN = dict(
                           ('mesquinhez', '🤲', 'Pettiness and generosity of spirit'),
                           ('mesquinhez-civilizatoria', '⚖️', 'Pettiness on a Civilizational Scale'),
                           ('corolario-ii', '🌱', 'II · Wealth and moral responsibility'),
+                          ('honra-seletiva', '⚖️', 'Corollary III · The Paradox of Selective Honor'),
                           ('prosperidade-honrada', '🏅', 'Axiom of Honorable Prosperity'),
                           ('projetos', '🧭', 'In the projects'), ('raizes', '🌳', 'Roots in the Codex'),
                           ('curiosidades', '🤓', 'Curiosities'), ('natureza', '✍️', 'About this axiom')],
@@ -161,6 +172,14 @@ EN = dict(
 <p>The deepest contradiction of prosperity arises when a person grows materially richer while becoming morally poorer.</p>
 <p class="maxima">The more we own, the more generous in spirit we should become. May our honor grow faster than our fortune, our humanity faster than our power and our generosity faster than our capacity to accumulate wealth.</p>
 <p>In the Christian tradition, Luke 12:48 connects what we receive with the responsibility we bear.</p>''',
+    terceiro=(
+        'Those who protect their own family while destroying other families practice a limited form of loyalty.',
+        'Those who enrich their allies by exploiting others turn solidarity into privilege.',
+        'Those who love their own but disregard the dignity of strangers have yet to develop their full humanity.',
+        'Honor finds its highest expression when someone has the power to harm another person with impunity and still chooses to protect that person’s dignity.',
+        'May our love for our own never become a license to destroy others.',
+    ),
+    ensaio_gta='Read the essay on GTA 6 and selective honor',
     prosperidade=(
         'The greater an organization’s economic, intellectual, technological and productive capacity, the greater its responsibility to humanity should be.',
         'A company will earn recognition for the excellence of its work, the dignity it affords its workers, the benefits it brings to society and its protection of life.',
@@ -181,9 +200,10 @@ EN = dict(
          '<b>Matthew 6:24</b> addresses the same conflict: no one can serve two masters, God and riches.',
          '<b>The Gini index</b> measures income inequality: 0 is complete equality and 1 is everything in one person’s hands. It does not measure honor, so it cannot prove the axiom.'],
     nat=[('The author’s words', 'The axiom, the hierarchy, the maxim and the list of applications are by Aldenir Rocha, December 23, 2026.'),
-         ('Editor’s text', 'The reflection on pettiness, both corollaries, the project questions, the roots in the Codex and the curiosities were written with AI support (ChatGPT and Claude). The author may adjust or remove any of them.'),
+         ('Editor’s text', 'The reflection on pettiness, all three corollaries, the project questions, the roots in the Codex and the curiosities were written with AI support. ChatGPT and Claude assisted with the original text. The author may adjust or remove any of them.'),
          ('Nature', 'It is neither an Act nor an Official Gazette. It creates no rule, grants no XP and does not alter the Charter of Entrenched Clauses.')],
-    rodape='A work of fiction, philosophy and worldbuilding. In the name of Jesus Christ, amen.', equipe='Edited by Equipe 360X, with Claude. Sobral, Ceará, December 23, 2026.')
+    rodape='A work of fiction, philosophy and worldbuilding. In the name of Jesus Christ, amen.',
+    equipe='Original edition by Equipe 360X, with Claude. Sobral, Ceará, December 23, 2026. The December 31, 2026 edition added Corollary III with AI support (ChatGPT).')
 
 
 def cabeca(t):
@@ -245,6 +265,11 @@ def pagina(t):
     bolsa = 'Bolsa de Ajuda 360° · Article 21 (Portuguese)' if en else 'Bolsa de Ajuda 360° · Artigo 21'
     corpo += S('corolario-ii', t['segundo'] + f'<div class="caixa"><p>{link(oficina, caso)}</p>'
                + f'<p>{link("constituicao-arcana/#art-21", bolsa)}</p></div>')
+    gta = ('en/' if en else '') + 'gta-6/'
+    corpo += S('honra-seletiva',
+               ''.join(f'<p>{p}</p>' for p in t['terceiro'][:-1])
+               + f'<p class="maxima">{t["terceiro"][-1]}</p>'
+               + f'<div class="caixa"><p>{link(gta, t["ensaio_gta"])}</p></div>')
     liga = ('en/' if en else '') + 'nexus-360x/liga-nacional-do-merito/'
     chamada_liga = '360X National Merit League' if en else 'Liga Nacional do Mérito 360X'
     credito = 'Project 360X · December 23, 2026' if en else 'Projeto 360X · 23 de dezembro de 2026'

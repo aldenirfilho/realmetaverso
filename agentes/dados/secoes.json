@@ -1114,5 +1114,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-gta-6",
+    "nome": "Revisora da honra seletiva",
+    "fonte": "gta-6/#balcao",
+    "missao": "Distinguir o que o jogo mostra da interpretação moral sobre a lealdade do casal e a dignidade das vítimas.",
+    "pergunta": "O que muda quando observamos o assalto pelo lado de quem está atrás do balcão?",
+    "acao": "Compare o que Lucia sabe com o que a pessoa ameaçada pode saber. Consulte a entrevista sobre a arma e a descrição do troféu. Registre o que é fato, o que é interpretação e que consequência ficou fora da recompensa.",
+    "indicador": "Conte quantas cenas examinadas apresentam as duas perspectivas e uma fonte verificável. Informe o total de cenas analisadas.",
+    "limite": "Analise a obra sem presumir intenções do jogador ou efeitos causais sobre seu comportamento. Diferencie as alternativas imaginadas das regras reais do jogo.",
+    "volumes": [
+      2,
+      6
+    ]
   }
 ]

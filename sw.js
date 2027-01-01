@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v158-cinema-360x-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v159-gta6-honra-20261231';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -123,6 +123,7 @@ const EXTRAS = [
   'paradoxos/diarreia/jornal.en.js',
   'en/legado-360/espiral/',
   'en/orion/codice/',
+  'gta-6/', 'en/gta-6/', 'gta-6/ensaio.css',
   'en/honra-acima-do-poder/', 'en/legislacao-da-magia/', 'en/agentes-360x/',
   'codice/assets/rmv-ficha-p16-confirmar-a-preocupacao-800.webp',
   'codice/assets/rmv-ficha-p18-aviso-da-fila-800.webp',
