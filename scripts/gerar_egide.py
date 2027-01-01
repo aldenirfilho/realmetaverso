@@ -17,7 +17,7 @@ DATA = '2027-01-01'
 
 BALUARTES = [
     ('I', '🛡️', 'antigolpe', 'Antigolpe', 'Anti-scam'),
-    ('II', '📜', 'constituicao', 'Constituição', 'Constitution'),
+    ('II', '📜', 'constituicao', 'Regras e princípios', 'Rules and principles'),
     ('III', '🧬', 'legado', 'Legado de 100 anos', '100-year legacy'),
     ('IV', '🤖', 'conselho', 'Conselho das IAs', 'AI council'),
     ('V', '📊', 'observatorio', 'Observatório', 'Observatory'),
@@ -117,8 +117,8 @@ AMEACAS = [
 ]
 
 ARTIGOS = [
-    ('Da finalidade', 'Esta Constituição protege pessoas e princípios. A imagem do autor e o patrimônio do projeto vêm depois.',
-     'Purpose', 'This Constitution protects people and principles. The author’s image and the project’s assets come second.'),
+    ('Da finalidade', 'A proteção serve a pessoas e princípios. A imagem do autor e o patrimônio do projeto vêm depois.',
+     'Purpose', 'Protection serves people and principles. The author’s image and the project’s assets come second.'),
     ('Dos dez princípios', 'São protegidos os dez princípios desta página. Quando dois deles entram em conflito, prevalecem a vida e a dignidade humana.',
      'The ten principles', 'The ten principles on this page are protected. When two of them conflict, life and human dignity prevail.'),
     ('Da crítica', 'Crítica, pergunta, sátira e discordância não são ameaças. Nenhuma defesa pode ser usada para silenciá-las.',
@@ -176,7 +176,7 @@ PLANO = [
     ('Até 31/01', 'By Jan 31', [
         ('Ativar chave de acesso ou segundo fator nas contas que publicam.', 'Turn on a passkey or second factor for every publishing account.'),
         ('Proteger a versão publicada do site contra gravação direta.', 'Protect the published version of the site from direct writes.'),
-        ('Ratificar, ajustar ou recusar a minuta da Constituição.', 'Ratify, adjust or reject the draft Constitution.')]),
+        ('Decidir quais artigos complementares entram na Constituição de Proteção 1.0.', 'Decide which complementary articles join Protection Constitution 1.0.')]),
     ('Até 31/03', 'By Mar 31', [
         ('Escolher a licença do acervo.', 'Choose a license for the collection.'),
         ('Nomear dois guardiões e escrever o roteiro de sucessão.', 'Name two custodians and write the succession guide.'),
@@ -300,8 +300,8 @@ def pagina(en):
     p = '../../' if en else '../'
     caminho = 'en/egide-360x/' if en else 'egide-360x/'
     titulo = t('ÉGIDE 360X · Ameaças, defesas e legado · Realmetaverso', 'ÉGIDE 360X · Threats, defenses and legacy · Realmetaverso')
-    desc = t('Projeto de proteção do ecossistema 360X: mapa de 15 ameaças, sistema antigolpe, minuta de Constituição, conselho de IAs, observatório e legado de 100 anos.',
-             'A protection plan for the 360X ecosystem: a map of 15 threats, an anti-scam system, a draft Constitution, an AI council, an observatory and a 100-year legacy.')
+    desc = t('Projeto de proteção do ecossistema 360X: mapa de 15 ameaças, sistema antigolpe, artigos complementares, conselho de IAs, observatório e legado de 100 anos.',
+             'A protection plan for the 360X ecosystem: a map of 15 threats, an anti-scam system, complementary articles, an AI council, an observatory and a 100-year legacy.')
     ld = json.dumps({'@context': 'https://schema.org', '@type': 'WebPage', 'name': titulo, 'description': desc, 'url': BASE + caminho,
                      'inLanguage': t('pt-BR', 'en'), 'isAccessibleForFree': True, 'datePublished': DATA,
                      'author': {'@type': 'Person', 'name': 'Aldenir Rocha de Oliveira Filho'},
@@ -377,7 +377,7 @@ def pagina(en):
 <main id="conteudo">
 <section class="capa"><div><h1>ÉGIDE 360X</h1>
 <p class="lema">{t('Quinze ameaças, cinco baluartes e dez princípios no centro.', 'Fifteen threats, five bastions and ten principles at the center.')}</p>
-<p>{t('Este é o projeto de proteção do ecossistema 360X. Ele mostra o que pode ferir os princípios, como perceber cedo e o que fazer.', 'This is the protection plan for the 360X ecosystem. It shows what could harm its principles, how to notice early and what to do.')}</p>
+<p>{t('Este é o projeto de proteção do ecossistema 360X. Ele mostra o que pode ferir os princípios, como perceber cedo e o que fazer.', 'This is the protection plan for the 360X ecosystem. It shows what could harm its principles, how to notice early and what to do.')} {t('Os exercícios para o leitor ficam no guia', 'Hands-on exercises for readers are in the')} <a href="../protecao/">{t('Proteção 360X', '360X Protection guide')}</a>.</p>
 <p class="regra">🕊️ {t('Crítica legítima não é ameaça. Uma proteção que a silencie fere o que pretende defender.', 'Legitimate criticism is not a threat. A defense that silences it harms what it means to protect.')}</p>
 <div class="acoes"><a class="btn forte" href="#conferir">{t('Conferir um endereço', 'Check an address')}</a><a class="btn" href="#socorro">{t('Caí em um golpe', 'I was scammed')}</a><a class="btn" href="{pdf}" download>{t('Baixar PDF', 'Download PDF (Portuguese)')}</a></div>
 <p class="autor"><strong>{AUTOR}</strong>{t('Autor e idealizador. Redação, organização e ilustração: Claude, com a Equipe 360X. Sobral, Ceará, 01/01/2027.', 'Author and creator. Writing, organization and illustration: Claude, with the 360X Team. Sobral, Ceará, January 1, 2027.')}</p></div>
@@ -410,8 +410,8 @@ def pagina(en):
 <li>{t('Desconfie de quem oferecer recuperar o valor mediante taxa. É um segundo golpe comum.', 'Be wary of anyone offering to recover the money for a fee. This is a common second scam.')}</li></ol></div>
 <p><a class="btn" href="{issue}" rel="noopener">{t('Denunciar uma falsificação no GitHub', 'Report a fake on GitHub')}</a></p><p class="nota">{t('A denúncia fica pública e exige conta no GitHub. Não inclua documento, telefone, dado bancário nem nome de suspeito.', 'Reports are public and require a GitHub account. Do not include ID documents, phone numbers, bank details or a suspect’s name.')}</p></section>
 
-<section class="sec" id="constituicao"><h2>📜 II · {t('Constituição de proteção', 'Protection Constitution')}</h2>
-<p class="estado">{t('Minuta para ratificação do autor. Ainda não tem número de Ato nem vigência. Ao ser ratificada, ficará abaixo da Carta das Cláusulas Pétreas e ao lado da', 'Draft awaiting the author’s ratification. It has no Act number and is not in force. Once ratified, it will rank below the Charter of Entrenched Clauses and alongside the')} <a href="{p}constituicao/" hreflang="pt-BR">{t('Constituição Ética dos Guardiões', 'Guardians’ Ethical Constitution')}</a>.</p>
+<section class="sec" id="constituicao"><h2>📜 II · {t('Artigos complementares de proteção', 'Complementary protection articles')}</h2>
+<p class="estado">{t('Minuta, sem número de Ato e sem vigência. O texto publicado é a', 'Draft, with no Act number and not in force. The published text is the')} <a href="../protecao/#constituicao">{t('Constituição de Proteção 360X 1.0', '360X Protection Constitution 1.0')}</a>. {t('Estes doze artigos são sugestões para o autor fundir a ela ou recusar.', 'These twelve articles are suggestions for the author to merge into it or reject.')}</p>
 <ol class="artigos">{artigos}</ol></section>
 
 <section class="sec" id="legado"><h2>🧬 III · {t('Legado de 100 anos', '100-year legacy')}</h2>
@@ -425,13 +425,13 @@ def pagina(en):
 <ol class="etapas">{etapas}</ol>
 <div class="rolo"><table><thead><tr><th scope="col">{t('Risco', 'Risk')}</th><th scope="col">{t('Assunto', 'Subject')}</th><th scope="col">{t('Revisão exigida', 'Required review')}</th></tr></thead><tbody>{risco}</tbody></table></div>
 <p>{t('Na medicina brasileira, a Resolução CFM nº 2.454/2026 mantém a decisão final com o médico.', 'In Brazilian medicine, CFM Resolution 2,454/2026 keeps the final decision with the physician.')}</p>
-<div class="caixa"><h3>{t('Pedido pronto para a IA revisora', 'Ready-made prompt for the reviewing AI')}</h3><p id="pedido">{t('Revise o texto a seguir sem presumir que está certo. Liste cada afirmação de fato, diga qual fonte primária a confirma e marque as que você não conseguiu verificar. Depois escreva a objeção mais forte ao argumento central. Não reescreva o texto.', 'Review the following text without assuming it is right. List each factual claim, name the primary source that confirms it and mark the ones you could not verify. Then write the strongest objection to the main argument. Do not rewrite the text.')}</p><button class="btn" type="button" id="copiar" hidden data-ok="{t('Copiado', 'Copied')}" data-erro="{t('Selecione o texto e copie', 'Select the text and copy it')}">{t('Copiar pedido', 'Copy prompt')}</button></div></section>
+<div class="caixa"><h3>{t('Pedido pronto para a IA revisora', 'Ready-made prompt for the reviewing AI')}</h3><p>{t('Para registrar dois pareceres e baixar a ata, use o', 'To record two opinions and download the minutes, use the')} <a href="../protecao/#conselho">{t('formulário do conselho', 'council form')}</a>.</p><p id="pedido">{t('Revise o texto a seguir sem presumir que está certo. Liste cada afirmação de fato, diga qual fonte primária a confirma e marque as que você não conseguiu verificar. Depois escreva a objeção mais forte ao argumento central. Não reescreva o texto.', 'Review the following text without assuming it is right. List each factual claim, name the primary source that confirms it and mark the ones you could not verify. Then write the strongest objection to the main argument. Do not rewrite the text.')}</p><button class="btn" type="button" id="copiar" hidden data-ok="{t('Copiado', 'Copied')}" data-erro="{t('Selecione o texto e copie', 'Select the text and copy it')}">{t('Copiar pedido', 'Copy prompt')}</button></div></section>
 
 <section class="sec" id="observatorio"><h2>📊 V · {t('Observatório de ameaças', 'Threat observatory')}</h2>
-<p>{t('Retrato do site em 01/01/2027, antes desta página entrar. O observatório depende de revisão humana e não vigia em tempo real.', 'Snapshot of the site on January 1, 2027, before this page was added. The observatory relies on human review and does not monitor in real time.')}</p>
+<p>{t('Retrato do site em 01/01/2027, antes das páginas de proteção entrarem. O observatório depende de revisão humana e não vigia em tempo real.', 'Snapshot of the site on January 1, 2027, before the protection pages were added. The observatory relies on human review and does not monitor in real time.')}</p>
 <dl class="retrato"><div><dt>{t('Páginas conferidas', 'Pages checked')}</dt><dd>208</dd></div><div><dt>{t('Links internos', 'Internal links')}</dt><dd>{t('8.696', '8,696')}</dd></div><div><dt>{t('Erros encontrados', 'Errors found')}</dt><dd>0</dd></div><div class="pend"><dt>{t('Páginas que citam hospedagem temporária', 'Pages citing temporary hosting')}</dt><dd>@@TEMP@@</dd></div><div class="pend"><dt>{t('Licença do repositório', 'Repository license')}</dt><dd>{t('falta', 'missing')}</dd></div></dl>
 <div class="duas"><div><h3>{t('Ritmo', 'Rhythm')}</h3><ul><li><b>{t('A cada publicação:', 'With each release:')}</b> {t('testes, links e dados pessoais.', 'tests, links and personal data.')}</li><li><b>{t('Todo mês:', 'Every month:')}</b> {t('busca por cópias e cobranças falsas.', 'a search for copies and fake charges.')}</li><li><b>{t('Todo trimestre:', 'Every quarter:')}</b> {t('notas da matriz, leis e regras das plataformas.', 'matrix scores, laws and platform rules.')}</li><li><b>{t('Todo ano:', 'Every year:')}</b> {t('ensaio de restauração e Dia da Crítica.', 'restoration rehearsal and Criticism Day.')}</li></ul></div>
-<div><h3>{t('Quando um alerta vira ação', 'When an alert becomes action')}</h3><ol><li>{t('Registrar o que foi visto, com data e endereço.', 'Record what was seen, with date and address.')}</li><li>{t('Separar fato confirmado de suspeita.', 'Separate confirmed fact from suspicion.')}</li><li>{t('Conter: retirar, trocar a senha ou avisar.', 'Contain: withdraw, change the password or warn people.')}</li><li>{t('Corrigir e contar o que aconteceu.', 'Fix it and explain what happened.')}</li></ol><p>{t('Ameaças cibernéticas ficam no', 'Cyber threats are covered by')} <a href="../vigia-dark-360x/">VIGIA DARK 360X</a>. {t('A visibilidade dos sites fica no', 'Site visibility is covered by')} <a href="../farol-360x/">FAROL 360X</a>.</p></div></div>
+<div><h3>{t('Quando um alerta vira ação', 'When an alert becomes action')}</h3><ol><li>{t('Registrar o que foi visto, com data e endereço.', 'Record what was seen, with date and address.')}</li><li>{t('Separar fato confirmado de suspeita.', 'Separate confirmed fact from suspicion.')}</li><li>{t('Conter: retirar, trocar a senha ou avisar.', 'Contain: withdraw, change the password or warn people.')}</li><li>{t('Corrigir e contar o que aconteceu.', 'Fix it and explain what happened.')}</li></ol><p>{t('Os avisos sobre golpes ficam na', 'Scam alerts are in the')} <a href="../protecao/#observatorio">{t('Proteção 360X', '360X Protection guide')}</a>. {t('Ameaças cibernéticas ficam no', 'Cyber threats are covered by')} <a href="../vigia-dark-360x/">VIGIA DARK 360X</a>. {t('A visibilidade dos sites fica no', 'Site visibility is covered by')} <a href="../farol-360x/">FAROL 360X</a>.</p></div></div>
 <p><a class="btn" href="{p}egide-360x/ameacas.json">{t('Abrir a matriz em JSON', 'Open the matrix as JSON')}</a></p></section>
 
 <section class="sec" id="plano"><h2>🗓️ {t('Plano 2027', '2027 plan')}</h2><p>{t('Três passos por vez. As datas são propostas do redator e dependem do autor.', 'Three steps at a time. The dates are the writer’s proposals and depend on the author.')}</p><div class="tres">{plano}</div>

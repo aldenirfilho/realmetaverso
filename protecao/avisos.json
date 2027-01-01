@@ -1,0 +1,21 @@
+{
+  "versao": 1,
+  "fonte": "Procon-SP",
+  "origem": "https://www.procon.sp.gov.br/?s=golpe",
+  "idioma": "pt-BR",
+  "tentativa": "2027-01-01",
+  "atualizado": "2027-01-01",
+  "estado": "ok",
+  "avisos": [
+    {
+      "titulo": "Procon-SP orienta consumidores sobre novo golpe que altera QR Code do Pix em compras online",
+      "url": "https://www.procon.sp.gov.br/procon-sp-orienta-consumidores-sobre-novo-golpe-que-altera-qr-code-do-pix-em-compras-online/",
+      "data": "2026-09-16"
+    },
+    {
+      "titulo": "Procon-SP alerta para golpes que usam indevidamente o nome da instituição",
+      "url": "https://www.procon.sp.gov.br/procon-sp-alerta-para-golpes-que-usam-indevidamente-o-nome-da-instituicao/",
+      "data": "2026-07-23"
+    }
+  ]
+}
