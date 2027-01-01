@@ -25,13 +25,13 @@
       <noscript>Ative o JavaScript para comparar as consultas e criar roteiros localmente.</noscript>
       <section class="mast">
         <div>
-          <div class="eyebrow"><span class="yt" aria-hidden="true"></span> YouTube Brasil <i></i> 7 dias</div>
+          <div class="eyebrow"><span class="yt" aria-hidden="true"></span> YouTube Brasil <i></i> 7 dias e 24 h</div>
           <h1>Radar de tendências <em>audiovisuais</em> <span>360X</span></h1>
           <p>Escolha uma busca e descubra como ela pode virar uma história.</p>
         </div>
         <div class="scope" aria-hidden="true"><div></div></div>
         <button id="feat" class="feature" title="Ver maior alta da edição">
-          <span class="eyebrow">Maior alta</span><strong id="growth">—</strong><span id="hot"></span>
+          <span class="eyebrow">Maior alta em 7 dias</span><strong id="growth">—</strong><span id="hot"></span>
         </button>
       </section>
       <section class="strip">
@@ -56,6 +56,7 @@
             <h2>O que o Brasil procura</h2>
             <div id="tabs" class="flex tabs" role="group" aria-label="Listas de buscas">
               <button data-view="indice" aria-pressed="true">Mais buscadas</button>
+              <button data-view="dia" aria-pressed="false">Últimas 24 h</button>
               <button data-view="alta" aria-pressed="false">Em ascensão</button>
               <button data-view="op" aria-pressed="false">Oportunidades</button>
             </div>
@@ -70,6 +71,7 @@
               <button class="secondary">Usar termo</button>
             </form>
             <p id="metric" class="note"></p>
+            <a class="link" id="comparison" target="_blank" rel="noopener" hidden>Comparar no Google Trends →</a>
           </div>
           <div id="list"></div>
           <button id="more" class="subtle">Ver mais</button>
@@ -78,6 +80,7 @@
           <div class="eyebrow">02 &nbsp; / &nbsp; Conexão com o Realmetaverso</div>
           <h2 id="term"></h2>
           <div id="reading"></div>
+          <div id="movement" hidden></div>
           <details id="assess">
             <summary>Avaliar concorrência</summary>
             <p class="note">
@@ -91,10 +94,23 @@
               <label
                 >Concorrência<input id="comp" type="number" min="0" max="100" step="any" placeholder="0–100"
               /></label>
+              <label class="evidence">Fonte da nota, se disponível
+                <input id="evidence" type="text" maxlength="120" placeholder="Fonte e data da consulta" />
+              </label>
+              <label class="gapNote">
+                <input id="gap" type="checkbox" />
+                Vi uma lacuna para este termo em Shorts no YouTube Studio
+              </label>
               <button class="secondary">Aplicar</button>
             </form>
+            <p class="note">
+              <a target="_blank" href="https://studio.youtube.com/" rel="noopener">YouTube Studio</a> → Analytics → Tendências.
+              As lacunas de Shorts refletem o público dos últimos 28 dias. O Radar as registra à parte, sem atribuir nota.
+              <a target="_blank" href="https://support.google.com/youtube/answer/11962757?hl=pt-BR" rel="noopener">Ver critérios</a>
+            </p>
             <a class="link" id="ytSearch" target="_blank" rel="noopener">Explorar vídeos sobre o termo →</a>
           </details>
+          <p class="note" id="validation" hidden></p>
           <div class="divider"></div>
           <label for="project">Projeto sugerido</label>
           <select id="project"></select>
@@ -135,10 +151,22 @@
             </p>
           </article>
         </div>
+        <h3>Comparação de 24 horas</h3>
+        <p>
+          A média diária vem de uma única comparação no Google Trends entre até cinco consultas.
+          Na edição inicial, são as cinco primeiras da semana. A escala do gráfico vale só para o grupo.
+          As barras da lista semanal têm outra base.
+        </p>
+        <p>
+          Para detectar aceleração, o Radar compara as médias de três blocos consecutivos de seis horas,
+          em ordem cronológica. O interesse precisa subir duas vezes e ganhar mais pontos na segunda alta.
+          O horário pode influenciar o resultado. Na coleta inicial usamos 45 pontos por bloco, sem os
+          dois pontos finais zerados simultaneamente em todas as séries. A média de 24 h é a do próprio gráfico.
+        </p>
         <p>
           A primeira edição registra as consultas do YouTube Brasil observadas em 31/12/2026. Para atualizar,
           abra o Google Trends, confira o filtro de pesquisa do YouTube e baixe o CSV das consultas ou importe
-          um boletim. Cada edição registra uma janela móvel de sete dias. O painel guarda a última importação
+          um boletim diário. O ranking geral cobre uma janela móvel de sete dias. O painel guarda a última importação
           neste navegador.
         </p>
         <div class="flex">
@@ -332,6 +360,15 @@
           <p>
             O boletim compacto começa com a data no formato AAAA-MM-DD e separa as linhas com |. A data do
             boletim prevalece. Aceita também as seções TOP e RISING de consultas do Trends.
+          </p>
+          <p>
+            Se tiver uma comparação única de 24 h, acrescente <code>|@24h|</code> ao boletim e indique de
+            dois a cinco termos da semana com as médias diárias. As três médias de 6 h são opcionais.
+            Exemplo fictício para dois termos já presentes na lista semanal.
+          </p>
+          <code>|@24h|livros;63;40;50;75|museus;38;40;38;37</code>
+          <p>
+            Mantenha os termos da mesma comparação. Se só houver médias diárias, use <code>|@24h|livros;63|museus;38</code>.
           </p>
         </details>
         <p id="feedback" role="status"></p>

@@ -23,14 +23,14 @@ test('A referência brasileira separa procura de alta e mantém as grafias origi
   const principais = ranking(seed.dados, 'indice');
   const subindo = ranking(seed.dados, 'alta');
   assert.equal(principais.length, 25);
-  assert.equal(subindo.length, 10);
-  assert.deepEqual(principais[0], { termo: 'música', indice: 100, alta: null, conc: null });
-  assert.equal(principais.find((r) => r.termo === 'musica').indice, 47);
+  assert.equal(subindo.length, 11);
+  assert.deepEqual(principais[0], { termo: 'música', indice: 100, alta: null, conc: null, dia: 68, blocos: [63, 81.7, 88] });
+  assert.equal(principais.find((r) => r.termo === 'musica').indice, 50);
   assert.deepEqual(
     subindo.slice(0, 2).map((r) => [r.termo, r.alta]),
     [
       ['cuba', 650],
-      ['ano novo', 500],
+      ['ano novo', 550],
     ],
   );
   assert.equal(subindo[0].indice, null);
@@ -235,4 +235,42 @@ test('A data da edição guardada continua verificável ao recarregar o Radar', 
   assert.equal(globalThis.CineDados.dataValida(d.data), true);
   assert.equal(globalThis.CineDados.dataValida('2024-02-30'), false);
   assert.equal(ranking(d.dados, 'op')[0].termo, 'cultura');
+});
+
+
+test('O comparativo diário ordena o grupo pela média e separa ritmo de popularidade', () => {
+  const { ritmo, comparar } = globalThis.CineDados;
+  const diario = ranking(seed.dados, 'dia');
+  assert.deepEqual(diario.map((r) => r.termo), ['música', 'mc', 'resenha', 'desenho', 'filme']);
+  assert.deepEqual(diario.filter((r) => ritmo(r.blocos)?.acelerou).map((r) => r.termo), ['mc', 'resenha']);
+  assert.deepEqual(ritmo(diario[2].blocos), { antes: 13.7, agora: 20.4, acelerou: true });
+  assert.equal(ritmo([1.3, 1.4, 1.5]).acelerou, false);
+  assert.equal(ritmo([40, 10, 70]).acelerou, false);
+  for (const b of [null, undefined, [1, 2], [null, 1, 5], [8, 15, 101]]) assert.equal(ritmo(b), null);
+  const grafico = new URL(comparar(seed.dados));
+  assert.equal(grafico.searchParams.get('gprop'), 'youtube');
+  assert.equal(grafico.searchParams.get('geo'), 'BR');
+  assert.equal(grafico.searchParams.get('date'), 'now 1-d');
+  assert.equal(grafico.searchParams.get('q'), 'música,desenho,filme,mc,resenha');
+});
+
+test('Boletins antigos funcionam sem 24h. Os novos aceitam médias com ou sem ritmo', () => {
+  const semanal = data + '|música;87;;|casa;55;;|livro;;130;';
+  const comp = semanal + '|@24h|música;26;20;23.5;44|casa;0';
+  assert.equal(ranking(ler(semanal).dados, 'dia').length, 0);
+  const ed = ler('#boletim=' + encodeURIComponent(comp));
+  assert.deepEqual(termos(ed.dados, 'dia'), ['música', 'casa']);
+  assert.equal(ed.dados[0].indice, 87);
+  assert.equal(ed.dados[1].dia, 0);
+  assert.equal(ed.dados[1].blocos, undefined);
+  assert.deepEqual(ed.dados[0].blocos, [20, 23.5, 44]);
+  assert.equal(ranking(ed.dados, 'op').length, 0);
+});
+
+test('Comparações incompletas, grafias externas e medições inválidas não substituem a edição', () => {
+  const parcial = data + '|música;87;;|casa;55;;|@24h|';
+  for (const t of ['casa;66', 'casa;11|casa;22', 'casa;25|musica;55', 'música;77|casa;11;22;44',
+    'casa;88|música;110', 'casa;77|música;88;15;;45', 'casa;60|música;77|@24h|casa;60|música;77']) {
+    assert.throws(() => ler(parcial + t), t);
+  }
 });
