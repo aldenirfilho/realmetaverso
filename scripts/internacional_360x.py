@@ -30,15 +30,28 @@ AMERICAS = (
     {"id": "ca", "fonte": "CAFC", "idioma": "en", "origem": CA},
     {"id": "ar", "fonte": "Argentina.gob.ar", "idioma": "es", "origem": AR},
 )
+ARQUIVO_GLOBAL = Path("protecao/global.json")
+ZA = "https://www.sanews.gov.za/south-africa/be-vigilant-against-cybercrime-festive-season"
+SG = "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2024-006/"
+AU = "https://www.nsw.gov.au/education-and-training/digital-citizenship/online-safety/scams"
+GLOBAL = (
+    {"id": "za", "fonte": "SAnews", "idioma": "en", "origem": ZA},
+    {"id": "sg", "fonte": "CSA", "idioma": "en", "origem": SG},
+    {"id": "au", "fonte": "NSW Government", "idioma": "en", "origem": AU},
+)
 GUIAS = {
     "us": (US, "Identity theft"),
     "ca": (CA, "Spotting fraud in a changing digital landscape"),
     "ar": (AR, "Recomendaciones para evitar estafas en internet"),
+    "za": (ZA, "Be vigilant against cybercrime this festive season"),
+    "sg": (SG, "Advisory on Detecting and Responding to Deepfake Scams"),
+    "au": (AU, "Spotting and avoiding scams"),
 }
 BDE = "https://clientebancario.bde.es/pcb/es/blog/como-en-el-padel-la-calma-gana-el-punto.html"
 TITULO_BDE = "Tómate un tiempo antes de hacer click"
 EUROPA = FONTES + ({"id": "bde", "fonte": "Banco de España", "idioma": "es", "origem": BDE},)
-BOLETINS = ((ARQUIVO, EUROPA), (ARQUIVO_AMERICAS, AMERICAS))
+BOLETINS = ((ARQUIVO, EUROPA), (ARQUIVO_AMERICAS, AMERICAS), (ARQUIVO_GLOBAL, GLOBAL))
+ORIGENS = {fonte["origem"] for _, grupo in BOLETINS for fonte in grupo} | {ES + "/feed"}
 LIMITE = 750_000
 LINK_ES = re.compile(re.escape(ES) + r"/[a-z][a-z0-9-]{10,150}")
 FRAUDE = re.compile(
@@ -59,7 +72,7 @@ class SemDesvio(HTTPRedirectHandler):
 
 
 def ler_fonte(url):
-    if url not in (ES, ES + "/feed", GB, US, CA, AR, BDE):
+    if url not in ORIGENS:
         raise ValueError("Origem inválida")
     req = Request(url, headers={"User-Agent": "Protecao360X/1.0 (public feeds)"})
     # O primeiro executor tem uma janela curta. O reforço e o modo local toleram respostas lentas.
@@ -178,6 +191,21 @@ def data(texto):
     return date.fromisoformat(texto)
 
 
+def revisao_csa(texto):
+    """Usar a revisão do aviso em vez da data do rodapé comum ao portal."""
+    for bloco in LD_JSON.findall(texto):
+        pagina = json.loads(bloco)
+        if (
+            isinstance(pagina, dict)
+            and pagina.get("@type") == "WebPage"
+            and seguro("sg", pagina.get("name"), pagina.get("url"))
+        ):
+            valor = pagina.get("dateModified")
+            if isinstance(valor, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z", valor):
+                return datetime.fromisoformat(valor[:-1]).date()
+    raise ValueError("Revisão do aviso da CSA ausente")
+
+
 def guia(pais, bruto, hoje):
     """Valor editorial declarado pela fonte. Não inferir uma data do cache HTTP."""
     texto = bruto.decode("utf-8-sig")
@@ -192,6 +220,8 @@ def guia(pais, bruto, hoje):
             raise ValueError("Guia do Banco de España não confirmado")
         return [{"titulo": TITULO_BDE, "url": BDE, "data": found[1]}]
     url, titulo = GUIAS[pais]
+    if pais in {"za", "sg", "au"} and f'<link rel="canonical" href="{url}"' not in texto:
+        raise ValueError("URL canônica inesperada")
     if not re.search(
         r"<h1\b[^>]*>\s*(?:<span>)?" + re.escape(titulo) + r"(?:</span>)?\s*</h1>",
         texto,
@@ -205,11 +235,13 @@ def guia(pais, bruto, hoje):
         if not found:
             raise ValueError("Data de revisão ausente")
         dia = datetime.strptime(found[1], "%B %d, %Y").date()
+    elif pais == "sg":
+        dia = revisao_csa(texto)
     else:
         padrao = (
             r'<time property="dateModified">(\d{4}-\d{2}-\d{2})</time>'
             if pais == "ca"
-            else r'<meta property="article:modified_time" content="(\d{4}-\d{2}-\d{2})T'
+            else r'<meta property="article:modified_time" content="(\d{4}-\d{2}-\d{2})' + ('"' if pais == "au" else "T")
         )
         found = re.search(padrao, texto)
         if not found:
@@ -336,6 +368,9 @@ def sem_cobertura(fontes, hoje):
         "Estados Unidos": {"us"},
         "Canadá": {"ca"},
         "Argentina": {"ar"},
+        "África do Sul": {"za"},
+        "Singapura": {"sg"},
+        "Austrália": {"au"},
     }
     return [nome for nome, ids in canais.items() if not ids & confirmadas]
 
@@ -385,7 +420,7 @@ def main():
                 + ", ".join(incompletas)
                 + ". A outra fonte espanhola respondeu. Confira o histórico individual."
             )
-        print("Coleta válida nos cinco países.")
+        print("Coleta válida nos oito países.")
     if opcoes.exigir_sucesso and incompletas:
         sys.exit("Sem nova leitura válida de " + ", ".join(incompletas))
 
