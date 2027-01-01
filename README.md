@@ -10,6 +10,12 @@
 
 [Diretório internacional (PT-BR)](https://aldenirfilho.github.io/realmetaverso/global-360x/) · [International directory (EN)](https://aldenirfilho.github.io/realmetaverso/en/global-360x/) · [简体中文目录 (ZH)](https://aldenirfilho.github.io/realmetaverso/zh/global-360x/) · [中文简介](https://aldenirfilho.github.io/realmetaverso/zh/)
 
+## 🌍 العربية · Radar Árabe 360X
+
+[البوابة العربية](https://aldenirfilho.github.io/realmetaverso/ar/) · [دليل المشاريع](https://aldenirfilho.github.io/realmetaverso/ar/ecossistema/) · [المبادئ](https://aldenirfilho.github.io/realmetaverso/ar/axiomas/) · [رادار البحث](https://aldenirfilho.github.io/realmetaverso/ar/radar/) · [ابدأ هنا](https://aldenirfilho.github.io/realmetaverso/ar/comece/) · [المجانية](https://aldenirfilho.github.io/realmetaverso/ar/gratuidade/)
+
+Edição inicial em árabe padrão moderno (RTL): portal de introdução, guia de leitura, catálogo de projetos, acervo filosófico traduzido com fontes e radar de tendências do Google 2026. Os originais em português permanecem como referência; páginas vinculadas sem edição árabe são identificadas. O radar diferencia crescimento nas buscas de volume absoluto e não promete atualização automática.
+
 ## 📖 Entre no universo / Enter the universe
 
 | | Português | English |

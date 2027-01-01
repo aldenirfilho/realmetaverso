@@ -56,10 +56,11 @@ function verificarDestino(path) {
 
 function rodada(){
   // Traduções são edições do mesmo acervo; só as seções em português exigem perfil canônico.
-  const secaoPortuguesa=URL=>!['en/','zh/'].some(locale=>URL.startsWith(M.origem+locale));
+  const secaoPortuguesa=URL=>!['en/','zh/','ar/'].some(locale=>URL.startsWith(M.origem+locale));
   assert.ok(secaoPortuguesa(M.origem));
-  assert.ok(secaoPortuguesa(M.origem+'enigma/')); // prefixo semelhante continua sendo seção PT.
-  for(const locale of ['en/','zh/']){
+  assert.ok(secaoPortuguesa(M.origem+'enigma/'));
+  assert.ok(secaoPortuguesa(M.origem+'arca/')); // prefixo semelhante continua sendo seção PT.
+  for(const locale of ['en/','zh/','ar/']){
     assert.ok(!secaoPortuguesa(M.origem+locale));
     assert.ok(!secaoPortuguesa(M.origem+locale+'comece/'));
   }
