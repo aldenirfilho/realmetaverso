@@ -457,6 +457,15 @@
       "titulo": "Dos Sete Livros dos Guardiões: Código de Honra, Estatuto, Universidade e Carteiras Arcanas",
       "onde": "sete-livros/",
       "estado": "publicada"
+    },
+    {
+      "edicao": "068",
+      "atos": [
+        98
+      ],
+      "titulo": "Da Bolsa de Estudos e das Empresas Universitárias 360X",
+      "onde": "empresas-universitarias-360x/",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
