@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102c35">
+<meta name="description" content="Crie uma pauta de vídeo com roteiro, perguntas para apurar e links para os projetos do Realmetaverso.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Oficina de pautas do CINEMA 360X">
+<meta property="og:description" content="Crie uma pauta de vídeo com roteiro, perguntas para apurar e links para os projetos do Realmetaverso.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/radar-360x/pautas/">
+<title>Oficina de pautas do CINEMA 360X · Realmetaverso</title>
+<link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/radar-360x/pautas/">
+<link rel="stylesheet" href="../jornal.css">
+<script defer src="../radar.js"></script><link rel="stylesheet" href="pautas.css"><script defer src="pautas.js"></script>
+</head>
+<body data-pagina="pautas">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header>
+<div class="utility"><div class="wrap spread">
+<a href="../../">← Realmetaverso<span class="long"> &nbsp; / &nbsp; Ecossistema 360X</span></a>
+<div class="row" id="opcoes" hidden><button id="leitura" aria-pressed="false" title="Alternar fonte OpenDyslexic">Dislexia</button><button id="fonte" aria-pressed="false" aria-label="Aumentar o texto">A+</button><button id="print" class="long">Imprimir</button><button id="share">Compartilhar ↗</button></div>
+</div></div>
+<div class="wrap">
+<div class="spread mast">
+<a class="mark" href="../" aria-label="Radar 360X, capa do jornal">
+<svg viewBox="0 0 60 60" aria-hidden="true" fill="none" stroke="#006456" stroke-width="3"><circle cx="30" cy="30" r="26"/><circle cx="30" cy="30" r="16"/><circle cx="30" cy="30" r="5" fill="#006456"/><path d="M30 30L49 11"/><circle cx="48" cy="12" r="6" stroke="var(--paper)" fill="#b23b23"/></svg>
+<span>Radar <strong>360X</strong></span></a>
+<div class="tag">Sobral &nbsp; · &nbsp; Ceará &nbsp; / &nbsp; Brasil<br>Jornal de acesso livre</div>
+</div>
+<nav class="menu" aria-label="Seções do Radar"><a href="../">Jornal diário</a><a href="../buscas/">Buscas Google</a><a href="../pautas/" aria-current="page">Criar pauta</a><a href="../arquivo/">Arquivo</a><a href="../metodo/">Como apuramos</a></nav></div></header>
+<main id="conteudo"><p class="eyebrow">CINEMA 360X &nbsp; / &nbsp; Oficina editorial</p>
+<h1>Da busca à pauta</h1>
+<p class="lede">Escolha um assunto para montar um roteiro. As perguntas ajudam a apurar a história antes de gravar.</p>
+<noscript><p>Ative o JavaScript para personalizar o roteiro. Você também pode <a href="https://trends.google.com/trends/explore?geo=BR&amp;hl=pt-BR">consultar o Google Trends</a> e <a href="../../cinema-360x/#oficina">abrir o estúdio do CINEMA 360X</a>.</p></noscript>
+<div class="grid" id="pt-oficina" hidden>
+  <form class="panel" id="pt-form" autocomplete="off">
+    <label for="pt-tema">Assunto ou termo de busca</label>
+    <input id="pt-tema" required maxlength="100" pattern=".*\S.*" placeholder="Ex. inteligência artificial" />
+    <div class="pt-exemplos row" aria-label="Sugestões de assunto">
+      <button type="button" class="quiet" data-tema="Previsão do tempo">Clima</button>
+      <button type="button" class="quiet" data-tema="Flamengo">Flamengo</button>
+      <button type="button" class="quiet" data-tema="ChatGPT">ChatGPT</button>
+    </div>
+    <label for="pt-formato">Formato</label>
+    <select id="pt-formato">
+      <option value="short">Short de 45 segundos</option>
+      <option value="doc">Documentário de 8 minutos</option>
+    </select>
+    <details id="pt-criterios">
+      <summary>Avaliar a oportunidade <small>· opcional</small></summary>
+      <p class="note">Use medições do mesmo termo, período e região. Confira o interesse no Google Trends e procure uma medida de concorrência em outra fonte. A disputa por anúncios pode diferir da concorrência entre vídeos.</p>
+      <div class="pt-dupla">
+        <div><label for="pt-interesse">Interesse</label><input id="pt-interesse" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="0 a 100" /></div>
+        <div><label for="pt-concorrencia">Concorrência</label><input id="pt-concorrencia" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="0 a 100" /></div>
+      </div>
+      <label for="pt-fonte">Fontes, período e região</label>
+      <input id="pt-fonte" type="text" maxlength="160" placeholder="Onde e quando você mediu?" />
+      <p class="note">Critério experimental do CINEMA 360X. Interesse de 50 ou mais e concorrência de até 35 indicam uma pauta para testar. Mudar o assunto limpa as medições.</p>
+    </details>
+    <button type="submit" class="button">Montar roteiro</button>
+    <p class="note">O rascunho fica nesta página. Ao abrir o Google Trends, você envia o termo ao Google.</p>
+    <div class="row"><a id="pt-br" href="https://trends.google.com/trends/explore?geo=BR&amp;hl=pt-BR">Trends · Brasil ↗</a><a id="pt-global" href="https://trends.google.com/trends/explore?hl=pt-BR">Trends · Mundo ↗</a></div>
+  </form>
+  <section class="panel" id="pt-pauta" aria-labelledby="pt-titulo">
+    <div id="pt-texto">
+      <p class="eyebrow" id="pt-duracao"></p>
+      <h2 tabindex="-1" id="pt-titulo"></h2>
+      <p id="pt-status" class="note"></p>
+      <p id="pt-nota" class="note" hidden></p>
+      <h3>Roteiro sugerido</h3>
+      <ol id="pt-cenas"></ol>
+      <h3>Perguntas para apurar</h3>
+      <ul id="pt-perguntas"></ul>
+      <h3>Próxima pauta</h3>
+      <p id="pt-proxima"></p>
+      <p>Projeto relacionado · <a id="pt-projeto"></a></p>
+    </div>
+    <div class="row">
+      <button type="button" id="pt-copiar" class="button">Copiar roteiro</button>
+      <a href="../../cinema-360x/#oficina">Abrir o CINEMA 360X →</a>
+    </div>
+    <p id="pt-aviso" class="note" role="status"></p>
+  </section>
+</div>
+</main>
+<footer><div class="wrap">
+<nav class="row" aria-label="Ecossistema 360X"><a href="../../">Realmetaverso</a><a href="../../cinema-360x/#radar">CINEMA 360X</a><a href="../../nexus-360x/">NEXUS 360X</a><a href="../metodo/#sentinela">SENTINELA 360X</a><a href="../../busca/">Buscar no acervo</a><a href="../metodo/#correcoes">Correções</a><a href="#conteudo">Voltar ao topo ↑</a></nav>
+<p class="note">Radar 360X · Curadoria e síntese com apoio de inteligência artificial. Acesso gratuito, sem anúncios. Horário de Fortaleza.</p>
+</div></footer>
+<div role="status" id="aviso"></div>
+</body></html>

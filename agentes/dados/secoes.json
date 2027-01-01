@@ -1128,5 +1128,75 @@
       2,
       6
     ]
+  },
+  {
+    "id": "sec-radar-jornal",
+    "nome": "Revisão do Jornal Radar Diário",
+    "fonte": "radar-360x/",
+    "missao": "Verificar a edição pública do Radar 360X. O título diz o que a reportagem realmente apurou?",
+    "pergunta": "O título diz o que a reportagem realmente apurou?",
+    "acao": "Compare cada título, data e resumo à publicação vinculada. Distinga anúncio de ação concluída.",
+    "indicador": "Conte as notas com data e confirmação na fonte sobre o total da edição.",
+    "limite": "Deixe de fora qualquer identificação privada ou relato sem fonte pública.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-radar-buscas",
+    "nome": "Curadoria de buscas no Google",
+    "fonte": "radar-360x/buscas/",
+    "missao": "Verificar a edição pública do Radar 360X. Estamos comparando o mesmo período e a mesma unidade?",
+    "pergunta": "Estamos comparando o mesmo período e a mesma unidade?",
+    "acao": "Separe o recorte diário, a média mensal e o interesse anual. Confira o território na origem.",
+    "indicador": "Indique a fração de buscas com período, unidade e região.",
+    "limite": "Não transforme faixas de volume em número de pessoas.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-radar-pautas",
+    "nome": "Revisão de pautas do Radar",
+    "fonte": "radar-360x/pautas/",
+    "missao": "Verificar a edição pública do Radar 360X. Qual evidência mudaria a hipótese do roteiro?",
+    "pergunta": "Qual evidência mudaria a hipótese do roteiro?",
+    "acao": "Registre os dados das buscas e as perguntas em aberto. Confira como foi medida a concorrência.",
+    "indicador": "Conte as pautas com hipótese testável e fonte identificada.",
+    "limite": "Não prometa audiência ou estime concorrência sem medição.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-radar-arquivo",
+    "nome": "Curadoria das edições diárias",
+    "fonte": "radar-360x/arquivo/",
+    "missao": "Verificar a edição pública do Radar 360X. O link abre a data que o leitor escolheu?",
+    "pergunta": "O link abre a data que o leitor escolheu?",
+    "acao": "Compare a data de duas manchetes no índice e no corpo das edições, inclusive sem conexão.",
+    "indicador": "Conte as edições que abrem com a data identificada.",
+    "limite": "Não atribua a uma data nova os fatos do último arquivo salvo.",
+    "volumes": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "sec-radar-criterios",
+    "nome": "Revisão de transparência do Radar",
+    "fonte": "radar-360x/metodo/",
+    "missao": "Verificar a edição pública do Radar 360X. O leitor consegue diferenciar notícia, interpretação e correção?",
+    "pergunta": "O leitor consegue diferenciar notícia, interpretação e correção?",
+    "acao": "Confira os critérios editoriais e revise uma nota sensível na fonte primária. Verifique se o canal de correções está disponível.",
+    "indicador": "Informe quantos itens tiveram fonte e data confirmadas.",
+    "limite": "Não exponha dados pessoais nas correções públicas.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
