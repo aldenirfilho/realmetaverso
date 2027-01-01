@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v177-nexus-identidade-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v178-solidariedade-2027-20270101';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -41,6 +41,7 @@ const ESSENCIAIS = [
   'farol-360x/', 'en/farol-360x/', 'farol-360x/farol.css', 'farol-360x/farol.js', 'farol-360x/dados/auditoria.json',
   'ar/', 'ar/axiomas/', 'ar/comece/', 'ar/ecossistema/', 'ar/gratuidade/', 'ar/radar/',
   'resgate-360x/', 'en/resgate-360x/',
+  'resgate-360x/solidariedade-2027/', 'en/resgate-360x/solidariedade-2027/',
   'ecossistema/', 'en/ecossistema/', 'ecossistema/diretorio.css',
   'radar-360x/acervo/',
   'radar-360x/acervo/acervo.css',

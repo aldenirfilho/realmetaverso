@@ -1422,5 +1422,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-solidariedade-2027",
+    "nome": "Revisão da transparência · Solidariedade 2027",
+    "fonte": "resgate-360x/solidariedade-2027/",
+    "missao": "Revisar o painel público de doações institucionais da Bolsa de Ajuda 360X, integrado ao RESGATE 360X, preservando privacidade e responsabilidade financeira.",
+    "pergunta": "O painel distingue doações catalogadas, comprovação de recebimento, lacunas de prestação de contas, impacto ainda não demonstrado e metas condicionais?",
+    "acao": "Confira períodos, fontes autorizadas, somas, duplicidades, estado da verificação institucional e a separação entre valores catalogados e simulações; proponha correções com revisão humana.",
+    "indicador": "Conte os registros agregados com período, fonte e situação da verificação documentados; confira separadamente lacunas de transparência e divergências de valores.",
+    "limite": "Não publique comprovantes, dados de doadores ou beneficiários, informações financeiras privadas ou meios de pagamento. Não certifique instituições, infira impacto sem evidência, receba recursos ou pressione pessoas a doar.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]

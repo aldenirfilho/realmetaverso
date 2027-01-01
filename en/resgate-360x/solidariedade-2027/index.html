@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Bolsa de Ajuda 360X public solidarity dashboard for 2027, integrated with RESGATE 360X: institutional history, transparency, tracking and responsible planning.">
+  <meta name="theme-color" content="#102b26">
+  <title>Solidarity 2027 | Bolsa de Ajuda 360X</title>
+  <link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/en/resgate-360x/solidariedade-2027/">
+  <link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/realmetaverso/resgate-360x/solidariedade-2027/">
+  <link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/realmetaverso/en/resgate-360x/solidariedade-2027/">
+  <link rel="alternate" hreflang="x-default" href="https://aldenirfilho.github.io/realmetaverso/resgate-360x/solidariedade-2027/">
+  <style>
+    :root{color-scheme:light;--ink:#122b27;--muted:#4b645c;--forest:#183d33;--accent:#1e6950;--mint:#dceee6;--cream:#f7f8f5;--paper:#fff;--line:#dce4de;--warm:#f5eddb;--shadow:0 8px 28px #123c320a;--r:18px}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);font-size:16px;line-height:1.5}
+    a{color:var(--accent);text-underline-offset:4px}
+    a:hover{text-decoration-thickness:2px}
+    button,input,select{font:inherit}
+    button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b66c0a;outline-offset:3px}
+    .skip{position:absolute;left:12px;top:-60px;z-index:100;background:white;color:var(--ink);padding:10px;border:1px solid var(--ink)}
+    .skip:focus{top:12px}
+    .shell{width:min(1140px,calc(100% - 48px));margin:auto}
+    header{background:var(--forest);color:white}
+    .topline{display:flex;justify-content:space-between;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid #ffffff29}
+    .brand{display:flex;align-items:center;gap:12px;color:white;text-decoration:none;font-weight:750;letter-spacing:.01em}
+    .brand-mark{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:50%;border:1px solid #e4c16f;font-size:13px;letter-spacing:.04em;color:#dceee6}
+    .toplinks{display:flex;flex-wrap:wrap;gap:9px 20px;font-size:14px}
+    .toplinks a{color:#dfefe8;text-decoration:none}
+    .toplinks a:hover{text-decoration:underline}
+    .hero{display:grid;grid-template-columns:1.5fr .75fr;align-items:center;gap:40px;padding:48px 0 56px}
+    .kicker{font-size:13px;letter-spacing:.09em;text-transform:uppercase;font-weight:750;color:#e4c16f;margin:0 0 10px}
+    h1{font-family:Georgia,serif;font-size:clamp(36px,5vw,64px);letter-spacing:-.045em;line-height:1.04;margin:0 0 18px;font-weight:770}
+    .hero p:not(.kicker){font-size:clamp(16px,2vw,19px);color:#e1efe9;max-width:650px;margin:0}
+    .hero-aside{border-left:1px solid #ffffff36;padding:18px 0 18px 30px}
+    .hero-aside strong{font-size:31px;letter-spacing:-.03em;display:block;color:#fff}
+    .hero-aside span{display:block;color:#cbe5d8;font-size:14px}
+    .hero-aside .as-of{margin-top:20px;color:#dceee6}
+    .tabs-wrap{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+    .tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;white-space:nowrap;padding-top:3px}
+    .tab{appearance:none;border:0;background:transparent;border-bottom:3px solid transparent;color:var(--muted);padding:16px 20px;min-height:56px;white-space:nowrap;cursor:pointer;font-weight:650}
+    .tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+    .tab:hover{background:#edf4ee}
+    main{padding:35px 0 64px}
+    section[hidden]{display:none!important}
+    .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:22px}
+    h2{font-family:Georgia,serif;font-size:clamp(25px,3vw,36px);line-height:1.12;letter-spacing:-.025em;margin:0}
+    h3{font-size:20px;letter-spacing:-.01em;line-height:1.2;margin:0 0 12px}
+    p{margin:0 0 12px}
+    .subtle{color:var(--muted);font-size:14px}
+    .section-head p{margin:7px 0 0}
+    .card{border:1px solid var(--line);border-radius:var(--r);background:var(--paper);box-shadow:var(--shadow);padding:22px;min-width:0}
+    .metric-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}
+    .metric{padding:21px}
+    .metric-label{font-size:14px;font-weight:620;color:var(--muted)}
+    .metric-value{font-size:clamp(25px,2.7vw,35px);line-height:1.15;letter-spacing:-.045em;font-weight:790;display:block;margin:12px 0 8px;font-variant-numeric:tabular-nums}
+    .metric-value.small{font-size:clamp(21px,2.2vw,27px);letter-spacing:-.025em}
+    .metric .subtle{font-size:13px;margin:0}
+    .status-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;background:#a16e21}
+    .grid-two{display:grid;grid-template-columns:1.12fr .88fr;gap:16px;margin-bottom:16px}
+    .chart-card{min-height:235px}
+    .composition{display:flex;width:100%;height:28px;border-radius:9px;background:#e5e6dc;overflow:hidden;margin:23px 0 16px}
+    .composition span:first-child{background:#94c3ad}
+    .composition span:last-child{background:#24694f}
+    .legend{display:grid;gap:11px;margin-top:10px}
+    .legend-item{display:grid;grid-template-columns:12px 1fr auto;align-items:center;gap:9px;font-size:14px}
+    .swatch{display:block;width:12px;height:12px;background:#94c3ad;border-radius:3px}
+    .swatch.deep{background:#24694f}
+    .number{font-variant-numeric:tabular-nums;font-weight:700}
+    .goal-heading{display:flex;justify-content:space-between;gap:14px;align-items:center}
+    .goal-value{font-size:29px;font-weight:760;letter-spacing:-.035em}
+    .progress{height:13px;background:#e8ece7;border-radius:100px;position:relative;overflow:hidden;margin:16px 0}
+    .progress .fill{height:100%;display:block;border-radius:100px;background:var(--accent)}
+    .callout{border-left:4px solid #267358;background:#e7f2e9;border-radius:0 12px 12px 0;padding:15px 18px;margin-bottom:16px}
+    .callout p{margin:0}
+    .callout.warning{border-color:#a1722b;background:var(--warm)}
+    .actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;gap:8px;background:var(--accent);color:white;font-weight:700;text-decoration:none;border:1px solid var(--accent);border-radius:10px;padding:9px 17px;cursor:pointer;text-align:center}
+    .btn:hover{background:#144c3a;border-color:#144c3a}.btn.ghost{background:transparent;color:var(--accent)}.btn.ghost:hover{background:var(--mint)}
+    .filters{display:grid;grid-template-columns:minmax(180px,1fr) minmax(180px,1fr) minmax(190px,1.6fr);gap:12px;padding:18px;margin-bottom:16px}
+    label{display:block;font-size:14px;font-weight:700;margin-bottom:5px}
+    input,select{display:block;border:1px solid #9fac9f;border-radius:9px;background:white;color:var(--ink);width:100%;min-height:45px;padding:10px 12px}
+    .ranking-summary{font-size:14px;color:var(--muted);margin:0 0 16px}
+    .ranking{display:grid;gap:12px;list-style:none;margin:0;padding:0}
+    .ranking li{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(100px,auto);align-items:center;gap:12px}
+    .rank-number{font-size:14px;font-weight:700;color:var(--muted);text-align:center;align-self:start;padding-top:1px}
+    .rank-title{font-weight:650;font-size:15px}
+    .rank-meta{font-size:12px;color:var(--muted);margin-left:7px;font-weight:400}
+    .rank-val{align-self:start;text-align:right;font-size:15px;font-variant-numeric:tabular-nums}
+    .rank-bar{height:8px;background:#edf1eb;border-radius:100px;margin-top:6px;overflow:hidden}
+    .rank-bar span{display:block;height:100%;border-radius:100px;background:#39866a}
+    .table-scroll{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;min-width:530px;font-size:14px}
+    th,td{text-align:left;border-bottom:1px solid var(--line);padding:13px 12px;vertical-align:top}
+    thead th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:#f2f5f0}
+    tbody tr:last-child td{border-bottom:0}
+    td.money,th.money{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+    .tag{display:inline-block;border-radius:6px;padding:3px 8px;font-size:12px;font-weight:700;color:#205c47;background:#e4f1e8;white-space:normal}
+    .tag.pending{background:#f3e9d6;color:#77511a}
+    .delta{margin-top:2px;color:var(--muted);font-size:13px}
+    .stack-list{display:grid;gap:12px}
+    .stack-item{border-top:1px solid var(--line);padding-top:14px}
+    .stack-item:first-child{border-top:0;padding-top:0}
+    .stack-item strong{display:block;margin-bottom:4px}
+    .stack-item p{margin:0;color:var(--muted);font-size:14px}
+    .audit-legend{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+    .audit-legend .tag{padding:5px 9px}
+    .audit-table{min-width:760px}
+    .empty{padding:24px;text-align:center;color:var(--muted)}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .field-full{grid-column:1/-1}
+    .result{background:var(--mint);border-radius:12px;padding:18px;margin-top:20px}
+    .result output{font-size:34px;font-weight:770;letter-spacing:-.035em;display:block;font-variant-numeric:tabular-nums;margin:5px 0}
+    .dialog-note{color:var(--muted);font-size:13px;margin-top:10px}
+    .integration-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .integration-grid .card{display:flex;flex-direction:column;align-items:flex-start}
+    .integration-grid .actions{margin-top:auto;padding-top:12px}
+    footer{border-top:1px solid var(--line);background:#eef2ec;color:#455f56;padding:25px 0}
+    .footer-row{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;font-size:13px}
+    .footer-row strong{display:block;color:var(--ink);font-size:14px}
+    noscript p{padding:12px;border:1px solid #a1722b;background:#fff0d4;border-radius:10px}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:20px;padding:40px 0}.hero-aside{border-left:0;border-top:1px solid #ffffff36;padding:18px 0 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}.hero-aside .as-of{margin-top:0}.metric-row{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-two{grid-template-columns:1fr}.integration-grid{grid-template-columns:1fr 1fr}.filters{grid-template-columns:1fr 1fr}.filters .search-field{grid-column:1/-1}}
+    @media(max-width:550px){.shell{width:calc(100% - 28px)}.topline{align-items:flex-start;flex-direction:column;gap:9px;padding:13px 0}.toplinks{gap:8px 14px;font-size:13px}.brand-mark{width:34px;height:34px;font-size:11px}.hero{padding:32px 0}.hero-aside strong{font-size:27px}.tab{padding:13px 15px;min-height:51px;font-size:14px}main{padding-top:25px}.metric-row{gap:10px}.metric{padding:14px}.metric-value{font-size:23px}.metric-label{font-size:13px}.metric-value.small{font-size:20px}.metric .subtle{font-size:12px}.card{padding:17px;border-radius:14px}.section-head{align-items:flex-start;flex-direction:column;gap:8px}.filters{grid-template-columns:1fr}.filters .search-field{grid-column:1}.ranking li{grid-template-columns:24px minmax(0,1fr) auto;gap:8px}.rank-title{font-size:14px}.rank-val{font-size:14px}.rank-meta{display:block;margin-left:0}.form-grid,.integration-grid{grid-template-columns:1fr}.field-full{grid-column:1}.footer-row{flex-direction:column}.legend-item{font-size:13px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Skip to content</a>
+  <header>
+    <div class="shell">
+      <div class="topline">
+        <!-- Paths relative to en/resgate-360x/solidariedade-2027/index.html. -->
+        <a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">360X</span><span>Bolsa de Ajuda 360X</span></a>
+        <nav class="toplinks" aria-label="Ecosystem navigation">
+          <a href="../">RESGATE 360X</a>
+          <a href="../../ecossistema/">360X Ecosystem</a>
+          <a href="../../../resgate-360x/solidariedade-2027/" lang="pt-BR" hreflang="pt-BR">Português</a>
+        </nav>
+      </div>
+      <div class="hero">
+        <div>
+          <p class="kicker">Responsible solidarity</p>
+          <h1>Solidarity<br>2027</h1>
+          <p>Transparency in institutional donations, historical reporting and dignified support, without exposing individuals.</p>
+        </div>
+        <div class="hero-aside">
+          <div><span>2026 institutional closing balance</span><strong>R$ 6,534.50</strong><span>17 recorded institutions or categories</span></div>
+          <span class="as-of">Data cutoff: Dec 31, 2026<br>Editorial update: Jan 1, 2027</span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="tabs-wrap">
+    <nav class="shell tabs" role="tablist" aria-label="Dashboard sections">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="visao-geral" id="tab-visao-geral" data-tab="visao-geral">Overview</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="historico" id="tab-historico" data-tab="historico" tabindex="-1">History</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="ranking" id="tab-ranking" data-tab="ranking" tabindex="-1">Ranking</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="transparencia" id="tab-transparencia" data-tab="transparencia" tabindex="-1">Transparency</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="planejamento" id="tab-planejamento" data-tab="planejamento" tabindex="-1">Planning</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="integracao" id="tab-integracao" data-tab="integracao" tabindex="-1">Integration</button>
+    </nav>
+  </div>
+  <main class="shell" id="conteudo" tabindex="-1">
+    <noscript><p>History and indicators are available below. Enable JavaScript for dynamic tabs, ranking filters and the planning simulator.</p></noscript>
+    <section id="visao-geral" role="tabpanel" aria-labelledby="tab-visao-geral" tabindex="0">
+      <div class="section-head">
+        <div><h2>Solidarity overview</h2><p class="subtle">Nominal values in Brazilian reais (BRL) · aggregated institutional records only</p></div>
+        <span id="tag-2027" class="tag pending">2027: awaiting new records</span>
+      </div>
+      <div class="metric-row">
+        <article class="card metric"><span class="metric-label">Institutional · 2026</span><strong class="metric-value">R$ 6,534.50</strong><p class="subtle">Total recorded for the year</p></article>
+        <article class="card metric"><span class="metric-label">December · 2026</span><strong class="metric-value">R$ 2,672</strong><p class="subtle">22 donations, 10 institutions</p></article>
+        <article class="card metric"><span class="metric-label">Institutional · 2027</span><strong id="indicator-2027" class="metric-value small">No records</strong><p id="indicator-2027-note" class="subtle">Does not mean zero donations</p></article>
+        <article class="card metric"><span class="metric-label">Conditional monthly goal</span><strong class="metric-value">R$ 5,000</strong><p class="subtle">Subject to financial capacity</p></article>
+      </div>
+      <div class="grid-two">
+        <article class="card chart-card">
+          <h3>Composition of 2026 donations</h3>
+          <p class="subtle">December accounts for 40.9% of the recorded institutional total.</p>
+          <div class="composition" role="img" aria-label="January to November: 59.1%; December: 40.9%"><span style="width:59.1%"></span><span style="width:40.9%"></span></div>
+          <div class="legend">
+            <div class="legend-item"><span class="swatch"></span><span>Jan–Nov 2026 <span class="subtle">(aggregated)</span></span><span class="number">R$ 3,862.50</span></div>
+            <div class="legend-item"><span class="swatch deep"></span><span>December 2026</span><span class="number">R$ 2,672.00</span></div>
+          </div>
+          <div class="actions"><button class="btn ghost" data-goto="historico">View history</button></div>
+        </article>
+        <article class="card chart-card">
+          <h3>December versus reference goal</h3>
+          <div class="goal-heading"><strong class="goal-value">53.4%</strong><span class="subtle">of R$ 5,000</span></div>
+          <div class="progress" role="progressbar" aria-label="Percentage of the monthly reference goal reached in December 2026" aria-valuenow="53.4" aria-valuemin="0" aria-valuemax="100"><span class="fill" style="width:53.44%"></span></div>
+          <p class="subtle">This is a historical percentage, not a debt or obligation. Monthly planning must respect essential expenses, reserves and actual means.</p>
+          <div class="actions"><button class="btn ghost" data-goto="planejamento">Simulate giving capacity</button></div>
+        </article>
+      </div>
+      <div class="callout"><p><strong>Transparency without exposure:</strong> the dashboard discloses consolidated results, does not identify the donor in public records, and does not accept payments, request personal data or publish bank receipts.</p></div>
+      <div class="actions"><a class="btn" href="../">Explore RESGATE 360X</a><button class="btn ghost" data-goto="transparencia">Understand transparency criteria</button></div>
+    </section>
+    <section id="historico" role="tabpanel" aria-labelledby="tab-historico" tabindex="0">
+      <div class="section-head"><div><h2>Institutional history</h2><p class="subtle">Only values available in the documented closing balance. No missing month has been estimated.</p></div></div>
+      <div class="grid-two">
+        <article class="card">
+          <h3>2026 distribution</h3>
+          <div class="legend">
+            <div><div class="goal-heading"><span>January to November</span><strong class="number">R$ 3,862.50</strong></div><div class="progress"><span class="fill" style="width:59.1074%"></span></div></div>
+            <div><div class="goal-heading"><span>December</span><strong class="number">R$ 2,672.00</strong></div><div class="progress"><span class="fill" style="width:40.8926%"></span></div></div>
+          </div>
+          <p class="subtle">Percentages calculated from the total of R$ 6,534.50.</p>
+        </article>
+        <article class="card">
+          <h3>Monthly history and coverage</h3>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Period</th><th scope="col" class="money">Amount</th><th scope="col">Coverage</th></tr></thead><tbody>
+            <tr><td>Jan–Nov 2026</td><td class="money">R$ 3,862.50</td><td><span class="tag">Aggregated</span></td></tr>
+            <tr><td>Dec 2026</td><td class="money">R$ 2,672.00</td><td><span class="tag">Consolidated</span></td></tr>
+            <tr><td><strong>2026 total</strong></td><td class="money"><strong>R$ 6,534.50</strong></td><td><span class="tag">Consolidated</span></td></tr>
+          </tbody></table></div>
+        </article>
+      </div>
+      <article class="card">
+        <h3>2027 tracking</h3>
+        <p class="subtle">All twelve months are ready for future closing balances. Missing records are indicated by “—”, not by R$ 0.00.</p>
+        <div class="table-scroll"><table><thead><tr><th scope="col">Month</th><th scope="col" class="money">Recorded amount</th><th scope="col">Status</th></tr></thead><tbody id="months-2027">
+          <tr><td>January</td><td class="money">—</td><td><span class="tag pending">No record</span></td></tr>
+          <tr><td>February</td><td class="money">—</td><td>Future period at cutoff</td></tr>
+          <tr><td>March</td><td class="money">—</td><td>Future period at cutoff</td></tr>
+          <tr><td>April</td><td class="money">—</td><td>Future period at cutoff</td></tr>
+          <tr><td>May</td><td class="money">—</td><td>Future period at cutoff</td></tr>
+          <tr><td>June</td><td class="money">—</td><td>Future period at cutoff</td></tr>
+          <tr><td>July</td><td class="money">—</td><td>Future period at cutoff</td></tr>
+          <tr><td>August</td><td class="money">—</td><td>Future period at cutoff</td></tr>
+          <tr><td>September</td><td class="money">—</td><td>Future period at cutoff</td></tr>
+          <tr><td>October</td><td class="money">—</td><td>Future period at cutoff</td></tr>
+          <tr><td>November</td><td class="money">—</td><td>Future period at cutoff</td></tr>
+          <tr><td>December</td><td class="money">—</td><td>Future period at cutoff</td></tr>
+        </tbody></table></div>
+      </article>
+    </section>
+    <section id="ranking" role="tabpanel" aria-labelledby="tab-ranking" tabindex="0">
+      <div class="section-head"><div><h2>Recorded donation ranking</h2><p class="subtle">By recorded institutional amount, not by quality, need or proven impact.</p></div></div>
+      <div class="card filters">
+        <div><label for="period">Period</label><select id="period"><option value="annual">2026 · annual total</option><option value="december">December 2026</option><option value="2027">2027 · as of update</option></select></div>
+        <div><label for="sort">Sort order</label><select id="sort"><option value="desc">Largest amount</option><option value="asc">Smallest amount</option><option value="name">Institution name</option></select></div>
+        <div class="search-field"><label for="search">Search institutions</label><input id="search" type="search" autocomplete="off" placeholder="E.g. UNICEF"></div>
+      </div>
+      <article class="card">
+        <p id="ranking-summary" class="ranking-summary" role="status" aria-live="polite">17 institutions or categories · R$ 6,534.50</p>
+        <ol id="ranking-list" class="ranking">
+          <li><span class="rank-number">1</span><div><span class="rank-title">Médicos Sem Fronteiras</span></div><strong class="rank-val">R$ 1,405.00</strong></li>
+          <li><span class="rank-number">2</span><div><span class="rank-title">UNICEF</span></div><strong class="rank-val">R$ 1,271.00</strong></li>
+          <li><span class="rank-number">3</span><div><span class="rank-title">Associação Caatinga</span></div><strong class="rank-val">R$ 1,228.34</strong></li>
+          <li><span class="rank-number">4</span><div><span class="rank-title">APAE (grouped)</span></div><strong class="rank-val">R$ 1,037.00</strong></li>
+          <li><span class="rank-number">5</span><div><span class="rank-title">Projeto Tamar</span></div><strong class="rank-val">R$ 278.17</strong></li>
+          <li><span class="rank-number">6</span><div><span class="rank-title">Casa Viva a Vida</span></div><strong class="rank-val">R$ 200.00</strong></li>
+          <li><span class="rank-number">7</span><div><span class="rank-title">SOS Mata Atlântica</span></div><strong class="rank-val">R$ 180.00</strong></li>
+          <li><span class="rank-number">8</span><div><span class="rank-title">Mulheres Valentes</span></div><strong class="rank-val">R$ 150.00</strong></li>
+          <li><span class="rank-number">9</span><div><span class="rank-title">R3 Animal</span></div><strong class="rank-val">R$ 150.00</strong></li>
+          <li><span class="rank-number">10</span><div><span class="rank-title">Brigada de Alter</span></div><strong class="rank-val">R$ 100.00</strong></li>
+          <li><span class="rank-number">11</span><div><span class="rank-title">Cáritas Diocesana de Sobral</span></div><strong class="rank-val">R$ 100.00</strong></li>
+          <li><span class="rank-number">12</span><div><span class="rank-title">IPREDE</span></div><strong class="rank-val">R$ 100.00</strong></li>
+          <li><span class="rank-number">13</span><div><span class="rank-title">Iniciativa Verde</span></div><strong class="rank-val">R$ 100.00</strong></li>
+          <li><span class="rank-number">14</span><div><span class="rank-title">Lar Torres de Melo</span></div><strong class="rank-val">R$ 100.00</strong></li>
+          <li><span class="rank-number">15</span><div><span class="rank-title">Instituto Verdeluz</span></div><strong class="rank-val">R$ 64.99</strong></li>
+          <li><span class="rank-number">16</span><div><span class="rank-title">Instituto Arara Azul</span></div><strong class="rank-val">R$ 50.00</strong></li>
+          <li><span class="rank-number">17</span><div><span class="rank-title">Teleton</span></div><strong class="rank-val">R$ 20.00</strong></li>
+        </ol>
+        <p id="ranking-empty" class="empty" hidden>No records available for this filter.</p>
+      </article>
+    </section>
+    <section id="transparencia" role="tabpanel" aria-labelledby="tab-transparencia" tabindex="0">
+      <div class="section-head"><div><h2>Transparency review</h2><p class="subtle">Separating donation records, public documentation and confirmed impact.</p></div></div>
+      <div class="callout warning"><p><strong>Evidence limitations:</strong> the 2026 dataset is the project's closing record, not a bank audit or an independent institutional audit. Missing impact documents on this dashboard do not indicate wrongdoing.</p></div>
+      <div class="grid-two">
+        <article class="card">
+          <h3>Verification criteria</h3>
+          <div class="stack-list">
+            <div class="stack-item"><strong>1. Recording and reconciliation</strong><p>Identify the recipient and amount; remove duplicate receipts; reconcile totals by period.</p></div>
+            <div class="stack-item"><strong>2. Institutional identity</strong><p>Check the official channel and institutional identity against reliable sources, without publishing bank account numbers.</p></div>
+            <div class="stack-item"><strong>3. Public accountability</strong><p>Record only official reports and sources actually reviewed, with their date and scope.</p></div>
+            <div class="stack-item"><strong>4. Evidence of use or impact</strong><p>Separate proof of transfer from confirmation of how resources were ultimately used. Do not infer impact.</p></div>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Privacy and governance</h3>
+          <ul>
+            <li>Consolidated institutional donations only.</li>
+            <li>No donor identification in public records; no identification of individual beneficiaries.</li>
+            <li>No receipts, bank accounts, Pix keys, transaction IDs or family details.</li>
+            <li>No reputational scores, accusations or certification seals.</li>
+            <li>New records published only after documentary review.</li>
+            <li>The dashboard does not collect funds, route payments or operate a registry.</li>
+          </ul>
+          <p class="subtle">RESGATE 360X remains the guidance and solidarity initiative. This dashboard tracks publicly shareable documented results.</p>
+        </article>
+      </div>
+      <article class="card">
+        <h3>Institutional references for starting a review</h3>
+        <p class="subtle">Official links identified on Jan 1, 2027. Inclusion does not authenticate the recipient of a transfer, certify an institution or mean that a report has been audited by the project.</p>
+        <ul>
+          <li><a href="https://www.msf.org.br/quem-somos/transparencia-e-prestacao-de-contas/" rel="noopener noreferrer">Médicos Sem Fronteiras — transparency and accountability</a></li>
+          <li><a href="https://www.unicef.org/brazil/relatorios/relatorio-anual-doadores" rel="noopener noreferrer">UNICEF — annual donor report</a></li>
+          <li><a href="https://www.acaatinga.org.br/transparencia/" rel="noopener noreferrer">Associação Caatinga — transparency</a></li>
+          <li><a href="https://apaebrasil.org.br/transparencia" rel="noopener noreferrer">Fenapaes — transparency (national reference; not evidence for a local unit)</a></li>
+          <li><a href="https://www.sosma.org.br/index.php/sobre/relatorios-e-balancos" rel="noopener noreferrer">SOS Mata Atlântica — reports and statements</a></li>
+          <li><a href="https://www.iniciativaverde.org.br/biblioteca" rel="noopener noreferrer">Iniciativa Verde — library</a></li>
+          <li><a href="https://tamar.org.br/transparencia/Relatorio_Atividades_Fundacao_Projeto_Tamar_2024_web.pdf" rel="noopener noreferrer">Projeto Tamar — 2024 activity report (PDF)</a></li>
+          <li><a href="https://r3animal.org/transparencia/" rel="noopener noreferrer">R3 Animal — transparency</a></li>
+          <li><a href="https://www.institutoararaazul.org.br/o-instituto/transparencia/" rel="noopener noreferrer">Instituto Arara Azul — transparency</a></li>
+        </ul>
+      </article>
+      <article class="card" style="margin-top:16px">
+        <h3>Evidence matrix · 2026</h3>
+        <div class="audit-legend"><span class="tag">Recorded in closing balance</span><span class="tag pending">Not evaluated here</span><span class="tag pending">Impact unconfirmed</span></div>
+        <div class="table-scroll"><table class="audit-table"><thead><tr><th scope="col">Institution or category</th><th scope="col" class="money">2026 amount</th><th scope="col">Record</th><th scope="col">Identity and accountability</th><th scope="col">Final use / impact</th></tr></thead><tbody id="audit-body"><tr><td colspan="5">Enable JavaScript to view the institution-level matrix. Aggregate records remain available in the ranking.</td></tr></tbody></table></div>
+      </article>
+    </section>
+    <section id="planejamento" role="tabpanel" aria-labelledby="tab-planejamento" tabindex="0">
+      <div class="section-head"><div><h2>Responsible planning</h2><p class="subtle">The reference goal is conditional, not an obligation or spending recommendation.</p></div></div>
+      <div class="grid-two">
+        <article class="card">
+          <h3>Monthly capacity simulator</h3>
+          <p class="subtle">Enter only hypothetical values or the free margin you have already calculated after essentials, obligations and reserves. Calculation takes place in your browser and is neither transmitted nor stored.</p>
+          <form id="simulation-form" novalidate>
+            <div class="form-grid">
+              <div><label for="margin">Monthly free margin (R$)</label><input id="margin" type="number" min="0" max="100000000" step="0.01" value="0" inputmode="decimal" required></div>
+              <div><label for="target">Reference goal (R$)</label><input id="target" type="number" min="0" max="100000000" step="0.01" value="5000" inputmode="decimal" required></div>
+              <div class="field-full"><label for="condition">Are essential expenses, obligations and reserves covered?</label><select id="condition"><option value="no">Not yet / unsure</option><option value="yes">Yes, already covered</option></select></div>
+            </div>
+            <div class="actions"><button class="btn" type="submit">Calculate</button><button class="btn ghost" type="reset">Reset</button></div>
+            <div class="result" aria-live="polite"><span>Simulated ceiling, not an obligation to give</span><output id="sim-result" for="margin target condition">R$ 0.00</output><p id="sim-message" class="subtle">Essential expenses, obligations and reserves come first.</p></div>
+          </form>
+          <p class="dialog-note">This is neither individual financial advice nor a bank account integration. The dashboard does not know or assess income, debts or personal budgets.</p>
+        </article>
+        <article class="card">
+          <h3>Integration with Orçamento Contínuo 360X</h3>
+          <div class="stack-list">
+            <div class="stack-item"><strong>Budget protection</strong><p>Check capacity after essential expenses, obligations and reserves.</p></div>
+            <div class="stack-item"><strong>Thoughtful prioritization</strong><p>If actual margin is insufficient, reduce or suspend the goal. Do not take on debt to give.</p></div>
+            <div class="stack-item"><strong>Documented record</strong><p>Keep private records separate; include only aggregated institutional amounts in public updates.</p></div>
+          </div>
+          <div class="callout" style="margin:18px 0 0"><p><strong>Reference goal:</strong> R$ 5,000 per month; R$ 60,000 is only the mathematical scenario of twelve full months at that goal. No amount is promised or owed.</p></div>
+        </article>
+      </div>
+    </section>
+    <section id="integracao" role="tabpanel" aria-labelledby="tab-integracao" tabindex="0">
+      <div class="section-head"><div><h2>360X solidarity network</h2><p class="subtle">Connecting support, accountability and financial sustainability.</p></div></div>
+      <div class="integration-grid">
+        <article class="card"><h3>RESGATE 360X</h3><p>A solidarity guidance initiative connecting support networks and care. This dashboard does not replace assessment of requests for help.</p><div class="actions"><a class="btn" href="../">Open RESGATE 360X</a></div></article>
+        <article class="card"><h3>Bolsa de Ajuda 360X</h3><p>Consolidated history, privacy, transparency of institutional amounts and duplicate review.</p><div class="actions"><button class="btn ghost" data-goto="transparencia">View criteria</button></div></article>
+        <article class="card"><h3>Orçamento Contínuo 360X</h3><p>Planning giving capacity while preserving household needs, reserves and sustainability.</p><div class="actions"><button class="btn ghost" data-goto="planejamento">Open simulator</button></div></article>
+      </div>
+      <article class="card" style="margin-top:16px">
+        <h3>Public update workflow</h3>
+        <ol><li>Record the new donation in the private ledger.</li><li>Check the receipt and remove potential duplicates.</li><li>Aggregate by institution and period, removing private information.</li><li>Publish the approved aggregate and state the cutoff date.</li><li>Record accountability sources separately when evaluated.</li></ol>
+        <p class="subtle">Updates depend on newly reviewed records. The dashboard does not claim automatic synchronization with banks, budget systems or institutions.</p>
+        <div class="actions"><a href="../../ecossistema/" class="btn ghost">Explore the 360X Ecosystem</a></div>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-row"><div><strong>Bolsa de Ajuda 360X · RESGATE 360X</strong>Honor, solidarity and responsibility. Free public access, no advertisements.</div><div>Data through Dec 31, 2026 · editorial update Jan 1, 2027<br><a href="../../">Realmetaverso</a></div></div>
+  </footer>
+  <script type="application/json" id="solidarity-data">
+{
+  "schemaVersion": 1,
+  "currency": "BRL",
+  "unit": "integer_cents",
+  "cutoff": "2026-12-31",
+  "editorialUpdate": "2027-01-01",
+  "annual2026Cents": 653450,
+  "janNov2026Cents": 386250,
+  "december2026Cents": 267200,
+  "december2026DonationCount": 22,
+  "december2026InstitutionCount": 10,
+  "annual2026InstitutionCategoryCount": 17,
+  "monthlyReferenceGoalCents": 500000,
+  "monthlyReferenceGoalConditional": true,
+  "institutions2027": [],
+  "monthly2027": [
+    {
+      "month": 1,
+      "amountCents": null,
+      "status": "no_record"
+    },
+    {
+      "month": 2,
+      "amountCents": null,
+      "status": "future_at_cutoff"
+    },
+    {
+      "month": 3,
+      "amountCents": null,
+      "status": "future_at_cutoff"
+    },
+    {
+      "month": 4,
+      "amountCents": null,
+      "status": "future_at_cutoff"
+    },
+    {
+      "month": 5,
+      "amountCents": null,
+      "status": "future_at_cutoff"
+    },
+    {
+      "month": 6,
+      "amountCents": null,
+      "status": "future_at_cutoff"
+    },
+    {
+      "month": 7,
+      "amountCents": null,
+      "status": "future_at_cutoff"
+    },
+    {
+      "month": 8,
+      "amountCents": null,
+      "status": "future_at_cutoff"
+    },
+    {
+      "month": 9,
+      "amountCents": null,
+      "status": "future_at_cutoff"
+    },
+    {
+      "month": 10,
+      "amountCents": null,
+      "status": "future_at_cutoff"
+    },
+    {
+      "month": 11,
+      "amountCents": null,
+      "status": "future_at_cutoff"
+    },
+    {
+      "month": 12,
+      "amountCents": null,
+      "status": "future_at_cutoff"
+    }
+  ],
+  "institutions": [
+    {
+      "name": "Médicos Sem Fronteiras",
+      "annual": 140500,
+      "december": 58500,
+      "count": 3
+    },
+    {
+      "name": "UNICEF",
+      "annual": 127100,
+      "december": 58000,
+      "count": 4
+    },
+    {
+      "name": "Associação Caatinga",
+      "annual": 122834,
+      "december": 48000,
+      "count": 5
+    },
+    {
+      "name": "APAE (agrupada)",
+      "annual": 103700,
+      "december": 42700,
+      "count": 4
+    },
+    {
+      "name": "Projeto Tamar",
+      "annual": 27817,
+      "december": 0,
+      "count": 0
+    },
+    {
+      "name": "Casa Viva a Vida",
+      "annual": 20000,
+      "december": 0,
+      "count": 0
+    },
+    {
+      "name": "SOS Mata Atlântica",
+      "annual": 18000,
+      "december": 0,
+      "count": 0
+    },
+    {
+      "name": "Mulheres Valentes",
+      "annual": 15000,
+      "december": 0,
+      "count": 0
+    },
+    {
+      "name": "R3 Animal",
+      "annual": 15000,
+      "december": 15000,
+      "count": 1
+    },
+    {
+      "name": "Brigada de Alter",
+      "annual": 10000,
+      "december": 0,
+      "count": 0
+    },
+    {
+      "name": "Cáritas Diocesana de Sobral",
+      "annual": 10000,
+      "december": 10000,
+      "count": 1
+    },
+    {
+      "name": "IPREDE",
+      "annual": 10000,
+      "december": 10000,
+      "count": 1
+    },
+    {
+      "name": "Iniciativa Verde",
+      "annual": 10000,
+      "december": 10000,
+      "count": 1
+    },
+    {
+      "name": "Lar Torres de Melo",
+      "annual": 10000,
+      "december": 10000,
+      "count": 1
+    },
+    {
+      "name": "Instituto Verdeluz",
+      "annual": 6499,
+      "december": 0,
+      "count": 0
+    },
+    {
+      "name": "Instituto Arara Azul",
+      "annual": 5000,
+      "december": 5000,
+      "count": 1
+    },
+    {
+      "name": "Teleton",
+      "annual": 2000,
+      "december": 0,
+      "count": 0
+    }
+  ]
+}
+  </script>
+  <script>
+    (() => {
+      "use strict";
+      // Public data aggregated in cents. Do not add personal information, receipts or bank identifiers.
+      const dashboardData = JSON.parse(document.getElementById("solidarity-data").textContent);
+      const DATA = Object.freeze(dashboardData.institutions);
+      const fmt = new Intl.NumberFormat("en-US",{style:"currency",currency:"BRL"});
+      const money = cents => fmt.format(cents/100);
+      const normal = val => val.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+      const sum = (rows,key) => rows.reduce((total,row)=>total+row[key],0);
+      // Show a visible alert in the event of inconsistent aggregate data.
+      if(sum(DATA,"annual")!==653450 || sum(DATA,"december")!==267200 || sum(DATA,"count")!==22){
+        document.getElementById("conteudo").insertAdjacentHTML("afterbegin",'<div class="callout warning" role="alert"><p>Totals are inconsistent: a new documentary update is required.</p></div>');
+      }
+      const tabs = Array.from(document.querySelectorAll("[data-tab]"));
+      const sections = tabs.map(tab=>document.getElementById(tab.dataset.tab));
+      function showTab(id,focusTab=false,updateHash=true){
+        if(!sections.some(s=>s.id===id)) id="visao-geral";
+        for(const tab of tabs){
+          const selected=tab.dataset.tab===id;
+          tab.setAttribute("aria-selected",String(selected));
+          tab.tabIndex=selected?0:-1;
+          document.getElementById(tab.dataset.tab).hidden=!selected;
+          if(selected && focusTab){ tab.focus(); tab.scrollIntoView({block:"nearest",inline:"nearest"}); }
+        }
+        if(updateHash && location.hash!=="#"+id) history.replaceState(null,"","#"+id);
+      }
+      tabs.forEach((tab,i)=>{
+        tab.addEventListener("click",()=>showTab(tab.dataset.tab));
+        tab.addEventListener("keydown",event=>{
+          let nextIndex;
+          if(event.key==="ArrowRight") nextIndex=(i+1)%tabs.length;
+          else if(event.key==="ArrowLeft") nextIndex=(i-1+tabs.length)%tabs.length;
+          else if(event.key==="Home") nextIndex=0;
+          else if(event.key==="End") nextIndex=tabs.length-1;
+          else return;
+          event.preventDefault(); showTab(tabs[nextIndex].dataset.tab,true);
+        });
+      });
+      document.querySelectorAll("[data-goto]").forEach(button=>button.addEventListener("click",()=>{
+        showTab(button.dataset.goto,true);
+        document.getElementById(button.dataset.goto).focus();
+      }));
+      addEventListener("hashchange",()=>showTab(location.hash.slice(1),false,false));
+      showTab(location.hash.slice(1),false,false);
+      const period=document.getElementById("period");
+      const sort=document.getElementById("sort");
+      const search=document.getElementById("search");
+      const list=document.getElementById("ranking-list");
+      const summary=document.getElementById("ranking-summary");
+      const empty=document.getElementById("ranking-empty");
+      function el(tag,cls,txt){
+        const element=document.createElement(tag);
+        if(cls) element.className=cls;
+        if(txt!==undefined) element.textContent=txt;
+        return element;
+      }
+      const months2027=dashboardData.monthly2027;
+      const raw2027=dashboardData.institutions2027;
+      const validMoney=value=>Number.isSafeInteger(value)&&value>=0;
+      const validMonths=Array.isArray(months2027)&&months2027.length===12&&months2027.every((m,i)=>m.month===i+1&&(["no_record","future_at_cutoff"].includes(m.status)?m.amountCents===null:["confirmed","partial"].includes(m.status)&&validMoney(m.amountCents)));
+      const validRows=Array.isArray(raw2027)&&raw2027.every(r=>typeof r.name==="string"&&r.name.trim()&&validMoney(r.amountCents))&&new Set(raw2027.map(r=>r.name)).size===raw2027.length;
+      const observed=validMonths?months2027.filter(m=>m.amountCents!==null):[];
+      const valid2027=validMonths&&validRows&&sum(observed,"amountCents")===sum(raw2027,"amountCents")&&(observed.length>0||raw2027.length===0);
+      const records2027=valid2027?raw2027:[];
+      if(!valid2027){
+        const warning=el("div","callout warning","Inconsistent 2027 aggregates; review the data before publishing.");
+        warning.setAttribute("role","alert");
+        document.getElementById("conteudo").prepend(warning);
+      }else{
+        const table=document.getElementById("months-2027");
+        const labels={no_record:"No records",future_at_cutoff:"Future period at cutoff",confirmed:"Recorded total",partial:"Partial record"};
+        const monthFmt=new Intl.DateTimeFormat("en",{month:"long",timeZone:"UTC"});
+        table.replaceChildren();
+        months2027.forEach(m=>{
+          const row=el("tr");
+          const month=monthFmt.format(new Date(Date.UTC(2027,m.month-1,1)));
+          row.append(el("td","",month.charAt(0).toUpperCase()+month.slice(1)),el("td","money",m.amountCents===null?"—":money(m.amountCents)),el("td","",labels[m.status]));
+          table.append(row);
+        });
+        if(observed.length){
+          document.getElementById("tag-2027").textContent="2027: records available";
+          const value=document.getElementById("indicator-2027");
+          value.textContent=money(sum(observed,"amountCents"));
+          value.classList.remove("small");
+          document.getElementById("indicator-2027-note").textContent="Aggregate of the available months only";
+        }
+      }
+      function renderRanking(){
+        const selected=period.value;
+        const key=selected==="2027"?"amountCents":selected;
+        if(selected==="2027" && !records2027.length){
+          list.replaceChildren();
+          summary.textContent="2027: no institutional records available at cutoff.";
+          empty.hidden=false;
+          empty.textContent="Missing records do not confirm the absence of donations.";
+          return;
+        }
+        const q=normal(search.value.trim());
+        const full=(selected==="2027"?records2027:DATA).filter(row=>row[key]>0);
+        const rows=full.filter(row=>normal(row.name).includes(q));
+        const byName=(a,b)=>a.name.localeCompare(b.name,"en");
+        rows.sort((a,b)=>sort.value==="name"?byName(a,b):sort.value==="asc"?a[key]-b[key]||byName(a,b):b[key]-a[key]||byName(a,b));
+        const max=Math.max(1,...full.map(row=>row[key]));
+        const total=sum(full,key);
+        list.replaceChildren();
+        summary.textContent=rows.length+" of "+full.length+" institutions or categories · "+money(sum(rows,key))+" of "+money(total);
+        empty.hidden=rows.length!==0;
+        empty.textContent="No institution matches the search.";
+        rows.forEach((row,index)=>{
+          const li=el("li");
+          const rank=el("span","rank-number",String(index+1));
+          const mid=el("div");
+          const title=el("span","rank-title",row.name.replace(" (agrupada)"," (grouped)"));
+          if(key==="december") title.append(el("span","rank-meta",row.count+" "+(row.count===1?"donation":"donations")));
+          const bar=el("div","rank-bar");
+          bar.setAttribute("aria-hidden","true");
+          const fill=el("span");fill.style.width=(row[key]/max*100)+"%";bar.append(fill);
+          mid.append(title,bar);
+          const val=el("strong","rank-val",money(row[key]));
+          li.append(rank,mid,val);list.append(li);
+        });
+      }
+      [period,sort].forEach(e=>e.addEventListener("change",renderRanking));
+      search.addEventListener("input",renderRanking);
+      renderRanking();
+      const audit=document.getElementById("audit-body");
+      audit.replaceChildren();
+      [...DATA].sort((a,b)=>b.annual-a.annual||a.name.localeCompare(b.name,"en")).forEach(row=>{
+        const tr=el("tr");
+        tr.append(el("td","",row.name.replace(" (agrupada)"," (grouped)")),el("td","money",money(row.annual)));
+        ["Recorded","Not evaluated","Not confirmed"].forEach((status,index)=>{
+          const td=el("td");td.append(el("span",index===0?"tag":"tag pending",status));tr.append(td);
+        });
+        audit.append(tr);
+      });
+      const form=document.getElementById("simulation-form");
+      const margin=document.getElementById("margin"),target=document.getElementById("target"),condition=document.getElementById("condition");
+      const result=document.getElementById("sim-result"),message=document.getElementById("sim-message");
+      function calculate(){
+        if(!margin.checkValidity()||!target.checkValidity()||!Number.isFinite(margin.valueAsNumber)||!Number.isFinite(target.valueAsNumber)){
+          result.textContent="—"; message.textContent="Enter valid, non-negative monetary values."; return;
+        }
+        if(condition.value!=="yes"){
+          result.textContent=money(0);message.textContent="Essential expenses, obligations and reserves come first.";return;
+        }
+        const cents=Math.max(0,Math.min(Math.round(margin.valueAsNumber*100),Math.round(target.valueAsNumber*100)));
+        result.textContent=money(cents);
+        message.textContent=cents===0?"No positive margin was provided.":"This is only a mathematical ceiling: you are free to give less or nothing.";
+      }
+      form.addEventListener("submit",event=>{event.preventDefault();calculate();});
+      form.addEventListener("reset",()=>setTimeout(calculate,0));
+      [margin,target].forEach(e=>e.addEventListener("input",calculate));
+      condition.addEventListener("change",calculate);
+      calculate();
+    })();
+  </script>
+</body>
+</html>
