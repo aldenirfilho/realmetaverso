@@ -152,7 +152,7 @@ class Testes(unittest.TestCase):
         ]
         paginas = {
             url: f'<h1 id="nome">\n<span>{titulo}</span>\n</h1>{dia}<p>Conteúdo privado</p>'.encode()
-            for (url, titulo), dia in zip(obs.GUIAS.values(), datas)
+            for (url, titulo), dia in zip((obs.GUIAS[c["id"]] for c in obs.AMERICAS), datas)
         }
         base = obs.atualizar(None, self.hoje, paginas.__getitem__, obs.AMERICAS)
         self.assertEqual([f["id"] for f in base["fontes"]], ["us", "ca", "ar"])
@@ -190,6 +190,79 @@ class Testes(unittest.TestCase):
         recuperado = obs.atualizar(falha, self.amanha, reforco, obs.AMERICAS, repetir=True)
         self.assertEqual(chamadas, [obs.CA])
         self.assertTrue(all(f["estado"] == "ok" for f in recuperado["fontes"]))
+
+    def guias_globais(self):
+        paginas = {}
+        for config in obs.GLOBAL:
+            pais = config["id"]
+            url, titulo = obs.GUIAS[pais]
+            if pais == "sg":
+                metadados = json.dumps(
+                    {
+                        "@type": "WebPage",
+                        "url": url,
+                        "name": titulo,
+                        "dateModified": "2025-01-06T17:20:01.158Z",
+                    }
+                )
+                revisao = f'<script type="application/ld+json">{metadados}</script>'
+            else:
+                valor = "2025-01-05T10:26:42+02:00" if pais == "za" else "2025-01-07"
+                revisao = f'<meta property="article:modified_time" content="{valor}" />'
+            paginas[url] = (
+                f'<link rel="canonical" href="{url}"/>'
+                f'<h1 class="page-title"><span>{titulo}</span>\n</h1>'
+                f"<footer>Conteúdo privado, 2024-12-31</footer>{revisao}"
+            ).encode()
+        return paginas
+
+    def test_boletim_global_origem_revisao_e_privacidade(self):
+        paginas = self.guias_globais()
+        base = obs.atualizar(None, self.hoje, paginas.__getitem__, obs.GLOBAL)
+        self.assertEqual([f["id"] for f in base["fontes"]], ["za", "sg", "au"])
+        self.assertEqual(
+            [f["avisos"][0]["data"] for f in base["fontes"]],
+            ["2025-01-05", "2025-01-06", "2025-01-07"],
+        )
+        self.assertNotIn("privado", json.dumps(base))
+        self.assertLess(len(json.dumps(base)), 10000)
+        for fonte in base["fontes"]:
+            url = fonte["origem"]
+            html = paginas[url]
+            for errado in (
+                html.replace(url.encode(), b"https://outro.example", 1),
+                html.replace(b"<h1", b"<h2"),
+                html.replace(b"2025-", b"2026-"),
+                html.replace(b"2025-", b"invalido-"),
+            ):
+                with self.assertRaises(ValueError):
+                    obs.guia(fonte["id"], errado, self.hoje)
+            with self.assertRaises(ValueError):
+                obs.ler_fonte(url + "?ref=outro")
+        for errado in (b"WebPage", b"dateModified", b'"url"', b'"name"'):
+            with self.assertRaises(ValueError):
+                obs.guia("sg", paginas[obs.SG].replace(errado, b"outro"), self.hoje)
+
+    def test_boletim_global_tentativa_parcial_e_recuperacao(self):
+        paginas = self.guias_globais()
+        base = obs.atualizar(None, self.hoje, paginas.__getitem__, obs.GLOBAL)
+        for i, nome in enumerate(("África do Sul", "Singapura", "Austrália")):
+            url = base["fontes"][i]["origem"]
+            with redirect_stderr(StringIO()):
+                parcial = obs.atualizar(base, self.amanha, {**paginas, url: b"erro"}.__getitem__, obs.GLOBAL)
+            antiga = base["fontes"][i]
+            self.assertEqual(parcial["fontes"][i], {**antiga, "tentativa": self.amanha.isoformat(), "estado": "falha"})
+            self.assertIn(nome, obs.sem_cobertura(parcial["fontes"], self.amanha))
+            chamadas = []
+
+            def reforco(origem, chamadas=chamadas):
+                chamadas.append(origem)
+                return paginas[origem]
+
+            recuperado = obs.atualizar(parcial, self.amanha, reforco, obs.GLOBAL, repetir=True)
+            self.assertEqual(chamadas, [url])
+            self.assertTrue(all(f["estado"] == "ok" for f in recuperado["fontes"]))
+            self.assertNotIn(nome, obs.sem_cobertura(recuperado["fontes"], self.amanha))
 
     def test_segunda_rede_so_tenta_incibe_se_pendente(self):
         def falha(url):
@@ -236,7 +309,7 @@ class Testes(unittest.TestCase):
         with redirect_stderr(StringIO()):
             nova = obs.atualizar(base, self.amanha, sem_incibe, obs.EUROPA)
         fontes = nova["fontes"] + [
-            dict(id=c["id"], estado="ok", atualizado=self.amanha.isoformat()) for c in obs.AMERICAS
+            {"id": c["id"], "estado": "ok", "atualizado": self.amanha.isoformat()} for c in obs.AMERICAS + obs.GLOBAL
         ]
         self.assertEqual(fontes[0]["estado"], "falha")
         self.assertEqual(fontes[0]["atualizado"], self.hoje.isoformat())

@@ -1,0 +1,44 @@
+{
+  "id": "./",
+  "name": "360X Global Protection",
+  "short_name": "360X Protect",
+  "lang": "en",
+  "description": "Check a payment request, make a family recovery plan and practice responding to fake voices and videos. Free tools with offline access.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#091e29",
+  "theme_color": "#091e29",
+  "categories": [
+    "education",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/realmetaverso/protecao/global/escudo-192.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/realmetaverso/protecao/global/escudo-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Before paying",
+      "url": "./#decisao"
+    },
+    {
+      "name": "Family vault",
+      "url": "./#cofre"
+    },
+    {
+      "name": "Laboratory",
+      "url": "./#laboratorio"
+    }
+  ]
+}

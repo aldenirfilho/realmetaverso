@@ -1,0 +1,53 @@
+{
+  "versao": 1,
+  "fontes": [
+    {
+      "id": "za",
+      "fonte": "SAnews",
+      "idioma": "en",
+      "origem": "https://www.sanews.gov.za/south-africa/be-vigilant-against-cybercrime-festive-season",
+      "tentativa": "2027-01-01",
+      "atualizado": "2027-01-01",
+      "estado": "ok",
+      "avisos": [
+        {
+          "titulo": "Be vigilant against cybercrime this festive season",
+          "url": "https://www.sanews.gov.za/south-africa/be-vigilant-against-cybercrime-festive-season",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "sg",
+      "fonte": "CSA",
+      "idioma": "en",
+      "origem": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2024-006/",
+      "tentativa": "2027-01-01",
+      "atualizado": "2027-01-01",
+      "estado": "ok",
+      "avisos": [
+        {
+          "titulo": "Advisory on Detecting and Responding to Deepfake Scams",
+          "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2024-006/",
+          "data": "2026-07-30"
+        }
+      ]
+    },
+    {
+      "id": "au",
+      "fonte": "NSW Government",
+      "idioma": "en",
+      "origem": "https://www.nsw.gov.au/education-and-training/digital-citizenship/online-safety/scams",
+      "tentativa": "2027-01-01",
+      "atualizado": "2027-01-01",
+      "estado": "ok",
+      "avisos": [
+        {
+          "titulo": "Spotting and avoiding scams",
+          "url": "https://www.nsw.gov.au/education-and-training/digital-citizenship/online-safety/scams",
+          "data": "2026-10-01"
+        }
+      ]
+    }
+  ]
+}

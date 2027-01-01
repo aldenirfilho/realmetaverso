@@ -1536,5 +1536,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-protecao-global",
+    "nome": "Guardião da recuperação familiar",
+    "fonte": "protecao/global/",
+    "missao": "Testar se uma família consegue reconhecer a pressão e encontrar seu plano de recuperação durante uma queda de internet.",
+    "pergunta": "Como confirmar um pedido de dinheiro por outro canal quando a voz parece familiar?",
+    "acao": "Use um pedido fictício. Pratique a confirmação independente e abra uma ficha de teste sem conexão. Compare os passos com a resposta a uma perda em curso.",
+    "indicador": "Quantas das três tarefas foram concluídas sem repassar dados de acesso ou adiar a resposta urgente?",
+    "limite": "Use apenas dados inventados. Nunca solicite arquivos do cofre, frases, códigos ou pagamentos. Encerre o exercício em caso de risco real.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
