@@ -16,6 +16,12 @@
 
 Edição inicial em árabe padrão moderno (RTL): portal de introdução, guia de leitura, catálogo de projetos, acervo filosófico traduzido com fontes e radar de tendências do Google 2026. Os originais em português permanecem como referência; páginas vinculadas sem edição árabe são identificadas. O radar diferencia crescimento nas buscas de volume absoluto e não promete atualização automática.
 
+## WIKI 360X · Enciclopédia autoral / Authorial encyclopedia
+
+[WIKI 360X (Português)](https://aldenirfilho.github.io/realmetaverso/wiki/) · [English](https://aldenirfilho.github.io/realmetaverso/en/wiki/) · [AldenirMed89](https://aldenirfilho.github.io/aldenirmed89/) · [NEXUS 360X](https://aldenirfilho.github.io/NEXUS-360-X-IA/)
+
+Catálogo de fontes primárias, documentação dos projetos, idiomas e critérios para avaliação independente. Não é a Wikipédia nem comprovação de notoriedade enciclopédica. / Primary-source catalog, project documentation, languages and criteria for independent evaluation. Not Wikipedia or evidence of encyclopedic notability.
+
 ## 📖 Entre no universo / Enter the universe
 
 | | Português | English |
