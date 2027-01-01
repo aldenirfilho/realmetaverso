@@ -2,7 +2,7 @@
 
 O resultado comprova acessibilidade HTTP no momento da coleta, não presença
 no índice nem posição em buscadores. Não lê Search Console, dados pessoais,
-credenciais ou conteúdo das páginas; somente o sitemap é analisado.
+credenciais ou conteúdo das páginas; somente os sitemaps são analisados.
 """
 
 from __future__ import annotations
@@ -20,36 +20,56 @@ from urllib.parse import urljoin, urlsplit
 
 ORIGIN = "https://aldenirfilho.github.io"
 REALMETAVERSO = f"{ORIGIN}/realmetaverso/"
+ALDENIRMED89 = f"{ORIGIN}/aldenirmed89/"
 SITEMAP_URL = f"{REALMETAVERSO}sitemap.xml"
-PUBLIC_URLS = tuple(
-    f"{REALMETAVERSO}{path}"
-    for path in (
-        "",
-        "ecossistema/",
-        "en/ecossistema/",
-        "global-360x/",
-        "en/global-360x/",
-        "zh/global-360x/",
-        "codice/",
-        "nexus-360x/",
-        "paradoxos/",
-        "cinema-360x/",
-        "radar-360x/",
-        "plano-d/",
-        "dignitas-360x/",
-        "libertas-360x/",
-        "preservacao-360x/",
-        "honra-acima-do-poder/",
-        "resgate-360x/",
+ALDENIRMED_SITEMAP_URL = f"{ALDENIRMED89}sitemap.xml"
+SITEMAPS = {
+    "realmetaverso": (SITEMAP_URL, REALMETAVERSO),
+    "aldenirmed89": (ALDENIRMED_SITEMAP_URL, ALDENIRMED89),
+}
+WIKI_PREFIXES = ("", "en/", "ar/", "zh/", "es/", "fr/")
+WIKI_URLS_BY_PORTAL = {
+    "realmetaverso": tuple(f"{REALMETAVERSO}{prefix}wiki/" for prefix in WIKI_PREFIXES),
+    "aldenirmed89": tuple(f"{ALDENIRMED89}ecossistema/wiki-360x/{prefix}" for prefix in WIKI_PREFIXES),
+}
+WIKI_URLS = tuple(url for urls in WIKI_URLS_BY_PORTAL.values() for url in urls)
+PUBLIC_URLS = (
+    tuple(
+        f"{REALMETAVERSO}{path}"
+        for path in (
+            "",
+            "ecossistema/",
+            "en/ecossistema/",
+            "global-360x/",
+            "en/global-360x/",
+            "zh/global-360x/",
+            "codice/",
+            "nexus-360x/",
+            "paradoxos/",
+            "cinema-360x/",
+            "radar-360x/",
+            "plano-d/",
+            "dignitas-360x/",
+            "libertas-360x/",
+            "preservacao-360x/",
+            "honra-acima-do-poder/",
+            "resgate-360x/",
+            "farol-360x/",
+            "en/farol-360x/",
+            "ar/ecossistema/",
+        )
     )
-) + tuple(
-    f"{ORIGIN}/{path}"
-    for path in (
-        "projeto-360x-mundo/",
-        "NEXUS-360-X-IA/",
-        "PARADOXOS-INEXORAVEIS/",
-        "escolhidos-360x/",
+    + tuple(
+        f"{ORIGIN}/{path}"
+        for path in (
+            "projeto-360x-mundo/",
+            "NEXUS-360-X-IA/",
+            "PARADOXOS-INEXORAVEIS/",
+            "escolhidos-360x/",
+            "aldenirmed89/",
+        )
     )
+    + WIKI_URLS
 )
 
 TIMEOUT_SECONDS = 10
@@ -165,8 +185,10 @@ def audit_url(url):
     return result
 
 
-def count_sitemap(body):
-    """Conta URLs únicas do projeto; recusa XML inválido ou escopo incorreto."""
+def parse_sitemap(body, scope=REALMETAVERSO):
+    """Retorna URLs únicas de um escopo público aprovado; recusa XML inválido."""
+    if scope not in {REALMETAVERSO, ALDENIRMED89}:
+        raise ValueError("unapproved_sitemap_scope")
     if not isinstance(body, bytes) or len(body) > MAX_XML_BYTES:
         raise ValueError("response_too_large")
     # A origem é pública, não confiável. Bloqueia DTD/entidades antes do parser.
@@ -193,7 +215,7 @@ def count_sitemap(body):
         except ValueError as exc:
             raise ValueError("invalid_sitemap_url") from exc
         if (
-            not location.startswith(REALMETAVERSO)
+            not location.startswith(scope)
             or parts.scheme != "https"
             or parts.netloc != "aldenirfilho.github.io"
             or parts.query
@@ -204,28 +226,67 @@ def count_sitemap(body):
         if location in found:
             raise ValueError("duplicate_sitemap_url")
         found.add(location)
-    return len(found)
+    return found
+
+
+def count_sitemap(body, scope=REALMETAVERSO):
+    """Conta URLs canônicas do escopo (compatibilidade com a primeira edição)."""
+    return len(parse_sitemap(body, scope))
+
+
+def audit_scoped_sitemap(url, scope):
+    if (url, scope) not in SITEMAPS.values():
+        return {"url": url, "count": None, "ok": False, "error": "unapproved_sitemap_scope"}, None
+    result, body = fetch(url, (url,), read_body=True)
+    if not result["ok"]:
+        return {"url": url, "count": None, "ok": False, "error": result["error"]}, None
+    try:
+        locations = parse_sitemap(body, scope)
+    except ValueError as exc:
+        return {"url": url, "count": None, "ok": False, "error": str(exc)}, None
+    return {"url": url, "count": len(locations), "ok": True, "error": None}, locations
 
 
 def audit_sitemap():
-    result, body = fetch(SITEMAP_URL, (SITEMAP_URL,), read_body=True)
-    if not result["ok"]:
-        return {"url": SITEMAP_URL, "count": None, "ok": False, "error": result["error"]}
-    try:
-        count = count_sitemap(body)
-    except ValueError as exc:
-        return {"url": SITEMAP_URL, "count": None, "ok": False, "error": str(exc)}
-    return {"url": SITEMAP_URL, "count": count, "ok": True, "error": None}
+    """A primeira chave de relatório continua representando o Realmetaverso."""
+    return audit_scoped_sitemap(SITEMAP_URL, REALMETAVERSO)[0]
 
 
 def perform_audit():
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         checks = list(pool.map(audit_url, PUBLIC_URLS))
-    sitemap = audit_sitemap()
+    realmetaverso, rm_locations = audit_scoped_sitemap(SITEMAP_URL, REALMETAVERSO)
+    aldenirmed89, am_locations = audit_scoped_sitemap(ALDENIRMED_SITEMAP_URL, ALDENIRMED89)
+    wiki_checks = [check for check in checks if check["url"] in WIKI_URLS]
+    locations_by_portal = {"realmetaverso": rm_locations, "aldenirmed89": am_locations}
+    wiki_by_portal = {}
+    for name, urls in WIKI_URLS_BY_PORTAL.items():
+        portal_checks = [check for check in wiki_checks if check["url"] in urls]
+        locations = locations_by_portal[name]
+        wiki_by_portal[name] = {
+            "expected_routes": len(urls),
+            "checked_routes": len(portal_checks),
+            "reachable_routes": sum(check["ok"] for check in portal_checks),
+            "sitemap_listed_routes": None if locations is None else sum(url in locations for url in urls),
+        }
+    sitemap_counts = [portal["sitemap_listed_routes"] for portal in wiki_by_portal.values()]
     return {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "checks": checks,
-        "sitemap": sitemap,
+        "sitemap": realmetaverso,  # Compatibilidade com os retratos anteriores.
+        "sitemaps": {"realmetaverso": realmetaverso, "aldenirmed89": aldenirmed89},
+        "wiki": {
+            "expected_routes": len(WIKI_URLS),
+            "checked_routes": len(wiki_checks),
+            "reachable_routes": sum(check["ok"] for check in wiki_checks),
+            "sitemap_listed_routes": None if None in sitemap_counts else sum(sitemap_counts),
+            "by_portal": wiki_by_portal,
+        },
+        "indexation": {
+            name: {"status": "not_checked", "indexed_urls": None, "impressions": None, "clicks": None}
+            for name in SITEMAPS
+        },
+        "independent_coverage": {name: {"status": "not_checked", "qualifying_sources": None} for name in SITEMAPS},
     }
 
 
@@ -242,7 +303,9 @@ def main(argv=None):
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     result_count = sum(check["ok"] for check in report["checks"])
     print(f"Coleta: {result_count}/{len(report['checks'])} endereços com resposta HTTP 2xx.")
-    print(f"Sitemap: {report['sitemap']['count'] if report['sitemap']['ok'] else 'não confirmado'} URLs.")
+    for name, sitemap in report.get("sitemaps", {"realmetaverso": report["sitemap"]}).items():
+        count = sitemap["count"] if sitemap["ok"] else "não confirmado"
+        print(f"Sitemap {name}: {count} URLs.")
     print(f"Relatório: {args.output}. Acessibilidade HTTP não equivale a indexação.")
     # Uma falha de link é um resultado válido de monitoramento, não uma
     # falha da execução: o workflow deve preservar o artefato de auditoria.

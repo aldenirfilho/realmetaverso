@@ -68,10 +68,22 @@
     $("portals-value").textContent = `${reviewed}/${rows.length}`;
     $("accessible-value").textContent = String(accessible);
     $("problem-value").textContent = String(problems);
-    const sitemap = report.sitemap;
-    if (sitemap && sitemap.ok === true && Number.isInteger(sitemap.count) && sitemap.count >= 0) {
-      $("sitemap-value").textContent = String(sitemap.count);
-    }
+    const validMap = (item) => item && item.ok === true && Number.isInteger(item.count) && item.count >= 0;
+    const sitemap = report.sitemaps?.realmetaverso || report.sitemap;
+    const medicalSitemap = report.sitemaps?.aldenirmed89;
+    $("sitemap-value").textContent = validMap(sitemap) ? String(sitemap.count) : "—";
+    $("sitemap-amed-value").textContent = validMap(medicalSitemap) ? String(medicalSitemap.count) : "—";
+    // Legacy snapshots leave newly monitored routes unmeasured, not failed.
+    const wikiRows = rows.filter((row) => row.dataset.wiki === "true");
+    const wikiMeasured = wikiRows.filter((row) => checks.has(row.dataset.url));
+    const wikiReachable = wikiMeasured.filter((row) => checks.get(row.dataset.url).ok);
+    $("wiki-checked-value").textContent = `${wikiMeasured.length}/${wikiRows.length}`;
+    $("wiki-reachable-value").textContent = wikiMeasured.length
+      ? `${wikiReachable.length}/${wikiMeasured.length}` : "—";
+    const wikiListed = report.wiki?.sitemap_listed_routes;
+    const wikiListingConfirmed = validMap(sitemap) && validMap(medicalSitemap) &&
+      Number.isInteger(wikiListed) && wikiListed >= 0 && wikiListed <= wikiRows.length;
+    $("wiki-listed-value").textContent = wikiListingConfirmed ? `${wikiListed}/${wikiRows.length}` : "—";
     const when = Date.parse(report.generated_at);
     const now = Date.now();
     if (!Number.isFinite(when) || when > now + 5 * 60 * 1000) {
@@ -85,9 +97,10 @@
       if (age > 48 * 60 * 60 * 1000) {
         showAuditNote("bad", t(`Snapshot desatualizado · ${auditDate} (Fortaleza). Execute nova auditoria.`,
           `Stale snapshot · ${auditDate} (Fortaleza). Run a new audit.`));
-      } else if (problems > 0 || reviewed !== rows.length || !sitemap || sitemap.ok !== true) {
-        showAuditNote("warning", t(`Última coleta · ${auditDate} (Fortaleza). Há itens para revisar.`,
-          `Last collection · ${auditDate} (Fortaleza). Some items need review.`));
+      } else if (problems > 0 || reviewed !== rows.length || !validMap(sitemap) || !validMap(medicalSitemap) ||
+          !wikiListingConfirmed || wikiListed !== wikiRows.length) {
+        showAuditNote("warning", t(`Última coleta · ${auditDate} (Fortaleza). Há itens sem leitura ou para revisar.`,
+          `Last collection · ${auditDate} (Fortaleza). Some items need review or are not measured.`));
       } else {
         showAuditNote("good", t(`Última coleta · ${auditDate} (Fortaleza). Sem falhas HTTP nesta amostra.`,
           `Last collection · ${auditDate} (Fortaleza). No HTTP failures in this sample.`));

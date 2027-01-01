@@ -6,7 +6,13 @@ const test=require('node:test');
 const js=readFileSync('farol-360x/farol.js','utf8');
 const actual=JSON.parse(readFileSync('farol-360x/dados/auditoria.json','utf8'));
 // A snapshot may legitimately contain failures; functional tests use a deterministic fixture.
-const snapshot={generated_at:new Date().toISOString(),checks:actual.checks.map(({url})=>({url,status:200,ok:true,final_url:url,error:null})),sitemap:{url:actual.sitemap.url,count:167,ok:true,error:null}};
+const html=readFileSync('farol-360x/index.html','utf8');
+const listedRows=[...html.matchAll(/<li class="portal" data-url="([^"]+)"[^>]*>/g)]
+  .map(match=>({url:match[1],wiki:match[0].includes('data-wiki="true"')}));
+const snapshot={generated_at:new Date().toISOString(),checks:listedRows.map(({url})=>({url,status:200,ok:true,final_url:url,error:null})),sitemap:{url:actual.sitemap.url,count:167,ok:true,error:null},
+  sitemaps:{realmetaverso:{url:actual.sitemap.url,count:167,ok:true,error:null},
+    aldenirmed89:{url:'https://aldenirfilho.github.io/aldenirmed89/sitemap.xml',count:81,ok:true,error:null}},
+  wiki:{sitemap_listed_routes:12}};
 
 function element(overrides={}){
   return Object.assign({textContent:'',value:'',hidden:false,checked:false,dataset:{},title:'',
@@ -16,11 +22,11 @@ function element(overrides={}){
 async function mount({lang='pt-BR',report=snapshot,fail=false,store={}}={}){
   const ids=Object.fromEntries(['portal-search','portal-status','result-count','empty-result',
     'directory-controls','audit-note','audit-message','portals-value','accessible-value','problem-value',
-    'sitemap-value','check-progress','check-label','reset-checklist'].map(id=>[id,element()]));
+    'sitemap-value','sitemap-amed-value','wiki-checked-value','wiki-reachable-value','wiki-listed-value','check-progress','check-label','reset-checklist'].map(id=>[id,element()]));
   ids['portal-status'].value='all';
-  const rows=snapshot.checks.map(item=>{
+  const rows=listedRows.map(item=>{
     const status=element(),detail=element();
-    return element({dataset:{url:item.url,search:item.url,status:'unknown'},
+    return element({dataset:{url:item.url,search:item.url,status:'unknown',wiki:String(item.wiki)},
       querySelector(selector){return selector==='.status'?status:detail;},status,detail});
   });
   const checks=Array.from({length:6},(_,i)=>element({value:String(i)}));
@@ -39,6 +45,10 @@ test('audit is read from the verified snapshot and filtering works in both langu
     assert.equal(ids['portals-value'].textContent,String(snapshot.checks.length)+"/"+String(snapshot.checks.length));
     assert.equal(ids['accessible-value'].textContent,String(snapshot.checks.length));
     assert.equal(ids['sitemap-value'].textContent,String(snapshot.sitemap.count));
+    assert.equal(ids['sitemap-amed-value'].textContent,'81');
+    assert.equal(ids['wiki-checked-value'].textContent,'12/12');
+    assert.equal(ids['wiki-reachable-value'].textContent,'12/12');
+    assert.equal(ids['wiki-listed-value'].textContent,'12/12');
     ids['portal-search'].value='NEXUS';ids['portal-search'].send('input');
     assert.ok(rows.filter(r=>!r.hidden).length>=2);
     assert.ok(rows.filter(r=>!r.hidden).length<snapshot.checks.length);
@@ -71,4 +81,23 @@ test('stale or partially failed audit warns rather than claiming current success
   assert.equal(ids['audit-note'].dataset.kind,'bad');
   assert.equal(ids['problem-value'].textContent,'1');
   assert.equal(rows[0].dataset.status,'bad');
+});
+
+test('legacy report preserves historical results without counting new routes as failures',async()=>{
+  const old={...actual,generated_at:new Date().toISOString()};
+  const {ids,rows}=await mount({report:old});
+  assert.equal(ids['audit-note'].dataset.kind,'warning');
+  assert.equal(ids['sitemap-amed-value'].textContent,'—');
+  assert.equal(ids['wiki-checked-value'].textContent,'0/12');
+  assert.equal(ids['wiki-reachable-value'].textContent,'—');
+  assert.equal(ids['wiki-listed-value'].textContent,'—');
+  assert.ok(rows.filter(row=>row.dataset.wiki==='true').every(row=>row.dataset.status==='unknown'));
+});
+test('one failed sitemap keeps aggregate Wiki XML membership unconfirmed',async()=>{
+  const report=structuredClone(snapshot);
+  report.sitemaps.aldenirmed89={url:report.sitemaps.aldenirmed89.url,count:null,ok:false,error:'timeout'};
+  const {ids}=await mount({report});
+  assert.equal(ids['audit-note'].dataset.kind,'warning');
+  assert.equal(ids['sitemap-amed-value'].textContent,'—');
+  assert.equal(ids['wiki-listed-value'].textContent,'—');
 });

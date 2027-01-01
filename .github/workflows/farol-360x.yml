@@ -33,7 +33,11 @@ jobs:
           node-version: 22
       - name: Testar interface sem rede
         run: node --test tests/farol-360x.test.cjs
-      - name: Auditar endereços públicos e sitemap
+      - name: Testar os sitemaps e a coleta sem rede
+        run: |
+          python -m pip install pytest
+          python -m pytest -q tests/test_farol_auditoria.py
+      - name: Auditar endereços públicos e os dois sitemaps
         if: github.event_name != 'pull_request'
         run: python scripts/farol_auditoria.py --output "$RUNNER_TEMP/farol-auditoria.json"
       - name: Preservar relatório
