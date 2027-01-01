@@ -11,6 +11,7 @@ on:
       - "scripts/teste_internacional.py"
       - "protecao/internacional.json"
       - "protecao/americas.json"
+      - "protecao/global.json"
 
 permissions:
   contents: read
@@ -31,9 +32,11 @@ jobs:
     outputs:
       internacional: ${{ steps.dados.outputs.internacional }}
       americas: ${{ steps.dados.outputs.americas }}
+      global: ${{ steps.dados.outputs.global }}
       pendencias: ${{ steps.dados.outputs.pendencias }}
       sha_internacional: ${{ steps.anterior.outputs.sha_internacional }}
       sha_americas: ${{ steps.anterior.outputs.sha_americas }}
+      sha_global: ${{ steps.anterior.outputs.sha_global }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -44,7 +47,8 @@ jobs:
             /scripts/teste_internacional.py
             /protecao/internacional.json
             /protecao/americas.json
-      - name: Testar as regras e as duas cópias de contingência
+            /protecao/global.json
+      - name: Testar as regras e as três cópias de contingência
         run: |
           python3 -B scripts/teste_internacional.py
           python3 -B scripts/internacional_360x.py --validar
@@ -58,9 +62,9 @@ jobs:
           gh api "$api?ref=$RAMO" --jq '.[].name' > "$RUNNER_TEMP/lista"
           # Migração da edição original de duas fontes. Só acrescenta a referência versionada.
           jq -c '.fontes[2]' protecao/internacional.json > "$RUNNER_TEMP/bde.json"
-          for n in internacional americas; do
-            # Primeira publicação das Américas parte do arquivo versionado na main.
-            if [[ "$n" == americas ]] && ! grep -Fxq 'americas.json' "$RUNNER_TEMP/lista"; then
+          for n in internacional americas global; do
+            # O primeiro envio de um boletim novo parte da cópia validada na main.
+            if [[ "$n" != internacional ]] && ! grep -Fxq "$n.json" "$RUNNER_TEMP/lista"; then
               continue
             fi
             gh api "$api/$n.json?ref=$RAMO" > "$RUNNER_TEMP/dados.json"
@@ -72,7 +76,7 @@ jobs:
             fi
             echo "sha_$n=$(jq -r .sha "$RUNNER_TEMP/dados.json")" >> "$GITHUB_OUTPUT"
           done
-      - name: Consultar seis fontes em cinco países sem credenciais
+      - name: Consultar nove fontes em oito países sem credenciais
         id: dados
         env:
           COLETA_RAPIDA: "1"
@@ -80,7 +84,7 @@ jobs:
           set -euo pipefail
           python3 -B scripts/internacional_360x.py --validar
           python3 -B scripts/internacional_360x.py
-          for n in internacional americas; do
+          for n in internacional americas global; do
             echo "$n=$(jq -c . "protecao/$n.json")" >> "$GITHUB_OUTPUT"
           done
           if python3 -B scripts/internacional_360x.py --validar --exigir-sucesso; then
@@ -98,6 +102,7 @@ jobs:
     outputs:
       internacional: ${{ steps.retry.outputs.internacional }}
       americas: ${{ steps.retry.outputs.americas }}
+      global: ${{ steps.retry.outputs.global }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -107,17 +112,20 @@ jobs:
             /scripts/internacional_360x.py
             /protecao/internacional.json
             /protecao/americas.json
+            /protecao/global.json
       - name: Reconsultar apenas as fontes pendentes
         id: retry
         env:
           EUROPA: ${{ needs.coleta.outputs.internacional }}
           AMERICAS: ${{ needs.coleta.outputs.americas }}
+          GLOBAL: ${{ needs.coleta.outputs.global }}
         run: |
           set -euo pipefail
           printf '%s\n' "$EUROPA" > protecao/internacional.json
           printf '%s\n' "$AMERICAS" > protecao/americas.json
+          printf '%s\n' "$GLOBAL" > protecao/global.json
           python3 -B scripts/internacional_360x.py --repetir-falhas
-          for n in internacional americas; do
+          for n in internacional americas global; do
             echo "$n=$(jq -c . "protecao/$n.json")" >> "$GITHUB_OUTPUT"
           done
           # Em PR, a execução manual termina aqui. Em produção, comunicar as
@@ -145,25 +153,30 @@ jobs:
             /scripts/internacional_360x.py
             /protecao/internacional.json
             /protecao/americas.json
+            /protecao/global.json
       - name: Conferir os dados sem acessar os portais
         env:
           EUROPA: ${{ needs.reforco.outputs.internacional || needs.coleta.outputs.internacional }}
           AMERICAS: ${{ needs.reforco.outputs.americas || needs.coleta.outputs.americas }}
+          GLOBAL: ${{ needs.reforco.outputs.global || needs.coleta.outputs.global }}
         run: |
           set -euo pipefail
           printf '%s\n' "$EUROPA" | jq -e . > protecao/internacional.json
           printf '%s\n' "$AMERICAS" | jq -e . > protecao/americas.json
+          printf '%s\n' "$GLOBAL" | jq -e . > protecao/global.json
           python3 -B scripts/internacional_360x.py --validar
       - name: Publicar no ramo exclusivo e indicar falhas remanescentes
         env:
           GH_TOKEN: ${{ github.token }}
           SHA_EUROPA: ${{ needs.coleta.outputs.sha_internacional }}
           SHA_AMERICAS: ${{ needs.coleta.outputs.sha_americas }}
+          SHA_GLOBAL: ${{ needs.coleta.outputs.sha_global }}
         run: |
           set -euo pipefail
-          for n in internacional americas; do
+          for n in internacional americas global; do
             sha="$SHA_EUROPA"
             if [[ "$n" == americas ]]; then sha="$SHA_AMERICAS"; fi
+            if [[ "$n" == global ]]; then sha="$SHA_GLOBAL"; fi
             arquivo="protecao/$n.json"
             if [[ "$sha" == "$(git hash-object "$arquivo")" ]]; then continue; fi
             extra=()
