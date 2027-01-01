@@ -1,0 +1,36 @@
+.opening{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:5%;padding-block:clamp(28px,5vw,64px)}
+.film{min-width:0}
+video{display:block;aspect-ratio:16/9;width:100%;height:auto;background:#061722;border:1px solid var(--line);border-radius:14px}
+video::cue{color:#fff;background:#061722}
+.filmhead{padding:.9rem 0 .65rem;gap:.25rem .85rem}
+.filmhead h3{margin:0;font-size:clamp(1.3rem,2.15vw,1.72rem)}
+.film .number{font-size:1.12rem;margin-right:.35rem;display:inline}
+.film .actions{gap:.44rem 1.05rem}
+.film details{font-size:1rem}
+.film details p{padding-left:0}
+.film details strong{color:var(--text)}
+.film details p+p{margin:0}
+.film details[open] div{max-height:22rem;overflow:auto;padding:.45rem .9rem .4rem 0}
+.pair:has(.film){gap:2rem}
+blockquote{color:var(--mint);font:1.72rem/1.24 Georgia,serif;margin:1.25rem 0}
+#scenario{margin:1rem 0;line-height:1.23}
+#choices{display:grid;gap:.75rem;margin:1rem 0}
+#choices button{text-align:left;justify-content:flex-start;padding:.9rem;line-height:1.33}
+#progress{width:100%;margin-top:1.6rem}
+#etica label,#arca label:not(.row),#arca button,#arca .small{margin-top:1rem}
+#etica #opinion-msg:not(:empty),#match:not(:empty){margin-top:1rem}
+#arca .box h3,.feed-actions,#refresh-result{margin-bottom:1rem}
+#arca .row+label{margin:0}
+ul.bulletins{list-style:none;padding:0;margin-top:1.15rem}
+.bulletins li{border-top:1px solid var(--line);padding-block:.85rem}
+.bulletins li:last-child{padding-bottom:0}
+.bulletins small{display:block;color:var(--muted);font-size:.93rem}
+footer .bar{margin-bottom:1.25rem}
+@media(max-width:800px){.opening{grid-template-columns:minmax(0,1fr);gap:2rem}.opening .film{margin:auto;width:min(100%,540px)}.pair:has(.film){grid-template-columns:minmax(0,1fr)}.lead{margin:auto;width:min(100%,540px)}}
+@media print{.film details[open] div{max-height:none}video{display:none}}
+
+.player{position:relative}
+.play{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:14px;display:flex;align-items:flex-end;justify-content:flex-start;background:linear-gradient(transparent 73%,#071825 74%);color:#89efd3;font-size:clamp(.9rem,1.55vw,1.22rem);padding:0 5% 3.5%}
+button.play:hover:not(:disabled){color:#ffe2a7;background:linear-gradient(transparent 73%,#122e3b 74%)}
+.play::after{content:' ';height:1px;background:currentColor;flex:1;align-self:flex-end;margin:0 0 .57em .5rem;opacity:.55}
+@media(max-width:420px){.play{padding-bottom:3.3%}}

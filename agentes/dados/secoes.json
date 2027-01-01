@@ -1436,5 +1436,19 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-oficinas-protecao",
+    "nome": "Guardião da decisão independente",
+    "fonte": "protecao/oficinas/",
+    "missao": "Verificar se a pressão de uma mensagem impediu a confirmação por um canal independente.",
+    "pergunta": "O que muda se o contato usado para conferir o pedido veio de quem pediu o dinheiro?",
+    "acao": "Compare dois cenários fictícios com o mesmo pedido urgente. Em um deles a confirmação usa o número do remetente. No outro, um contato conhecido da agenda. Peça a cada participante que justifique a escolha e treine uma recusa.",
+    "indicador": "Entre os participantes voluntários que tentaram o exercício, quantos escolheram uma fonte independente e explicaram por quê?",
+    "limite": "Use apenas simulações. Não envie dinheiro ou dados reais e não avalie a dignidade de quem errou. Interrompa se surgir risco concreto.",
+    "volumes": [
+      3,
+      4
+    ]
   }
 ]
