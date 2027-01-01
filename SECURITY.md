@@ -4,7 +4,7 @@ ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X
 
 ## Golpe ou falsificação
 
-Abra um registro pelo modelo [Falsificação ou golpe em nome do 360X](https://github.com/aldenirfilho/realmetaverso/issues/new?template=falsificacao.yml). O registro é público: não inclua dados pessoais. As orientações para quem já pagou estão na [ÉGIDE 360X](https://aldenirfilho.github.io/realmetaverso/egide-360x/#socorro).
+Abra um registro pelo modelo [Falsificação ou golpe em nome do 360X](https://github.com/aldenirfilho/realmetaverso/issues/new?template=falsificacao.yml). O registro é público: não inclua dados pessoais. As orientações para quem já pagou estão na [ÉGIDE 360X](https://aldenirfilho.github.io/realmetaverso/egide/#socorro).
 
 ## Falha no site ou dado pessoal exposto
 

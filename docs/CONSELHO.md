@@ -16,7 +16,7 @@ O site calcula proporções, com diferença em pontos percentuais. Ele não esti
 
 ## O que está disponível
 
-A [ÉGIDE 360X](https://aldenirfilho.github.io/realmetaverso/egide/) contém dez perfis de revisão em português. A [rotina](EGIDE.md) lê somente metadados de fontes institucionais. Os perfis TOML não recebem dados da internet nem executam o agendamento.
+A [ÉGIDE 360X](https://aldenirfilho.github.io/realmetaverso/egide/conselho/#revisores) contém dez perfis de revisão em português. A [rotina](EGIDE.md) lê somente metadados de fontes institucionais. Os perfis TOML não recebem dados da internet nem executam o agendamento.
 
 Na [Praça Brasil 360X](https://aldenirfilho.github.io/realmetaverso/nexus-360x/praca-brasil/), a [Mediadora da assembleia do bairro](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-praca-brasil) convida a ouvir quem não participou. O [Revisor das contas do Brasil](https://aldenirfilho.github.io/realmetaverso/agentes/#sec-contas-brasil) confere períodos, unidades e transferências no [painel 2006–2025](https://aldenirfilho.github.io/realmetaverso/nexus-360x/praca-brasil/brasil.html#painel).
 

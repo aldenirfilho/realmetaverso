@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         **Este registro é público.** Não escreva CPF, telefone, dado bancário, senha nem nome de suspeito.
-        Se você já pagou, fale primeiro com o seu banco: https://aldenirfilho.github.io/realmetaverso/egide-360x/#socorro
+        Se você já pagou, fale primeiro com o seu banco: https://aldenirfilho.github.io/realmetaverso/egide/#socorro
   - type: dropdown
     id: tipo
     attributes:

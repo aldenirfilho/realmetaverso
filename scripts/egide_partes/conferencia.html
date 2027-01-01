@@ -1,0 +1,55 @@
+<section class="selector" aria-label="Exercícios">
+<label for="case">Escolha uma rodada
+<select id="case">
+<option value="0">01 · Mesma competência</option>
+<option value="1">02 · Pagamento de outro mês</option>
+<option value="2">03 · Falta um comprovante</option>
+<option value="3">04 · Saldo divergente</option>
+</select></label>
+<div><div class="kicker">Dados inteiramente fictícios</div><p id="context"></p></div>
+</section>
+<section class="panel" aria-labelledby="records">
+<div class="kicker">01 / Classificar</div>
+<h2 id="records">Leia cada documento pela sua função</h2>
+<p class="note">O lote de venda e a conta de movimentação estão vinculados apenas neste exercício. O bloqueio pertence a outro conjunto. A ordem das linhas serve à leitura e não define uma sequência jurídica.</p>
+<div id="ledger"></div>
+<p class="note">Os números entre colchetes indicam referências para as categorias. Os valores e quantidades foram inventados exclusivamente para esta oficina.</p>
+</section>
+<section class="panel" aria-labelledby="calc">
+<div class="kicker">02 / Conciliar o caixa</div>
+<h2 id="calc">Reconstitua o fechamento</h2>
+<p>Considere apenas os movimentos da mesma conta no mês A. O exercício pressupõe que a entrada e o pagamento são os únicos tipos de movimento e que não há tarifas ou estornos.</p>
+<div class="balance" id="balance"></div>
+<fieldset><legend>Qual saldo final os documentos permitem calcular?</legend>
+<div class="answers" id="choices"></div></fieldset>
+<div id="feedback" aria-live="polite"></div>
+<div id="result" class="box" hidden>
+<h2 id="verdict"></h2><div id="formula"></div>
+<p id="check"></p><p id="delivery"></p>
+</div>
+</section>
+<div class="acoes">
+<button type="button" id="show" class="btn forte">Ver resolução</button>
+<button type="button" id="paper" class="btn">Imprimir ficha da rodada</button>
+<button type="button" id="new" class="btn">Recomeçar</button>
+</div>
+<p class="note">A ficha impressa deixa o cálculo em aberto. A resolução fica na tela. Nenhuma resposta é gravada, enviada ou usada para identificar alguém.</p>
+<section class="panel" aria-labelledby="limits">
+<div class="kicker">03 / Delimitar a conclusão</div>
+<h2 id="limits">A evidência que falta</h2>
+<p>Uma previsão de arrecadação, uma venda e seu recebimento podem descrever o mesmo conjunto em momentos diferentes. Somá-los duplicaria valores. Um bloqueio também é distinto de uma transferência [1–3].</p>
+<p>A liquidação de uma despesa com fornecimento considera documentos de entrega. Para conferir a quantidade, procure o comprovante de recebimento correspondente e verifique período e unidade [4]. O pagamento sozinho não permite contar os itens recebidos.</p>
+<div class="box"><strong>Se os dados não fecharem</strong><p>Registre a diferença com o sinal correto. Verifique a data, o conjunto de documentos e a unidade. Quando um dado estiver ausente, marque “indeterminado”. A diferença isolada não estabelece irregularidade, autoria ou dano.</p></div>
+</section>
+<section aria-labelledby="sources">
+<h2 id="sources">Fontes institucionais</h2>
+<p class="note">O exercício funciona sem internet. Somente a abertura voluntária destes links exige conexão.</p>
+<ol class="sources">
+<li id="s1"><a rel="noreferrer noopener" href="https://www.gov.br/mj/pt-br/assuntos/noticias/bens-apreendidos-do-crime-tem-potencial-de-gerar-ate-r-795-milhoes-para-financiar-politicas-publicas">Senad · Potencial de arrecadação com alienação de bens</a></li>
+<li id="s2"><a rel="noreferrer noopener" href="https://www.cnj.jus.br/sistemas/Sisbajud/">CNJ · Bloqueio, desbloqueio e transferência de ativos</a></li>
+<li id="s3"><a rel="noreferrer noopener" href="https://www.gov.br/mj/pt-br/assuntos/sua-protecao/politicas-sobre-drogas/subcapas-senad/repasse-de-valores-arrecadados">Senad · Repasse de valores arrecadados</a></li>
+<li id="s4"><a rel="noreferrer noopener" href="https://www.planalto.gov.br/ccivil_03/leis/l4320.htm">Lei nº 4.320/1964 · Arts. 62 a 65, liquidação e pagamento</a></li>
+<li id="s5"><a rel="noreferrer noopener" href="https://portaldatransparencia.gov.br/download-de-dados/despesas">Portal da Transparência · Documentos de despesa e dicionários</a></li>
+<li id="s6"><a rel="noreferrer noopener" href="https://www.gov.br/pncp/pt-br">Portal Nacional de Contratações Públicas · Consulta institucional</a></li>
+</ol>
+</section>

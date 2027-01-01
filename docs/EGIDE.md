@@ -1,8 +1,24 @@
-# ÉGIDE 360X • Observatório de prevenção
+# ÉGIDE 360X
 
-A [página em português](../egide/index.html) reúne alertas institucionais sobre fraudes, cobranças falsas e exploração de pessoas. Inclui [oficina e atlas](../egide/oficina.html), [conferência documental](../egide/conferencia.html) e [laboratório de cenários fictícios](../egide/laboratorio.html). Os links em inglês informam o idioma do material.
+Em 01/01/2027 existiam duas versões, uma do GPT (PR nº 94) e uma do Claude (PR nº 91). O autor pediu a soma das duas. Esta é a única ÉGIDE do site.
 
-## Limites
+| Sala | O que guarda |
+|---|---|
+| [Entrada](../egide/index.html) | mapa do forte, plano de 2027, fontes gerais |
+| [I · Antigolpe](../egide/antigolpe/index.html) | cobrança falsa na UTI, o que fazer depois do golpe, ficha de pausa, conferência de endereço, canais |
+| [II · Regras](../egide/regras/index.html) | quinze artigos com regra verificável, limites, Conselho de Ética |
+| [III · Legado](../egide/legado/index.html) | Arca, ensaios de crise, marcos até 2127, carta da Cápsula |
+| [IV · Conselho das IAs](../egide/conselho/index.html) | cinco etapas, dez revisores, seis modos de trabalhar |
+| [V · Observatório](../egide/observatorio/index.html) | oito fontes oficiais, onde denunciar, dez regras de leitura |
+| [Treino](../egide/treino/index.html) | seis situações, oito mensagens, oficina, cartão, vídeos |
+| [Ameaças](../egide/ameacas/index.html) | quinze ameaças, dez princípios, atlas dos efeitos sociais |
+| [Laboratório](../egide/laboratorio/index.html) | sete exercícios com séries artificiais |
+| [Conferência](../egide/conferencia/index.html) | quatro exercícios com documentos públicos fictícios |
+| [Validade clínica](../egide/validade/index.html) | fila de revisão médica das páginas clínicas |
+
+As páginas saem de `python3 scripts/gerar_egide.py`, com dados em `scripts/egide_base.py` e trechos em `scripts/egide_partes/`. Não edite o HTML à mão. A [edição em inglês](../en/egide/index.html) cabe em uma página; as dez salas ficaram só em português.
+
+## Observatório: limites
 
 O observatório consulta quatro feeds RSS e quatro páginas fixas. O código descarta os textos após selecionar categorias. Armazena contagens, datas, origem por código e disponibilidade técnica. Os números descrevem o material visível em cada fonte na data da leitura. As listas têm extensões e frequências diferentes. Não somar como casos únicos. Um guia fixo pode permanecer inalterado após muitas leituras.
 

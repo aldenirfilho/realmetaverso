@@ -1,0 +1,23 @@
+<div class="controls">
+<label>1 · Escolha um exercício<select id="case"></select></label>
+<label>2 · Leia até<select id="time"></select></label>
+<label>3 · Limiar de revisão<select id="limit"><option>3</option><option selected>5</option><option>8</option><option>12</option></select></label>
+</div>
+<p id="unit" class="note"></p>
+<div id="decision" class="panel" role="status" aria-live="polite"></div>
+<section class="panel" id="measures">
+<div class="stats" id="stats"></div>
+<div class="grid"><div><h3>Taxa mensal por 10 mil</h3><div id="chart"></div><div class="note" id="base"></div></div>
+<div><h3>Composição dos registros</h3><div id="composition"></div><p class="note">A fidelidade quadrática varia de 0 a 1. Quanto mais próxima de 1, mais parecidas são as proporções. Cálculo clássico inspirado em estados quânticos.</p></div></div>
+</section>
+<section class="panel"><div class="tag">Contraprova</div><h2>O que mudaria a leitura?</h2><div class="bar" id="ach"></div><div class="call" id="care"></div></section>
+<details id="agents"><summary>Os 10 agentes e suas respostas</summary><div id="log"></div><p class="note">São funções de software no mesmo programa. Concordância entre elas não equivale a revisão independente. Os perfis TOML do kit são instruções opcionais e não são executados aqui.</p></details>
+<details id="calib"><summary>Experimento · 20 mil séries simuladas</summary><p>Veja quantas séries atingem o limiar pelo menos uma vez em seis meses. Troque o limiar no topo para repetir a comparação com as mesmas simulações.</p><div id="exp"></div><p class="note">Cada linha usa 5.000 séries independentes simuladas, 12 meses de referência e 6 de teste. Exposição constante. A média inicial é estimada em cada série. Semente fixa. A simulação não estima a probabilidade de crime.</p><p class="note">Controle com Poisson de média 10. O segundo modelo dobra a média para 20 no mês 13. O terceiro alterna aleatoriamente entre médias 5 e 15, com chances iguais. O quarto repete o ciclo anual 10 + 4 sen(πj/6), com j iniciando em zero. Atraso médio calculado só entre séries que cruzaram o limiar, contando o mês 13 como 1.</p></details>
+<details id="raw"><summary>Conferir dados e cálculos</summary>
+<p id="defs"></p><div class="scroll" tabindex="0"><table><thead><tr><th>Mês</th><th>E</th><th>A</th><th>B</th><th>Cobertura</th><th>Regra</th><th>Unid.</th><th>Taxa</th><th>CUSUM</th></tr></thead><tbody id="source"></tbody></table></div>
+<p class="note">A + B = c. Cada registro entra uma vez. Taxa = 10.000 × c/E. A referência usa as somas dos 12 primeiros meses. O desvio padrão amostral usa as 12 taxas e divisor 11. As derivadas são diferenças entre meses consecutivos, com passo de um mês.</p>
+<p class="note">No mês 12, S = 0. A partir do mês 13, S = máx(0, S anterior + c × ln 2 − E × proporção de referência). O primeiro S ≥ limiar pede revisão. A curva segue sem reinício. O módulo de composição compara proporções da referência e do mês final com F = (√(pA qA) + √(pB qB))². A distância é √(1 − F). Os dois cálculos não são somados.</p></details>
+<section class="panel"><h3>Passagem para a equipe</h3><h2>Decisão humana em aberto</h2>
+<p>Faça duas leituras independentes. Registre em papel a divergência e o menor passo reversível. Em caso de dúvida sobre privacidade, interrompa. A ficha não recebe dados pessoais.</p>
+<div class="acoes"><button id="print" class="btn forte">Imprimir ficha da rodada</button><button id="reset" class="btn">Recomeçar</button></div>
+<p class="note">Nenhum envio ou gravação automática. Em perigo imediato no Brasil, procure segurança e ligue 190. No exterior, acione o serviço de emergência local. Não aguarde o painel.</p></section>
