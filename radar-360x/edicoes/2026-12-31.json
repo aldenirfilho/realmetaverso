@@ -138,5 +138,14 @@
       "volume": "10 mil+",
       "alta": 1000
     }
-  ]
+  ],
+  "reflexao": {
+    "axioma": "corpus-5",
+    "texto": "Depois do temporal em Porto Alegre, a falta de energia paralisou 25 estações de água e esgoto. No Pará, o governo anunciou recursos para as brigadas de combate ao fogo. O axioma nos convida a olhar para o tempo de quem espera. Para uma família, conta a hora em que a água volta. Para quem enfrenta o fogo, conta ter proteção antes de sair.",
+    "pergunta": "Que prazo podemos acompanhar, junto de quem precisa da ajuda, para saber se ela chegou a tempo?",
+    "notas": [
+      1,
+      10
+    ]
+  }
 }
