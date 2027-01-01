@@ -1200,6 +1200,20 @@
     ]
   },
   {
+    "id": "sec-vinculos-360x",
+    "nome": "Revisão ética dos vínculos",
+    "fonte": "vinculos-360x/",
+    "missao": "Verificar se os materiais educativos preservam dignidade, consentimento, autonomia e segurança nas relações.",
+    "pergunta": "O texto preserva a liberdade de discordar, recusar e terminar sem pressão?",
+    "acao": "Leia um caso fictício à luz dos princípios de consentimento, reciprocidade e privacidade; confirme as orientações de segurança nas fontes oficiais.",
+    "indicador": "Registre quais dos princípios estão explicitamente presentes e quais precisam de revisão.",
+    "limite": "Não diagnostique pessoas nem exponha experiências íntimas; em situação de risco, priorize serviços especializados.",
+    "volumes": [
+      1,
+      4
+    ]
+  },
+  {
     "id": "sec-global-360x",
     "nome": "Curadoria do 360X Global",
     "fonte": "global-360x/#directory",
