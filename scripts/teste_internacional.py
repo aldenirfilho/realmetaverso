@@ -33,9 +33,7 @@ class Testes(unittest.TestCase):
 
     def test_metadados(self):
         es, gb = self.base["fontes"]
-        self.assertEqual(
-            es["avisos"], [{"titulo": TITULO, "url": URL, "data": "2025-01-03"}]
-        )
+        self.assertEqual(es["avisos"], [{"titulo": TITULO, "url": URL, "data": "2025-01-03"}])
         self.assertEqual(gb["avisos"][0]["data"], "2025-01-02")
         self.assertNotIn("privado", json.dumps(self.base))
         self.assertLess(len(json.dumps(self.base)), 10000)
@@ -99,9 +97,7 @@ class Testes(unittest.TestCase):
             GUIA.replace(b"2025", b"2024"),
         ):
             with redirect_stderr(StringIO()):
-                copia = obs.atualizar(
-                    self.base, self.amanha, lambda url, conteudo=conteudo: conteudo
-                )
+                copia = obs.atualizar(self.base, self.amanha, lambda url, conteudo=conteudo: conteudo)
             for i, fonte in enumerate(copia["fontes"]):
                 self.assertEqual(fonte["estado"], "falha")
                 self.assertEqual(fonte["avisos"], self.base["fontes"][i]["avisos"])
@@ -175,9 +171,7 @@ class Testes(unittest.TestCase):
             ):
                 with self.assertRaises(ValueError):
                     obs.guia(item["id"], errado, self.hoje)
-            self.assertFalse(
-                obs.seguro(item["id"], item["avisos"][0]["titulo"], url + "?ref=outro")
-            )
+            self.assertFalse(obs.seguro(item["id"], item["avisos"][0]["titulo"], url + "?ref=outro"))
         with redirect_stderr(StringIO()):
             falha = obs.atualizar(
                 base,
@@ -193,9 +187,7 @@ class Testes(unittest.TestCase):
             chamadas.append(url)
             return paginas[url]
 
-        recuperado = obs.atualizar(
-            falha, self.amanha, reforco, obs.AMERICAS, repetir=True
-        )
+        recuperado = obs.atualizar(falha, self.amanha, reforco, obs.AMERICAS, repetir=True)
         self.assertEqual(chamadas, [obs.CA])
         self.assertTrue(all(f["estado"] == "ok" for f in recuperado["fontes"]))
 
@@ -214,14 +206,50 @@ class Testes(unittest.TestCase):
             chamadas.append(url)
             return obter(url)
 
-        self.assertEqual(
-            obs.atualizar(parcial, self.hoje, reforco, repetir=True), self.base
-        )
+        self.assertEqual(obs.atualizar(parcial, self.hoje, reforco, repetir=True), self.base)
         self.assertEqual(chamadas, [obs.ES + "/feed"])
-        self.assertEqual(
-            obs.atualizar(self.base, self.hoje, reforco, repetir=True), self.base
-        )
+        self.assertEqual(obs.atualizar(self.base, self.hoje, reforco, repetir=True), self.base)
         self.assertEqual(len(chamadas), 1)
+
+    def test_duas_fontes_espanholas(self):
+        html = (
+            f'<link href="{obs.BDE}" rel="canonical" />'
+            f'<h1>{obs.TITULO_BDE}</h1><meta content="fechaModificacion=2025-01-05">'
+        ).encode()
+
+        def ler(url):
+            return html if url == obs.BDE else obter(url)
+
+        base = obs.atualizar(None, self.hoje, ler, obs.EUROPA)
+        with self.assertRaises(ValueError):
+            obs.guia("bde", html.replace(b"canonical", b"outro"), self.hoje)
+        with self.assertRaises(ValueError):
+            obs.guia("bde", html.replace(b"2025-", b"2026-"), self.hoje)
+        with self.assertRaises(ValueError):
+            obs.guia("bde", html.replace(b"click", b"otro"), self.hoje)
+
+        def sem_incibe(url):
+            if url.startswith(obs.ES):
+                raise TimeoutError()
+            return ler(url)
+
+        with redirect_stderr(StringIO()):
+            nova = obs.atualizar(base, self.amanha, sem_incibe, obs.EUROPA)
+        fontes = nova["fontes"] + [
+            dict(id=c["id"], estado="ok", atualizado=self.amanha.isoformat()) for c in obs.AMERICAS
+        ]
+        self.assertEqual(fontes[0]["estado"], "falha")
+        self.assertEqual(fontes[0]["atualizado"], self.hoje.isoformat())
+        self.assertEqual(fontes[2]["estado"], "ok")
+        self.assertEqual(obs.sem_cobertura(fontes, self.amanha), [])
+        fontes[2]["estado"] = "falha"
+        self.assertEqual(obs.sem_cobertura(fontes, self.amanha), ["Espanha"])
+        fontes[0]["estado"] = "ok"
+        self.assertEqual(obs.sem_cobertura(fontes, self.amanha), ["Espanha"])
+        fontes[0]["atualizado"] = self.amanha.isoformat()
+        self.assertEqual(obs.sem_cobertura(fontes, self.amanha), [])
+        fontes[3]["estado"] = "falha"
+        self.assertEqual(obs.sem_cobertura(fontes, self.amanha), ["Estados Unidos"])
 
     def test_rejeita_configuracao_errada(self):
         with self.assertRaises(ValueError):

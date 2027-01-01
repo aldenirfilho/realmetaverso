@@ -56,6 +56,8 @@ jobs:
           set -euo pipefail
           api="repos/$GITHUB_REPOSITORY/contents/protecao"
           gh api "$api?ref=$RAMO" --jq '.[].name' > "$RUNNER_TEMP/lista"
+          # Migração da edição original de duas fontes. Só acrescenta a referência versionada.
+          jq -c '.fontes[2]' protecao/internacional.json > "$RUNNER_TEMP/bde.json"
           for n in internacional americas; do
             # Primeira publicação das Américas parte do arquivo versionado na main.
             if [[ "$n" == americas ]] && ! grep -Fxq 'americas.json' "$RUNNER_TEMP/lista"; then
@@ -64,10 +66,16 @@ jobs:
             gh api "$api/$n.json?ref=$RAMO" > "$RUNNER_TEMP/dados.json"
             jq -e '.type == "file" and .encoding == "base64" and .size < 10000 and (.sha|test("^[a-f0-9]{40}$"))' "$RUNNER_TEMP/dados.json" >/dev/null
             jq -r .content "$RUNNER_TEMP/dados.json" | python3 -m base64 -d > "protecao/$n.json"
+            if [[ "$n" == internacional ]] && jq -e '(.fontes | map(.id)) == ["es", "gb"]' "protecao/$n.json" >/dev/null; then
+              jq --slurpfile bde "$RUNNER_TEMP/bde.json" '.fontes += $bde' "protecao/$n.json" > "$RUNNER_TEMP/europa.json"
+              cp "$RUNNER_TEMP/europa.json" "protecao/$n.json"
+            fi
             echo "sha_$n=$(jq -r .sha "$RUNNER_TEMP/dados.json")" >> "$GITHUB_OUTPUT"
           done
-      - name: Consultar as cinco fontes sem credenciais
+      - name: Consultar seis fontes em cinco países sem credenciais
         id: dados
+        env:
+          COLETA_RAPIDA: "1"
         run: |
           set -euo pipefail
           python3 -B scripts/internacional_360x.py --validar
@@ -115,7 +123,7 @@ jobs:
           # Em PR, a execução manual termina aqui. Em produção, comunicar as
           # falhas somente depois de preservar os avanços das demais fontes.
           if [[ "$GITHUB_REF" != refs/heads/main ]]; then
-            python3 -B scripts/internacional_360x.py --validar --exigir-sucesso
+            python3 -B scripts/internacional_360x.py --validar --exigir-cobertura
           fi
 
   publicar:
@@ -165,4 +173,4 @@ jobs:
               -f branch="$RAMO" "${extra[@]}" \
               -f content="$(base64 -w0 "$arquivo")" --silent
           done
-          python3 -B scripts/internacional_360x.py --validar --exigir-sucesso
+          python3 -B scripts/internacional_360x.py --validar --exigir-cobertura

@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -34,7 +35,10 @@ GUIAS = {
     "ca": (CA, "Spotting fraud in a changing digital landscape"),
     "ar": (AR, "Recomendaciones para evitar estafas en internet"),
 }
-BOLETINS = ((ARQUIVO, FONTES), (ARQUIVO_AMERICAS, AMERICAS))
+BDE = "https://clientebancario.bde.es/pcb/es/blog/como-en-el-padel-la-calma-gana-el-punto.html"
+TITULO_BDE = "Tómate un tiempo antes de hacer click"
+EUROPA = FONTES + ({"id": "bde", "fonte": "Banco de España", "idioma": "es", "origem": BDE},)
+BOLETINS = ((ARQUIVO, EUROPA), (ARQUIVO_AMERICAS, AMERICAS))
 LIMITE = 750_000
 LINK_ES = re.compile(re.escape(ES) + r"/[a-z][a-z0-9-]{10,150}")
 FRAUDE = re.compile(
@@ -46,9 +50,7 @@ EXCLUIR = re.compile(
     r"detenid\w*|condenad\w*|investigad\w*|denunci\w*|policía|menor\w*)\b",
     re.IGNORECASE,
 )
-LD_JSON = re.compile(
-    r'<script\s+type="application/ld\+json">([^<]+)</script>', re.IGNORECASE
-)
+LD_JSON = re.compile(r'<script\s+type="application/ld\+json">([^<]+)</script>', re.IGNORECASE)
 
 
 class SemDesvio(HTTPRedirectHandler):
@@ -57,12 +59,12 @@ class SemDesvio(HTTPRedirectHandler):
 
 
 def ler_fonte(url):
-    if url not in (ES, ES + "/feed", GB, US, CA, AR):
+    if url not in (ES, ES + "/feed", GB, US, CA, AR, BDE):
         raise ValueError("Origem inválida")
     req = Request(url, headers={"User-Agent": "Protecao360X/1.0 (public feeds)"})
-    with build_opener(SemDesvio()).open(
-        req, timeout=24 if url in (ES, ES + "/feed") else 15
-    ) as resposta:
+    # O primeiro executor tem uma janela curta. O reforço e o modo local toleram respostas lentas.
+    espera = 8 if os.environ.get("COLETA_RAPIDA") == "1" else 24
+    with build_opener(SemDesvio()).open(req, timeout=espera if url in (ES, ES + "/feed") else 15) as resposta:
         if resposta.status != 200 or resposta.geturl() != url:
             raise ValueError("Resposta inesperada")
         bruto = resposta.read(LIMITE + 1)
@@ -70,14 +72,12 @@ def ler_fonte(url):
 
 
 def seguro(pais, titulo, url):
-    if (
-        not isinstance(url, str)
-        or not isinstance(titulo, str)
-        or not 10 <= len(titulo) <= 120
-    ):
+    if not isinstance(url, str) or not isinstance(titulo, str) or not 10 <= len(titulo) <= 120:
         return False
     if not all(c.isalpha() or c in " ,-'" for c in titulo):
         return False
+    if pais == "bde":
+        return url == BDE and titulo == TITULO_BDE
     if pais in GUIAS:
         return (url, titulo) == GUIAS[pais]
     if pais == "gb":
@@ -100,10 +100,7 @@ def incibe(bruto, hoje):
     if re.search(r"<!\s*(?:DOCTYPE|ENTITY)", texto, re.IGNORECASE):
         raise ValueError("Declaração XML inesperada")
     canal = ET.fromstring(texto).find("channel")
-    if (
-        canal is None
-        or canal.findtext("link", "").rstrip("/") != "https://www.incibe.es"
-    ):
+    if canal is None or canal.findtext("link", "").rstrip("/") != "https://www.incibe.es":
         raise ValueError("Canal desconhecido")
     itens = canal.findall("item")
     if not 1 <= len(itens) <= 100:
@@ -112,9 +109,7 @@ def incibe(bruto, hoje):
     reconhecidos = 0
     for item in itens:
         url = item.findtext("link", "").strip()
-        titulo = unicodedata.normalize(
-            "NFC", " ".join(item.findtext("title", "").split())
-        )
+        titulo = unicodedata.normalize("NFC", " ".join(item.findtext("title", "").split()))
         if not LINK_ES.fullmatch(url) or not titulo:
             continue
         instante = parsedate_to_datetime(item.findtext("pubDate", ""))
@@ -169,9 +164,7 @@ def govuk(bruto, hoje):
         if not isinstance(artigo, dict) or artigo.get("@type") != "Article":
             continue
         origem = artigo.get("mainEntityOfPage")
-        if not isinstance(origem, dict) or not seguro(
-            "gb", artigo.get("name"), origem.get("@id")
-        ):
+        if not isinstance(origem, dict) or not seguro("gb", artigo.get("name"), origem.get("@id")):
             continue
         dia = date.fromisoformat(artigo["dateModified"][:10])
         if dia <= hoje:
@@ -180,9 +173,7 @@ def govuk(bruto, hoje):
 
 
 def data(texto):
-    if not isinstance(texto, str) or not re.fullmatch(
-        r"[0-9]{4}-[0-9]{2}-[0-9]{2}", texto
-    ):
+    if not isinstance(texto, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", texto):
         raise ValueError("Data inválida")
     return date.fromisoformat(texto)
 
@@ -190,6 +181,16 @@ def data(texto):
 def guia(pais, bruto, hoje):
     """Valor editorial declarado pela fonte. Não inferir uma data do cache HTTP."""
     texto = bruto.decode("utf-8-sig")
+    if pais == "bde":
+        found = re.search(r'content="fechaModificacion=(\d{4}-\d{2}-\d{2})"', texto)
+        if (
+            not found
+            or f'<link href="{BDE}" rel="canonical"' not in texto
+            or f"<h1>{TITULO_BDE}</h1>" not in texto
+            or data(found[1]) > hoje
+        ):
+            raise ValueError("Guia do Banco de España não confirmado")
+        return [{"titulo": TITULO_BDE, "url": BDE, "data": found[1]}]
     url, titulo = GUIAS[pais]
     if not re.search(
         r"<h1\b[^>]*>\s*(?:<span>)?" + re.escape(titulo) + r"(?:</span>)?\s*</h1>",
@@ -220,12 +221,7 @@ def guia(pais, bruto, hoje):
 
 
 def validar(doc, hoje, configuracoes=FONTES):
-    if (
-        type(doc) != dict
-        or set(doc) != {"versao", "fontes"}
-        or type(doc["versao"]) != int
-        or doc["versao"] != 1
-    ):
+    if type(doc) != dict or set(doc) != {"versao", "fontes"} or type(doc["versao"]) != int or doc["versao"] != 1:
         raise ValueError("Versão inválida")
     if type(doc["fontes"]) != list or len(doc["fontes"]) != len(configuracoes):
         raise ValueError("Fontes inválidas")
@@ -243,11 +239,7 @@ def validar(doc, hoje, configuracoes=FONTES):
         ):
             raise ValueError("Origem ou estado inválido")
         tentativa, atual = data(fonte["tentativa"]), data(fonte["atualizado"])
-        if (
-            not atual <= tentativa <= hoje
-            or fonte["estado"] == "ok"
-            and atual != tentativa
-        ):
+        if not atual <= tentativa <= hoje or fonte["estado"] == "ok" and atual != tentativa:
             raise ValueError("Datas inconsistentes")
         if type(fonte["avisos"]) != list or not 1 <= len(fonte["avisos"]) <= 3:
             raise ValueError("Quantidade de artigos inválida")
@@ -268,12 +260,7 @@ def atualizar(anterior, hoje, baixar=ler_fonte, configuracoes=FONTES, repetir=Fa
     fontes = []
     for i, config in enumerate(configuracoes):
         antiga = anterior["fontes"][i] if anterior else None
-        if (
-            repetir
-            and antiga
-            and antiga["estado"] == "ok"
-            and antiga["atualizado"] == hoje.isoformat()
-        ):
+        if repetir and antiga and antiga["estado"] == "ok" and antiga["atualizado"] == hoje.isoformat():
             fontes.append(antiga)
             continue
         try:
@@ -295,7 +282,7 @@ def atualizar(anterior, hoje, baixar=ler_fonte, configuracoes=FONTES, repetir=Fa
             if pagina:
                 novos = incibe_html(bruto, hoje)
                 print("INCIBE · Listagem HTML validada.")
-            elif pais in GUIAS:
+            elif pais in GUIAS or pais == "bde":
                 novos = guia(pais, bruto, hoje)
             else:
                 novos = (incibe if pais == "es" else govuk)(bruto, hoje)
@@ -313,9 +300,7 @@ def atualizar(anterior, hoje, baixar=ler_fonte, configuracoes=FONTES, repetir=Fa
                     "tentativa": hoje.isoformat(),
                     "atualizado": hoje.isoformat(),
                     "estado": "ok",
-                    "avisos": sorted(
-                        itens.values(), key=lambda item: item["data"], reverse=True
-                    )[:3],
+                    "avisos": sorted(itens.values(), key=lambda item: item["data"], reverse=True)[:3],
                 }
             )
         except (
@@ -342,6 +327,19 @@ def atualizar(anterior, hoje, baixar=ler_fonte, configuracoes=FONTES, repetir=Fa
     return novo
 
 
+def sem_cobertura(fontes, hoje):
+    """Espanha tem dois canais independentes. Nunca atribua a leitura de um ao outro."""
+    confirmadas = {f["id"] for f in fontes if f["estado"] == "ok" and data(f["atualizado"]) == hoje}
+    canais = {
+        "Espanha": {"es", "bde"},
+        "Reino Unido": {"gb"},
+        "Estados Unidos": {"us"},
+        "Canadá": {"ca"},
+        "Argentina": {"ar"},
+    }
+    return [nome for nome, ids in canais.items() if not ids & confirmadas]
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--validar", action="store_true")
@@ -355,29 +353,39 @@ def main():
         action="store_true",
         help="Encerrar com erro se faltar alguma fonte",
     )
+    cli.add_argument(
+        "--exigir-cobertura",
+        action="store_true",
+        help="Exigir leitura válida em cada país e informar falhas individuais",
+    )
     opcoes = cli.parse_args()
     hoje = datetime.now(timezone.utc).date()
     incompletas = []
+    todas = []
     for arquivo, configuracoes in BOLETINS:
-        anterior = (
-            json.loads(arquivo.read_text(encoding="utf-8"))
-            if arquivo.exists()
-            else None
-        )
+        anterior = json.loads(arquivo.read_text(encoding="utf-8")) if arquivo.exists() else None
         if opcoes.validar:
             validar(anterior, hoje, configuracoes)
             dados = anterior
         else:
-            dados = atualizar(
-                anterior, hoje, ler_fonte, configuracoes, opcoes.repetir_falhas
-            )
-            arquivo.write_text(
-                json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-            )
+            dados = atualizar(anterior, hoje, ler_fonte, configuracoes, opcoes.repetir_falhas)
+            arquivo.write_text(json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        todas.extend(dados["fontes"])
         for f in dados["fontes"]:
             print(f["fonte"], f["estado"], f["atualizado"], len(f["avisos"]))
             if f["estado"] != "ok" or data(f["atualizado"]) != hoje:
                 incompletas.append(f["fonte"])
+    if opcoes.exigir_cobertura:
+        faltam = sem_cobertura(todas, hoje)
+        if faltam:
+            sys.exit("Países sem cobertura atualizada: " + ", ".join(faltam))
+        if incompletas:
+            print(
+                "::warning::A edição anterior foi preservada em "
+                + ", ".join(incompletas)
+                + ". A outra fonte espanhola respondeu. Confira o histórico individual."
+            )
+        print("Coleta válida nos cinco países.")
     if opcoes.exigir_sucesso and incompletas:
         sys.exit("Sem nova leitura válida de " + ", ".join(incompletas))
 
