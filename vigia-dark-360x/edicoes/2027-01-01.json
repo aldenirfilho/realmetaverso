@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "data": "2027-01-01",
+  "horario": "02:50",
+  "fuso": "America/Fortaleza",
+  "status": "verificado",
+  "nota": {
+    "pt": "Edição inaugural de curadoria: dois alertas oficiais e uma orientação de preparação. Não confirma ocorrência nova em 01/01/2027 nem é uma lista exaustiva de incidentes. A prioridade é editorial e defensiva, não uma classificação oficial de gravidade ou confirmação de comprometimento local.",
+    "en": "Inaugural curated edition: two official alerts and one preparedness advisory. It does not confirm a new incident on 1 January 2027 and is not an exhaustive incident list. Priorities are editorial and defensive, not official severity ratings or confirmation of local compromise."
+  },
+  "itens": [
+    {
+      "id": "halopsa-2026-160777",
+      "prioridade": "alta",
+      "titulo": {
+        "pt": "HaloPSA: revisar correções de segurança do serviço",
+        "en": "HaloPSA: review service security patches"
+      },
+      "resumo": {
+        "pt": "O registro NVD da CVE-2026-160777 indica inclusão no catálogo KEV de vulnerabilidades exploradas em 31/12/2026; o NHS publicou alerta de segurança em 29/12/2026.",
+        "en": "The NVD record for CVE-2026-160777 indicates inclusion in the Known Exploited Vulnerabilities (KEV) catalogue on 31 December 2026; the NHS published a security advisory on 29 December 2026."
+      },
+      "defesa": {
+        "pt": "Se a organização utiliza HaloPSA, confirme a aplicabilidade com TI autorizada, siga a orientação oficial de atualização, revise permissões e monitore os registros institucionais. Não realize testes em terceiros.",
+        "en": "If your organization uses HaloPSA, confirm applicability with authorized IT, follow official patch guidance, review permissions and monitor institutional logs. Do not test third-party systems."
+      },
+      "fontes": [
+        {
+          "nome": "NIST · NVD",
+          "data": "2026-12-31",
+          "tipo_data": "incluida_kev",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-160777"
+        },
+        {
+          "nome": "NHS England",
+          "data": "2026-12-29",
+          "tipo_data": "publicada",
+          "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
+        }
+      ]
+    },
+    {
+      "id": "pingam-2026-133146",
+      "prioridade": "alta",
+      "titulo": {
+        "pt": "PingAM: priorizar a revisão de sistemas de identidade",
+        "en": "PingAM: prioritize identity system review"
+      },
+      "resumo": {
+        "pt": "Boletim do CISC Gov.br de 28/12/2026 alerta sobre PingAM. O registro NVD da CVE-2026-133146 indica inclusão no catálogo KEV em 17/12/2026.",
+        "en": "A CISC Gov.br advisory dated 28 December 2026 warns about PingAM. The NVD record for CVE-2026-133146 indicates inclusion in the KEV catalogue on 17 December 2026."
+      },
+      "defesa": {
+        "pt": "Conferir o inventário autorizado, aplicar as correções indicadas pelo fornecedor e revisar acesso privilegiado e registros de autenticação. Em ambientes críticos, coordenar as mudanças com o plano de continuidade assistencial.",
+        "en": "Check the authorized inventory, apply vendor-recommended fixes, and review privileged access and authentication logs. In critical environments, coordinate changes with clinical continuity procedures."
+      },
+      "fontes": [
+        {
+          "nome": "CISC Gov.br",
+          "data": "2026-12-28",
+          "tipo_data": "publicada",
+          "url": "https://www.gov.br/cisc/pt-br/boletim_28dez2026"
+        },
+        {
+          "nome": "NIST · NVD",
+          "data": "2026-12-17",
+          "tipo_data": "incluida_kev",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-133146"
+        }
+      ]
+    },
+    {
+      "id": "preparacao-feriados",
+      "prioridade": "informativa",
+      "titulo": {
+        "pt": "Feriados: manter equipes prontas e fluxos de resposta",
+        "en": "Holidays: maintain readiness and response procedures"
+      },
+      "resumo": {
+        "pt": "Comunicado conjunto CTIR Gov e CISC Gov.br reforça a preparação defensiva durante períodos de feriado. A fonte foi consultada em 01/01/2027; a data de publicação não foi confirmada na edição. Trata-se de orientação preventiva, não de um incidente confirmado.",
+        "en": "A joint CTIR Gov and CISC Gov.br communication reinforces defensive readiness during holidays. The source was consulted on 1 January 2027; its publication date was not confirmed for this edition. This is preparedness guidance, not a confirmed incident."
+      },
+      "defesa": {
+        "pt": "Confirme contatos de plantão e escalonamento, teste a restauração das cópias por procedimento autorizado e mantenha os planos de contingência disponíveis. Não exponha informações internas em canais públicos.",
+        "en": "Confirm on-call contacts and escalation channels, test backup restoration using authorized procedures, and keep contingency plans available. Do not disclose internal information in public channels."
+      },
+      "fontes": [
+        {
+          "nome": "CTIR Gov · CISC Gov.br",
+          "data": "2027-01-01",
+          "tipo_data": "consultada",
+          "url": "https://www.gov.br/cisc/pt-br/comunicado-conjunto-ctir-gov-amp-cisc-gov.br"
+        }
+      ]
+    }
+  ]
+}
