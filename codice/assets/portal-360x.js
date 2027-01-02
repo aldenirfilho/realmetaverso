@@ -79,6 +79,7 @@
       ['../constituicao-arcana/', 'A Constituição Arcana', 'Ato nº 96: Assembleia, direitos, eleições e as doze soluções'],
       ['../constituicao/', 'A Constituição dos Guardiões', 'Ato nº 95: Sete Pilares, Código de Honra, Sete Escolas e o Juramento do Guardião'],
       ['../justica/', 'A Justiça Justa', 'Ato nº 94: a Pílula da Consciência, a Lei do Caçador e o julgamento pelo V da Honra'],
+      ['../justica-monetaria/', 'Da Justiça Monetária', 'Ato nº 99: o XP é régua, não moeda, com a calculadora do preço justo'],
       ['../gratuidade/', 'A Porta Aberta', 'Ato nº 93: a gratuidade como Obra de Doação e o Guardião da Porta Aberta'],
       ['../cubo/', 'Cubo da Constância', 'O Relógio Cúbico que parte de Sobral'],
       ['../cubo-vivo/', 'O Cubo Vivo e o Elo de Sobral', 'Ato nº 81: todas as fés inteiras no mesmo organismo, Islã, Testemunhas de Jeová e o Anel de Einstein'],

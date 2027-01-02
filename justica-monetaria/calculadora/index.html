@@ -1,0 +1,293 @@
+<!DOCTYPE html><html lang="pt-BR" data-pele="pergaminho" data-fonte="dys"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quanto é justo cobrar? · Calculadora da Justiça Monetária 360X</title><meta name="author" content="ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X"><meta name="description" content="Calculadora gratuita de preço justo: custos e trabalho digno formam o piso, e a honra provada no processo decide o lucro dentro de um teto. Roda no aparelho e não envia nada."><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Quanto é justo cobrar? · Calculadora da Justiça Monetária 360X"><meta property="og:description" content="Calculadora gratuita de preço justo: custos e trabalho digno formam o piso, e a honra provada no processo decide o lucro dentro de um teto. Roda no aparelho e não envia nada."><meta property="og:url" content="https://aldenirfilho.github.io/realmetaverso/justica-monetaria/calculadora/"><meta property="og:image" content="https://aldenirfilho.github.io/realmetaverso/assets/capa-og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../../assets/brasao-oraculo.svg" type="image/svg+xml"><link rel="canonical" href="https://aldenirfilho.github.io/realmetaverso/justica-monetaria/calculadora/">
+<link rel="manifest" href="../../manifest.webmanifest" data-app-escopo="/realmetaverso/"><meta name="theme-color" content="#0a0d16"><link rel="apple-touch-icon" href="../../codice/assets/app/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Realmetaverso"><meta name="apple-mobile-web-app-status-bar-style" content="black"><style>@font-face{font-family:"Cinzel";font-weight:500;font-style:normal;font-display:swap;src:url("../../assets/fonts/cinzel-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Cinzel";font-weight:700;font-style:normal;font-display:swap;src:url("../../assets/fonts/cinzel-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:normal;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:normal;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-style:italic;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-style:italic;font-display:swap;src:url("../../assets/fonts/atkinson-hyperlegible-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-weight:400;font-style:normal;font-display:swap;src:url("../../assets/fonts/lexend-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Lexend";font-weight:600;font-style:normal;font-display:swap;src:url("../../assets/fonts/lexend-latin-600-normal.woff2") format("woff2")}
+
+:root{--fundo:#0a0d16;--painel:#111727;--painel2:#19213a;--tinta:#ece4d0;--tinta2:#aba795;
+--ouro:#d9b25f;--ouro2:#f2d38a;--ciano:#4fd8e8;--ambar:#eda63a;
+--linha:rgba(217,178,95,.30);--linha2:rgba(236,228,208,.14)}
+
+:root{--sombra:0 12px 34px rgba(0,0,0,.5);--f-display:"Cinzel","Trajan Pro",Georgia,serif;
+--f-corpo:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;color-scheme:dark}
+:root[data-pele="pergaminho"]{--fundo:#f0e6cf;--painel:#faf4e4;--painel2:#eee2c5;--tinta:#2a2316;--tinta2:#685d45;
+--ouro:#86600f;--ouro2:#5f4307;--ciano:#0a6777;--ambar:#a25a00;--linha:rgba(134,96,15,.38);--linha2:rgba(42,35,22,.16);
+--sombra:0 8px 22px rgba(90,70,25,.2);color-scheme:light}
+:root[data-fonte="dys"]{--f-corpo:"OpenDyslexic","Lexend","Atkinson Hyperlegible",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--fundo);scroll-behavior:smooth;scroll-padding-top:78px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--f-corpo);font-size:17px;line-height:1.62;-webkit-text-size-adjust:100%}
+a{color:var(--ciano);text-underline-offset:3px}
+a:hover{color:var(--ouro2)}
+:focus-visible{outline:2px solid var(--ciano);outline-offset:2px;border-radius:4px}
+b{color:var(--ouro2);font-weight:700}
+h1,h2{font-family:var(--f-display);font-weight:700;line-height:1.2;text-wrap:balance;margin:0}
+button{font:inherit;color:inherit}
+.pular{position:absolute;left:-999px;top:0}
+.pular:focus{left:12px;top:12px;z-index:50;background:var(--painel);padding:8px 12px;border-radius:8px}
+.topo{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fundo) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha2);display:flex;gap:10px;align-items:center;padding:10px clamp(16px,4vw,40px);flex-wrap:wrap}
+.marca{font-family:var(--f-display);font-weight:700;color:var(--ouro2);letter-spacing:.04em;text-decoration:none;font-size:1.08rem;margin-right:auto}
+.marca span{font-family:var(--f-corpo);font-weight:400;color:var(--tinta2);font-size:.82rem;letter-spacing:0;margin-left:10px}
+.btn{display:inline-block;background:var(--painel);border:1px solid var(--linha);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:.9rem;color:var(--tinta);text-decoration:none}
+.btn:hover{border-color:var(--ouro);color:var(--ouro2)}
+.btn[aria-pressed="true"]{background:var(--painel2);border-color:var(--ciano);color:var(--ciano)}
+.btn.forte{background:var(--ouro);border-color:var(--ouro);color:#14100a;font-weight:700}
+:root[data-pele="pergaminho"] .btn.forte{color:#fff8e6}
+.btn.forte:hover{background:var(--ouro2);border-color:var(--ouro2);color:#14100a}
+:root[data-pele="pergaminho"] .btn.forte:hover{color:#fff8e6}
+.capa{display:grid;grid-template-columns:minmax(170px,280px) minmax(0,1fr);gap:clamp(22px,5vw,64px);align-items:center;max-width:1120px;margin:0 auto;padding:clamp(28px,6vw,70px) clamp(16px,4vw,40px) clamp(22px,4vw,44px)}
+.capa .brasao svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 38px rgba(0,0,0,.5))}
+.capa .lema{font-family:var(--f-display);font-weight:500;color:var(--ciano);text-align:center;letter-spacing:.16em;font-size:.8rem;margin:12px 0 0;white-space:nowrap}
+.capa .edicao{color:var(--tinta2);margin:0 0 6px}
+.capa h1{font-size:clamp(2.3rem,6.4vw,4.4rem);color:var(--ouro2);letter-spacing:.01em}
+.capa .ato{margin:12px 0 0;font-size:1.06rem}
+.capa .ementa{margin:20px 0 0;max-width:60ch;font-style:italic;font-size:1.08rem;border-left:3px solid var(--ouro);padding-left:16px}
+.capa .autor{margin:20px 0 0;color:var(--tinta2);font-size:.95rem;max-width:64ch}
+.capa .autor strong{display:block;color:var(--ouro2);font-family:var(--f-display);letter-spacing:.05em;font-weight:700;font-size:1rem;margin-bottom:2px}
+.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.aviso{max-width:1120px;margin:0 auto 34px;padding:0 clamp(16px,4vw,40px)}
+.aviso p{margin:0;border:1px solid color-mix(in srgb,var(--ambar) 55%,transparent);border-radius:10px;background:var(--painel);padding:12px 16px;color:var(--tinta);font-size:.95rem}
+.aviso b{color:var(--ambar)}
+.corpo{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 64px;display:grid;grid-template-columns:232px minmax(0,1fr);gap:clamp(22px,4vw,52px);align-items:start}
+.indice{position:sticky;top:74px;max-height:calc(100vh - 94px);overflow:auto;border:1px solid var(--linha2);border-radius:12px;background:var(--painel)}
+.indice summary{cursor:pointer;padding:11px 14px;font-weight:700;color:var(--ouro2);font-size:.92rem}
+.indice nav{padding:0 8px 10px;display:flex;flex-direction:column;gap:1px}
+.indice a{display:flex;gap:8px;padding:6px 8px;border-radius:8px;color:var(--tinta);text-decoration:none;font-size:.9rem;line-height:1.35}
+.indice a:hover{background:var(--painel2);color:var(--ouro2)}
+.indice .n{color:var(--ouro);font-weight:700;flex:none;width:3.9em;font-variant-numeric:tabular-nums}
+.indice hr{border:0;border-top:1px solid var(--linha2);margin:6px 8px}
+.sec{margin:0 0 40px}
+.sec>h2{font-size:clamp(1.25rem,2.5vw,1.6rem);color:var(--ouro2);margin:0 0 14px;padding-top:16px;border-top:1px solid var(--linha);display:flex;gap:10px;align-items:baseline}
+.sec>p{max-width:70ch}
+.ementa-i{font-style:italic;margin:0 0 6px;border-left:3px solid var(--ouro);padding-left:14px;max-width:68ch}
+.palavra{margin:0 0 14px;padding:16px 20px;border-left:3px solid var(--ouro);background:var(--painel);border-radius:0 12px 12px 0;max-width:76ch}
+.palavra p{margin:0;font-style:italic;font-size:1.05rem}
+.palavra cite{display:block;margin-top:8px;color:var(--tinta2);font-size:.84rem;font-style:normal}
+.arts{list-style:none;margin:0;padding:0}
+.art{display:grid;grid-template-columns:5.8rem minmax(0,1fr);gap:4px 18px;padding:16px 0;border-top:1px solid var(--linha2);scroll-margin-top:78px}
+.arts>.art:first-child{border-top:0}
+.arts.fecho>.art:first-child{border-top:1px solid var(--linha2)}
+.art .num{font-family:var(--f-display);font-weight:700;color:var(--ouro);font-size:1.15rem;line-height:1.3}
+.art .num .em{display:block;font-size:1.4rem;margin-top:4px}
+.art h3{font-family:var(--f-corpo);font-size:1.03rem;line-height:1.35;color:var(--ouro2);margin:0 0 2px}
+.art p{margin:0;max-width:68ch}
+.art .salv{margin-top:8px;font-size:.93rem;color:var(--tinta2);border-left:3px solid var(--ciano);padding-left:12px}
+.art .salv i{font-style:normal;font-weight:700;color:var(--ciano)}
+.art:target{background:var(--painel);border-radius:12px;padding-left:14px;padding-right:14px;border-top-color:transparent}
+.caixa{margin:0 0 16px;padding:14px 18px;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);max-width:82ch}
+.caixa.t-ouro{border-color:var(--linha)}
+.caixa.t-ciano{border-color:color-mix(in srgb,var(--ciano) 42%,transparent)}
+.caixa.t-ambar{border-color:color-mix(in srgb,var(--ambar) 52%,transparent)}
+.caixa h4{font-size:.98rem;margin:0 0 8px;color:var(--ouro2);line-height:1.35}
+.caixa.t-ciano h4{color:var(--ciano)}.caixa.t-ambar h4{color:var(--ambar)}
+.caixa p{margin:0;font-size:.97rem}
+dl.vig{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:6px 14px;margin:0;font-size:.97rem}
+dl.vig.larga{grid-template-columns:minmax(9rem,14rem) minmax(0,1fr)}
+dl.vig dt{font-weight:700;color:var(--ouro)}dl.vig dd{margin:0}
+ul.efe{list-style:none;margin:0;padding:0;font-size:.97rem}
+ul.efe li{display:grid;grid-template-columns:1.9rem minmax(0,1fr);padding:4px 0}
+.tw{overflow-x:auto;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);max-width:82ch}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--linha2)}
+th{font-size:.8rem;color:var(--ouro);background:var(--painel2)}
+tr:last-child td{border-bottom:0}
+.rodape{max-width:1120px;margin:0 auto;padding:18px clamp(16px,4vw,40px) 48px;color:var(--tinta2);font-size:.86rem;border-top:1px solid var(--linha)}
+.rodape strong{color:var(--ouro2);font-family:var(--f-display);letter-spacing:.05em;font-weight:700}
+.rodape p{margin:0 0 6px;max-width:84ch}
+@media (max-width:860px){
+ .corpo{grid-template-columns:minmax(0,1fr)}
+ .indice{position:static;max-height:none}
+ .capa{grid-template-columns:minmax(0,1fr)}
+ .capa .emblema{max-width:230px;margin:0 auto}
+ .marca span{display:none}
+}
+@media (max-width:520px){
+ .art{grid-template-columns:minmax(0,1fr)}
+ .art .num{display:flex;gap:10px;align-items:center}
+ .art .num .em{margin:0;font-size:1.2rem}
+ dl.vig,dl.vig.larga{grid-template-columns:minmax(0,1fr);gap:2px}
+ dl.vig dd{margin-bottom:8px}
+ .rot{display:none}
+}
+
+.vozes{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;max-width:68ch}
+.vozes li{display:grid;grid-template-columns:1.9rem minmax(0,1fr);gap:0 6px;padding:9px 12px;background:var(--painel);border:1px solid var(--linha2);border-radius:10px;font-size:.97rem}
+.vozes .q{font-style:italic}
+.vozes cite{display:block;font-style:normal;font-size:.8rem;color:var(--tinta2);margin-top:2px}
+.art .gesto{margin-top:10px;font-size:.95rem}
+.art .gesto b{color:var(--ciano)}
+.art .anc{margin-top:6px;font-family:var(--f-display);font-weight:700;color:var(--ouro2);letter-spacing:.02em}
+.art .tw{margin-top:12px;max-width:none}
+td i{color:var(--tinta2)}
+.gestos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:82ch}
+.gestos li{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:4px;padding:12px 14px;border:1px solid var(--linha2);border-radius:12px;background:var(--painel);font-size:.97rem}
+.fontes{margin:0;padding-left:1.2rem;font-size:.9rem;color:var(--tinta2);display:grid;gap:4px}
+@media (max-width:640px){
+ .gestos{grid-template-columns:minmax(0,1fr)}
+ .tw.pilha{border:0;background:none;overflow:visible;border-radius:0}
+ .tw.pilha thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ .tw.pilha table,.tw.pilha tbody,.tw.pilha tr,.tw.pilha td{display:block}
+ .tw.pilha tr{border:1px solid var(--linha2);border-radius:12px;background:var(--painel);margin-bottom:10px;overflow:hidden}
+ .tw.pilha td{padding:8px 12px}
+ .tw.pilha td:first-child{background:var(--painel2);font-weight:700;color:var(--ouro2)}
+ .tw.pilha tr td:last-child{border-bottom:0}
+ .tw.pilha td[data-l]::before{content:attr(data-l);display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ouro);margin-bottom:2px}
+}
+</style>
+<link rel="stylesheet" href="/realmetaverso/assets/leitura.css" data-rmv-bilingual>
+<script src="/realmetaverso/assets/leitura.js" defer data-rmv-bilingual></script><style>/* Calculadora da Justiça Monetária */
+.abre{max-width:1120px;margin:0 auto;padding:clamp(22px,4vw,44px) clamp(16px,4vw,40px) 20px}
+.abre .edicao{margin:0 0 6px;color:var(--tinta2)}
+.abre h1{font-size:clamp(2rem,5.4vw,3.5rem);color:var(--ouro2)}
+.abre .frase{margin:12px 0 0;max-width:58ch;font-size:1.08rem}
+.exemplos{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 0}
+.exemplos span{color:var(--tinta2);font-size:.92rem;margin-right:4px}
+.mesa{max-width:1120px;margin:0 auto;padding:8px clamp(16px,4vw,40px) 30px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(20px,3.4vw,42px);align-items:start}
+.mesa form{min-width:0}
+.bloco{border:1px solid var(--linha2);border-radius:14px;background:var(--painel);margin:0 0 18px;padding:6px 18px 18px;min-width:0}
+.bloco legend{font-family:var(--f-display);font-weight:700;color:var(--ouro2);font-size:1.12rem;padding:0 8px;margin-left:-8px}
+.bloco .op{font-family:var(--f-corpo);font-weight:400;font-size:.8rem;color:var(--tinta2)}
+.dica{margin:4px 0 14px;font-size:.95rem;color:var(--tinta2)}
+.campos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+.campo{display:flex;flex-direction:column;gap:5px;min-width:0}
+.campo.largo{grid-column:1/-1}
+.campo>span{font-weight:700;font-size:.94rem}
+.campo small,.marca-op small{color:var(--tinta2);font-size:.82rem;line-height:1.4}
+.campo input,.campo select{font:inherit;color:var(--tinta);background:var(--fundo);border:1px solid var(--linha);border-radius:8px;padding:9px 11px;width:100%;min-height:44px;font-variant-numeric:tabular-nums}
+.campo input[aria-invalid=true]{border-color:var(--ambar);box-shadow:0 0 0 1px var(--ambar)}
+.mais{margin-top:16px;border-top:1px solid var(--linha2);padding-top:10px}
+.mais summary{cursor:pointer;color:var(--ciano);font-size:.94rem;padding:6px 0}
+.mais[open] summary{margin-bottom:10px}
+.pilar{display:block;padding:12px 0;border:0;border-top:1px solid var(--linha2);margin:0;min-width:0}
+.pilar:first-child{border-top:0}
+.pilar legend{float:left;width:100%;padding:0;margin:0 0 8px;font-family:var(--f-corpo);font-size:.95rem;font-weight:700;color:var(--tinta);line-height:1.35}
+.pilar legend small{display:inline;margin-left:8px;font-weight:400;color:var(--tinta2);font-size:.82rem}
+.notas4{clear:both;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--linha);border-radius:8px;overflow:hidden}
+.notas4 label{position:relative;cursor:pointer}
+.notas4 label+label{border-left:1px solid var(--linha)}
+.notas4 input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.notas4 span{display:flex;align-items:center;justify-content:center;text-align:center;height:100%;min-height:42px;padding:4px 6px;font-size:.84rem;line-height:1.2;color:var(--tinta2)}
+.notas4 input:checked+span{background:var(--painel2);color:var(--tinta);font-weight:700}
+.notas4 input[value="1000"]:checked+span{background:var(--ouro);color:#14100a}
+:root[data-pele="pergaminho"] .notas4 input[value="1000"]:checked+span{color:#fff8e6}
+.notas4 input:focus-visible+span{outline:2px solid var(--ciano);outline-offset:-3px}
+.marca-op{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;margin-top:14px;cursor:pointer;font-size:.95rem;padding:4px 0}
+.marca-op input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--ouro)}
+.vetos .marca-op{margin-top:4px}
+.fim{margin:0}
+.saida{position:sticky;top:76px;min-width:0}
+.placa{border:1px solid var(--ouro);border-radius:14px;background:linear-gradient(180deg,var(--painel2),var(--painel));padding:20px 20px 16px;margin-bottom:16px;box-shadow:var(--sombra)}
+.r-rot{margin:0;color:var(--tinta2);font-size:.95rem}
+.r-preco{margin:2px 0 4px;font-family:var(--f-display);font-weight:700;font-size:clamp(2.3rem,5vw,3.3rem);line-height:1.1;color:var(--ouro2);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.r-nota{margin:0;color:var(--tinta2);font-size:.9rem}
+.regua{margin:16px 0 6px}
+.regua svg{display:block;width:100%;height:auto;overflow:visible}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--linha2)}
+.tres dt{color:var(--tinta2);font-size:.8rem}.tres dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;font-size:.98rem}
+.veredito{margin:14px 0 0;padding:10px 14px;border-radius:10px;border:1px solid var(--linha);background:var(--fundo);font-size:.95rem}
+.veredito b{display:block;color:inherit;font-size:1.02rem}
+.saida table{font-size:.93rem}
+.saida caption{text-align:left;padding:12px 14px 8px;font-weight:700;color:var(--ouro2)}
+.saida td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.saida tr.total td{font-weight:700;color:var(--ouro2);background:var(--painel2)}
+.saida td .b{display:block;height:5px;border-radius:3px;background:var(--ouro);margin-top:5px;min-width:2px;max-width:100%}
+.saida .caixa{margin-top:16px}
+.caixa h3{font-size:1rem;margin:0 0 8px;color:var(--ouro2)}.caixa.t-ciano h3{color:var(--ciano)}.caixa.t-ambar h3{color:var(--ambar)}
+.caixa ul{margin:0;padding-left:1.1rem;font-size:.95rem}.caixa li+li{margin-top:7px}
+.explica{max-width:1120px;margin:0 auto;padding:10px clamp(16px,4vw,40px) 50px}
+.explica h2{color:var(--ouro2);font-size:clamp(1.25rem,2.5vw,1.6rem);margin:0 0 14px;padding-top:18px;border-top:1px solid var(--linha)}
+.passos{margin:0 0 20px;padding-left:1.3rem;max-width:72ch}.passos li+li{margin-top:8px}
+.barra{display:none}
+@media (max-width:900px){
+ .mesa{grid-template-columns:minmax(0,1fr)}.saida{position:static;scroll-margin-top:70px}
+ .barra:not([hidden]){display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;align-items:center;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--painel2);border-top:1px solid var(--ouro)}
+ .barra span{color:var(--tinta2);font-size:.88rem}.barra b{font-size:1.15rem;font-variant-numeric:tabular-nums}.barra a{margin-left:auto;min-height:40px;display:flex;align-items:center;padding:0 12px}
+ body{padding-bottom:64px}
+}
+@media (max-width:560px){
+ .campos{grid-template-columns:minmax(0,1fr)}.pilar legend small{display:block;margin-left:0}.notas4 span{padding:4px 2px;font-size:.78rem}
+ .tres{grid-template-columns:minmax(0,1fr);gap:4px}.tres div{display:flex;justify-content:space-between;gap:12px}
+ .bloco{padding:6px 14px 16px}
+}
+@media print{
+ .topo,.exemplos,.barra,.acoes,.fim,.rm-reading-bar,.explica,.mais summary{display:none!important}
+ body{background:#fff;color:#000}.mesa{display:block}.saida{position:static;break-before:page}
+}
+</style></head>
+<body><a class="pular" href="#contas">Pular para a calculadora</a>
+<div class="topo"><a class="marca" href="../../">Realmetaverso<span>Justiça Monetária</span></a><a class="btn" href="../">📜 <span class="rot">Ato nº 99</span></a><a class="btn" href="../../dignitas-360x/">⚖️ <span class="rot">Dignitas</span></a></div>
+<header class="abre" id="inicio">
+<p class="edicao">Calculadora da Justiça Monetária 360X</p>
+<h1>Quanto é justo cobrar?</h1>
+<p class="frase">Informe o que custa fazer. O trabalho digno entra primeiro. A honra provada decide o lucro, dentro de um teto.</p>
+<p class="exemplos" id="exemplos"><span>Ver um exemplo fictício:</span>
+<button type="button" class="btn" data-ex="marmita">🍱 Marmita</button><button type="button" class="btn" data-ex="geladeira">🔧 Conserto de geladeira</button><button type="button" class="btn" data-ex="croche">🧶 Bolsa de crochê</button></p>
+</header>
+<noscript><div class="aviso"><p>A calculadora precisa de JavaScript. Ela roda no seu aparelho e não envia nada. A regra completa está no <a href="../">Ato nº 99</a>.</p></div></noscript>
+<main class="mesa" id="contas">
+<form id="form" autocomplete="off" novalidate>
+<fieldset class="bloco"><legend>🧱 O que custa fazer</legend>
+<p class="dica">Valores para <b>uma unidade</b>: uma marmita, um conserto, uma aula.</p>
+<div class="campos">
+<label class="campo largo"><span>Ofício</span><select id="setor"></select><small id="faixa-dica"></small></label>
+<label class="campo"><span>Material e peças (R$)</span><input id="custos" inputmode="decimal" placeholder="0,00"><small>Tudo o que se gasta nela.</small></label>
+<label class="campo"><span>Horas de trabalho</span><input id="horas" inputmode="decimal" placeholder="0,0"><small>Some deslocamento e limpeza. 15 min = 0,25.</small></label>
+<label class="campo largo"><span>Tipo de trabalho</span><select id="fator"><option value="1">Simples</option><option value="1.5">Técnico</option><option value="2">Especializado</option><option value="2.5">Nível superior</option><option value="3">Alta responsabilidade sobre vidas</option></select><small id="hora-dica"></small></label>
+</div>
+<details class="mais"><summary>Ajustar hora digna, custos fixos e tributos</summary><div class="campos">
+<label class="campo"><span>Salário digno por mês (R$)</span><input id="digno" inputmode="decimal" value="2.773"><small>Referência de Fortaleza, 2026. Troque pela da sua região.</small></label>
+<label class="campo"><span>Piso da categoria por mês (R$)</span><input id="categoria" inputmode="decimal" placeholder="opcional"><small>Vale quando for maior.</small></label>
+<label class="campo"><span>Horas que você vende por mês</span><input id="faturaveis" inputmode="decimal" value="120"><small>Autônomo não vende o mês inteiro.</small></label>
+<label class="campo"><span>Encargos e férias (%)</span><input id="encargos" inputmode="decimal" value="35"><small>Hipótese: INSS, férias e 13º.</small></label>
+<label class="campo"><span>Custos fixos por unidade (R$)</span><input id="fixos" inputmode="decimal" placeholder="0,00"><small>Aluguel, luz e internet, divididos pelas vendas.</small></label>
+<label class="campo"><span>Reserva para garantia (%)</span><input id="reserva" inputmode="decimal" value="5"><small>Perda, troca e conserto.</small></label>
+<label class="campo"><span>Tributos e taxas no preço (%)</span><input id="dentro" inputmode="decimal" value="0"><small>Simples, cartão e aplicativo.</small></label>
+<label class="campo"><span>Tributo somado na nota (%)</span><input id="fora" inputmode="decimal" value="0"><small>Cobrado por fora do preço.</small></label>
+</div></details>
+</fieldset>
+<fieldset class="bloco"><legend>⚜️ A honra do processo</legend>
+<p class="dica">Marque só o que dá para <b>provar</b>. Sem prova, deixe pendente: não tira nada, e mostra o que falta.</p>
+<div class="pilares" id="pilares"></div>
+</fieldset>
+<fieldset class="bloco"><legend>🔭 Comparar <span class="op">(opcional)</span></legend>
+<div class="campos">
+<label class="campo"><span>Preço cobrado (R$)</span><input id="cobrado" inputmode="decimal" placeholder="0,00"><small>O que você cobra ou o que cobraram de você.</small></label>
+<label class="campo"><span>Preços de mercado (R$)</span><input id="mercado" placeholder="16; 18; 22"><small>Três ou mais, separados por ponto e vírgula.</small></label>
+</div>
+<label class="marca-op"><input type="checkbox" id="vulneravel"><span>Quem compra está com urgência, doente ou sem outra opção. <small>O lucro fica em até 20%.</small></span></label>
+<details class="mais"><summary>Há algo que nenhum preço torna digno?</summary><div id="vetos" class="vetos"></div></details>
+</fieldset>
+<p class="fim"><button type="button" class="btn" id="limpar">Recomeçar</button></p>
+</form>
+<section class="saida" id="resultado" aria-labelledby="r-tit">
+<div class="placa">
+<p class="r-rot" id="r-tit">Preço justo</p>
+<p class="r-preco" id="r-preco" role="status" aria-live="polite">—</p>
+<p class="r-nota" id="r-nota">Informe um custo ou as horas de trabalho.</p>
+<div class="regua" id="regua" hidden></div>
+<dl class="tres" id="tres" hidden><div><dt>Mínimo digno</dt><dd id="r-min"></dd></div><div><dt>Teto honrado</dt><dd id="r-teto"></dd></div><div><dt>Honra provada</dt><dd id="r-xp"></dd></div></dl>
+<p class="veredito" id="r-ver" hidden></p>
+</div>
+<div id="detalhe" hidden>
+<div class="tw"><table><caption>De onde vem o preço</caption><tbody id="r-partes"></tbody></table></div>
+<div class="caixa t-ciano"><h3>🪞 O Contraditor pergunta</h3><ul id="r-contra"></ul></div>
+<p class="acoes"><button type="button" class="btn forte" id="copiar">📋 Copiar resumo</button><button type="button" class="btn" id="imprimir">🖨️ Imprimir</button></p>
+<p class="r-nota" id="copiado" role="status"></p>
+</div>
+</section>
+</main>
+<section class="explica" aria-labelledby="como">
+<h2 id="como">Como a régua funciona</h2>
+<ol class="passos"><li><b>Dignidade é piso.</b> Material, fixos, reserva e trabalho digno são pagos sempre. Pontos não mexem nisso.</li><li><b>Honra é régua.</b> Cada pilar provado vale 1.000 XP, e o parcial vale 500. Quanto mais honra, mais perto do teto fica o lucro.</li><li><b>XP não é moeda.</b> Ele mede este processo, não a pessoa. Não se compra, não se vende e não vira dinheiro.</li></ol>
+<div class="caixa t-ambar"><h3>⚠️ O que ela não faz</h3><p>As faixas de lucro, os fatores de trabalho e os dez pilares são <b>proposta inicial</b>, ainda sem calibração com casos reais. O resultado ajuda a pensar. Ele não é tabela oficial, perícia nem conselho contábil ou jurídico, e não substitui piso de categoria ou preço regulado.</p></div>
+<div class="caixa"><h3>🔒 Seus números ficam com você</h3><p>A conta roda no seu aparelho. Nada é enviado nem guardado: ao fechar a página, tudo se apaga. Ninguém vende “selo de preço justo” em nome do Realmetaverso. Quem cobrar por isso está aplicando golpe.</p></div>
+<div class="caixa"><h3>📚 Referências</h3><ul class="fontes"><li>Salário digno em Fortaleza, R$ 2.773 por mês: projeto <a href="https://www.itatiaia.com.br/brasil/brasil-geral/salario-digno-no-brasil-estudo-revela-quanto-e-preciso-ganhar-para-viver-com-dignidade/" rel="noreferrer">Salário Digno Brasil, Cebrap e Anker</a>, 2026.</li><li>Salário mínimo de 2027, R$ 1.743: <a href="https://atlaspublico.com.br/noticias/decreto-fixa-salario-minimo-em-rs-1-743-a-partir-de-1-de-114808" rel="noreferrer">Decreto nº 13.219, de 23/12/2026</a>.</li><li>O limite de 20% para quem compra em necessidade se inspira no “um quinto” da <a href="https://www.planalto.gov.br/ccivil_03/leis/l1521.htm" rel="noreferrer">Lei nº 1.521/1951, art. 4º, b</a>.</li></ul></div>
+</section>
+<footer class="rodape" id="creditos"><p><strong>ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X</strong></p><p>Autor e assessor estratégico do Realmetaverso. Cálculo, redação e página: Claude, com a Equipe 360X. Sobral, Ceará, 1º de janeiro de 2027.</p><p>Gratuita, como tudo no Realmetaverso (<a href="../../gratuidade/">Ato nº 93</a>). Grato desde já, em nome de Jesus Cristo, amém.</p></footer>
+<div class="barra" id="barra" hidden><span id="b-rot">Preço justo</span><b id="b-preco"></b><a href="#resultado">Ver</a></div>
+<script src="../motor.js"></script><script src="calculadora.js"></script><script src="../../codice/assets/aplicativo.js"></script></body></html>

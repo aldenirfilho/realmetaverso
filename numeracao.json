@@ -3,8 +3,8 @@
   "autor": "ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X",
   "regra": "Ver NUMERACAO.md. Antes de redigir uma edição nova, reserve aqui o número e faça push na hora.",
   "ultima_publicada": {
-    "edicao": "068",
-    "ato": 98
+    "edicao": "069",
+    "ato": 99
   },
   "edicoes": [
     {
@@ -465,6 +465,15 @@
       ],
       "titulo": "Da Bolsa de Estudos e das Empresas Universitárias 360X",
       "onde": "empresas-universitarias-360x/",
+      "estado": "publicada"
+    },
+    {
+      "edicao": "069",
+      "atos": [
+        99
+      ],
+      "titulo": "Da Justiça Monetária: o XP é régua, não moeda",
+      "onde": "justica-monetaria/",
       "estado": "publicada"
     }
   ],

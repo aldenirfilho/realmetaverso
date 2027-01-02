@@ -1,0 +1,3114 @@
+[
+{
+"entrada": {
+"custos": 424.65,
+"horas": 21.04,
+"valor_hora": 34.23,
+"faixa": [
+0.1,
+0.25
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 1000,
+"beneficio": 1000
+},
+"fixos": 44.03,
+"reserva": 0.05,
+"por_dentro": 0.16,
+"por_fora": 0.105,
+"vulneravel": true,
+"cobrado": 1970.57
+},
+"saida": {
+"trabalho": 720.1991999999999,
+"piso": 1248.32316,
+"xp": 10000,
+"xp_potencial": 10000,
+"pendentes": [],
+"lucro_pct": 0.2,
+"minimo_digno": 1642.139395,
+"preco_justo": 1970.567274,
+"se_provar_tudo": 1970.567274,
+"teto_honrado": 1970.567274,
+"lucro_rs": 249.66463199999998,
+"lucro_embutido_pct": 0.20000166002959818,
+"excedente_rs": 0.002725999999938722,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 253.1,
+"horas": 1.38,
+"valor_hora": 170.92,
+"faixa": [
+0.08,
+0.2
+],
+"xp": {},
+"fixos": 18.34,
+"reserva": 0.1,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": false,
+"mercado": [
+3047.27,
+4884.72,
+1819.75
+],
+"cobrado": 602.68
+},
+"saida": {
+"trabalho": 235.86959999999996,
+"piso": 558.0405599999999,
+"xp": 0,
+"xp_potencial": 10000,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"eficiencia",
+"ambiente",
+"cadeia",
+"acesso",
+"legalidade",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.08,
+"minimo_digno": 558.0405599999999,
+"preco_justo": 602.6838048,
+"se_provar_tudo": 669.6486719999999,
+"teto_honrado": 669.6486719999999,
+"lucro_rs": 44.64324479999999,
+"mediana_mercado": 3047.27,
+"vs_mercado_pct": -0.8022217247569136,
+"lucro_embutido_pct": 0.07999318185760562,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 64.93,
+"horas": 12.82,
+"valor_hora": 33.12,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": 500,
+"transparencia": null,
+"qualidade": 500,
+"eficiencia": 500,
+"ambiente": 0,
+"cadeia": 0,
+"acesso": 0,
+"legalidade": 500,
+"maestria": null,
+"beneficio": null
+},
+"fixos": 55.57,
+"reserva": 0.05,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 910.95
+},
+"saida": {
+"trabalho": 424.59839999999997,
+"piso": 572.3533199999999,
+"xp": 2000,
+"xp_potencial": 5000,
+"pendentes": [
+"transparencia",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.08000000000000002,
+"minimo_digno": 602.4771789473684,
+"preco_justo": 650.675353263158,
+"se_provar_tudo": 677.7868263157894,
+"teto_honrado": 722.972614736842,
+"lucro_rs": 45.7882656,
+"lucro_embutido_pct": 0.51200747817799,
+"excedente_rs": 187.977385263158,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 104.74,
+"horas": 25.93,
+"valor_hora": 183.1,
+"faixa": [
+0.1,
+0.35
+],
+"xp": {
+"trabalho": 500,
+"transparencia": 0,
+"qualidade": 500,
+"eficiencia": null,
+"ambiente": 1000,
+"cadeia": null,
+"acesso": 500,
+"legalidade": 1000,
+"maestria": null,
+"beneficio": 0
+},
+"fixos": 13.54,
+"reserva": 0.05,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": true,
+"mercado": [
+761.13,
+911.97
+],
+"cobrado": 5625.16
+},
+"saida": {
+"trabalho": 4747.782999999999,
+"piso": 5109.366149999999,
+"xp": 3500,
+"xp_potencial": 6500,
+"pendentes": [
+"eficiencia",
+"cadeia",
+"maestria"
+],
+"lucro_pct": 0.135,
+"minimo_digno": 5109.366149999999,
+"preco_justo": 5799.130580249999,
+"se_provar_tudo": 5952.411564749999,
+"teto_honrado": 6131.239379999998,
+"lucro_rs": 689.7644302499999,
+"lucro_embutido_pct": 0.10095065314510698,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 542.66,
+"horas": 15.09,
+"valor_hora": 11.26,
+"faixa": [
+0.15,
+0.4
+],
+"xp": {
+"trabalho": null,
+"transparencia": 500,
+"qualidade": 500,
+"eficiencia": 1000,
+"ambiente": null,
+"cadeia": 500,
+"acesso": 1000,
+"legalidade": 0,
+"maestria": 1000,
+"beneficio": 500
+},
+"fixos": 4.29,
+"reserva": 0,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 1039.07
+},
+"saida": {
+"trabalho": 169.9134,
+"piso": 716.8634,
+"xp": 5000,
+"xp_potencial": 7000,
+"pendentes": [
+"trabalho",
+"ambiente"
+],
+"lucro_pct": 0.275,
+"minimo_digno": 754.593052631579,
+"preco_justo": 962.1061421052631,
+"se_provar_tudo": 999.8357947368421,
+"teto_honrado": 1056.4302736842103,
+"lucro_rs": 197.137435,
+"lucro_embutido_pct": 0.3769938596390887,
+"excedente_rs": 0,
+"veredito": "A CONQUISTAR",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 184.17,
+"horas": 25.62,
+"valor_hora": 74.01,
+"faixa": [
+0.1,
+0.35
+],
+"xp": {
+"trabalho": null,
+"transparencia": null,
+"qualidade": null,
+"eficiencia": 1000,
+"ambiente": 0,
+"cadeia": 500,
+"acesso": 0,
+"legalidade": 1000,
+"maestria": null,
+"beneficio": null
+},
+"fixos": 27.96,
+"reserva": 0.1,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": false,
+"mercado": [
+3831.77,
+3572.15,
+3572.5
+],
+"cobrado": 4493.24
+},
+"saida": {
+"trabalho": 1896.1362000000001,
+"piso": 2319.0928200000003,
+"xp": 2500,
+"xp_potencial": 7500,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.16249999999999998,
+"minimo_digno": 2760.824785714286,
+"preco_justo": 3209.4588133928582,
+"se_provar_tudo": 3554.5619116071434,
+"teto_honrado": 3727.1134607142867,
+"lucro_rs": 376.85258325,
+"mediana_mercado": 3572.5,
+"vs_mercado_pct": -0.10162104593621879,
+"lucro_embutido_pct": 0.6274991528799607,
+"excedente_rs": 766.1265392857131,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 426.6,
+"horas": 27.9,
+"valor_hora": 83.0,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 1000,
+"beneficio": 1000
+},
+"fixos": 36.84,
+"reserva": 0.1,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": true,
+"cobrado": 4498.24
+},
+"saida": {
+"trabalho": 2315.7,
+"piso": 3057.054,
+"xp": 10000,
+"xp_potencial": 10000,
+"pendentes": [],
+"lucro_pct": 0.2,
+"minimo_digno": 3639.3500000000004,
+"preco_justo": 4367.22,
+"se_provar_tudo": 4367.22,
+"teto_honrado": 4367.22,
+"lucro_rs": 611.4108,
+"lucro_embutido_pct": 0.23600093423276114,
+"excedente_rs": 131.01999999999953,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 771.72,
+"horas": 5.88,
+"valor_hora": 202.18,
+"faixa": [
+0.08,
+0.18
+],
+"xp": {},
+"fixos": 71.05,
+"reserva": 0.05,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": false,
+"mercado": [
+2070.82,
+4315.67,
+3299.95
+],
+"cobrado": 1645.59,
+"vetos": [
+"fraude"
+]
+},
+"saida": {
+"trabalho": 1188.8184,
+"piso": 2133.16782,
+"xp": 0,
+"xp_potencial": 10000,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"eficiencia",
+"ambiente",
+"cadeia",
+"acesso",
+"legalidade",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.08,
+"minimo_digno": 2539.4855000000002,
+"preco_justo": 2742.6443400000003,
+"se_provar_tudo": 2996.59289,
+"teto_honrado": 2996.59289,
+"lucro_rs": 170.65342560000002,
+"mediana_mercado": 3299.95,
+"vs_mercado_pct": -0.16888306186457358,
+"lucro_embutido_pct": -0.35199866272124813,
+"excedente_rs": 0,
+"veredito": "SEM SELO",
+"alerta_um_quinto": false,
+"selo": "SUSPENSO: fraude"
+}
+},
+{
+"entrada": {
+"custos": 448.3,
+"horas": 18.82,
+"valor_hora": 232.22,
+"faixa": [
+0.15,
+0.4
+],
+"xp": {
+"trabalho": 0,
+"transparencia": 500,
+"qualidade": 0,
+"eficiencia": 1000,
+"ambiente": 500,
+"cadeia": null,
+"acesso": 500,
+"legalidade": 1000,
+"maestria": null,
+"beneficio": null
+},
+"fixos": 68.85,
+"reserva": 0.05,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": false,
+"cobrado": 4210.54
+},
+"saida": {
+"trabalho": 4370.3804,
+"piso": 5131.90692,
+"xp": 3500,
+"xp_potencial": 6500,
+"pendentes": [
+"cadeia",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.2375,
+"minimo_digno": 5670.7571466,
+"preco_justo": 7017.561968917501,
+"se_provar_tudo": 7442.8687549125,
+"teto_honrado": 7939.06000524,
+"lucro_rs": 1218.8278935,
+"lucro_embutido_pct": -0.25749950295005997,
+"excedente_rs": 0,
+"veredito": "INDIGNO PARA QUEM FAZ",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 605.33,
+"horas": 29.76,
+"valor_hora": 239.74,
+"faixa": [
+0.08,
+0.2
+],
+"xp": {
+"trabalho": 0,
+"transparencia": 1000,
+"qualidade": 0,
+"eficiencia": 0,
+"ambiente": 0,
+"cadeia": null,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 1000,
+"beneficio": 500
+},
+"fixos": 71.03,
+"reserva": 0.05,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": true,
+"mercado": [
+4395.47,
+4513.75,
+4346.23
+],
+"cobrado": 13706.12
+},
+"saida": {
+"trabalho": 7134.662400000001,
+"piso": 8201.573520000002,
+"xp": 4500,
+"xp_potencial": 5500,
+"pendentes": [
+"cadeia"
+],
+"lucro_pct": 0.134,
+"minimo_digno": 8633.235284210528,
+"preco_justo": 9790.088812294738,
+"se_provar_tudo": 9893.687635705266,
+"teto_honrado": 10359.882341052635,
+"lucro_rs": 1099.0108516800003,
+"mediana_mercado": 4395.47,
+"vs_mercado_pct": 1.22731330490135,
+"lucro_embutido_pct": 0.5875994976144525,
+"excedente_rs": 3346.237658947366,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": true
+}
+},
+{
+"entrada": {
+"custos": 458.24,
+"horas": 18.81,
+"valor_hora": 275.47,
+"faixa": [
+0.1,
+0.35
+],
+"xp": {
+"trabalho": null,
+"transparencia": 500,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 500,
+"cadeia": 1000,
+"acesso": null,
+"legalidade": null,
+"maestria": 500,
+"beneficio": null
+},
+"fixos": 15.25,
+"reserva": 0,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 20407.1
+},
+"saida": {
+"trabalho": 5181.5907,
+"piso": 5655.0806999999995,
+"xp": 4500,
+"xp_potencial": 8500,
+"pendentes": [
+"trabalho",
+"acesso",
+"legalidade",
+"beneficio"
+],
+"lucro_pct": 0.21249999999999997,
+"minimo_digno": 6732.238928571428,
+"preco_justo": 8162.839700892856,
+"se_provar_tudo": 8836.06359375,
+"teto_honrado": 9088.522553571429,
+"lucro_rs": 1201.7046487499997,
+"lucro_embutido_pct": 2.0312501110726857,
+"excedente_rs": 11318.57744642857,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 331.15,
+"horas": 5.06,
+"valor_hora": 179.74,
+"faixa": [
+0.05,
+0.15
+],
+"xp": {
+"trabalho": 0,
+"transparencia": 0,
+"qualidade": 1000,
+"eficiencia": null,
+"ambiente": 0,
+"cadeia": 1000,
+"acesso": 0,
+"legalidade": 1000,
+"maestria": 0,
+"beneficio": 1000
+},
+"fixos": 35.75,
+"reserva": 0,
+"por_dentro": 0.05,
+"por_fora": 0.105,
+"vulneravel": false,
+"mercado": [
+2798.57,
+1496.17,
+4197.28
+],
+"cobrado": 970.95
+},
+"saida": {
+"trabalho": 909.4843999999999,
+"piso": 1276.3844,
+"xp": 4000,
+"xp_potencial": 5000,
+"pendentes": [
+"eficiencia"
+],
+"lucro_pct": 0.09,
+"minimo_digno": 1484.6365915789472,
+"preco_justo": 1618.253884821053,
+"se_provar_tudo": 1633.100250736842,
+"teto_honrado": 1707.3320803157892,
+"lucro_rs": 114.87459599999998,
+"mediana_mercado": 2798.57,
+"vs_mercado_pct": -0.4217568669638234,
+"lucro_embutido_pct": -0.3460015700088793,
+"excedente_rs": 0,
+"veredito": "INDIGNO PARA QUEM FAZ",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 447.76,
+"horas": 6.03,
+"valor_hora": 171.23,
+"faixa": [
+0.1,
+0.35
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 1000,
+"beneficio": 1000
+},
+"fixos": 31.83,
+"reserva": 0.1,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": true,
+"cobrado": 1985.0
+},
+"saida": {
+"trabalho": 1032.5169,
+"piso": 1663.31759,
+"xp": 10000,
+"xp_potencial": 10000,
+"pendentes": [],
+"lucro_pct": 0.2,
+"minimo_digno": 1837.96593695,
+"preco_justo": 2205.55912434,
+"se_provar_tudo": 2205.55912434,
+"teto_honrado": 2205.55912434,
+"lucro_rs": 332.66351800000007,
+"lucro_embutido_pct": 0.07999825246706949,
+"excedente_rs": 0,
+"veredito": "GENEROSO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 272.07,
+"horas": 1.68,
+"valor_hora": 107.98,
+"faixa": [
+0.1,
+0.35
+],
+"xp": {},
+"fixos": 39.25,
+"reserva": 0.05,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": false,
+"mercado": [
+775.5,
+3232.36
+],
+"cobrado": 377.31
+},
+"saida": {
+"trabalho": 181.4064,
+"piso": 517.3627200000001,
+"xp": 0,
+"xp_potencial": 10000,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"eficiencia",
+"ambiente",
+"cadeia",
+"acesso",
+"legalidade",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.1,
+"minimo_digno": 571.6858056000001,
+"preco_justo": 628.8543861600002,
+"se_provar_tudo": 771.7758375600002,
+"teto_honrado": 771.7758375600002,
+"lucro_rs": 51.736272000000014,
+"lucro_embutido_pct": -0.34000460339573635,
+"excedente_rs": 0,
+"veredito": "INDIGNO PARA QUEM FAZ",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 202.4,
+"horas": 17.72,
+"valor_hora": 178.63,
+"faixa": [
+0.05,
+0.15
+],
+"xp": {
+"trabalho": 500,
+"transparencia": null,
+"qualidade": 0,
+"eficiencia": 500,
+"ambiente": null,
+"cadeia": 0,
+"acesso": 500,
+"legalidade": 500,
+"maestria": null,
+"beneficio": 1000
+},
+"fixos": 27.06,
+"reserva": 0,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 3776.36
+},
+"saida": {
+"trabalho": 3165.3235999999997,
+"piso": 3394.7835999999998,
+"xp": 3000,
+"xp_potencial": 6000,
+"pendentes": [
+"transparencia",
+"ambiente",
+"maestria"
+],
+"lucro_pct": 0.08,
+"minimo_digno": 3394.7835999999998,
+"preco_justo": 3666.366288,
+"se_provar_tudo": 3768.209796,
+"teto_honrado": 3904.0011399999994,
+"lucro_rs": 271.58268799999996,
+"lucro_embutido_pct": 0.11240080221902815,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 677.26,
+"horas": 19.95,
+"valor_hora": 243.2,
+"faixa": [
+0.05,
+0.15
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 0,
+"eficiencia": null,
+"ambiente": null,
+"cadeia": 0,
+"acesso": 0,
+"legalidade": 1000,
+"maestria": 500,
+"beneficio": 1000
+},
+"fixos": 33.9,
+"reserva": 0.05,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": true,
+"mercado": [
+3483.48,
+141.78,
+4322.33
+],
+"cobrado": 7842.79
+},
+"saida": {
+"trabalho": 4851.839999999999,
+"piso": 5841.15,
+"xp": 4500,
+"xp_potencial": 6500,
+"pendentes": [
+"eficiencia",
+"ambiente"
+],
+"lucro_pct": 0.095,
+"minimo_digno": 6953.75,
+"preco_justo": 7614.35625,
+"se_provar_tudo": 7753.43125,
+"teto_honrado": 7996.812499999999,
+"lucro_rs": 554.9092499999999,
+"mediana_mercado": 3483.48,
+"vs_mercado_pct": 1.185847557614799,
+"lucro_embutido_pct": 0.12785044040985083,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": true
+}
+},
+{
+"entrada": {
+"custos": 674.84,
+"horas": 2.91,
+"valor_hora": 9.26,
+"faixa": [
+0.05,
+0.15
+],
+"xp": {
+"trabalho": null,
+"transparencia": null,
+"qualidade": 500,
+"eficiencia": 500,
+"ambiente": null,
+"cadeia": 0,
+"acesso": 500,
+"legalidade": 500,
+"maestria": 1000,
+"beneficio": 500
+},
+"fixos": 75.39,
+"reserva": 0,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": false,
+"cobrado": 959.73
+},
+"saida": {
+"trabalho": 26.9466,
+"piso": 777.1766,
+"xp": 3500,
+"xp_potencial": 6500,
+"pendentes": [
+"trabalho",
+"transparencia",
+"ambiente"
+],
+"lucro_pct": 0.08499999999999999,
+"minimo_digno": 858.780143,
+"preco_justo": 931.7764551549999,
+"se_provar_tudo": 957.539859445,
+"teto_honrado": 987.5971644499999,
+"lucro_rs": 66.06001099999999,
+"lucro_embutido_pct": 0.11755029249669091,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 132.51,
+"horas": 7.08,
+"valor_hora": 134.92,
+"faixa": [
+0.08,
+0.2
+],
+"xp": {
+"trabalho": 0,
+"transparencia": 1000,
+"qualidade": 500,
+"eficiencia": null,
+"ambiente": 500,
+"cadeia": 0,
+"acesso": 0,
+"legalidade": null,
+"maestria": null,
+"beneficio": 0
+},
+"fixos": 82.52,
+"reserva": 0,
+"por_dentro": 0.05,
+"por_fora": 0.105,
+"vulneravel": false,
+"mercado": [
+1201.47,
+2885.77,
+1081.57
+],
+"cobrado": 1352.49
+},
+"saida": {
+"trabalho": 955.2335999999999,
+"piso": 1170.2635999999998,
+"xp": 2000,
+"xp_potencial": 5000,
+"pendentes": [
+"eficiencia",
+"legalidade",
+"maestria"
+],
+"lucro_pct": 0.10400000000000001,
+"minimo_digno": 1361.2013452631577,
+"preco_justo": 1502.7662851705263,
+"se_provar_tudo": 1551.7695336,
+"teto_honrado": 1633.4416143157891,
+"lucro_rs": 121.70741439999999,
+"mediana_mercado": 1201.47,
+"vs_mercado_pct": 0.2507730406672879,
+"lucro_embutido_pct": -0.006399747762131036,
+"excedente_rs": 0,
+"veredito": "INDIGNO PARA QUEM FAZ",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 187.79,
+"horas": 15.78,
+"valor_hora": 208.63,
+"faixa": [
+0.08,
+0.2
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 1000,
+"beneficio": 1000
+},
+"fixos": 35.59,
+"reserva": 0.1,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": true,
+"cobrado": 4779.76
+},
+"saida": {
+"trabalho": 3292.1814,
+"piso": 3867.11754,
+"xp": 10000,
+"xp_potencial": 10000,
+"pendentes": [],
+"lucro_pct": 0.2,
+"minimo_digno": 3867.11754,
+"preco_justo": 4640.541048,
+"se_provar_tudo": 4640.541048,
+"teto_honrado": 4640.541048,
+"lucro_rs": 773.4235080000001,
+"lucro_embutido_pct": 0.2360007035110705,
+"excedente_rs": 139.21895200000017,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 151.7,
+"horas": 1.59,
+"valor_hora": 93.51,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {},
+"fixos": 81.02,
+"reserva": 0.1,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": false,
+"mercado": [
+1021.39,
+1854.47,
+838.51,
+1976.73
+],
+"cobrado": 477.61
+},
+"saida": {
+"trabalho": 148.6809,
+"piso": 419.54099,
+"xp": 0,
+"xp_potencial": 10000,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"eficiencia",
+"ambiente",
+"cadeia",
+"acesso",
+"legalidade",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.05,
+"minimo_digno": 441.62209473684214,
+"preco_justo": 463.70319947368426,
+"se_provar_tudo": 529.9465136842106,
+"teto_honrado": 529.9465136842106,
+"lucro_rs": 20.977049500000003,
+"mediana_mercado": 1437.93,
+"vs_mercado_pct": -0.6775203247211726,
+"lucro_embutido_pct": 0.08149027345337578,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 14.45,
+"horas": 28.25,
+"valor_hora": 267.84,
+"faixa": [
+0.08,
+0.18
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 500,
+"qualidade": null,
+"eficiencia": 0,
+"ambiente": 0,
+"cadeia": 1000,
+"acesso": 500,
+"legalidade": 500,
+"maestria": 0,
+"beneficio": null
+},
+"fixos": 48.45,
+"reserva": 0,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 8251.56
+},
+"saida": {
+"trabalho": 7566.48,
+"piso": 7629.379999999999,
+"xp": 3500,
+"xp_potencial": 5500,
+"pendentes": [
+"qualidade",
+"beneficio"
+],
+"lucro_pct": 0.11499999999999999,
+"minimo_digno": 7629.379999999999,
+"preco_justo": 8506.758699999998,
+"se_provar_tudo": 8659.3463,
+"teto_honrado": 9002.668399999999,
+"lucro_rs": 877.3786999999999,
+"lucro_embutido_pct": 0.0815505322844059,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 553.5,
+"horas": 29.18,
+"valor_hora": 115.97,
+"faixa": [
+0.08,
+0.2
+],
+"xp": {
+"trabalho": 500,
+"transparencia": 500,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 0,
+"cadeia": 0,
+"acesso": null,
+"legalidade": 0,
+"maestria": null,
+"beneficio": 0
+},
+"fixos": 50.25,
+"reserva": 0.05,
+"por_dentro": 0.16,
+"por_fora": 0.105,
+"vulneravel": true,
+"mercado": [
+1669.05,
+1757.12,
+627.61,
+2679.29
+],
+"cobrado": 5532.32
+},
+"saida": {
+"trabalho": 3384.0045999999998,
+"piso": 4187.14233,
+"xp": 3000,
+"xp_potencial": 5000,
+"pendentes": [
+"acesso",
+"maestria"
+],
+"lucro_pct": 0.11599999999999999,
+"minimo_digno": 5508.086041249999,
+"preco_justo": 6147.024022035,
+"se_provar_tudo": 6279.218087025,
+"teto_honrado": 6609.703249499999,
+"lucro_rs": 485.7085102799999,
+"mediana_mercado": 1713.085,
+"vs_mercado_pct": 2.588277302080749,
+"lucro_embutido_pct": 0.004399705917538688,
+"excedente_rs": 0,
+"veredito": "GENEROSO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 532.12,
+"horas": 15.71,
+"valor_hora": 183.76,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": 0,
+"transparencia": 500,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 0,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": 500,
+"maestria": 500,
+"beneficio": null
+},
+"fixos": 6.99,
+"reserva": 0.05,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": false,
+"cobrado": 2701.01,
+"vetos": [
+"fraude"
+]
+},
+"saida": {
+"trabalho": 2886.8696,
+"piso": 3597.2785799999997,
+"xp": 5500,
+"xp_potencial": 6500,
+"pendentes": [
+"beneficio"
+],
+"lucro_pct": 0.1325,
+"minimo_digno": 3974.9928308999997,
+"preco_justo": 4501.67938099425,
+"se_provar_tudo": 4561.304273457749,
+"teto_honrado": 4769.99139708,
+"lucro_rs": 476.63941185,
+"lucro_embutido_pct": -0.3204994034194397,
+"excedente_rs": 0,
+"veredito": "SEM SELO",
+"alerta_um_quinto": false,
+"selo": "SUSPENSO: fraude"
+}
+},
+{
+"entrada": {
+"custos": 54.5,
+"horas": 27.77,
+"valor_hora": 140.5,
+"faixa": [
+0.08,
+0.2
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": null,
+"qualidade": null,
+"eficiencia": null,
+"ambiente": 1000,
+"cadeia": 500,
+"acesso": 0,
+"legalidade": 1000,
+"maestria": null,
+"beneficio": 500
+},
+"fixos": 30.46,
+"reserva": 0.1,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": false,
+"mercado": [
+285.39,
+463.89
+],
+"cobrado": 5302.04
+},
+"saida": {
+"trabalho": 3901.685,
+"piso": 4385.3095,
+"xp": 4000,
+"xp_potencial": 8000,
+"pendentes": [
+"transparencia",
+"qualidade",
+"eficiencia",
+"maestria"
+],
+"lucro_pct": 0.128,
+"minimo_digno": 4845.7669975,
+"preco_justo": 5466.025173180001,
+"se_provar_tudo": 5698.6219890600005,
+"teto_honrado": 5814.920397,
+"lucro_rs": 561.319616,
+"lucro_embutido_pct": 0.09415908827960506,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 10.18,
+"horas": 12.95,
+"valor_hora": 282.06,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 1000,
+"beneficio": 1000
+},
+"fixos": 16.48,
+"reserva": 0,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": true,
+"cobrado": 5098.51
+},
+"saida": {
+"trabalho": 3652.6769999999997,
+"piso": 3679.3369999999995,
+"xp": 10000,
+"xp_potencial": 10000,
+"pendentes": [],
+"lucro_pct": 0.2,
+"minimo_digno": 4380.163095238095,
+"preco_justo": 5256.195714285714,
+"se_provar_tudo": 5256.195714285714,
+"teto_honrado": 5256.195714285714,
+"lucro_rs": 735.8674,
+"lucro_embutido_pct": 0.16400003587602896,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 200.15,
+"horas": 29.6,
+"valor_hora": 54.23,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {},
+"fixos": 65.48,
+"reserva": 0,
+"por_dentro": 0.16,
+"por_fora": 0.105,
+"vulneravel": false,
+"mercado": [
+1291.52,
+1986.23
+],
+"cobrado": 2661.62
+},
+"saida": {
+"trabalho": 1605.208,
+"piso": 1870.8380000000002,
+"xp": 0,
+"xp_potencial": 10000,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"eficiencia",
+"ambiente",
+"cadeia",
+"acesso",
+"legalidade",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.05,
+"minimo_digno": 2461.0428452380957,
+"preco_justo": 2584.0949875000006,
+"se_provar_tudo": 2953.2514142857144,
+"teto_honrado": 2953.2514142857144,
+"lucro_rs": 93.54190000000001,
+"lucro_embutido_pct": 0.08150087884491874,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 152.26,
+"horas": 15.36,
+"valor_hora": 242.18,
+"faixa": [
+0.08,
+0.18
+],
+"xp": {
+"trabalho": null,
+"transparencia": 500,
+"qualidade": 1000,
+"eficiencia": null,
+"ambiente": 1000,
+"cadeia": 1000,
+"acesso": 500,
+"legalidade": null,
+"maestria": 1000,
+"beneficio": 500
+},
+"fixos": 55.23,
+"reserva": 0.1,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 5837.29
+},
+"saida": {
+"trabalho": 3719.8848,
+"piso": 4320.11228,
+"xp": 5500,
+"xp_potencial": 8500,
+"pendentes": [
+"trabalho",
+"eficiencia",
+"legalidade"
+],
+"lucro_pct": 0.135,
+"minimo_digno": 5142.99080952381,
+"preco_justo": 5837.294568809525,
+"se_provar_tudo": 5991.584293095239,
+"teto_honrado": 6068.729155238095,
+"lucro_rs": 583.2151578,
+"lucro_embutido_pct": 0.13499911164345924,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 366.32,
+"horas": 2.6,
+"valor_hora": 64.97,
+"faixa": [
+0.05,
+0.15
+],
+"xp": {
+"trabalho": null,
+"transparencia": 500,
+"qualidade": 0,
+"eficiencia": 1000,
+"ambiente": null,
+"cadeia": 0,
+"acesso": 0,
+"legalidade": null,
+"maestria": 0,
+"beneficio": null
+},
+"fixos": 69.9,
+"reserva": 0.05,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": true,
+"mercado": [
+3670.41,
+3554.97,
+907.5
+],
+"cobrado": 676.7
+},
+"saida": {
+"trabalho": 168.922,
+"piso": 635.3991,
+"xp": 1500,
+"xp_potencial": 5500,
+"pendentes": [
+"trabalho",
+"ambiente",
+"legalidade",
+"beneficio"
+],
+"lucro_pct": 0.065,
+"minimo_digno": 635.3991,
+"preco_justo": 676.7000414999999,
+"se_provar_tudo": 702.1160054999999,
+"teto_honrado": 730.7089649999999,
+"lucro_rs": 41.3009415,
+"mediana_mercado": 3554.97,
+"vs_mercado_pct": -0.8096467645296586,
+"lucro_embutido_pct": 0.06499993468671916,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 518.98,
+"horas": 7.58,
+"valor_hora": 166.34,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": 0,
+"transparencia": 0,
+"qualidade": 1000,
+"eficiencia": 0,
+"ambiente": 500,
+"cadeia": 1000,
+"acesso": null,
+"legalidade": 1000,
+"maestria": 0,
+"beneficio": null
+},
+"fixos": 19.64,
+"reserva": 0,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": false,
+"cobrado": 2367.61
+},
+"saida": {
+"trabalho": 1260.8572000000001,
+"piso": 1799.4772000000003,
+"xp": 3500,
+"xp_potencial": 5500,
+"pendentes": [
+"acesso",
+"beneficio"
+],
+"lucro_pct": 0.10250000000000001,
+"minimo_digno": 1988.4223060000002,
+"preco_justo": 2192.2355923650002,
+"se_provar_tudo": 2251.888261545,
+"teto_honrado": 2386.1067672,
+"lucro_rs": 184.44641300000004,
+"lucro_embutido_pct": 0.19069776719754805,
+"excedente_rs": 0,
+"veredito": "A CONQUISTAR",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 484.71,
+"horas": 10.39,
+"valor_hora": 45.47,
+"faixa": [
+0.05,
+0.15
+],
+"xp": {
+"trabalho": 500,
+"transparencia": 500,
+"qualidade": null,
+"eficiencia": null,
+"ambiente": 500,
+"cadeia": 1000,
+"acesso": 500,
+"legalidade": 1000,
+"maestria": 0,
+"beneficio": 0
+},
+"fixos": 6.15,
+"reserva": 0.05,
+"por_dentro": 0.16,
+"por_fora": 0.105,
+"vulneravel": false,
+"mercado": [
+4178.34,
+906.29,
+1678.08,
+4778.49
+],
+"cobrado": 1305.27
+},
+"saida": {
+"trabalho": 472.43330000000003,
+"piso": 1011.457965,
+"xp": 4000,
+"xp_potencial": 6000,
+"pendentes": [
+"qualidade",
+"eficiencia"
+],
+"lucro_pct": 0.09,
+"minimo_digno": 1330.5488706249998,
+"preco_justo": 1450.29826898125,
+"se_provar_tudo": 1476.90924639375,
+"teto_honrado": 1530.1312012187498,
+"lucro_rs": 91.03121684999999,
+"mediana_mercado": 2928.21,
+"vs_mercado_pct": -0.5047150754279065,
+"lucro_embutido_pct": -0.01899882911713402,
+"excedente_rs": 0,
+"veredito": "INDIGNO PARA QUEM FAZ",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 312.81,
+"horas": 26.04,
+"valor_hora": 167.08,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 1000,
+"beneficio": 1000
+},
+"fixos": 53.29,
+"reserva": 0.05,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": true,
+"cobrado": 6256.05
+},
+"saida": {
+"trabalho": 4350.7632,
+"piso": 4952.706360000001,
+"xp": 10000,
+"xp_potencial": 10000,
+"pendentes": [],
+"lucro_pct": 0.2,
+"minimo_digno": 5213.375115789475,
+"preco_justo": 6256.05013894737,
+"se_provar_tudo": 6256.05013894737,
+"teto_honrado": 6256.05013894737,
+"lucro_rs": 990.5412720000003,
+"lucro_embutido_pct": 0.19999997334790476,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 474.88,
+"horas": 18.17,
+"valor_hora": 293.19,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {},
+"fixos": 36.7,
+"reserva": 0,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": false,
+"mercado": [
+1471.42,
+3522.59,
+3927.2
+],
+"cobrado": 4064.71
+},
+"saida": {
+"trabalho": 5327.2623,
+"piso": 5838.8423,
+"xp": 0,
+"xp_potencial": 10000,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"eficiencia",
+"ambiente",
+"cadeia",
+"acesso",
+"legalidade",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.05,
+"minimo_digno": 6451.9207415,
+"preco_justo": 6774.516778575,
+"se_provar_tudo": 7742.304889800001,
+"teto_honrado": 7742.304889800001,
+"lucro_rs": 291.942115,
+"mediana_mercado": 3522.59,
+"vs_mercado_pct": 0.923163575259965,
+"lucro_embutido_pct": -0.3700000104069785,
+"excedente_rs": 0,
+"veredito": "INDIGNO PARA QUEM FAZ",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 670.1,
+"horas": 10.43,
+"valor_hora": 269.7,
+"faixa": [
+0.08,
+0.18
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 500,
+"qualidade": 500,
+"eficiencia": null,
+"ambiente": 500,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": null,
+"maestria": null,
+"beneficio": 0
+},
+"fixos": 43.03,
+"reserva": 0,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 4175.65
+},
+"saida": {
+"trabalho": 2812.971,
+"piso": 3526.101,
+"xp": 4500,
+"xp_potencial": 7500,
+"pendentes": [
+"eficiencia",
+"legalidade",
+"maestria"
+],
+"lucro_pct": 0.125,
+"minimo_digno": 3711.685263157895,
+"preco_justo": 4175.645921052632,
+"se_provar_tudo": 4286.996478947369,
+"teto_honrado": 4379.788610526316,
+"lucro_rs": 440.762625,
+"lucro_embutido_pct": 0.12500109894753408,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 662.57,
+"horas": 21.76,
+"valor_hora": 280.19,
+"faixa": [
+0.08,
+0.2
+],
+"xp": {
+"trabalho": 0,
+"transparencia": 500,
+"qualidade": null,
+"eficiencia": 0,
+"ambiente": 1000,
+"cadeia": 500,
+"acesso": 1000,
+"legalidade": 0,
+"maestria": 0,
+"beneficio": 0
+},
+"fixos": 18.23,
+"reserva": 0.1,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": true,
+"mercado": [
+1122.3,
+271.1
+],
+"cobrado": 8758.26
+},
+"saida": {
+"trabalho": 6096.9344,
+"piso": 7455.50784,
+"xp": 3000,
+"xp_potencial": 4000,
+"pendentes": [
+"qualidade"
+],
+"lucro_pct": 0.11599999999999999,
+"minimo_digno": 7847.902989473685,
+"preco_justo": 8758.259736252634,
+"se_provar_tudo": 8852.434572126318,
+"teto_honrado": 9417.483587368422,
+"lucro_rs": 864.83890944,
+"lucro_embutido_pct": 0.11600003360736855,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 500.16,
+"horas": 20.63,
+"valor_hora": 174.32,
+"faixa": [
+0.15,
+0.4
+],
+"xp": {
+"trabalho": 500,
+"transparencia": null,
+"qualidade": 500,
+"eficiencia": 500,
+"ambiente": null,
+"cadeia": 1000,
+"acesso": 0,
+"legalidade": 0,
+"maestria": 1000,
+"beneficio": 0
+},
+"fixos": 33.43,
+"reserva": 0.05,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 5795.47
+},
+"saida": {
+"trabalho": 3596.2216,
+"piso": 4336.302180000001,
+"xp": 3500,
+"xp_potencial": 5500,
+"pendentes": [
+"transparencia",
+"ambiente"
+],
+"lucro_pct": 0.2375,
+"minimo_digno": 4336.302180000001,
+"preco_justo": 5366.1739477500005,
+"se_provar_tudo": 5582.9890567500015,
+"teto_honrado": 6070.823052000001,
+"lucro_rs": 1029.8717677500001,
+"lucro_embutido_pct": 0.3365004926847601,
+"excedente_rs": 0,
+"veredito": "A CONQUISTAR",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 672.67,
+"horas": 11.74,
+"valor_hora": 128.44,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": 500,
+"transparencia": 0,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 500,
+"cadeia": null,
+"acesso": 1000,
+"legalidade": 500,
+"maestria": 1000,
+"beneficio": null
+},
+"fixos": 86.22,
+"reserva": 0.05,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": false,
+"mercado": [
+3863.2,
+200.09,
+1288.01
+],
+"cobrado": 2752.23
+},
+"saida": {
+"trabalho": 1507.8856,
+"piso": 2380.11438,
+"xp": 5500,
+"xp_potencial": 7500,
+"pendentes": [
+"cadeia",
+"beneficio"
+],
+"lucro_pct": 0.1325,
+"minimo_digno": 2505.383557894737,
+"preco_justo": 2837.34687931579,
+"se_provar_tudo": 2912.508386052632,
+"teto_honrado": 3006.4602694736845,
+"lucro_rs": 315.36515535,
+"mediana_mercado": 1288.01,
+"vs_mercado_pct": 1.2028919645932796,
+"lucro_embutido_pct": 0.09852640779389765,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 707.38,
+"horas": 11.3,
+"valor_hora": 56.45,
+"faixa": [
+0.08,
+0.18
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 1000,
+"beneficio": 1000
+},
+"fixos": 49.23,
+"reserva": 0.05,
+"por_dentro": 0.05,
+"por_fora": 0.105,
+"vulneravel": true,
+"cobrado": 5024.2
+},
+"saida": {
+"trabalho": 637.8850000000001,
+"piso": 1464.2197500000002,
+"xp": 10000,
+"xp_potencial": 10000,
+"pendentes": [],
+"lucro_pct": 0.18,
+"minimo_digno": 1703.1187618421056,
+"preco_justo": 2009.6801389736845,
+"se_provar_tudo": 2009.6801389736845,
+"teto_honrado": 2009.6801389736845,
+"lucro_rs": 263.55955500000005,
+"lucro_embutido_pct": 1.9499997960011832,
+"excedente_rs": 3014.519861026315,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": true
+}
+},
+{
+"entrada": {
+"custos": 634.7,
+"horas": 11.96,
+"valor_hora": 104.41,
+"faixa": [
+0.08,
+0.2
+],
+"xp": {},
+"fixos": 47.88,
+"reserva": 0.05,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": false,
+"mercado": [
+492.99,
+4872.65
+],
+"cobrado": 2420.08,
+"vetos": [
+"fraude"
+]
+},
+"saida": {
+"trabalho": 1248.7436,
+"piso": 2027.8897800000002,
+"xp": 0,
+"xp_potencial": 10000,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"eficiencia",
+"ambiente",
+"cadeia",
+"acesso",
+"legalidade",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.08,
+"minimo_digno": 2240.8182069000004,
+"preco_justo": 2420.083663452,
+"se_provar_tudo": 2688.98184828,
+"teto_honrado": 2688.98184828,
+"lucro_rs": 162.23118240000002,
+"lucro_embutido_pct": 0.07999836512752845,
+"excedente_rs": 0,
+"veredito": "SEM SELO",
+"alerta_um_quinto": false,
+"selo": "SUSPENSO: fraude"
+}
+},
+{
+"entrada": {
+"custos": 68.93,
+"horas": 14.17,
+"valor_hora": 70.86,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": null,
+"transparencia": 500,
+"qualidade": 500,
+"eficiencia": null,
+"ambiente": 500,
+"cadeia": 1000,
+"acesso": 0,
+"legalidade": 500,
+"maestria": 0,
+"beneficio": 0
+},
+"fixos": 39.39,
+"reserva": 0.1,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 1875.85
+},
+"saida": {
+"trabalho": 1004.0862,
+"piso": 1223.6468200000002,
+"xp": 3000,
+"xp_potencial": 5000,
+"pendentes": [
+"trabalho",
+"eficiencia"
+],
+"lucro_pct": 0.095,
+"minimo_digno": 1223.6468200000002,
+"preco_justo": 1339.8932679000002,
+"se_provar_tudo": 1376.6026725000002,
+"teto_honrado": 1468.3761840000002,
+"lucro_rs": 116.24644790000002,
+"lucro_embutido_pct": 0.5329995300441346,
+"excedente_rs": 407.4738159999997,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 371.26,
+"horas": 13.69,
+"valor_hora": 159.46,
+"faixa": [
+0.1,
+0.25
+],
+"xp": {
+"trabalho": null,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 500,
+"ambiente": 500,
+"cadeia": null,
+"acesso": 1000,
+"legalidade": 500,
+"maestria": null,
+"beneficio": null
+},
+"fixos": 53.62,
+"reserva": 0.1,
+"por_dentro": 0.05,
+"por_fora": 0.105,
+"vulneravel": true,
+"mercado": [
+3906.07,
+2445.28,
+4826.59,
+4516.48,
+2299.87
+],
+"cobrado": 3438.49
+},
+"saida": {
+"trabalho": 2183.0074,
+"piso": 2868.67614,
+"xp": 4500,
+"xp_potencial": 8500,
+"pendentes": [
+"trabalho",
+"cadeia",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.14500000000000002,
+"minimo_digno": 3336.723299684211,
+"preco_justo": 3820.548178138421,
+"se_provar_tudo": 3954.0171101257897,
+"teto_honrado": 4004.0679596210525,
+"lucro_rs": 415.95804030000005,
+"mediana_mercado": 3906.07,
+"vs_mercado_pct": -0.02189459529951565,
+"lucro_embutido_pct": 0.030498992926809576,
+"excedente_rs": 0,
+"veredito": "GENEROSO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 746.32,
+"horas": 16.48,
+"valor_hora": 285.87,
+"faixa": [
+0.15,
+0.4
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": null,
+"qualidade": 0,
+"eficiencia": null,
+"ambiente": null,
+"cadeia": 1000,
+"acesso": 0,
+"legalidade": 500,
+"maestria": 500,
+"beneficio": 0
+},
+"fixos": 89.19,
+"reserva": 0,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 6794.64
+},
+"saida": {
+"trabalho": 4711.1376,
+"piso": 5546.647599999999,
+"xp": 3000,
+"xp_potencial": 6000,
+"pendentes": [
+"transparencia",
+"eficiencia",
+"ambiente"
+],
+"lucro_pct": 0.22499999999999998,
+"minimo_digno": 5546.647599999999,
+"preco_justo": 6794.6433099999995,
+"se_provar_tudo": 7210.641879999999,
+"teto_honrado": 7765.306639999999,
+"lucro_rs": 1247.9957099999997,
+"lucro_embutido_pct": 0.22499940324314127,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 175.77,
+"horas": 18.14,
+"valor_hora": 68.34,
+"faixa": [
+0.1,
+0.25
+],
+"xp": {
+"trabalho": 500,
+"transparencia": 500,
+"qualidade": 1000,
+"eficiencia": 0,
+"ambiente": 1000,
+"cadeia": 0,
+"acesso": 0,
+"legalidade": 500,
+"maestria": 0,
+"beneficio": 500
+},
+"fixos": 67.8,
+"reserva": 0,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": false,
+"mercado": [
+1794.63,
+1865.41,
+4576.55,
+1721.37,
+1496.74
+],
+"cobrado": 4527.84
+},
+"saida": {
+"trabalho": 1239.6876000000002,
+"piso": 1483.2576000000001,
+"xp": 4000,
+"xp_potencial": 4000,
+"pendentes": [],
+"lucro_pct": 0.16,
+"minimo_digno": 1561.3237894736844,
+"preco_justo": 1811.1355957894737,
+"se_provar_tudo": 1811.1355957894737,
+"teto_honrado": 1951.6547368421054,
+"lucro_rs": 237.32121600000002,
+"mediana_mercado": 1794.63,
+"vs_mercado_pct": 0.00919721379307914,
+"lucro_embutido_pct": 1.900000647224056,
+"excedente_rs": 2576.185263157895,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 267.42,
+"horas": 9.12,
+"valor_hora": 196.22,
+"faixa": [
+0.1,
+0.35
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 1000,
+"beneficio": 1000
+},
+"fixos": 44.48,
+"reserva": 0.05,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": true,
+"cobrado": 2383.02
+},
+"saida": {
+"trabalho": 1789.5263999999997,
+"piso": 2206.49772,
+"xp": 10000,
+"xp_potencial": 10000,
+"pendentes": [],
+"lucro_pct": 0.2,
+"minimo_digno": 2206.49772,
+"preco_justo": 2647.797264,
+"se_provar_tudo": 2647.797264,
+"teto_honrado": 2647.797264,
+"lucro_rs": 441.29954399999997,
+"lucro_embutido_pct": 0.08000111597668003,
+"excedente_rs": 0,
+"veredito": "GENEROSO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 471.67,
+"horas": 20.26,
+"valor_hora": 288.19,
+"faixa": [
+0.1,
+0.35
+],
+"xp": {},
+"fixos": 80.46,
+"reserva": 0.05,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": false,
+"mercado": [
+3343.38,
+4184.13,
+4808.81
+],
+"cobrado": 6992.95
+},
+"saida": {
+"trabalho": 5838.7294,
+"piso": 6710.402370000001,
+"xp": 0,
+"xp_potencial": 10000,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"eficiencia",
+"ambiente",
+"cadeia",
+"acesso",
+"legalidade",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.1,
+"minimo_digno": 7063.581442105265,
+"preco_justo": 7769.9395863157915,
+"se_provar_tudo": 9535.834946842107,
+"teto_honrado": 9535.834946842107,
+"lucro_rs": 671.0402370000002,
+"mediana_mercado": 4184.13,
+"vs_mercado_pct": 0.8570024321222791,
+"lucro_embutido_pct": -0.009999381005821983,
+"excedente_rs": 0,
+"veredito": "INDIGNO PARA QUEM FAZ",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 686.57,
+"horas": 1.71,
+"valor_hora": 46.75,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": 0,
+"transparencia": null,
+"qualidade": 0,
+"eficiencia": 0,
+"ambiente": 500,
+"cadeia": 0,
+"acesso": 1000,
+"legalidade": null,
+"maestria": 1000,
+"beneficio": 500
+},
+"fixos": 72.27,
+"reserva": 0.05,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": false,
+"cobrado": 639.39
+},
+"saida": {
+"trabalho": 79.9425,
+"piso": 880.721625,
+"xp": 3000,
+"xp_potencial": 5000,
+"pendentes": [
+"transparencia",
+"legalidade"
+],
+"lucro_pct": 0.095,
+"minimo_digno": 973.197395625,
+"preco_justo": 1065.651148209375,
+"se_provar_tudo": 1094.847070078125,
+"teto_honrado": 1167.8368747499999,
+"lucro_rs": 83.668554375,
+"lucro_embutido_pct": -0.34300070789916637,
+"excedente_rs": 0,
+"veredito": "INDIGNO PARA QUEM FAZ",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 124.19,
+"horas": 9.23,
+"valor_hora": 111.23,
+"faixa": [
+0.08,
+0.18
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 500,
+"eficiencia": null,
+"ambiente": 1000,
+"cadeia": null,
+"acesso": 500,
+"legalidade": 500,
+"maestria": 0,
+"beneficio": 0
+},
+"fixos": 5.38,
+"reserva": 0.05,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": true,
+"mercado": [
+1273.87,
+4632.62,
+358.86,
+1303.97
+],
+"cobrado": 1463.34
+},
+"saida": {
+"trabalho": 1026.6529,
+"piso": 1214.0340450000003,
+"xp": 4500,
+"xp_potencial": 6500,
+"pendentes": [
+"eficiencia",
+"cadeia"
+],
+"lucro_pct": 0.125,
+"minimo_digno": 1445.2786250000004,
+"preco_justo": 1625.9384531250005,
+"se_provar_tudo": 1654.8440256250005,
+"teto_honrado": 1705.4287775000005,
+"lucro_rs": 151.75425562500004,
+"mediana_mercado": 1288.92,
+"vs_mercado_pct": 0.26147352289125814,
+"lucro_embutido_pct": 0.01249681181716733,
+"excedente_rs": 0,
+"veredito": "GENEROSO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 171.74,
+"horas": 12.9,
+"valor_hora": 156.8,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": 0,
+"transparencia": 500,
+"qualidade": 0,
+"eficiencia": 500,
+"ambiente": 1000,
+"cadeia": null,
+"acesso": null,
+"legalidade": 1000,
+"maestria": 500,
+"beneficio": 500
+},
+"fixos": 37.47,
+"reserva": 0,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 2686.07
+},
+"saida": {
+"trabalho": 2022.7200000000003,
+"piso": 2231.93,
+"xp": 4000,
+"xp_potencial": 6000,
+"pendentes": [
+"cadeia",
+"acesso"
+],
+"lucro_pct": 0.11000000000000001,
+"minimo_digno": 2349.4,
+"preco_justo": 2607.8340000000003,
+"se_provar_tudo": 2678.3160000000003,
+"teto_honrado": 2819.2799999999997,
+"lucro_rs": 245.5123,
+"lucro_embutido_pct": 0.1433004171277774,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 217.64,
+"horas": 25.47,
+"valor_hora": 12.31,
+"faixa": [
+0.05,
+0.15
+],
+"xp": {
+"trabalho": 0,
+"transparencia": 500,
+"qualidade": 1000,
+"eficiencia": null,
+"ambiente": 500,
+"cadeia": 0,
+"acesso": 0,
+"legalidade": 500,
+"maestria": 0,
+"beneficio": 500
+},
+"fixos": 15.29,
+"reserva": 0,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": false,
+"mercado": [
+390.86,
+144.02
+],
+"cobrado": 607.89
+},
+"saida": {
+"trabalho": 313.5357,
+"piso": 546.4657,
+"xp": 3000,
+"xp_potencial": 4000,
+"pendentes": [
+"eficiencia"
+],
+"lucro_pct": 0.08,
+"minimo_digno": 546.4657,
+"preco_justo": 590.182956,
+"se_provar_tudo": 595.647613,
+"teto_honrado": 628.4355549999999,
+"lucro_rs": 43.717256,
+"lucro_embutido_pct": 0.11240284614386598,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 410.06,
+"horas": 9.69,
+"valor_hora": 30.25,
+"faixa": [
+0.08,
+0.18
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 1000,
+"beneficio": 1000
+},
+"fixos": 62.01,
+"reserva": 0.1,
+"por_dentro": 0.05,
+"por_fora": 0.105,
+"vulneravel": true,
+"cobrado": 693.16
+},
+"saida": {
+"trabalho": 293.1225,
+"piso": 841.71175,
+"xp": 10000,
+"xp_potencial": 10000,
+"pendentes": [],
+"lucro_pct": 0.18,
+"minimo_digno": 979.0436671052632,
+"preco_justo": 1155.2715271842105,
+"se_provar_tudo": 1155.2715271842105,
+"teto_honrado": 1155.2715271842105,
+"lucro_rs": 151.508115,
+"lucro_embutido_pct": -0.29200297873386494,
+"excedente_rs": 0,
+"veredito": "INDIGNO PARA QUEM FAZ",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 99.04,
+"horas": 4.99,
+"valor_hora": 242.57,
+"faixa": [
+0.15,
+0.4
+],
+"xp": {},
+"fixos": 67.77,
+"reserva": 0,
+"por_dentro": 0,
+"por_fora": 0,
+"vulneravel": false,
+"mercado": [
+4223.7,
+2960.45,
+4753.54,
+1360.89,
+3927.45
+],
+"cobrado": 1583.82
+},
+"saida": {
+"trabalho": 1210.4243000000001,
+"piso": 1377.2343,
+"xp": 0,
+"xp_potencial": 10000,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"eficiencia",
+"ambiente",
+"cadeia",
+"acesso",
+"legalidade",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.15,
+"minimo_digno": 1377.2343,
+"preco_justo": 1583.8194449999999,
+"se_provar_tudo": 1928.1280199999999,
+"teto_honrado": 1928.1280199999999,
+"lucro_rs": 206.585145,
+"mediana_mercado": 3927.45,
+"vs_mercado_pct": -0.5967308444410495,
+"lucro_embutido_pct": 0.1500004029815405,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 600.56,
+"horas": 23.81,
+"valor_hora": 185.5,
+"faixa": [
+0.05,
+0.15
+],
+"xp": {
+"trabalho": 0,
+"transparencia": null,
+"qualidade": null,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": null,
+"acesso": 500,
+"legalidade": null,
+"maestria": 1000,
+"beneficio": null
+},
+"fixos": 79.09,
+"reserva": 0,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 6385.37
+},
+"saida": {
+"trabalho": 4416.755,
+"piso": 5096.405000000001,
+"xp": 3500,
+"xp_potencial": 8500,
+"pendentes": [
+"transparencia",
+"qualidade",
+"cadeia",
+"legalidade",
+"beneficio"
+],
+"lucro_pct": 0.08499999999999999,
+"minimo_digno": 6067.14880952381,
+"preco_justo": 6582.856458333334,
+"se_provar_tudo": 6886.213898809525,
+"teto_honrado": 6977.221130952381,
+"lucro_rs": 433.194425,
+"lucro_embutido_pct": 0.05244987397979539,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 57.71,
+"horas": 6.01,
+"valor_hora": 156.66,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": 500,
+"transparencia": 500,
+"qualidade": null,
+"eficiencia": 1000,
+"ambiente": 0,
+"cadeia": 1000,
+"acesso": null,
+"legalidade": 500,
+"maestria": 1000,
+"beneficio": 0
+},
+"fixos": 32.51,
+"reserva": 0,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": true,
+"mercado": [
+2865.44,
+2342.68,
+883.33,
+1894.22
+],
+"cobrado": 1372.59
+},
+"saida": {
+"trabalho": 941.5265999999999,
+"piso": 1031.7466,
+"xp": 4500,
+"xp_potencial": 6500,
+"pendentes": [
+"qualidade",
+"acesso"
+],
+"lucro_pct": 0.11750000000000001,
+"minimo_digno": 1228.269761904762,
+"preco_justo": 1372.5914589285715,
+"se_provar_tudo": 1409.439551785714,
+"teto_honrado": 1473.9237142857144,
+"lucro_rs": 121.2302255,
+"mediana_mercado": 2118.45,
+"vs_mercado_pct": -0.35207748168303643,
+"lucro_embutido_pct": 0.11749881220834646,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 367.48,
+"horas": 25.91,
+"valor_hora": 58.52,
+"faixa": [
+0.1,
+0.25
+],
+"xp": {
+"trabalho": 500,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 500,
+"ambiente": 0,
+"cadeia": null,
+"acesso": 500,
+"legalidade": null,
+"maestria": 1000,
+"beneficio": 1000
+},
+"fixos": 27.38,
+"reserva": 0,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 2771.06,
+"vetos": [
+"fraude"
+]
+},
+"saida": {
+"trabalho": 1516.2532,
+"piso": 1911.1132000000002,
+"xp": 5500,
+"xp_potencial": 7500,
+"pendentes": [
+"cadeia",
+"legalidade"
+],
+"lucro_pct": 0.1825,
+"minimo_digno": 2275.1347619047624,
+"preco_justo": 2690.3468559523817,
+"se_provar_tudo": 2758.600898809524,
+"teto_honrado": 2843.9184523809527,
+"lucro_rs": 348.778159,
+"lucro_embutido_pct": 0.2179762036074051,
+"excedente_rs": 0,
+"veredito": "SEM SELO",
+"alerta_um_quinto": false,
+"selo": "SUSPENSO: fraude"
+}
+},
+{
+"entrada": {
+"custos": 429.68,
+"horas": 5.92,
+"valor_hora": 249.67,
+"faixa": [
+0.15,
+0.4
+],
+"xp": {
+"trabalho": 0,
+"transparencia": 1000,
+"qualidade": 0,
+"eficiencia": null,
+"ambiente": 500,
+"cadeia": 1000,
+"acesso": 0,
+"legalidade": 500,
+"maestria": null,
+"beneficio": 500
+},
+"fixos": 46.06,
+"reserva": 0.05,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": false,
+"mercado": [
+1559.73,
+2553.1,
+4600.46,
+3895.34,
+4392.63
+],
+"cobrado": 7013.16
+},
+"saida": {
+"trabalho": 1478.0464,
+"piso": 2051.47572,
+"xp": 3500,
+"xp_potencial": 5500,
+"pendentes": [
+"eficiencia",
+"maestria"
+],
+"lucro_pct": 0.2375,
+"minimo_digno": 2266.8806706,
+"preco_justo": 2805.2648298675,
+"se_provar_tudo": 2918.6088633975,
+"teto_honrado": 3173.6329388399995,
+"lucro_rs": 487.22548349999994,
+"mediana_mercado": 3895.34,
+"vs_mercado_pct": -0.2798408277923109,
+"lucro_embutido_pct": 2.0937490847913716,
+"excedente_rs": 3839.5270611600004,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 632.16,
+"horas": 22.42,
+"valor_hora": 214.23,
+"faixa": [
+0.1,
+0.25
+],
+"xp": {
+"trabalho": 1000,
+"transparencia": 1000,
+"qualidade": 1000,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": 1000,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 1000,
+"beneficio": 1000
+},
+"fixos": 18.79,
+"reserva": 0,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": true,
+"cobrado": 4674.85
+},
+"saida": {
+"trabalho": 4803.0366,
+"piso": 5453.9866,
+"xp": 10000,
+"xp_potencial": 10000,
+"pendentes": [],
+"lucro_pct": 0.2,
+"minimo_digno": 6492.841190476191,
+"preco_justo": 7791.409428571429,
+"se_provar_tudo": 7791.409428571429,
+"teto_honrado": 7791.409428571429,
+"lucro_rs": 1090.7973200000001,
+"lucro_embutido_pct": -0.2799993311314699,
+"excedente_rs": 0,
+"veredito": "INDIGNO PARA QUEM FAZ",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 305.24,
+"horas": 16.03,
+"valor_hora": 209.27,
+"faixa": [
+0.08,
+0.18
+],
+"xp": {},
+"fixos": 18.84,
+"reserva": 0.05,
+"por_dentro": 0.05,
+"por_fora": 0,
+"vulneravel": false,
+"mercado": [
+4456.15,
+4149.8
+],
+"cobrado": 10977.95
+},
+"saida": {
+"trabalho": 3354.5981000000006,
+"piso": 3862.6120050000013,
+"xp": 0,
+"xp_potencial": 10000,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"eficiencia",
+"ambiente",
+"cadeia",
+"acesso",
+"legalidade",
+"maestria",
+"beneficio"
+],
+"lucro_pct": 0.08,
+"minimo_digno": 4065.907373684212,
+"preco_justo": 4391.179963578949,
+"se_provar_tudo": 4797.77070094737,
+"teto_honrado": 4797.77070094737,
+"lucro_rs": 309.0089604000001,
+"lucro_embutido_pct": 1.7000000223941716,
+"excedente_rs": 6180.179299052631,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 469.33,
+"horas": 26.93,
+"valor_hora": 184.39,
+"faixa": [
+0.1,
+0.35
+],
+"xp": {
+"trabalho": 500,
+"transparencia": 500,
+"qualidade": 0,
+"eficiencia": 0,
+"ambiente": null,
+"cadeia": 500,
+"acesso": 1000,
+"legalidade": null,
+"maestria": 500,
+"beneficio": 1000
+},
+"fixos": 15.37,
+"reserva": 0,
+"por_dentro": 0.16,
+"por_fora": 0,
+"vulneravel": false,
+"cobrado": 7552.59
+},
+"saida": {
+"trabalho": 4965.6227,
+"piso": 5450.3227,
+"xp": 4000,
+"xp_potencial": 6000,
+"pendentes": [
+"ambiente",
+"legalidade"
+],
+"lucro_pct": 0.2,
+"minimo_digno": 6488.479404761904,
+"preco_justo": 7786.175285714285,
+"se_provar_tudo": 8110.599255952381,
+"teto_honrado": 8759.447196428573,
+"lucro_rs": 1090.06454,
+"lucro_embutido_pct": 0.1639999958167615,
+"excedente_rs": 0,
+"veredito": "JUSTO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 392.61,
+"horas": 20.37,
+"valor_hora": 14.27,
+"faixa": [
+0.1,
+0.35
+],
+"xp": {
+"trabalho": null,
+"transparencia": null,
+"qualidade": null,
+"eficiencia": 1000,
+"ambiente": 1000,
+"cadeia": null,
+"acesso": 1000,
+"legalidade": 0,
+"maestria": 0,
+"beneficio": 500
+},
+"fixos": 78.93,
+"reserva": 0.1,
+"por_dentro": 0,
+"por_fora": 0.105,
+"vulneravel": true,
+"mercado": [
+4683.35,
+2236.19,
+4323.84
+],
+"cobrado": 1472.17
+},
+"saida": {
+"trabalho": 290.67990000000003,
+"piso": 838.4418900000002,
+"xp": 3500,
+"xp_potencial": 7500,
+"pendentes": [
+"trabalho",
+"transparencia",
+"qualidade",
+"cadeia"
+],
+"lucro_pct": 0.135,
+"minimo_digno": 926.4782884500002,
+"preco_justo": 1051.5528573907502,
+"se_provar_tudo": 1088.6119889287502,
+"teto_honrado": 1111.7739461400001,
+"lucro_rs": 113.18965515000004,
+"mediana_mercado": 4323.84,
+"vs_mercado_pct": -0.7568011634586964,
+"lucro_embutido_pct": 0.5889956822009754,
+"excedente_rs": 360.39605385999994,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 250.49,
+"horas": 19.54,
+"valor_hora": 272.84,
+"faixa": [
+0.1,
+0.35
+],
+"xp": {
+"trabalho": null,
+"transparencia": 0,
+"qualidade": 500,
+"eficiencia": 500,
+"ambiente": 0,
+"cadeia": 500,
+"acesso": null,
+"legalidade": 500,
+"maestria": 500,
+"beneficio": 500
+},
+"fixos": 32.14,
+"reserva": 0,
+"por_dentro": 0.16,
+"por_fora": 0.105,
+"vulneravel": false,
+"cobrado": 21693.39
+},
+"saida": {
+"trabalho": 5331.293599999999,
+"piso": 5613.923599999999,
+"xp": 3000,
+"xp_potencial": 5000,
+"pendentes": [
+"trabalho",
+"acesso"
+],
+"lucro_pct": 0.175,
+"minimo_digno": 7384.982830952379,
+"preco_justo": 8677.354826369048,
+"se_provar_tudo": 9046.603967916666,
+"teto_honrado": 9969.726821785714,
+"lucro_rs": 982.4366299999998,
+"lucro_embutido_pct": 1.9375003973032099,
+"excedente_rs": 11723.663178214285,
+"veredito": "EXCEDENTE SEM MÉRITO",
+"alerta_um_quinto": false
+}
+},
+{
+"entrada": {
+"custos": 291.53,
+"horas": 7.47,
+"valor_hora": 94.36,
+"faixa": [
+0.05,
+0.2
+],
+"xp": {
+"trabalho": 0,
+"transparencia": 500,
+"qualidade": null,
+"eficiencia": null,
+"ambiente": 500,
+"cadeia": 0,
+"acesso": 1000,
+"legalidade": 1000,
+"maestria": 500,
+"beneficio": 1000
+},
+"fixos": 56.18,
+"reserva": 0.05,
+"por_dentro": 0.16,
+"por_fora": 0.105,
+"vulneravel": false,
+"mercado": [
+4668.64,
+188.17,
+4127.66
+],
+"cobrado": 974.82
+},
+"saida": {
+"trabalho": 704.8692,
+"piso": 1105.20816,
+"xp": 4500,
+"xp_potencial": 6500,
+"pendentes": [
+"qualidade",
+"eficiencia"
+],
+"lucro_pct": 0.11750000000000001,
+"minimo_digno": 1453.87502,
+"preco_justo": 1624.7053348499999,
+"se_provar_tudo": 1668.3215854499997,
+"teto_honrado": 1744.650024,
+"lucro_rs": 129.8619588,
+"mediana_mercado": 4127.66,
+"vs_mercado_pct": -0.6063858615171793,
+"lucro_embutido_pct": -0.32950220164041333,
+"excedente_rs": 0,
+"veredito": "INDIGNO PARA QUEM FAZ",
+"alerta_um_quinto": false
+}
+}
+]
