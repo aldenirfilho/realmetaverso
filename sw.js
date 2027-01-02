@@ -24,7 +24,7 @@
    aplicativo/desligar/sw.js (o README do repositório do Códice explica). */
 'use strict';
 
-const VERSAO = 'v195-empresas-universitarias';       // troque para obrigar todos os aparelhos a refazer a cópia
+const VERSAO = 'v196-justica-monetaria';       // troque para obrigar todos os aparelhos a refazer a cópia
 const PREFIXO = 'realmetaverso-';
 const COPIA = PREFIXO + VERSAO;
 const RAIZ = new URL('./', self.location).href;
@@ -86,6 +86,7 @@ const ESSENCIAIS = [
   'cinema-360x/pautas.js', 'cinema-360x/dados.js', 'cinema-360x/estudio.js',
   'siga-o-dinheiro/', 'en/siga-o-dinheiro/', 'siga-o-dinheiro/leitura.css', 'siga-o-dinheiro/leitura.js',
   'libertas-360x/', 'en/libertas-360x/', 'libertas-360x/libertas.css', 'libertas-360x/simulador.js',
+  'justica-monetaria/', 'justica-monetaria/calculadora/', 'justica-monetaria/motor.js', 'justica-monetaria/calculadora/calculadora.js',
   'atlas-das-profecias/', 'dignitas-360x/', 'en/dignitas-360x/', 'dignitas-360x/simulador.js',
   'nexus-360x/praca-brasil/praca.css', 'nexus-360x/praca-brasil/praca.js', 'nexus-360x/praca-brasil/dados.js', 'nexus-360x/praca-brasil/praca.webp', 'nexus-360x/praca-brasil/quadrinhos.webp', 'nexus-360x/praca-brasil/brasil.html',
   'nexus-360x/praca-brasil/', 'en/nexus-360x/praca-brasil/',

@@ -1606,5 +1606,33 @@
       3,
       4
     ]
+  },
+  {
+    "id": "sec-justica-monetaria",
+    "nome": "Contraditora do preço justo",
+    "fonte": "justica-monetaria/#art-9",
+    "missao": "Perguntar como um preço chamado de justo pode estar errado antes de aceitar o resultado.",
+    "pergunta": "Quem deixaria de receber uma hora digna se este preço fosse aceito como está?",
+    "acao": "Escolha um produto fictício, calcule o preço na página da calculadora e refaça a conta com o maior custo 10% menor. Anote a diferença e diga qual prova resolveria a dúvida.",
+    "indicador": "Conte os pilares com prova descrita e divida pelos dez pilares da balança.",
+    "limite": "Use apenas produtos e valores fictícios. Não acuse pessoa ou empresa real com base no resultado. Suspenda a comparação se não houver três preços de algo realmente igual.",
+    "volumes": [
+      2,
+      6
+    ]
+  },
+  {
+    "id": "sec-calculadora-preco-justo",
+    "nome": "Aferidora da régua",
+    "fonte": "justica-monetaria/calculadora/",
+    "missao": "Conferir se a calculadora protege o piso digno em qualquer pontuação de honra.",
+    "pergunta": "O mínimo digno muda quando a honra provada vai de zero a dez mil?",
+    "acao": "Abra um dos exemplos fictícios, anote o mínimo digno, marque todos os pilares como provados e depois como não feitos. Compare os três valores.",
+    "indicador": "Número de exemplos em que o mínimo digno ficou igual dividido pelos exemplos testados.",
+    "limite": "As faixas são proposta ainda sem calibração. Não use o resultado como tabela oficial, perícia ou orçamento de um caso real.",
+    "volumes": [
+      2,
+      4
+    ]
   }
 ]
