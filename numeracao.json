@@ -466,6 +466,15 @@
       "titulo": "Da Bolsa de Estudos e das Empresas Universitárias 360X",
       "onde": "empresas-universitarias-360x/",
       "estado": "publicada"
+    },
+    {
+      "edicao": "069",
+      "atos": [
+        99
+      ],
+      "titulo": "Da Justiça Monetária: o XP é régua, não moeda",
+      "onde": "justica-monetaria/",
+      "estado": "reservada"
     }
   ],
   "nota": "As edições nº 001 a 018 e a Edição Extra estão no Códice Vivo (codice/#diario)."
